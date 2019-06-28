@@ -45,6 +45,16 @@ h6 {
     font-family: 'myriad-pro', sans-serif !important;
 }
 
+
+/*temp add*/
+
+.row {
+    margin: 0;
+}
+
+
+/*temp add end*/
+
 h2 {
     font-size: 1.5rem;
 }

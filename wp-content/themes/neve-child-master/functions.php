@@ -7,6 +7,10 @@ if ( ! function_exists( 'neve_child_load_css' ) ):
 	/**
 	 * Load CSS file.
 	 */
+function _themename_assets() {
+  wp_enqueue_style( '_themename-stylesheet', get_template_directory_uri() . '/dist/css/bundle.css', array(), '1.0.0', 'all' );
+}
+add_action('wp_enqueue_scripts', '_themename_assets');
 		
 function my_scripts() {
     wp_enqueue_script( 'boot1','//code.jquery.com/jquery-3.3.1.min.js', array( 'jquery' ),'',false );
@@ -31,10 +35,10 @@ remove_filter( 'the_content', 'wpautop' );
 ************************************************************************************************/
 add_action('wp_ajax_add_substitute_coupon', 'add_substitute_coupon' );
 add_action('wp_ajax_nopriv_add_substitute_coupon', 'add_substitute_coupon' );
-function add_substitute_coupon() 
+function add_substitute_coupon()
 {
 	$cart = WC()->instance()->cart;
-	
+
 	$coupons_count = count( $cart->get_applied_coupons() );
 
 		$i = 1;
@@ -48,10 +52,10 @@ function add_substitute_coupon()
 				$coupons_list .= ', ';
 			$i++;
 		}
-	
+
 	//removes the current coupon first, thus removing the free item
 	$cart->remove_coupons();
-	
+
 	//lastly, adds the copy of the coupon with only the monetary discount
 	//all copy coupons are named the same as the original coupon, in this case i just added "_test" at the end of the copy coupons
 	//we'll probably change the naming mechanism later
@@ -59,15 +63,15 @@ function add_substitute_coupon()
 	//code of the new coupon we're gonna apply
 	//do stands for 'Discount Only'
 	$code = $coupons_list."DO" ;
-	
+
 	//coupon object we're gonna apply
 	$coupon = new WC_Coupon($code);
-	
+
 	//old coupon we're gonna remove
 	$oldcoupon = new WC_Coupon($coupons_list);
-	
+
 	$coupon_post = get_post($coupon->get_id());
-	
+
 	if ($coupon_post)
 	{
 		$cart->add_discount( $code );
@@ -87,7 +91,7 @@ function add_substitute_coupon()
 		);
 
 		$new_coupon_id = wp_insert_post( $coupon );
-		
+
 		$individual_usage = $oldcoupon->get_individual_use() ? 'yes' : 'no' ;
 
 		// Add meta
@@ -99,8 +103,8 @@ function add_substitute_coupon()
 		update_post_meta( $new_coupon_id, 'expiry_date', $oldcoupon->get_date_expires() );
 		update_post_meta( $new_coupon_id, 'apply_before_tax', $oldcoupon-> apply_before_tax() );
 		update_post_meta( $new_coupon_id, 'free_shipping', $oldcoupon->get_free_shipping() );
-		
-		//finally, apply the coupon to the cart 
+
+		//finally, apply the coupon to the cart
 		$cart->add_discount( $code );
 	}
 	return true;
@@ -116,11 +120,11 @@ End for above
 /************************************************************************************************
 FUNCTIONS TO UPDATE FOR NEW PROMOS
 1.) get_coupon_value( $id );
-	--- PARAMETERS: $id, non-integer string value passed in, represents mattress ID. 
+	--- PARAMETERS: $id, non-integer string value passed in, represents mattress ID.
 	--- RETURNS: integer value of stipulated coupon based on mattress ID passed in
-	
+
 2.) get_coupon_code( $id );
-	--- PARAMETERS: $id, non-integer string value passed in, represents mattress ID. 
+	--- PARAMETERS: $id, non-integer string value passed in, represents mattress ID.
 	--- RETURNS: string value name of mattress coupon based on mattress ID passed in
 
 3.) get_sale_name() ;
@@ -134,107 +138,107 @@ function get_coupon_value ( $id ){
 		case "90":
 			$coupon = new WC_Coupon( 'JULY4GBCSAVE' );
 			return $coupon->get_amount();
-			
+
 		//twin xl
 		case "83":
 			$coupon = new WC_Coupon( 'JULY4GBCSAVE');
 			return $coupon->get_amount();
-			
+
 		//full
 		case "118":
 			$coupon = new WC_Coupon( 'JULY4GBCSAVE' );
 			return $coupon->get_amount();
-			
+
 		//queen
 		case "146":
 			$coupon = new WC_Coupon( 'JULY4GBCSALE' );
 			return $coupon->get_amount();
-			
+
 		//king
 		case "132":
 			$coupon = new WC_Coupon( 'JULY4GBCSALE' );
 			return $coupon->get_amount();
-			
+
 		//california king
 		case "104":
 			$coupon = new WC_Coupon( 'JULY4GBCSALE' );
 			return $coupon->get_amount();
-		
+
 		//split king
 		case "2x83":
 			$coupon = new WC_Coupon( 'JULY4GBCSPLIT' );
 			return $coupon->get_amount();
-			
+
 		//twin LUXE
 		case "168":
 			$coupon = new WC_Coupon( 'JULY4GBLSAVE' );
 			return $coupon->get_amount();
-			
+
 		//twin xl LUXE
 		case "170":
 			$coupon = new WC_Coupon( 'JULY4GBLSAVE' );
 			return $coupon->get_amount();
-			
+
 		//full LUXE
 		case "171":
 			$coupon = new WC_Coupon( 'JULY4GBLSAVE' );
 			return $coupon->get_amount();
-			
+
 		//queen LUXE
 		case "172":
 			$coupon = new WC_Coupon( 'JULY4GBLSALE' );
 			return $coupon->get_amount();
-			
+
 		//king LUXE
 		case "173":
 			$coupon = new WC_Coupon( 'JULY4GBLSALE' );
 			return $coupon->get_amount();
-			
+
 		//california king LUXE
 		case "174":
 			$coupon = new WC_Coupon( 'JULY4GBLSALE' );
 			return $coupon->get_amount();
-			
+
 		//split king LUXE
 		case "2x170":
 			$coupon = new WC_Coupon( 'JULY4GBLSPLIT' );
 			return $coupon->get_amount();
-			
+
 		//twin FLEX
 		case "220":
 			$coupon = new WC_Coupon( 'JULY4GBFSAVE' );
 			return $coupon->get_amount();
-			
+
 		//twin xl FLEX
 		case "222":
 			$coupon = new WC_Coupon( 'JULY4GBFSAVE' );
 			return $coupon->get_amount();
-			
+
 		//full FLEX
 		case "223":
 			$coupon = new WC_Coupon( 'JULY4GBFSAVE' );
 			return $coupon->get_amount();
-			
+
 		//queen FLEX
 		case "224":
 			$coupon = new WC_Coupon( 'JULY4GBFSALE' );
 			return $coupon->get_amount();
-			
+
 		//king FLEX
 		case "225":
 			$coupon = new WC_Coupon( 'JULY4GBFSALE' );
 			return $coupon->get_amount();
-			
+
 		//california king FLEX
 		case "226":
 			$coupon = new WC_Coupon( 'JULY4GBFSALE' );
 			return $coupon->get_amount();
-			
+
 		//split king FLEX
 		case "2x222":
 			$coupon = new WC_Coupon( 'JULY4GBFSPLIT' );
 			return $coupon->get_amount();
-			
+
 		default:
 			return 0 ;
 	}
@@ -246,23 +250,23 @@ function get_coupon_code ( $id ){
 		//twin
 		case "90":
 			return 'JULY4GBCSAVE' ;
-			
+
 		//twin xl
 		case "83":
 			return 'JULY4GBCSAVE';
-			
+
 		//full
 		case "118":
 			return 'JULY4GBCSAVE';
-			
+
 		//queen
 		case "146":
 			return 'JULY4GBCSALE';
-			
+
 		//king
 		case "132":
 			return 'JULY4GBCSALE';
-			
+
 		//california king
 		case "104":
 			return 'JULY4GBCSALE';
@@ -270,27 +274,27 @@ function get_coupon_code ( $id ){
 		//split king
 		case "2x83":
 			return 'JULY4GBCSPLIT';
-			
+
 		//twin LUXE
 		case "168":
 			return 'JULY4GBLSAVE';
-			
+
 		//twin xl LUXE
 		case "170":
 			return 'JULY4GBLSAVE';
-			
+
 		//full LUXE
 		case "171":
 			return 'JULY4GBLSAVE';
-			
+
 		//queen LUXE
 		case "172":
 			return 'JULY4GBLSALE';
-			
+
 		//king LUXE
 		case "173":
 			return 'JULY4GBLSALE';
-			
+
 		//california king LUXE
 		case "174":
 			return 'JULY4GBLSALE';
@@ -298,35 +302,35 @@ function get_coupon_code ( $id ){
 		//split king LUXE
 		case "2x170":
 			return 'JULY4GBLSPLIT';
-			
+
 		//twin FLEX
 		case "220":
 			return 'JULY4GBFSAVE';
-			
+
 		//twin xl FLEX
 		case "222":
 			return 'JULY4GBFSAVE';
-			
+
 		//full FLEX
 		case "223":
 			return 'JULY4GBFSAVE';
-			
+
 		//queen FLEX
 		case "224":
 			return 'JULY4GBFSALE';
-			
+
 		//king FLEX
 		case "225":
 			return 'JULY4GBFSALE';
-			
+
 		//california king FLEX
 		case "226":
 			return 'JULY4GBFSALE';
-			
+
 		//split king FLEX
 		case "2x222":
 			return 'JULY4GBFSPLIT';
-			
+
 		default:
 			return 0 ;
 	}
@@ -334,10 +338,10 @@ function get_coupon_code ( $id ){
 }
 
 function get_free_item_type ( $code ){
-	$free_product_ids = WJECF_API()->get_coupon_free_product_ids( $code ) ; 
+	$free_product_ids = WJECF_API()->get_coupon_free_product_ids( $code ) ;
 	$check = array();
-	
-	
+
+
 
 	//return array of categories for which this free product falls under
 	$categories = array();
@@ -350,7 +354,7 @@ function get_free_item_type ( $code ){
         }
 		$i++;
     }
-	
+
 	//only need to check the first one since each product only has 1 category
 	//Switch statment checking item type by category
 	switch ($categories[0]) {
@@ -375,26 +379,26 @@ function get_sale_name (){
 
 //get the numerical amount of the free products that are offered with the given coupon
 function get_coupon_free_item_amount ( $code ){
-	$free_product_ids = WJECF_API()->get_coupon_free_product_ids( $code ) ; 
-	
+	$free_product_ids = WJECF_API()->get_coupon_free_product_ids( $code ) ;
+
 	$c = new WC_Coupon($code);
 	if ( WJECF_Wrap( $c )->get_meta( '_wjecf_double_free_products' ) === 'yes' ){return 2;}
-	
+
 	return count($free_product_ids);
 }
 
 //get the numerical price value total of the free products that are offered with the given coupon
 function get_coupon_free_item_amount_value ( $code ){
-	$free_product_ids = WJECF_API()->get_coupon_free_product_ids( $code ) ; 
+	$free_product_ids = WJECF_API()->get_coupon_free_product_ids( $code ) ;
 	$free_product_price_amount = 0 ;
-	
+
 	foreach ($free_product_ids as $id) {
 		$free_product_price_amount += wc_get_product( $id )->get_regular_price();
 	}
-	
+
 	$c = new WC_Coupon($code);
 	if ( count($free_product_ids) == 1 && WJECF_Wrap( $c )->get_meta( '_wjecf_double_free_products' ) === 'yes' ){$free_product_price_amount = 2*$free_product_price_amount;}
-	
+
 	return $free_product_price_amount;
 }
 
@@ -417,9 +421,9 @@ function get_gb_price( $atts ) {
 	), $atts );
 	//check that id is not null
 	if($a['id'] == null || $a['id'] == ''){return 0;}
-	
+
 	if ($a['coupon'] !== '' && $a['coupon'] == 'true'){return $a['times']*(wc_get_product( $a['id'] )->get_regular_price() - get_coupon_value($a['id']));}
-	
+
 	else {return $a['times']*(wc_get_product( $a['id'] )->get_regular_price());}
 }
 add_shortcode( 'get_gb_price', 'get_gb_price' );
@@ -427,4 +431,3 @@ add_shortcode( 'get_gb_price', 'get_gb_price' );
 /************************************************************************************************
 End for above
 *********************************************************************************************** */
-
