@@ -1,0 +1,147 @@
+<?php
+/**
+ * Plugin Name:       Neve Pro Addon
+ * Description:       This plugin is an add-on to Neve WordPress theme which offers exclusive premium features, specially designed for Neve, to enhance your overall WordPress experience.
+ * Version:           0.0.25
+ * Author:            ThemeIsle
+ * Author URI:        https://themeisle.com
+ * License:           GPL-2.0+
+ * License URI:       http://www.gnu.org/licenses/gpl-2.0.txt
+ * Text Domain:       neve
+ * Domain Path:       /languages
+ * WordPress Available:  no
+ * Requires License:    yes
+ *
+ * @package Neve Pro Addon
+ */
+
+if ( ! defined( 'WPINC' ) ) {
+	die;
+}
+
+$theme = get_template();
+
+if ( $theme !== 'neve' ) {
+	add_action( 'admin_notices', 'neve_pro_display_wrong_theme_notice' );
+	add_action( 'admin_init', 'neve_pro_disable_wrong_theme_notice' );
+
+	return;
+}
+
+/**
+ * Notice displayed if the theme is not Neve or a child theme of Neve.
+ *
+ * @since 0.0.1
+ */
+function neve_pro_display_wrong_theme_notice() {
+
+	global $current_user;
+	$user_id        = $current_user->ID;
+	$ignored_notice = get_user_meta( $user_id, 'neve_pro_nag_ignore_theme_notice' );
+	if ( ! empty( $ignored_notice ) ) {
+		return;
+	}
+
+	$dismiss_button =
+		sprintf(
+			'<a href="%s" class="notice-dismiss" style="text-decoration:none;"></a>',
+			'?neve_pro_nag_ignore_theme_notice=0'
+		);
+
+	$themes = wp_get_themes();
+	if ( isset( $themes['neve'] ) ) {
+		$url = esc_url( 'themes.php?theme=neve' );
+	} else {
+		$url = esc_url( 'theme-install.php?search=neve' );
+	}
+
+	/* translators: %1$s - plugin name, %2$s - theme name, %3$s - call to action */
+	$message = sprintf( __( '%1$s requires the %2$s theme to be activated to work. %3$s', 'neve' ), sprintf( '<strong>%s</strong>', 'Neve Pro' ), sprintf( '<strong>%s</strong>', 'Neve' ), sprintf( '<a href="%1$s">%2$s</a>', $url, __( 'Install &amp; Activate Now', 'neve' ) ) );
+
+	printf(
+		'<div class="notice notice-error" style="position:relative;">%1$s<p>%2$s</p></div>',
+		$dismiss_button,
+		$message
+	);
+
+}
+
+/**
+ * Disable the notice that appears if the theme is not Neve or a child theme of Neve.
+ *
+ * @since 0.0.1
+ */
+function neve_pro_disable_wrong_theme_notice() {
+	global $current_user;
+	$user_id = $current_user->ID;
+	/* If user clicks to ignore the notice, add that to their user meta */
+	if ( isset( $_GET['neve_pro_nag_ignore_theme_notice'] ) && '0' == $_GET['neve_pro_nag_ignore_theme_notice'] ) {
+		add_user_meta( $user_id, 'neve_pro_nag_ignore_theme_notice', 'true', true );
+	}
+}
+
+define( 'NEVE_PRO_NAME', 'Neve Pro Addon' );
+define( 'NEVE_PRO_VERSION', '0.0.25' );
+define( 'NEVE_PRO_NAMESPACE', 'neve_pro' );
+
+define( 'NEVE_PRO_URL', plugin_dir_url( __FILE__ ) );
+define( 'NEVE_PRO_ASSETS_URL', plugin_dir_url( __FILE__ ) . 'assets/' );
+define( 'NEVE_PRO_INCLUDES_URL', plugin_dir_url( __FILE__ ) . 'includes/' );
+
+define( 'NEVE_PRO_PATH', plugin_dir_path( __FILE__ ) );
+define( 'NEVE_PRO_SPL_ROOT', plugin_dir_path( __FILE__ ) . 'includes/' );
+define( 'NEVE_PRO_BASEFILE', __FILE__ );
+
+/**
+ * Load the localisation file.
+ *
+ * @access  public
+ * @since   0.0.1
+ */
+function neve_pro_load_textdomain() {
+	load_plugin_textdomain( 'neve', false, dirname( plugin_basename( __FILE__ ) ) . '/languages/' );
+}
+
+add_action( 'init', 'neve_pro_load_textdomain' );
+
+add_filter( 'themeisle_sdk_products', 'neve_pro_load_sdk' );
+
+/**
+ * Filter products array.
+ *
+ * @param array $products products array.
+ *
+ * @return array
+ */
+function neve_pro_load_sdk( $products ) {
+	$products[] = __FILE__;
+
+	return $products;
+}
+
+/**
+ * Actions that are running on plugin deactivate.
+ */
+function run_uninstall_actions() {
+	/**
+	 * Disable white label and make sure that the module is visible again in dashboard.
+	 */
+	$white_label_settings                = get_option( 'ti_white_label_inputs' );
+	$white_label_settings                = json_decode( $white_label_settings, true );
+	$white_label_settings['white_label'] = false;
+	update_option( 'ti_white_label_inputs', json_encode( $white_label_settings ) );
+}
+
+register_deactivation_hook( __FILE__, 'run_uninstall_actions' );
+
+/**
+ * Require package autoload
+ */
+function neve_pro_run() {
+	$vendor_file = trailingslashit( plugin_dir_path( __FILE__ ) ) . 'vendor/autoload.php';
+	if ( is_readable( $vendor_file ) ) {
+		require_once $vendor_file;
+	}
+}
+
+neve_pro_run();

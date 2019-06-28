@@ -1,0 +1,16 @@
+@media (min-width: #{$tablet-sm}) {
+}
+
+@media (min-width: #{$tablet}) {
+}
+
+@media (min-width: #{$laptop}) {
+  @include cart--laptop();
+  @include checkout--laptop();
+  @include quick-view--laptop();
+  @include wishlist--laptop();
+}
+
+@media (min-width: #{$desktop}) {
+  @include recently--desktop();
+}

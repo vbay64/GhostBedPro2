@@ -1,0 +1,430 @@
+<?php
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+if ( ! function_exists( 'neve_child_load_css' ) ):
+	/**
+	 * Load CSS file.
+	 */
+		
+function my_scripts() {
+    wp_enqueue_script( 'boot1','//code.jquery.com/jquery-3.3.1.min.js', array( 'jquery' ),'',false );
+    wp_enqueue_style('bootstrap4', 'https://stackpath.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css');
+
+    wp_enqueue_script( 'boot3','https://stackpath.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js', array( 'jquery' ),'',true );
+}
+add_action( 'wp_enqueue_scripts', 'my_scripts' );
+
+	function neve_child_load_css() {
+		wp_enqueue_style( 'neve-child-style', trailingslashit( get_stylesheet_directory_uri() ) . 'style.css', array( 'neve-style' ), NEVE_VERSION );
+	}
+endif;
+add_action( 'wp_enqueue_scripts', 'neve_child_load_css', 10 );
+
+
+//remove auto adding p tags
+remove_filter( 'the_content', 'wpautop' );
+
+/***********************************************************************************************
+ AJAX function called when attempting to remove a free item the order
+************************************************************************************************/
+add_action('wp_ajax_add_substitute_coupon', 'add_substitute_coupon' );
+add_action('wp_ajax_nopriv_add_substitute_coupon', 'add_substitute_coupon' );
+function add_substitute_coupon() 
+{
+	$cart = WC()->instance()->cart;
+	
+	$coupons_count = count( $cart->get_applied_coupons() );
+
+		$i = 1;
+		$coupons_list = '';
+
+	//gets the currently applied coupon that we're about to remove
+		foreach( $cart->get_applied_coupons() as $coupon)
+		{
+			$coupons_list .=  $coupon;
+			if( $i < $coupons_count )
+				$coupons_list .= ', ';
+			$i++;
+		}
+	
+	//removes the current coupon first, thus removing the free item
+	$cart->remove_coupons();
+	
+	//lastly, adds the copy of the coupon with only the monetary discount
+	//all copy coupons are named the same as the original coupon, in this case i just added "_test" at the end of the copy coupons
+	//we'll probably change the naming mechanism later
+	//
+	//code of the new coupon we're gonna apply
+	//do stands for 'Discount Only'
+	$code = $coupons_list."DO" ;
+	
+	//coupon object we're gonna apply
+	$coupon = new WC_Coupon($code);
+	
+	//old coupon we're gonna remove
+	$oldcoupon = new WC_Coupon($coupons_list);
+	
+	$coupon_post = get_post($coupon->get_id());
+	
+	if ($coupon_post)
+	{
+		$cart->add_discount( $code );
+	}
+	//else create the coupon dynamically, should now exist in the database
+	else
+	{
+		$discount_type = 'fixed_product'; // Type: fixed_cart, percent, fixed_product, percent_product
+
+		$coupon = array(
+			'post_title' => $code,
+			'post_content' => '',
+			'post_status' => 'publish',
+			'post_author' => 1,
+			'post_type'		=> 'shop_coupon',
+			'post_excerpt' => __('COPY OF THE FOLLOWING, WITH NO FREE ITEM:  '.$oldcoupon->get_description())
+		);
+
+		$new_coupon_id = wp_insert_post( $coupon );
+		
+		$individual_usage = $oldcoupon->get_individual_use() ? 'yes' : 'no' ;
+
+		// Add meta
+		update_post_meta( $new_coupon_id, 'discount_type', $oldcoupon->get_discount_type() );
+		update_post_meta( $new_coupon_id, 'coupon_amount', $oldcoupon->get_amount() );
+		update_post_meta( $new_coupon_id, 'individual_use', $individual_usage );
+		update_post_meta( $new_coupon_id, 'product_ids', get_post_meta( $oldcoupon->get_id() , 'product_ids', true ) );
+		update_post_meta( $new_coupon_id, 'usage_limit_per_user', '1' );
+		update_post_meta( $new_coupon_id, 'expiry_date', $oldcoupon->get_date_expires() );
+		update_post_meta( $new_coupon_id, 'apply_before_tax', $oldcoupon-> apply_before_tax() );
+		update_post_meta( $new_coupon_id, 'free_shipping', $oldcoupon->get_free_shipping() );
+		
+		//finally, apply the coupon to the cart 
+		$cart->add_discount( $code );
+	}
+	return true;
+}
+
+/* **********************************************************************************************
+End for above
+************************************************************************************************/
+
+/************************************************************************************************
+End for above
+*********************************************************************************************** */
+/************************************************************************************************
+FUNCTIONS TO UPDATE FOR NEW PROMOS
+1.) get_coupon_value( $id );
+	--- PARAMETERS: $id, non-integer string value passed in, represents mattress ID. 
+	--- RETURNS: integer value of stipulated coupon based on mattress ID passed in
+	
+2.) get_coupon_code( $id );
+	--- PARAMETERS: $id, non-integer string value passed in, represents mattress ID. 
+	--- RETURNS: string value name of mattress coupon based on mattress ID passed in
+
+3.) get_sale_name() ;
+	--- PARAMETERS: none
+	--- RETURNS: string value of current promo title
+*********************************************************************************************** */
+
+function get_coupon_value ( $id ){
+	switch ($id) {
+		//twin
+		case "90":
+			$coupon = new WC_Coupon( 'JULY4GBCSAVE' );
+			return $coupon->get_amount();
+			
+		//twin xl
+		case "83":
+			$coupon = new WC_Coupon( 'JULY4GBCSAVE');
+			return $coupon->get_amount();
+			
+		//full
+		case "118":
+			$coupon = new WC_Coupon( 'JULY4GBCSAVE' );
+			return $coupon->get_amount();
+			
+		//queen
+		case "146":
+			$coupon = new WC_Coupon( 'JULY4GBCSALE' );
+			return $coupon->get_amount();
+			
+		//king
+		case "132":
+			$coupon = new WC_Coupon( 'JULY4GBCSALE' );
+			return $coupon->get_amount();
+			
+		//california king
+		case "104":
+			$coupon = new WC_Coupon( 'JULY4GBCSALE' );
+			return $coupon->get_amount();
+		
+		//split king
+		case "2x83":
+			$coupon = new WC_Coupon( 'JULY4GBCSPLIT' );
+			return $coupon->get_amount();
+			
+		//twin LUXE
+		case "168":
+			$coupon = new WC_Coupon( 'JULY4GBLSAVE' );
+			return $coupon->get_amount();
+			
+		//twin xl LUXE
+		case "170":
+			$coupon = new WC_Coupon( 'JULY4GBLSAVE' );
+			return $coupon->get_amount();
+			
+		//full LUXE
+		case "171":
+			$coupon = new WC_Coupon( 'JULY4GBLSAVE' );
+			return $coupon->get_amount();
+			
+		//queen LUXE
+		case "172":
+			$coupon = new WC_Coupon( 'JULY4GBLSALE' );
+			return $coupon->get_amount();
+			
+		//king LUXE
+		case "173":
+			$coupon = new WC_Coupon( 'JULY4GBLSALE' );
+			return $coupon->get_amount();
+			
+		//california king LUXE
+		case "174":
+			$coupon = new WC_Coupon( 'JULY4GBLSALE' );
+			return $coupon->get_amount();
+			
+		//split king LUXE
+		case "2x170":
+			$coupon = new WC_Coupon( 'JULY4GBLSPLIT' );
+			return $coupon->get_amount();
+			
+		//twin FLEX
+		case "220":
+			$coupon = new WC_Coupon( 'JULY4GBFSAVE' );
+			return $coupon->get_amount();
+			
+		//twin xl FLEX
+		case "222":
+			$coupon = new WC_Coupon( 'JULY4GBFSAVE' );
+			return $coupon->get_amount();
+			
+		//full FLEX
+		case "223":
+			$coupon = new WC_Coupon( 'JULY4GBFSAVE' );
+			return $coupon->get_amount();
+			
+		//queen FLEX
+		case "224":
+			$coupon = new WC_Coupon( 'JULY4GBFSALE' );
+			return $coupon->get_amount();
+			
+		//king FLEX
+		case "225":
+			$coupon = new WC_Coupon( 'JULY4GBFSALE' );
+			return $coupon->get_amount();
+			
+		//california king FLEX
+		case "226":
+			$coupon = new WC_Coupon( 'JULY4GBFSALE' );
+			return $coupon->get_amount();
+			
+		//split king FLEX
+		case "2x222":
+			$coupon = new WC_Coupon( 'JULY4GBFSPLIT' );
+			return $coupon->get_amount();
+			
+		default:
+			return 0 ;
+	}
+	return 0 ;
+}
+
+function get_coupon_code ( $id ){
+	switch ($id) {
+		//twin
+		case "90":
+			return 'JULY4GBCSAVE' ;
+			
+		//twin xl
+		case "83":
+			return 'JULY4GBCSAVE';
+			
+		//full
+		case "118":
+			return 'JULY4GBCSAVE';
+			
+		//queen
+		case "146":
+			return 'JULY4GBCSALE';
+			
+		//king
+		case "132":
+			return 'JULY4GBCSALE';
+			
+		//california king
+		case "104":
+			return 'JULY4GBCSALE';
+
+		//split king
+		case "2x83":
+			return 'JULY4GBCSPLIT';
+			
+		//twin LUXE
+		case "168":
+			return 'JULY4GBLSAVE';
+			
+		//twin xl LUXE
+		case "170":
+			return 'JULY4GBLSAVE';
+			
+		//full LUXE
+		case "171":
+			return 'JULY4GBLSAVE';
+			
+		//queen LUXE
+		case "172":
+			return 'JULY4GBLSALE';
+			
+		//king LUXE
+		case "173":
+			return 'JULY4GBLSALE';
+			
+		//california king LUXE
+		case "174":
+			return 'JULY4GBLSALE';
+
+		//split king LUXE
+		case "2x170":
+			return 'JULY4GBLSPLIT';
+			
+		//twin FLEX
+		case "220":
+			return 'JULY4GBFSAVE';
+			
+		//twin xl FLEX
+		case "222":
+			return 'JULY4GBFSAVE';
+			
+		//full FLEX
+		case "223":
+			return 'JULY4GBFSAVE';
+			
+		//queen FLEX
+		case "224":
+			return 'JULY4GBFSALE';
+			
+		//king FLEX
+		case "225":
+			return 'JULY4GBFSALE';
+			
+		//california king FLEX
+		case "226":
+			return 'JULY4GBFSALE';
+			
+		//split king FLEX
+		case "2x222":
+			return 'JULY4GBFSPLIT';
+			
+		default:
+			return 0 ;
+	}
+	return 0 ;
+}
+
+function get_free_item_type ( $code ){
+	$free_product_ids = WJECF_API()->get_coupon_free_product_ids( $code ) ; 
+	$check = array();
+	
+	
+
+	//return array of categories for which this free product falls under
+	$categories = array();
+	$i = 1 ;
+	foreach( wp_get_post_terms( $free_product_ids[0], 'product_cat' ) as $term ){
+        if( $term ){
+            $categories[0] = $term->name ; // product category name
+			break;
+			//return json_encode($term->name);
+        }
+		$i++;
+    }
+	
+	//only need to check the first one since each product only has 1 category
+	//Switch statment checking item type by category
+	switch ($categories[0]) {
+		case  "Pillow":
+			return json_encode('GhostPillow(s)');
+		case  "Protector":
+			return json_encode('Protector(s)');
+		case  "Sheet Set":
+			return json_encode('Ghost Sheet Set(s)');
+		case  null:
+			return json_encode('returning null');
+		default: return json_encode('Product(s)');
+	}
+	//this return statement only runs if no return from the case statements, error message only
+	return json_encode('Error: No Item Type Found');
+}
+
+function get_sale_name (){
+	//edit this every time we change the sale, this gets passed to the master file when updating the promo title line on the product pages
+	return json_encode('4th of July Sale!');
+}
+
+//get the numerical amount of the free products that are offered with the given coupon
+function get_coupon_free_item_amount ( $code ){
+	$free_product_ids = WJECF_API()->get_coupon_free_product_ids( $code ) ; 
+	
+	$c = new WC_Coupon($code);
+	if ( WJECF_Wrap( $c )->get_meta( '_wjecf_double_free_products' ) === 'yes' ){return 2;}
+	
+	return count($free_product_ids);
+}
+
+//get the numerical price value total of the free products that are offered with the given coupon
+function get_coupon_free_item_amount_value ( $code ){
+	$free_product_ids = WJECF_API()->get_coupon_free_product_ids( $code ) ; 
+	$free_product_price_amount = 0 ;
+	
+	foreach ($free_product_ids as $id) {
+		$free_product_price_amount += wc_get_product( $id )->get_regular_price();
+	}
+	
+	$c = new WC_Coupon($code);
+	if ( count($free_product_ids) == 1 && WJECF_Wrap( $c )->get_meta( '_wjecf_double_free_products' ) === 'yes' ){$free_product_price_amount = 2*$free_product_price_amount;}
+	
+	return $free_product_price_amount;
+}
+
+/***********************************************************************************************
+Custom shortcode functionality:
+[get_gb_price id="__PRODUCT_ID__" coupon="__TRUE OR FALSE___"]
+Pass in product ID alone to return regular, non-discounted price of that product.
+Pass in product ID and coupon="true" to return already discounted price of that product with its corresponding coupon
+Pass in 'times' to determine how many times to multiple that price by. Used for split king sizes. Defaults to 1 if not used.
+
+Helper functions::
+Coupon value is returned from get_coupon_value(id) function
+Coupon code is returned from get_coupon_code(id) function
+************************************************************************************************/
+function get_gb_price( $atts ) {
+	$a = shortcode_atts( array(
+		'id' => '',
+		'coupon' => '',
+		'times' => 1,
+	), $atts );
+	//check that id is not null
+	if($a['id'] == null || $a['id'] == ''){return 0;}
+	
+	if ($a['coupon'] !== '' && $a['coupon'] == 'true'){return $a['times']*(wc_get_product( $a['id'] )->get_regular_price() - get_coupon_value($a['id']));}
+	
+	else {return $a['times']*(wc_get_product( $a['id'] )->get_regular_price());}
+}
+add_shortcode( 'get_gb_price', 'get_gb_price' );
+
+/************************************************************************************************
+End for above
+*********************************************************************************************** */
+

@@ -1,0 +1,195 @@
+/*
+Theme Name:     Neve Child
+Theme URI:      https://themeisle.com/themes/neve/
+Template: neve
+Author:         ThemeIsle
+Author URI:     https://themeisle.com
+Description:    Neve is a super fast, easily customizable, multi-purpose theme. It’s perfect for blogs, small business, startups, agencies, firms, e-commerce shops (WooCommerce storefront) as well as personal portfolio sites and most types of projects. A fully AMP optimized and responsive theme, Neve will load in mere seconds and adapt perfectly on any viewing device. While it is lightweight and has a minimalist design, the theme is highly extendable, it has a highly SEO optimized code, resulting in top rankings in Google search results. Neve works perfectly with Gutenberg and the most popular page builders (Elementor, Brizy, Beaver Builder, Visual Composer, SiteOrigin, Divi). Neve is also WooCommerce ready, responsive, RTL & translation ready. Look no further. Neve is the perfect theme for you!
+Version:        1.0.0
+License:        GNU General Public License v2 or later
+License URI:    http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain:    neve
+Tags: blog, custom-logo, e-commerce, rtl-language-support, post-formats, grid-layout, one-column, two-columns, custom-background, custom-colors, custom-header, custom-menu, featured-image-header, featured-images, flexible-header, full-width-template, sticky-post, theme-options, threaded-comments, translation-ready, accessibility-ready, wide-blocks, block-styles
+*/
+
+
+/* ================
+   I: Navigation:
+
+   ?: Media Queries
+   ================*/
+
+html,
+body,
+p,
+ol,
+ul,
+li,
+dl,
+dt,
+dd,
+blockquote,
+figure,
+fieldset,
+legend,
+textarea,
+pre,
+iframe,
+hr,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'myriad-pro', sans-serif !important;
+}
+
+h2 {
+    font-size: 1.5rem;
+}
+
+.is-menu-sidebar:before,
+.is-mobile-form-panel:before {
+    z-index: 945;
+    visibility: visible;
+    opacity: 1;
+}
+
+html {
+    margin-top: 0 !important;
+}
+
+.neve-main {
+    margin-top: 0 !important;
+}
+
+header.header {
+    z-index: 99999;
+    -webkit-filter: drop-shadow(0 -3px 7px rgb(0, 0, 0, 0.75));
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+
+body.admin-bar .site-header {
+    top: 32px;
+}
+
+.row .primary-menu-ul .sub-menu li a {
+    text-align: left;
+    justify-content: left;
+}
+
+body {
+    padding-top: 81px;
+}
+
+
+/* left align nav items */
+
+.nv-nav-wrap {
+    justify-content: left !important;
+}
+
+.col-md-6 {
+    float: left;
+}
+
+#secondary-menu li a:hover,
+#secondary-menu li a:focus {
+    text-decoration: none;
+}
+
+.menu-item-nav-cart .cart-count {
+    border: none !important;
+    font-size: 16px !important;
+    line-height: 24px !important;
+    font-weight: bold;
+}
+
+
+/*=== ?: Media Queries ===*/
+
+@media (max-width:1215px) {
+    #secondary-menu li a {
+        padding: 0 3px !important;
+        font-size: 14px;
+    }
+    .row .primary-menu-ul>li:not(:last-child) {
+        padding-right: 10px;
+    }
+}
+
+@media (max-width: 1111px) {
+    .mec-contentside-new {
+        width: 100%;
+        padding: 20px;
+        text-align: left;
+        margin: 0;
+    }
+    .mec-fullrow {
+        display: initial;
+    }
+}
+
+@media (max-width: 992px) {
+    .ghoststory-content {
+        font-size: 14px;
+    }
+}
+
+@media (min-width:959px) {
+    .header-menu-sidebar {
+        display: none !important;
+    }
+    .is-menu-sidebar:before,
+    .is-mobile-form-panel:before {
+        visibility: hidden;
+        opacity: 0;
+    }
+}
+
+@media (min-width: 960px) {
+    .row .primary-menu-ul>li,
+    ul#secondary-menu>li {
+        padding: 10px 0;
+        font-size: 14px;
+    }
+    .caret-wrap {
+        padding: 0 8px 0 6px;
+    }
+    .row .primary-menu-ul>.menu-item-has-children>.sub-menu {
+        right: -75px;
+    }
+    .row .primary-menu-ul .sub-menu {
+        max-width: 200px;
+    }
+}
+
+@media (min-width: 961px) {
+    .site-logo img {
+        max-width: 100% !important;
+    }
+}
+
+@media (min-width: 768px) {
+    .modal-dialog {
+        width: 700px;
+        margin: 0px auto;
+    }
+}
+
+@media (min-width: 576px) {
+    .modal-dialog {
+        max-width: 700px !important;
+        margin: 0px auto !important;
+    }
+}
+
+@media (max-width: 994px) {
+    .row .primary-menu-ul>li {
+        padding: 10px 0;
+        font-size: 13px;
+    }
+}

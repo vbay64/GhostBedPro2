@@ -1,0 +1,168 @@
+$(document).ready(function(){
+
+        $("#warranty-label a").click(function() {
+        if ( $('#warranty').prop('checked') ) {
+                swal({
+                  title: "Add a Full 3-Year Extended Warranty",
+                  showCloseButton: true,
+                 // input: 'checkbox',
+                  html:'<p style="font-weight:400;">Every GhostBed Adjustable Power Base comes standard with full one year service repair coverage through its limited warranty (Parts, Labor & Freight).<br><br>For added protection, “<b>add an extended warranty</b>”, which provides <b><u>an additional 3 years of service</u></b> for your GhostBed Adjustable Power Base, fully covering repairing parts, labor and freight expenses.</p>',
+                  inputPlaceholder: 'Add a Full 3-Year Extended Warranty',
+                  //imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2017/10/pillow-feature-home.png',
+                 // imageWidth: 400,
+                  //imageHeight: 200,
+                  //allowOutsideClick: true,
+                  confirmButtonText: "Remove from Order",
+                 // imageAlt: 'Custom image'
+                }).then(function(result) {
+                    if (result.value){
+                        if ($('#warranty').is(':checked')) {
+                              $('#warranty').click();
+                              $('#warranty').prop('checked', false);
+                              swal({type: 'success', text: 'Item Removed!'});
+                        } 
+                        else {console.log('modal was dismissed by ${result.dismiss}');}
+                    }
+                })
+            }
+            //if has not already been checked
+            else {
+                swal({
+                    title: "Add a Full 3-Year Extended Warranty",
+                  showCloseButton: true,
+                 // input: 'checkbox',
+                  html:'<p style="font-weight:400;">Every GhostBed Adjustable Power Base comes standard with full one year service repair coverage through its limited warranty (Parts, Labor & Freight).<br><br>For added protection, “<b>add an extended warranty</b>”, which provides <b><u>an additional 3 years of service</u></b> for your GhostBed Adjustable Power Base, fully covering repairing parts, labor and freight expenses.</p>',
+                  inputPlaceholder: 'Add a Full 3-Year Extended Warranty',
+                  //imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2017/10/pillow-feature-home.png',
+                 // imageWidth: 400,
+                  //imageHeight: 200,
+                  //allowOutsideClick: true,
+                  confirmButtonText: "Add to Order",
+                 // imageAlt: 'Custom image'
+                }).then(function(result) {
+                    if (result.value){
+                          if (!$('#warranty').is(':checked')) {
+                              $('#warranty').click();
+                              $('#warranty').prop('checked', true);
+                              swal({type: 'success', text: 'Added Successfully!'});
+                          } 
+                
+                    else {console.log('modal was dismissed by ${result.dismiss}');}
+                }
+                })
+            }
+
+    });
+
+
+	$(".flickity-viewport, .carousel-inner, #myCarousel, .flickity-inner").on("click", function(){
+	if($(".iframe-design").css("display") != "none")
+	{
+		if($("#video-div").attr("aria-selected") == "false")
+		{
+			$("#call-out").fadeIn();
+		}
+		else {$("#call-out").fadeOut(); }
+	}
+	else if($(".iframe-design").css("display") == "none"){$("#call-out").fadeIn(); }
+	else  {$("#call-out").fadeIn(); }
+});
+
+$("#video-close").on("click", function(){
+	
+	/*$("#the-iframe").load(window.location.href + " #the-iframe", function() {
+		$('#the-iframe').children(':first').unwrap();
+	});*/
+	$(this).fadeOut();
+        $("#the-iframe").attr( "src", "https://player.vimeo.com/video/334687132" );
+        $(".iframe-design").fadeOut();
+	$("#play-button-luxe").fadeIn();
+	$('#watch-video-icon').css('pointer-events', 'auto');
+	$('#watch-video-icon').css('cursor', 'pointer');
+	$("#call-out").fadeIn(); 
+});
+
+$("#play-button-luxe, #watch-video-icon").on("click", function(ev){
+	$('#watch-video-icon').css('pointer-events', 'none');
+	$('#watch-video-icon').css('cursor', 'auto');
+	$("#play-button-luxe").fadeOut();
+	$("#video-close").fadeIn();
+        $("#the-iframe").attr( "src", $("#the-iframe").attr("src").concat("?autoplay=1") );
+	$("#call-out").fadeOut();
+	$(".iframe-design").fadeIn();
+	ev.preventDefault();
+
+});
+
+
+  $("#info-wrap .col-md-4").on("click", function(){
+  	$("#info-wrap .col-md-4 p").removeClass("selected");
+  	$(this).find("p").addClass("selected");
+    var section = $(this).attr("for");
+    //hide all of them first
+    $("#specs-content, #pricing-content, #remote-content").css("display", "none");
+    //display the one that was clicked
+    $("#"+section).fadeIn();
+  });
+
+	//ADD TO CART CALCULATIONS
+	$(".mattress-size, #warranty").on("change", function(){
+
+		var id = $(".mattress-size").val();
+		var price ;
+		var dimensions ;
+		var warranty = "";
+
+		if (id == "175"){
+			price = Number( $("#twn-price").text() ) ;
+			dimensions = "Twin Size " + $("#twn-d").text() ;
+
+			if ($('#warranty').is(':checked')){
+				warranty = 184 ;
+				price += 279 ;
+			}
+		}
+		else if (id == "177"){
+			price = Number( $("#qnn-price").text() ) ;
+			dimensions = "Queen Size " + $("#qnn-d").text() ;
+
+			if ($('#warranty').is(':checked')){
+				warranty = 178 ;
+				price += 379 ;
+			}
+		}
+		else if (id == "2x175"){
+			price = Number( $("#kng-price").text() ) ;
+			dimensions = "Split King Size " + $("#kng-d").text() ;
+
+			if ($('#warranty').is(':checked')){
+				warranty = 178 ;
+				price += 379 ;
+			}
+		}
+
+		$('#dprice').html('$' + price);
+		$('#size-dimensions').text(dimensions);
+		$("#main_add_to_cart_adj").attr("href", "/checkout/?fill_cart="+id+","+warranty);
+
+		$(".affirm-as-low-as").attr("data-amount", price+"00");  
+
+    	if (price <= '1000') {
+    	    $(".affirm-as-low-as").attr("data-promo-id","promo_set_pq_1");  
+    	}
+    	else if (price <= '1500') {
+    	    $(".affirm-as-low-as").attr("data-promo-id","promo_set_pq_2");  
+    	}
+    	else if (price <= '2450') {
+    	    $(".affirm-as-low-as").attr("data-promo-id","promo_set_pq_3");  
+    	}   
+    	else if (price > '2451') {
+    	    $(".affirm-as-low-as").attr("data-promo-id","promo_set_pq_4");  
+    	}            
+
+	      //refresh the UI
+	      affirm.ui.refresh(); 
+
+	});
+
+});

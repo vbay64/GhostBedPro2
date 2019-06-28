@@ -1,0 +1,167 @@
+/**
+ * Author Biography
+ */
+.nv-author-biography {
+
+  display: flex;
+  flex-direction: row;
+  margin: 0 0 20px;
+
+  .nv-author-bio-text-wrapper {
+    padding-left: 20px;
+  }
+}
+
+@media(max-width: 576px) {
+  .nv-author-biography {
+    flex-direction: column;
+
+    .nv-author-bio-image {
+      width: 100px;
+      height: 100px;
+    }
+
+    .nv-author-bio-text-wrapper {
+      padding-left: 0;
+      padding-top: 20px;
+    }
+  }
+}
+
+/**
+ * Related Posts
+ */
+.nv-related-posts {
+  .posts-wrapper {
+    margin: 0 -15px;
+    display: flex;
+
+    .related-post {
+
+      margin-bottom: 30px;
+
+      .content {
+        padding-bottom: 30px;
+        border-bottom: 1px solid #f0f0f0;
+      }
+    }
+  }
+}
+
+/**
+ * Social icons
+ */
+
+.nv-social-icon {
+  position: relative;
+  width: 30px;
+  height: 30px;
+  display: inline-block;
+  vertical-align: middle;
+  text-align: center;
+  margin-right: 8px;
+  cursor: pointer;
+
+  a, &.social-share {
+    display: inline-block;
+    line-height: 30px;
+    width: 30px;
+    height: 30px;
+    border: solid 1px black;
+    border-radius: 50%;
+  }
+
+  &:not(:first-child) {
+    opacity: 0;
+    transform: translateX(20%);
+    transition: transform 400ms ease-out, opacity 400ms ease-out;
+  }
+
+  &.social-facebook {
+    a {
+      border-color: #3b5998;
+    }
+
+    svg {
+      fill: #3b5998;
+    }
+
+    &:hover {
+      a {
+        background-color: #3b5998;
+      }
+
+      svg {
+        fill: #fff;
+      }
+    }
+  }
+
+  &.social-twitter {
+    a {
+      border-color: #00aced;
+    }
+
+    svg {
+      fill: #00aced;
+    }
+
+    &:hover {
+      a {
+        background-color: #00aced;
+      }
+
+      svg {
+        fill: #fff;
+      }
+    }
+  }
+
+  &.social-email {
+    a {
+      border-color: #c71610;
+    }
+
+    svg {
+      fill: #c71610;
+    }
+
+    &:hover {
+      a {
+        background-color: #c71610;
+      }
+
+      svg {
+        fill: #fff;
+      }
+    }
+  }
+
+  &.social-share {
+    svg {
+      fill: #404248;
+    }
+  }
+}
+
+.nv-post-share {
+  margin: 10px 0;
+
+  &:hover {
+    .nv-social-icon {
+      &:not(:first-child) {
+        opacity: 1;
+        transform: translateX(0%);
+      }
+    }
+  }
+}
+
+#toggle-comment-area {
+  margin: 40px auto 20px;
+  display: block;
+}
+
+.nv-comments-hidden {
+  display: none;
+}
