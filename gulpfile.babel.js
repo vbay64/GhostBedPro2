@@ -33,7 +33,7 @@ gulp.task('default', function(cb) {
 });
 //this task will minify and convert the main styles sheet down to css, and that's what will be compiled
 export const stylesMain = () => {
-  return src(['src/scss/styles.scss'])
+  return src(['src/scss/style.scss'])
     .pipe(gulpif(!PRODUCTION, sourcemaps.init()))
     .pipe(sass().on('error', sass.logError))
     .pipe(gulpif(PRODUCTION, postcss([ autoprefixer ])))
