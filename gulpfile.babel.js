@@ -31,6 +31,16 @@ gulp.task('default', function(cb) {
   console.log('Default Task');
   cb();
 });
+//this task will minify and convert the main styles sheet down to css, and that's what will be compiled
+export const stylesMain = () => {
+  return src(['src/scss/styles.scss'])
+    .pipe(gulpif(!PRODUCTION, sourcemaps.init()))
+    .pipe(sass().on('error', sass.logError))
+    .pipe(gulpif(PRODUCTION, postcss([ autoprefixer ])))
+    .pipe(gulpif(PRODUCTION, cleanCss({compatibility:'ie8'})))
+    .pipe(gulpif(!PRODUCTION, sourcemaps.write()))
+    .pipe(dest('wp-content/themes/neve-child-master'));
+}
 
 export const styles = () => {
   return src(['src/scss/bundle.scss', 'src/scss/admin.scss'])
@@ -56,6 +66,7 @@ export const copy = () => {
 //command gulp watchChanges will auto update minified css files whenever we change the corresponding .scss file
 export const watchChanges = () => {
   watch('src/scss/**/*.scss', styles);
+  watch('src/scss/**/*.scss', stylesMain);
   watch('src/images/**/*.{jpg,jpeg,png,svg,gif}', images);
   watch(['src/**/*','!src/{images,js,scss}','!src/{images,js,scss}/**/*'], copy);
 }

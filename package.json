@@ -4,6 +4,8 @@
   "description": "updated, newly themed GhostBed Site",
   "main": "index.js",
   "scripts": {
+    "gulp": "gulp",
+    "minify": "gulp minify",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "Nature's Sleep, IT Team 2019",
