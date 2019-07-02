@@ -220,8 +220,8 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 					/*brackets*/				9: {price: Number('<?php echo wc_get_product( 201 )->get_regular_price(); ?>')},
 					/*legs*/								10: {price: Number('<?php echo wc_get_product( 203 )->get_regular_price(); ?>')}
 				}
-				
-				
+
+
 			};
 
 			class Bed {
@@ -328,7 +328,7 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 						}
 						return price ;
 				}
-				
+
 				// for brackets or legs
 				// brackets = 9
 				// legs = 10
@@ -350,7 +350,7 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 					: sizeCategory == 7 ? accessories.properties[accessoryCategory].splitking
 					: accessories.properties[accessoryCategory].id ;
 					}
-					
+
 					getAccessoryID_shirt(shirtType, size){
 						var id = 0;
 						var index = '';
@@ -374,7 +374,7 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 						}
 						return id ;
 					}
-					
+
 					// for brackets or legs
 					// brackets = 9
 					// legs = 10
@@ -613,7 +613,7 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 	{
 		//include necessary scripts here instead of redundantly including them on every page
 		echo '<script type="text/javascript" src="https://www.ghostbed.com/js/accessory-modals.js?v=3"></script>' ;
-		echo '<script type="text/javascript" src="/js/ghostbed-product-page.js?v=3"></script>' ;
+		echo '<script type="text/javascript" src="src/js/ghostbed-product-page.js?v=3"></script>' ;
 	}
 ?>
 	<div class="row">
