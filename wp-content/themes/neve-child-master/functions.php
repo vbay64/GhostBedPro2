@@ -31,6 +31,23 @@ add_action( 'wp_enqueue_scripts', 'neve_child_load_css', 10 );
 //remove auto adding p tags
 remove_filter( 'the_content', 'wpautop' );
 
+/**
+ *	Loads an alternate stylesheet, rather than the default style.css required by WordPress
+ *	This does not replace the requirement of including a style.css in your theme
+ *
+ *	@author Ren Ventura <EngageWP.com>
+ *	@link http://www.engagewp.com/load-minified-stylesheet-without-theme-header-wordpress
+ *
+ *	@param (string) $stylesheet_uri - Stylesheet URI for the current theme/child theme
+ *	@param (string) $stylesheet_dir_uri - Stylesheet directory URI for the current theme/child theme
+ *	@return (string) Path to alternate stylesheet
+ */
+add_filter( 'stylesheet_uri', 'rv_load_alternate_stylesheet', 10, 2 );
+function rv_load_alternate_stylesheet( $stylesheet_uri, $stylesheet_dir_uri ) {
+	// Make sure this URI path is correct for your file
+	return trailingslashit( $stylesheet_dir_uri ) . 'css/style.min.css';
+}
+
 /***********************************************************************************************
  AJAX function called when attempting to remove a free item the order
 ************************************************************************************************/
