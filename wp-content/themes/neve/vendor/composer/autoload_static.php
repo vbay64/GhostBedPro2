@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInit5bf0419e6781419939936f689f25abcd
+class ComposerStaticInit626741390a7cfa7174beebc85d9ae29e
 {
     public static $files = array (
         '3c811c5eee2f69449ba771bff79ea54a' => __DIR__ . '/..' . '/codeinwp/ti-about-page/load.php',
@@ -31,8 +31,8 @@ class ComposerStaticInit5bf0419e6781419939936f689f25abcd
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit5bf0419e6781419939936f689f25abcd::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit5bf0419e6781419939936f689f25abcd::$prefixDirsPsr4;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit626741390a7cfa7174beebc85d9ae29e::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit626741390a7cfa7174beebc85d9ae29e::$prefixDirsPsr4;
 
         }, null, ClassLoader::class);
     }
