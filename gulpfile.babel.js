@@ -20,11 +20,11 @@ import rename from 'gulp-rename';
 //this task will minify and convert the main styles sheet down to css, and that's what will be compiled
 export const stylesMain = () => {
   return src(['src/scss/style.scss'])
-    //.pipe(gulpif(!PRODUCTION, sourcemaps.init()))
+    .pipe(gulpif(!PRODUCTION, sourcemaps.init()))
     .pipe(sass().on('error', sass.logError))
     .pipe(postcss([ autoprefixer ]))
     .pipe(cleanCss({compatibility:'ie8'}))
-  //  .pipe(gulpif(!PRODUCTION, sourcemaps.write()))
+    .pipe(gulpif(!PRODUCTION, sourcemaps.write()))
     .pipe(rename({ extname: '.min.css' }))
     .pipe(dest('wp-content/themes/neve-child-master'));
 }

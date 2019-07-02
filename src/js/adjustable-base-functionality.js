@@ -20,7 +20,7 @@ $(document).ready(function(){
                               $('#warranty').click();
                               $('#warranty').prop('checked', false);
                               swal({type: 'success', text: 'Item Removed!'});
-                        } 
+                        }
                         else {console.log('modal was dismissed by ${result.dismiss}');}
                     }
                 })
@@ -45,8 +45,8 @@ $(document).ready(function(){
                               $('#warranty').click();
                               $('#warranty').prop('checked', true);
                               swal({type: 'success', text: 'Added Successfully!'});
-                          } 
-                
+                          }
+
                     else {console.log('modal was dismissed by ${result.dismiss}');}
                 }
                 })
@@ -69,7 +69,7 @@ $(document).ready(function(){
 });
 
 $("#video-close").on("click", function(){
-	
+
 	/*$("#the-iframe").load(window.location.href + " #the-iframe", function() {
 		$('#the-iframe').children(':first').unwrap();
 	});*/
@@ -79,7 +79,7 @@ $("#video-close").on("click", function(){
 	$("#play-button-luxe").fadeIn();
 	$('#watch-video-icon').css('pointer-events', 'auto');
 	$('#watch-video-icon').css('cursor', 'pointer');
-	$("#call-out").fadeIn(); 
+	$("#call-out").fadeIn();
 });
 
 $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
@@ -145,23 +145,23 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
 		$('#size-dimensions').text(dimensions);
 		$("#main_add_to_cart_adj").attr("href", "/checkout/?fill_cart="+id+","+warranty);
 
-		$(".affirm-as-low-as").attr("data-amount", price+"00");  
+		$(".affirm-as-low-as").attr("data-amount", price+"00");
 
     	if (price <= '1000') {
-    	    $(".affirm-as-low-as").attr("data-promo-id","promo_set_pq_1");  
+    	    $(".affirm-as-low-as").attr("data-promo-id","promo_set_pq_1");
     	}
     	else if (price <= '1500') {
-    	    $(".affirm-as-low-as").attr("data-promo-id","promo_set_pq_2");  
+    	    $(".affirm-as-low-as").attr("data-promo-id","promo_set_pq_2");
     	}
     	else if (price <= '2450') {
-    	    $(".affirm-as-low-as").attr("data-promo-id","promo_set_pq_3");  
-    	}   
+    	    $(".affirm-as-low-as").attr("data-promo-id","promo_set_pq_3");
+    	}
     	else if (price > '2451') {
-    	    $(".affirm-as-low-as").attr("data-promo-id","promo_set_pq_4");  
-    	}            
+    	    $(".affirm-as-low-as").attr("data-promo-id","promo_set_pq_4");
+    	}
 
 	      //refresh the UI
-	      affirm.ui.refresh(); 
+	      affirm.ui.refresh();
 
 	});
 

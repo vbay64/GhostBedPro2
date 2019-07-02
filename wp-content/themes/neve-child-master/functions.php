@@ -4,26 +4,27 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 if ( ! function_exists( 'neve_child_load_css' ) ):
-	/**
+/**
 	 * Load CSS file.
 	 */
 function _themename_assets() {
-  wp_enqueue_style( '_themename-stylesheet', get_template_directory_uri() . '/dist/css/bundle.css', array(), '1.0.0', 'all' );
+	wp_enqueue_style( '_themename-stylesheet', get_template_directory_uri() . '/dist/css/bundle.css', array(), '1.0.0', 'all' );
 	wp_enqueue_script( '_themename-scripts', get_template_directory_uri() . '/dist/js/bundle.js', array(), '1.0.0', true );
 }
 add_action('wp_enqueue_scripts', '_themename_assets');
 
 function my_scripts() {
-    wp_enqueue_script( 'boot1','//code.jquery.com/jquery-3.3.1.min.js', array( 'jquery' ),'',false );
-    wp_enqueue_style('bootstrap4', 'https://stackpath.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css');
+	wp_enqueue_script( 'boot1','//code.jquery.com/jquery-3.3.1.min.js', array( 'jquery' ),'',false );
+	wp_enqueue_style('bootstrap4', 'https://stackpath.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css');
 
-    wp_enqueue_script( 'boot3','https://stackpath.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js', array( 'jquery' ),'',true );
+	wp_enqueue_script( 'boot3','https://stackpath.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js', array( 'jquery' ),'',true );
 }
 add_action( 'wp_enqueue_scripts', 'my_scripts' );
 
-	function neve_child_load_css() {
-		wp_enqueue_style( 'neve-child-style', trailingslashit( get_stylesheet_directory_uri() ) . 'style.css', array( 'neve-style' ), NEVE_VERSION );
-	}
+function neve_child_load_css() {
+	wp_enqueue_style( 'neve-child-style', trailingslashit( get_stylesheet_directory_uri() ) . 'style.css', array( 'neve-style' ), NEVE_VERSION );
+	wp_enqueue_style( 'neve-child-style', trailingslashit( get_stylesheet_directory_uri() ) . 'style.min.css', array( 'neve-style' ), NEVE_VERSION );
+}
 endif;
 add_action( 'wp_enqueue_scripts', 'neve_child_load_css', 10 );
 
@@ -31,22 +32,7 @@ add_action( 'wp_enqueue_scripts', 'neve_child_load_css', 10 );
 //remove auto adding p tags
 remove_filter( 'the_content', 'wpautop' );
 
-/**
- *	Loads an alternate stylesheet, rather than the default style.css required by WordPress
- *	This does not replace the requirement of including a style.css in your theme
- *
- *	@author Ren Ventura <EngageWP.com>
- *	@link http://www.engagewp.com/load-minified-stylesheet-without-theme-header-wordpress
- *
- *	@param (string) $stylesheet_uri - Stylesheet URI for the current theme/child theme
- *	@param (string) $stylesheet_dir_uri - Stylesheet directory URI for the current theme/child theme
- *	@return (string) Path to alternate stylesheet
- */
-add_filter( 'stylesheet_uri', 'rv_load_alternate_stylesheet', 10, 2 );
-function rv_load_alternate_stylesheet( $stylesheet_uri, $stylesheet_dir_uri ) {
-	// Make sure this URI path is correct for your file
-	return trailingslashit( $stylesheet_dir_uri ) . 'style.min.css';
-}
+
 
 /***********************************************************************************************
  AJAX function called when attempting to remove a free item the order
@@ -59,17 +45,17 @@ function add_substitute_coupon()
 
 	$coupons_count = count( $cart->get_applied_coupons() );
 
-		$i = 1;
-		$coupons_list = '';
+	$i = 1;
+	$coupons_list = '';
 
 	//gets the currently applied coupon that we're about to remove
-		foreach( $cart->get_applied_coupons() as $coupon)
-		{
-			$coupons_list .=  $coupon;
-			if( $i < $coupons_count )
-				$coupons_list .= ', ';
-			$i++;
-		}
+	foreach( $cart->get_applied_coupons() as $coupon)
+	{
+		$coupons_list .=  $coupon;
+		if( $i < $coupons_count )
+			$coupons_list .= ', ';
+		$i++;
+	}
 
 	//removes the current coupon first, thus removing the free item
 	$cart->remove_coupons();
@@ -152,107 +138,107 @@ FUNCTIONS TO UPDATE FOR NEW PROMOS
 
 function get_coupon_value ( $id ){
 	switch ($id) {
-		//twin
+			//twin
 		case "90":
 			$coupon = new WC_Coupon( 'JULY4GBCSAVE' );
 			return $coupon->get_amount();
 
-		//twin xl
+			//twin xl
 		case "83":
 			$coupon = new WC_Coupon( 'JULY4GBCSAVE');
 			return $coupon->get_amount();
 
-		//full
+			//full
 		case "118":
 			$coupon = new WC_Coupon( 'JULY4GBCSAVE' );
 			return $coupon->get_amount();
 
-		//queen
+			//queen
 		case "146":
 			$coupon = new WC_Coupon( 'JULY4GBCSALE' );
 			return $coupon->get_amount();
 
-		//king
+			//king
 		case "132":
 			$coupon = new WC_Coupon( 'JULY4GBCSALE' );
 			return $coupon->get_amount();
 
-		//california king
+			//california king
 		case "104":
 			$coupon = new WC_Coupon( 'JULY4GBCSALE' );
 			return $coupon->get_amount();
 
-		//split king
+			//split king
 		case "2x83":
 			$coupon = new WC_Coupon( 'JULY4GBCSPLIT' );
 			return $coupon->get_amount();
 
-		//twin LUXE
+			//twin LUXE
 		case "168":
 			$coupon = new WC_Coupon( 'JULY4GBLSAVE' );
 			return $coupon->get_amount();
 
-		//twin xl LUXE
+			//twin xl LUXE
 		case "170":
 			$coupon = new WC_Coupon( 'JULY4GBLSAVE' );
 			return $coupon->get_amount();
 
-		//full LUXE
+			//full LUXE
 		case "171":
 			$coupon = new WC_Coupon( 'JULY4GBLSAVE' );
 			return $coupon->get_amount();
 
-		//queen LUXE
+			//queen LUXE
 		case "172":
 			$coupon = new WC_Coupon( 'JULY4GBLSALE' );
 			return $coupon->get_amount();
 
-		//king LUXE
+			//king LUXE
 		case "173":
 			$coupon = new WC_Coupon( 'JULY4GBLSALE' );
 			return $coupon->get_amount();
 
-		//california king LUXE
+			//california king LUXE
 		case "174":
 			$coupon = new WC_Coupon( 'JULY4GBLSALE' );
 			return $coupon->get_amount();
 
-		//split king LUXE
+			//split king LUXE
 		case "2x170":
 			$coupon = new WC_Coupon( 'JULY4GBLSPLIT' );
 			return $coupon->get_amount();
 
-		//twin FLEX
+			//twin FLEX
 		case "220":
 			$coupon = new WC_Coupon( 'JULY4GBFSAVE' );
 			return $coupon->get_amount();
 
-		//twin xl FLEX
+			//twin xl FLEX
 		case "222":
 			$coupon = new WC_Coupon( 'JULY4GBFSAVE' );
 			return $coupon->get_amount();
 
-		//full FLEX
+			//full FLEX
 		case "223":
 			$coupon = new WC_Coupon( 'JULY4GBFSAVE' );
 			return $coupon->get_amount();
 
-		//queen FLEX
+			//queen FLEX
 		case "224":
 			$coupon = new WC_Coupon( 'JULY4GBFSALE' );
 			return $coupon->get_amount();
 
-		//king FLEX
+			//king FLEX
 		case "225":
 			$coupon = new WC_Coupon( 'JULY4GBFSALE' );
 			return $coupon->get_amount();
 
-		//california king FLEX
+			//california king FLEX
 		case "226":
 			$coupon = new WC_Coupon( 'JULY4GBFSALE' );
 			return $coupon->get_amount();
 
-		//split king FLEX
+			//split king FLEX
 		case "2x222":
 			$coupon = new WC_Coupon( 'JULY4GBFSPLIT' );
 			return $coupon->get_amount();
@@ -265,87 +251,87 @@ function get_coupon_value ( $id ){
 
 function get_coupon_code ( $id ){
 	switch ($id) {
-		//twin
+			//twin
 		case "90":
 			return 'JULY4GBCSAVE' ;
 
-		//twin xl
+			//twin xl
 		case "83":
 			return 'JULY4GBCSAVE';
 
-		//full
+			//full
 		case "118":
 			return 'JULY4GBCSAVE';
 
-		//queen
+			//queen
 		case "146":
 			return 'JULY4GBCSALE';
 
-		//king
+			//king
 		case "132":
 			return 'JULY4GBCSALE';
 
-		//california king
+			//california king
 		case "104":
 			return 'JULY4GBCSALE';
 
-		//split king
+			//split king
 		case "2x83":
 			return 'JULY4GBCSPLIT';
 
-		//twin LUXE
+			//twin LUXE
 		case "168":
 			return 'JULY4GBLSAVE';
 
-		//twin xl LUXE
+			//twin xl LUXE
 		case "170":
 			return 'JULY4GBLSAVE';
 
-		//full LUXE
+			//full LUXE
 		case "171":
 			return 'JULY4GBLSAVE';
 
-		//queen LUXE
+			//queen LUXE
 		case "172":
 			return 'JULY4GBLSALE';
 
-		//king LUXE
+			//king LUXE
 		case "173":
 			return 'JULY4GBLSALE';
 
-		//california king LUXE
+			//california king LUXE
 		case "174":
 			return 'JULY4GBLSALE';
 
-		//split king LUXE
+			//split king LUXE
 		case "2x170":
 			return 'JULY4GBLSPLIT';
 
-		//twin FLEX
+			//twin FLEX
 		case "220":
 			return 'JULY4GBFSAVE';
 
-		//twin xl FLEX
+			//twin xl FLEX
 		case "222":
 			return 'JULY4GBFSAVE';
 
-		//full FLEX
+			//full FLEX
 		case "223":
 			return 'JULY4GBFSAVE';
 
-		//queen FLEX
+			//queen FLEX
 		case "224":
 			return 'JULY4GBFSALE';
 
-		//king FLEX
+			//king FLEX
 		case "225":
 			return 'JULY4GBFSALE';
 
-		//california king FLEX
+			//california king FLEX
 		case "226":
 			return 'JULY4GBFSALE';
 
-		//split king FLEX
+			//split king FLEX
 		case "2x222":
 			return 'JULY4GBFSPLIT';
 
@@ -365,13 +351,13 @@ function get_free_item_type ( $code ){
 	$categories = array();
 	$i = 1 ;
 	foreach( wp_get_post_terms( $free_product_ids[0], 'product_cat' ) as $term ){
-        if( $term ){
-            $categories[0] = $term->name ; // product category name
+		if( $term ){
+			$categories[0] = $term->name ; // product category name
 			break;
 			//return json_encode($term->name);
-        }
+		}
 		$i++;
-    }
+	}
 
 	//only need to check the first one since each product only has 1 category
 	//Switch statment checking item type by category
