@@ -1,7 +1,7 @@
 <<<<<<< HEAD
 @charset "UTF-8";
 /*
-Theme Name:     Neve child-2
+Theme Name:     Neve child
 Theme URI:      https://themeisle.com/themes/neve/
 Template: neve
 Author:         ThemeIsle
@@ -76,7 +76,7 @@ header.header {
   top: 0; }
 
 body.admin-bar .site-header {
-  top: 34px; }
+  top: 32px; }
 
 .row .primary-menu-ul .sub-menu li a {
   text-align: left;
