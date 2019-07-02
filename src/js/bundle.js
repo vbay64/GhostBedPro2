@@ -1,3 +1,3 @@
 // bundle.js
 import './components/slider';
-console.log('bundle');
+console.log('bundle is here');

@@ -1,2 +1,2 @@
 // slider.js
-console.log('slider')
+console.log('slider here');

@@ -1,36 +1,21 @@
-//initial example task from tutorial
-var gulp = require('gulp');
-import { src, dest, watch } from 'gulp';
+//imports
+import gulp from 'gulp'
+
+import webpack from 'webpack-stream';
+import del from 'del';
+
 import yargs from 'yargs';
 import sass from 'gulp-sass';
 import cleanCss from 'gulp-clean-css';
 import gulpif from 'gulp-if';
 const PRODUCTION = yargs.argv.prod;
+import { src, dest, watch, series, parallel } from 'gulp';
 import postcss from 'gulp-postcss';
 import sourcemaps from 'gulp-sourcemaps';
 import autoprefixer from 'autoprefixer';
 import imagemin from 'gulp-imagemin';
+import named from 'vinyl-named';
 
-gulp.task('hello', function(cb) {
-  console.log('First Task');
-  cb();
-  //cb() is a Node.js callback function that's often passed into an asynchronous function. There are some cases where we won’t have to call it, such as when a task returns a promise or a node stream.
-});
-
-//second  example Task
-gulp.task('promise', function(cb) {
-  return new Promise(function(resolve, reject) {
-    setTimeout(function() {
-      resolve();
-    }, 300);
-  });
-});
-
-//third example Task
-gulp.task('default', function(cb) {
-  console.log('Default Task');
-  cb();
-});
 //this task will minify and convert the main styles sheet down to css, and that's what will be compiled
 export const stylesMain = () => {
   return src(['src/scss/style.scss'])
@@ -63,10 +48,45 @@ export const copy = () => {
     .pipe(dest('dist'));
 }
 
+export const clean = () => del(['dist']);
+
+//export const dev = series(clean, parallel(styles, images, copy), watchChanges)
+//export const build = series(clean, parallel(styles, images, copy))
+//export default dev;
+
+export const scripts = () => {
+  return src(['src/js/**/*.js'])
+    .pipe(named())
+    .pipe(webpack({
+      module: {
+        rules: [
+          {
+            test: /\.js$/,
+            use: {
+              loader: 'babel-loader',
+              options: {
+                presets: []
+            }
+          }
+        }
+      ]
+    },
+    mode: PRODUCTION ? 'production' : 'development',
+    devtool: !PRODUCTION ? 'inline-source-map' : false,
+    output: {
+      filename: '[name].js'
+    },
+    externals: {
+      jquery: 'jQuery'
+    },
+  }))
+  .pipe(dest('dist/js'));
+}
 //command gulp watchChanges will auto update minified css files whenever we change the corresponding .scss file
 export const watchChanges = () => {
   watch('src/scss/**/*.scss', styles);
   watch('src/scss/**/*.scss', stylesMain);
   watch('src/images/**/*.{jpg,jpeg,png,svg,gif}', images);
   watch(['src/**/*','!src/{images,js,scss}','!src/{images,js,scss}/**/*'], copy);
+  watch('src/js/**/*.js', scripts);
 }
