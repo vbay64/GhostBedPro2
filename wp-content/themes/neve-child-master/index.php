@@ -12,7 +12,7 @@ get_header();
 ?>
 	<div class="<?php echo esc_attr( $container_class ); ?> archive-container">
 
-		<link rel="stylesheet" type="text/css" href="/css/homepage_styles.css" media="screen" />
+		<link rel="stylesheet" type="text/css" href="/dist/css/homepage_styles.css" media="screen" />
 		<script>
 		    $(function () {
 		        $('[data-toggle="tooltip"]').tooltip()
