@@ -8,8 +8,11 @@ if ( ! function_exists( 'neve_child_load_css' ) ):
 	 * Load CSS file.
 	 */
 function _themename_assets() {
-	wp_enqueue_style( '_themename-stylesheet', get_template_directory_uri() . '/dist/css/bundle.css', array(), '1.0.0', 'all' );
-	wp_enqueue_script( '_themename-scripts', get_template_directory_uri() . '/dist/js/bundle.js', array(), '1.0.0', true );
+	wp_enqueue_style( 'neve-child-master', get_template_directory_uri() . '/style.css', array(), NEVE_VERSION );
+	wp_enqueue_style( 'neve-child-master', '/wp-content/themes/neve-child-master/style.css', array(), NEVE_VERSION );
+	wp_enqueue_style( 'neve-child-master-min', '/wp-content/themes/neve-child-master/style.min.css', array(), NEVE_VERSION );
+	//wp_enqueue_style( '_themename-stylesheet', get_template_directory_uri() . '/dist/css/bundle.css', array(), '1.0.0', 'all' );
+	//wp_enqueue_script( '_themename-scripts', get_template_directory_uri() . '/dist/js/bundle.js', array(), '1.0.0', true );
 }
 add_action('wp_enqueue_scripts', '_themename_assets');
 
@@ -22,8 +25,8 @@ function my_scripts() {
 add_action( 'wp_enqueue_scripts', 'my_scripts' );
 
 function neve_child_load_css() {
-	wp_enqueue_style( 'neve-child-master', get_template_directory_uri() . '/style.css', array( 'neve-style' ), NEVE_VERSION );
-	wp_enqueue_style( 'neve-child-master', get_template_directory_uri() . '/style.min.css', array( 'neve-style' ), NEVE_VERSION );
+	wp_enqueue_style( 'neve-child-master', get_template_directory_uri() . '/style.css', array(), NEVE_VERSION );
+	wp_enqueue_style( 'neve-child-master-min', get_template_directory_uri() . '/style.min.css', array(), NEVE_VERSION );
 }
 endif;
 add_action( 'wp_enqueue_scripts', 'neve_child_load_css', 10 );
