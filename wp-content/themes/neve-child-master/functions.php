@@ -45,7 +45,7 @@ remove_filter( 'the_content', 'wpautop' );
 add_filter( 'stylesheet_uri', 'rv_load_alternate_stylesheet', 10, 2 );
 function rv_load_alternate_stylesheet( $stylesheet_uri, $stylesheet_dir_uri ) {
 	// Make sure this URI path is correct for your file
-	return trailingslashit( $stylesheet_dir_uri ) . 'css/style.min.css';
+	return trailingslashit( $stylesheet_dir_uri ) . 'style.min.css';
 }
 
 /***********************************************************************************************
