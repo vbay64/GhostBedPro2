@@ -61,7 +61,7 @@ get_header();
 
 		        <div class="row">
 
-		            <div class="col-md-4">
+		            <div class="col-md-4 the_ghostbed_bg">
 		                <div>
 		                    <h3>Discover The GhostBed</h3>
 		                    <p>Our Original Latex + Gel Memory Foam Mattress</p>
@@ -69,7 +69,7 @@ get_header();
 		                <a class="cta-btn" href="/mattress/the-ghostbed/">SHOP THE GHOSTBED</a>
 		            </div>
 
-		            <div class="col-md-4">
+		            <div class="col-md-4 luxe_bg">
 		                <div>
 		                    <h3>Discover GhostBed Luxe</h3>
 		                    <p>The Coolest Bed in the World<b style="font-weight: 400;">&#x2122;&#xfe0f;</b></p>
@@ -77,7 +77,7 @@ get_header();
 		                <a class="cta-btn" href="/mattress/ghostbed-luxe/">SHOP GHOSTBED LUXE</a>
 		            </div>
 
-		            <div class="col-md-4">
+		            <div class="col-md-4 flex_bg">
 		                <div>
 		                    <h3>Discover GhostBed Flex</h3>
 		                    <p>Enjoy Springy Support & Cooling Comfort</p>
@@ -178,16 +178,16 @@ get_header();
 							<h2 class="mc-j-title">Get to Know GhostBed's Founder, Marc Werner</h2>
 							<p class="mc-j-subtitle">"We just make a much better product than most of our competitors"</p>
 						</div>
-						<div class="col-md-4 col-sm-4"><a data-fancybox="gallery" href="https://vimeo.com/339146291"><img src="https://www.ghostbed.com/dist/images/Mc-Jouney-2.png"></a><p class="cap-tion-mc">Marc Werner's Journey to Starting GhostBed</p></div>
-						<div class="col-md-4 col-sm-4"><a data-fancybox="gallery" href="https://vimeo.com/339148047"><img src="https://www.ghostbed.com/dist/images/Mc-Jouney-3.png"></a><p class="cap-tion-mc"> Why is GhostBed Different than the Competition</p></div>
-						<div class="col-md-4 col-sm-4"><a data-fancybox="gallery" href="https://vimeo.com/339147278"><img src="https://www.ghostbed.com/dist/images/Mc-Jouney-1.png"></a><p class="cap-tion-mc">Marc Werner walks you through The GhostBed</p></div>
+						<div class="col-md-4 col-sm-4"><a data-fancybox="gallery" href="https://vimeo.com/339146291"><img src="/dist/images/Mc-Jouney-2.png"></a><p class="cap-tion-mc">Marc Werner's Journey to Starting GhostBed</p></div>
+						<div class="col-md-4 col-sm-4"><a data-fancybox="gallery" href="https://vimeo.com/339148047"><img src="/dist/images/Mc-Jouney-3.png"></a><p class="cap-tion-mc"> Why is GhostBed Different than the Competition</p></div>
+						<div class="col-md-4 col-sm-4"><a data-fancybox="gallery" href="https://vimeo.com/339147278"><img src="/dist/images/Mc-Jouney-1.png"></a><p class="cap-tion-mc">Marc Werner walks you through The GhostBed</p></div>
 					</div>
 				</div>
 
 			</div>
 		<style>
 			#marc-journey{
-				background: url(https://www.ghostbed.com/dist/images/Marc-journey-bg-l.jpg);
+				background: url(/dist/images/Marc-journey-bg-l.jpg);
 		    background-repeat: no-repeat;
 		    background-size: cover;
 		    background-position: center;

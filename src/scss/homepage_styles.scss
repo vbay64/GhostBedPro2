@@ -86,13 +86,15 @@ background:transparent;
 		    font-size: 38px;
     font-weight: 100;
 	}
-  .no-webp .test-container {
-  background-image: url(https://www.ghostbed.com/wp-content/uploads/2019/02/topheaderfinal_update.jpg);
-}
 
-.webp .test-container{
-  background-image: url(https://www.ghostbed.com/wp-content/uploads/2019/02/topheaderfinal_update.jpg);
-}
+  .no-webp .test-container {
+    background-image: url(https://www.ghostbed.com/wp-content/uploads/2019/02/topheaderfinal_update.jpg);
+  }
+
+  .webp .test-container{
+    background-image: url(https://www.ghostbed.com/wp-content/uploads/2019/02/topheaderfinal_update.jpg.webp);
+  }
+
 .test-container {
     background-repeat: no-repeat;
     background-size: cover;
@@ -513,10 +515,13 @@ a.cta-btn:visited {color:#ffffff !important;}
     font-size: 21px;
     font-weight: 900;
 }
+.no-webp .the_ghostbed_bg {background-image:url(https://www.ghostbed.com/wp-content/uploads/2019/05/ghostbed_photo-1.png);}
+.webp .the_ghostbed_bg{background-image:url(https://www.ghostbed.com/wp-content/uploads/2019/05/ghostbed_photo-1.png.webp);}
+.no-webp .luxe_bg {background-image:url(https://www.ghostbed.com/wp-content/uploads/2019/05/ghostbedluxe_photo-1.png);}
+.webp .luxe_bg {background-image:url(https://www.ghostbed.com/wp-content/uploads/2019/05/ghostbedluxe_photo-1.png.webp);}
+.no-webp .flex_bg {background-image:url(https://www.ghostbed.com/wp-content/uploads/2019/01/main-flex-image.jpg);}
+.webp .flex_bg{background-image:url(https://www.ghostbed.com/wp-content/uploads/2019/01/main-flex-image.jpg.webp);}
 #compare-mattresses {padding-bottom:20px;}
-#compare-mattresses .col-md-4:first-child {background-image:url(https://www.ghostbed.com/wp-content/uploads/2019/05/ghostbed_photo-1.png);}
-#compare-mattresses .col-md-4:nth-child(2) {background-image:url(https://www.ghostbed.com/wp-content/uploads/2019/05/ghostbedluxe_photo-1.png);}
-#compare-mattresses .col-md-4:nth-child(3) {background-image:url(https://www.ghostbed.com/wp-content/uploads/2019/01/main-flex-image.jpg);}
 #compare-mattresses .col-md-4 {
     height: 562px;
     background-size: cover;
