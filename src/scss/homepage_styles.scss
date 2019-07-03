@@ -88,11 +88,148 @@ background:transparent;
 	}
 
   .no-webp .test-container {
-    background-image: url(https://www.ghostbed.com/wp-content/uploads/2019/02/topheaderfinal_update.jpg);
+    background-image: url(/src/images/uploads/2019/02/topheaderfinal_update.jpg);
   }
 
   .webp .test-container{
-    background-image: url(https://www.ghostbed.com/wp-content/uploads/2019/02/topheaderfinal_update.jpg.webp);
+    background-image: url(/src/images/uploads/2019/02/topheaderfinal_update.jpg.webp);
+  }
+
+  //webp
+  .webp .socialpic1 {
+      background-image: url(/src/images/socialpic1.webp);
+  }
+
+  .no-webp .socialpic1 {
+      background-image: url(/src/images/socialpic1.png);
+  }
+
+  .webp .socialpic2 {
+      background-image: url(/src/images/socialpic2.webp);
+  }
+
+  .no-webp .socialpic2 {
+      background-image: url(/src/images/socialpic2.png);
+  }
+
+  .webp .socialpic3 {
+      background-image: url(/src/images/socialpic3.webp);
+  }
+
+  .no-webp .socialpic3 {
+      background-image: url(/src/images/socialpic3.png);
+  }
+
+  .webp .socialpic4 {
+      background-image: url(/src/images/socialpic4.webp);
+  }
+
+  .no-webp .socialpic4 {
+      background-image: url(/src/images/socialpic4.png);
+  }
+
+  .webp .socialpic5 {
+      background-image: url(/src/images/socialpic5.webp);
+  }
+
+  .no-webp .socialpic5 {
+      background-image: url(/src/images/socialpic5.png);
+  }
+
+  .webp .socialpic6 {
+      background-image: url(/src/images/socialpic6.webp);
+  }
+
+  .no-webp .socialpic6 {
+      background-image: url(/src/images/socialpic6.png);
+  }
+
+  .webp .sleep-rest01ig {
+      background-image: url(/src/images/Sleep-rest01771.webp);
+  }
+
+  .no-webp .sleep-rest01ig {
+      background-image: url(/src/images/Sleep-rest01771.png);
+  }
+
+  .webp .sheetsig {
+      background-image: url(/src/images/transparent-sheets.webp);
+  }
+
+  .no-webp .sheetsig {
+      background-image: url(/src/images/transparent-sheets.png);
+  }
+
+  .webp .foundationtake3ig {
+      background-image: url(/src/images/foundationtake3.webp);
+  }
+
+  .no-webp .foundationtake3ig {
+      background-image: url(/src/images/foundationtake3.png);
+  }
+
+  .webp .protector-setig {
+      background-image: url(/src/images/transparent-protector-set.webp);
+  }
+
+  .no-webp .protector-setig {
+      background-image: url(/src/images/transparent-protector-set.png);
+  }
+
+  .webp .smaller-pilloig {
+      background-image: url(/src/images/smaller-pillow.webp);
+  }
+
+  .no-webp .smaller-pilloig {
+      background-image: url(/src/images/smaller-pillow.png);
+  }
+
+  .webp .reviewpreview2 {
+      background-image: url(/src/images/reviewpreview3.webp);
+  }
+
+  .no-webp .reviewpreview2 {
+      background-image: url(/src/images/reviewpreview3.png);
+  }
+
+  .webp .reviewpreview1 {
+      background-image: url(/src/images/reviewpreview2.webp);
+  }
+
+  .no-webp .reviewpreview1 {
+      background-image: url(/src/images/reviewpreview2.png);
+  }
+
+  .webp .reviewpreview {
+      background-image: url(/src/images/sleep-judge-preview.webp);
+  }
+
+  .no-webp .reviewpreview {
+      background-image: url(/src/images/sleep-judge-preview.png);
+  }
+
+  .webp .reviewheader1 {
+      background-image: url(/src/images/reviewheader1.webp);
+  }
+
+  .no-webp .reviewheader1 {
+      background-image: url(/src/images/reviewheader1.png);
+  }
+
+  .webp .reviewheader2 {
+      background-image: url(/src/images/reviewheader2.webp);
+  }
+
+  .no-webp .reviewheader2 {
+      background-image: url(/src/images/reviewheader2.png);
+  }
+
+  .webp .reviewheader3 {
+      background-image: url(/src/images/reviewheader3.webp);
+  }
+
+  .no-webp .reviewheader3 {
+      background-image: url(/src/images/reviewheader3.png);
   }
 
 .test-container {
@@ -271,7 +408,7 @@ border-radius: 9px;
 }
 .row {float:none !important;}
 .product-section-2 {
-    background: url('https://www.ghostbed.com/wp-content/uploads/2017/12/fabric2.png');
+    background: url('/src/images/uploads/2017/12/fabric2.png');
     background-repeat:repeat;
     filter: brightness (104%);
     text-align: center;
@@ -515,12 +652,12 @@ a.cta-btn:visited {color:#ffffff !important;}
     font-size: 21px;
     font-weight: 900;
 }
-.no-webp .the_ghostbed_bg {background-image:url(https://www.ghostbed.com/wp-content/uploads/2019/05/ghostbed_photo-1.png);}
-.webp .the_ghostbed_bg{background-image:url(https://www.ghostbed.com/wp-content/uploads/2019/05/ghostbed_photo-1.png.webp);}
-.no-webp .luxe_bg {background-image:url(https://www.ghostbed.com/wp-content/uploads/2019/05/ghostbedluxe_photo-1.png);}
-.webp .luxe_bg {background-image:url(https://www.ghostbed.com/wp-content/uploads/2019/05/ghostbedluxe_photo-1.png.webp);}
-.no-webp .flex_bg {background-image:url(https://www.ghostbed.com/wp-content/uploads/2019/01/main-flex-image.jpg);}
-.webp .flex_bg{background-image:url(https://www.ghostbed.com/wp-content/uploads/2019/01/main-flex-image.jpg.webp);}
+.no-webp .the_ghostbed_bg {background-image:url(https://www.ghostbed.com/src/images/ghostbed_photo-1.png);}
+.webp .the_ghostbed_bg{background-image:url(https://www.ghostbed.com/src/images/ghostbed_photo-1.png.webp);}
+.no-webp .luxe_bg {background-image:url(https://www.ghostbed.com/src/images/ghostbedluxe_photo-1.png);}
+.webp .luxe_bg {background-image:url(https://www.ghostbed.com/src/images/ghostbedluxe_photo-1.png.webp);}
+.no-webp .flex_bg {background-image:url(/src/images/uploads/2019/01/main-flex-image.jpg);}
+.webp .flex_bg{background-image:url(/src/images/uploads/2019/01/main-flex-image.jpg.webp);}
 #compare-mattresses {padding-bottom:20px;}
 #compare-mattresses .col-md-4 {
     height: 562px;
@@ -574,9 +711,14 @@ a.cta-btn:visited {color:#ffffff !important;}
     margin: 0 auto;
 }
 .section .col-md-6 {background:transparent;}
+.no-webp #sleep-trial {
+    background-image: linear-gradient(to bottom, rgba(64, 64, 64, 0.59) 0%, rgba(0, 0, 0, 0.78) 101%), url(/src/images/Nature_Sleep_216_666_updated.jpg);
+}
 
+.webp #sleep-trial {
+    background-image: linear-gradient(to bottom, rgba(64, 64, 64, 0.59) 0%, rgba(0, 0, 0, 0.78) 101%), url(/src/images/Nature_Sleep_216_666_updated.webp);
+}
 #sleep-trial {
-    background: linear-gradient(to bottom, rgba(64, 64, 64, 0.59) 0%,rgba(0, 0, 0, 0.78) 101%), url(https://www.ghostbed.com/wp-content/uploads/2019/02/Nature_Sleep_216_666_updated.jpg);
     background-size: cover;
     background-position: 50% 50%;
     height: 700px;
