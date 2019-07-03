@@ -86,8 +86,14 @@ background:transparent;
 		    font-size: 38px;
     font-weight: 100;
 	}
+  .no-webp .test-container {
+  background-image: url(https://www.ghostbed.com/wp-content/uploads/2019/02/topheaderfinal_update.jpg);
+}
+
+.webp .test-container{
+  background-image: url(https://www.ghostbed.com/wp-content/uploads/2019/02/topheaderfinal_update.jpg);
+}
 .test-container {
-    background: url(https://www.ghostbed.com/wp-content/uploads/2019/02/topheaderfinal_update.jpg);
     background-repeat: no-repeat;
     background-size: cover;
     height: 679px;
