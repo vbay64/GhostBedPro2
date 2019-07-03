@@ -37,7 +37,7 @@ function enqueue_load_fa() {wp_enqueue_style( 'load-fa', 'https://use.fontawesom
 
 //enqueues js for webp
 add_action( 'wp_enqueue_scripts', 'enqueue_load_modeniz' );
-function enqueue_load_modeniz() {	wp_enqueue_script( 'mod','/src\js\modernizr-custom.js', array(),'',false );}
+function enqueue_load_modeniz() {	wp_enqueue_script( 'mod','/src/js/modernizr-custom.js', array(),'',false );}
 
 
 //remove auto adding p tags
