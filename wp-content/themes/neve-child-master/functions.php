@@ -31,6 +31,11 @@ function neve_child_load_css() {
 endif;
 add_action( 'wp_enqueue_scripts', 'neve_child_load_css', 10 );
 
+//enqueues our external font awesome stylesheet
+function enqueue_our_required_stylesheets(){
+	wp_enqueue_style('font-awesome', '//maxcdn.bootstrapcdn.com/font-awesome/5.4.0/css/font-awesome.min.css');
+}
+add_action('wp_enqueue_scripts','enqueue_our_required_stylesheets');
 
 //remove auto adding p tags
 remove_filter( 'the_content', 'wpautop' );
