@@ -32,10 +32,13 @@ endif;
 add_action( 'wp_enqueue_scripts', 'neve_child_load_css', 10 );
 
 //enqueues our external font awesome stylesheet
-function enqueue_our_required_stylesheets(){
-	wp_enqueue_style('font-awesome', '//maxcdn.bootstrapcdn.com/font-awesome/5.4.0/css/font-awesome.min.css');
-}
-add_action('wp_enqueue_scripts','enqueue_our_required_stylesheets');
+add_action( 'wp_enqueue_scripts', 'enqueue_load_fa' );
+function enqueue_load_fa() {wp_enqueue_style( 'load-fa', 'https://use.fontawesome.com/releases/v5.0.13/css/all.css' );}
+
+//enqueues js for webp
+add_action( 'wp_enqueue_scripts', 'enqueue_load_modeniz' );
+function enqueue_load_modeniz() {	wp_enqueue_script( 'mod','/src/js/modernizr-custom.js', array(),'',false );}
+
 
 //remove auto adding p tags
 remove_filter( 'the_content', 'wpautop' );
