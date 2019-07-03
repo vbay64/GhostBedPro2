@@ -613,7 +613,7 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 	{
 		//include necessary scripts here instead of redundantly including them on every page
 		echo '<script type="text/javascript" src="https://www.ghostbed.com/js/accessory-modals.js?v=3"></script>' ;
-		echo '<script type="text/javascript" src="/src/js/ghostbed-product-page.js?v=3"></script>' ;
+		echo '<script type="text/javascript" src="/dist/js/ghostbed-product-page.js?v=3"></script>' ;
 	}
 ?>
 	<div class="row">
