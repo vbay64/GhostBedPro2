@@ -40,7 +40,7 @@ export const styles = () => {
 }
 
 export const images = () => {
-  return src('src/images/**/*.{jpg,jpeg,png,svg,gif}')
+  return src('src/images/**/*.{jpg,jpeg,png,svg,gif,webp}')
     .pipe(gulpif(PRODUCTION, imagemin()))
     .pipe(dest('dist/images'));
 }
