@@ -26,7 +26,7 @@ add_action( 'wp_enqueue_scripts', 'my_scripts' );
 
 function neve_child_load_css() {
 	wp_dequeue_style( 'style.css' );
-	wp_enqueue_style( 'neve-style-css', get_template_directory_uri() . '/style.css', array(), NEVE_VERSION );
+	wp_enqueue_style( 'style.css');
 	wp_enqueue_style( 'neve-child-master', get_template_directory_uri() . '/style.css', array(), NEVE_VERSION );
 	wp_enqueue_style( 'neve-child-master-min', get_template_directory_uri() . '/style.min.css', array(), NEVE_VERSION );
 }
