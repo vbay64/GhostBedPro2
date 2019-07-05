@@ -530,7 +530,7 @@ get_header();
 		            <div class="col-md-6">
 		                <figure>
 		                    <picture>
-		                        <source srcset="/dist/images/gb_team_update.png.webp" type="image/webp">
+		                        <source srcset="/dist/images/gb_team_update.jpg.webp" type="image/webp">
 		                        <source srcset="/dist/images/gb_team_update.jpg" type="image/jpg">
 		                        <img style="border-radius: 17px;" src="/dist/images/gb_team_update.jpg">
 		                    </picture>
