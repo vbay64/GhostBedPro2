@@ -139,7 +139,7 @@ get_header();
 		                    trial, you can get your money back.</p>
 		            </div>
 
-		            <div class="col-md-4">
+		            <div class="col-md-4 ">
 		                <picture>
 		                    <source srcset="/dist/images/box-logo.png.webp" type="image/webp">
 		                    <source srcset="/dist/images/box-logo.png" type="image/png">
