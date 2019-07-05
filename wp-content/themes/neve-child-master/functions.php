@@ -31,7 +31,7 @@ function neve_child_load_css() {
 	wp_enqueue_style( 'neve-child-master-min', get_template_directory_uri() . '/style.min.css', array(), NEVE_VERSION );
 }
 endif;
-add_action( 'wp_enqueue_scripts', 'neve_child_load_css', 20 );
+add_action( 'wp_enqueue_scripts', 'neve_child_load_css', 1 );
 
 //enqueues our external font awesome stylesheet
 add_action( 'wp_enqueue_scripts', 'enqueue_load_fa' );
