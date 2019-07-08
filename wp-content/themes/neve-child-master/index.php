@@ -901,6 +901,7 @@ get_header();
 
 
 		    <script>
+				var $=jQuery.noConflict();
 
 		        $(function () {
 		            $('.carousel-inner, .carousel-inner2').slick({
