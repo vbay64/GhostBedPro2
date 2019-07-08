@@ -36,6 +36,7 @@
     "gulp-rename": "^1.4.0",
     "gulp-webp": "^4.0.1",
     "imagemin-webp": "^5.1.0",
-    "mysql": "^2.17.1"
+    "mysql": "^2.17.1",
+    "replace-ext": "^1.0.0"
   }
 }
