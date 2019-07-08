@@ -14,7 +14,7 @@ get_header();
 
 		<link rel="stylesheet" type="text/css" href="/dist/css/homepage_styles.css" media="screen" />
 		<script>
-		    jquery(function ($) {
+		    $(function () {
 		        $('[data-toggle="tooltip"]').tooltip()
 		    })
 		</script>
@@ -902,7 +902,7 @@ get_header();
 
 		    <script>
 
-		        jquery(function ($) {
+		        $(function () {
 		            $('.carousel-inner, .carousel-inner2').slick({
 		                centerMode: true,
 		                centerPadding: '60px',
