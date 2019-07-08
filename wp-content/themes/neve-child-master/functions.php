@@ -16,7 +16,7 @@ function _themename_assets() {
 	//wp_enqueue_style( '_themename-stylesheet', get_template_directory_uri() . '/dist/css/bundle.css', array(), '1.0.0', 'all' );
 	//wp_enqueue_script( '_themename-scripts', get_template_directory_uri() . '/dist/js/bundle.js', array(), '1.0.0', true );
 }
-add_action('wp_enqueue_scripts', '_themename_assets');
+add_action('wp_enqueue_scripts', '_themename_assets', 99);
 
 function my_scripts() {
 	wp_enqueue_script( 'boot1','//code.jquery.com/jquery-3.3.1.min.js', array( 'jquery' ),'',false );
