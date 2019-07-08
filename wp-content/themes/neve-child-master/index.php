@@ -14,6 +14,8 @@ get_header();
 
 		<link rel="stylesheet" type="text/css" href="/dist/css/homepage_styles.css" media="screen" />
 		<script>
+		var $=jQuery.noConflict();
+
 		    $(function () {
 		        $('[data-toggle="tooltip"]').tooltip()
 		    })
