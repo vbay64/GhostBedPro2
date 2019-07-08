@@ -265,7 +265,7 @@ body {
         max-width: 200px;
     }
     .neve-main>.container .col {
-        max-width: 100%;
+        max-width: 100% !important;
         padding: 0;
     }
     .nv-sidebar-wrap.nv-right {display:none;}

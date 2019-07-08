@@ -14,6 +14,7 @@ import postcss from 'gulp-postcss';
 import sourcemaps from 'gulp-sourcemaps';
 import autoprefixer from 'autoprefixer';
 import imagemin from 'gulp-imagemin';
+const webp = require('gulp-webp');
 import named from 'vinyl-named';
 import rename from 'gulp-rename';
 
@@ -42,6 +43,7 @@ export const styles = () => {
 export const images = () => {
   return src('src/images/**/*.{jpg,jpeg,png,svg,gif,webp}')
     .pipe(gulpif(PRODUCTION, imagemin()))
+    .pipe(gulpif(PRODUCTION, webp()))
     .pipe(dest('dist/images'));
 }
 
