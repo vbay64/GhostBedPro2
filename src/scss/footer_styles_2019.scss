@@ -1,6 +1,6 @@
 @import 'variables.scss';
 
-#gb-footer-holder{
+#gb-footer{
     background:#333;
     color:#fff;
     margin:0 auto
@@ -10,10 +10,10 @@
     margin-left: 15px !important;
     margin-right: 15px !important;
 }
-#gb-footer-holder a:hover{
+#gb-footer a:hover{
     color:#76bd1d
 }
-#gb-footer-top{
+#gb-footer{
     border-bottom:1px solid;
     margin-bottom:0;
 }
@@ -30,10 +30,10 @@
     font-size:35px;
     letter-spacing:.07em
 }
-#gb-footer-top p,#gb-social-center{
+#gb-footer p,#gb-social-center{
     text-align:center
 }
-#gb-footer-top h4{
+#gb-footer h4{
     font-size:22px;
     line-height:1;
     letter-spacing:.08em;
@@ -44,7 +44,7 @@
     font-weight:200;
     letter-spacing:.05em
 }
-#gb-footer-top ._form_1 {
+#gb-footer ._form_1 {
     margin:5px 0 !important;
 }
 .line{
@@ -53,7 +53,7 @@
 .adjsts{
     margin:20px 0;
 }
-#gb-footer-top ._form_1 form input[type=text] {
+#gb-footer ._form_1 form input[type=text] {
     padding: 12px 0 12px 10px;
     border-radius: 6px 0 0 6px;
     width: 100% !important;
@@ -61,15 +61,15 @@
     background-color: white !important;
     font-family: 'myriad-pro', sans-serif;
 }
-#gb-footer-top form ._form-label {display:none !important;}
-#gb-footer-top form ._form-content {width:max-content !important;}
-#gb-footer-top form ._form_element {margin-bottom:0 !important;}
-#gb-footer-top ._button-wrapper {
+#gb-footer form ._form-label {display:none !important;}
+#gb-footer form ._form-content {width:max-content !important;}
+#gb-footer form ._form_element {margin-bottom:0 !important;}
+#gb-footer ._button-wrapper {
     float: left !important;
     height: max-content !important;
 }
-#gb-footer-top ._button-wrapper ._inline-style:not(._clear) + ._inline-style:not(._clear) {margin-left:0;}
-#gb-footer-top ._form_1 form ._submit {
+#gb-footer ._button-wrapper ._inline-style:not(._clear) + ._inline-style:not(._clear) {margin-left:0;}
+#gb-footer ._form_1 form ._submit {
     padding: 15.5px 10px 15.5px 10px !important;
     width: auto !important;
     border-radius: 0 !important;
@@ -78,7 +78,7 @@
     color: #ffffff !important;
     letter-spacing: 0.04em;
 }
-#gb-footer-top .fa-caret-right{
+#gb-footer .fa-caret-right{
     float:left;
     margin-left:-17px;
     font-size:28px !important;
@@ -179,7 +179,7 @@
 ._form_1 > form ._submit{
     color:#fff !important;
 }
-#gb-footer-top ._form-thank-you {
+#gb-footer ._form-thank-you {
     color: white;
     border: 1px solid white;
     padding: 11px 20px;
@@ -382,14 +382,14 @@
     .gb-f-smedia{
         font-size:40px;
     }
-    #gb-footer-top spaced{
+    #gb-footer spaced{
         display:block;
     }
     .gb-f-j{
         font-size:1.34em;
         margin:8px 0;
     }
-    #gb-footer-top ._form_element._x30162353._inline-style{
+    #gb-footer ._form_element._x30162353._inline-style{
         margin:0 auto !important;
     }
     #chat-section{
@@ -419,14 +419,14 @@
     .gb-f-smedia{
         font-size:40px;
     }
-    #gb-footer-top spaced{
+    #gb-footer spaced{
         display:block;
     }
     .gb-f-j{
         font-size:1em;
         margin:8px 0;
     }
-    #gb-footer-top ._form_element._x30162353._inline-style{
+    #gb-footer ._form_element._x30162353._inline-style{
         margin:0 auto;
     }
 }
@@ -436,11 +436,11 @@
     }
 }
 @media (max-width: 667px){
-	#gb-footer-top form ._form-content {
+	#gb-footer form ._form-content {
 		width: 100% !important;
 	}
-	#gb-footer-top form ._button-wrapper {float:none !important;}
-	#gb-footer-top ._form_1 form ._submit {width: 100% !important;}
+	#gb-footer form ._button-wrapper {float:none !important;}
+	#gb-footer ._form_1 form ._submit {width: 100% !important;}
 }
 @media (max-width:576px){
     #gb-footer-bot{
