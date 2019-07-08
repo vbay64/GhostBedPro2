@@ -41,9 +41,9 @@ get_header();
 		            </div>
 		        </div>
 		        <picture>
-		            <source srcset="/dist/images/Awards.png.webp" type="image/webp">
+		            <source srcset="/dist/images/Awards.webp" type="image/webp">
 		            <source srcset="/dist/images/Awards.png" type="image/png">
-		            <img src="/dist/images/Awards.png.webp">
+		            <img src="/dist/images/Awards.webp">
 		        </picture>
 		    </div>
 
@@ -84,7 +84,7 @@ get_header();
 		                </div>
 		                <a class="cta-btn" href="/mattress/ghostbed-flex/">SHOP GHOSTBED FLEX</a>
 		                <picture>
-		                    <source srcset="/dist/images/badge-mattress-advisor_1a.png.webp" type="image/webp">
+		                    <source srcset="/dist/images/badge-mattress-advisor_1a.webp" type="image/webp">
 		                    <source srcset="/dist/images/badge-mattress-advisor_1a.png" type="image/png">
 		                    <img id="call-out" alt="Brand New GhostBed Flex Mattress"
 		                        src="/dist/images/badge-mattress-advisor_1a.png">
@@ -103,7 +103,7 @@ get_header();
 
 		        <div id="ribbon">
 		            <picture>
-		                <source srcset="/dist/images/banner_bg.png.webp" type="image/webp">
+		                <source srcset="/dist/images/banner_bg.webp" type="image/webp">
 		                <source srcset="/dist/images/banner_bg.png" type="image/png">
 		                <img src="/dist/images/banner_bg.png">
 		            </picture>
@@ -115,7 +115,7 @@ get_header();
 		        <p>Save now and bundle up with a GhostBed + Foundation or Adjustable Base + GhostSheet Set + 2 GhostPillows</p>
 
 		        <picture>
-		            <source srcset="/dist/images/bundle.png.webp" type="image/webp">
+		            <source srcset="/dist/images/bundle.webp" type="image/webp">
 		            <source srcset="/dist/images/bundle.png" type="image/png">
 		            <img style="margin:0 auto; display:block;" src="/dist/images/bundle.png">
 		        </picture>
@@ -130,7 +130,7 @@ get_header();
 		        <div style="padding-top: 50px; margin-bottom:0;" class="row">
 		            <div class="col-md-4">
 		                <picture>
-		                    <source srcset="/dist/images/cal-logo.png.webp" type="image/webp">
+		                    <source srcset="/dist/images/cal-logo.webp" type="image/webp">
 		                    <source srcset="/dist/images/cal-logo.png" type="image/png">
 		                    <img src="/dist/images/cal-logo.png">
 		                </picture>
@@ -141,7 +141,7 @@ get_header();
 
 		            <div class="col-md-4 ">
 		                <picture>
-		                    <source srcset="/dist/images/box-logo.png.webp" type="image/webp">
+		                    <source srcset="/dist/images/box-logo.webp" type="image/webp">
 		                    <source srcset="/dist/images/box-logo.png" type="image/png">
 		                    <img src="/dist/images/box-logo.png">
 		                </picture>
@@ -156,7 +156,7 @@ get_header();
 
 		            <div class="col-md-4">
 		                <picture>
-		                    <source srcset="/dist/images/25years.png.webp" type="image/webp">
+		                    <source srcset="/dist/images/25years.webp" type="image/webp">
 		                    <source srcset="/dist/images/bundle.png" type="image/png">
 		                    <img src="/dist/images/25years.png">
 		                </picture>
@@ -180,21 +180,21 @@ get_header();
 						</div>
 						<div class="col-md-4 col-sm-4"><a data-fancybox="gallery" href="https://vimeo.com/339146291">
 							<picture>
-									<source srcset="/dist/images/Mc-Jouney-2.png.webp" type="image/webp">
+									<source srcset="/dist/images/Mc-Jouney-2.webp" type="image/webp">
 									<source srcset="/dist/images/Mc-Jouney-2.png" type="image/png">
 									<img src="/dist/images/Mc-Jouney-2.png">
 							</picture>
 							</a><p class="cap-tion-mc">Marc Werner's Journey to Starting GhostBed</p></div>
 						<div class="col-md-4 col-sm-4"><a data-fancybox="gallery" href="https://vimeo.com/339148047">
 							<picture>
-									<source srcset="/dist/images/Mc-Jouney-3.png.webp" type="image/webp">
+									<source srcset="/dist/images/Mc-Jouney-3.webp" type="image/webp">
 									<source srcset="/dist/images/Mc-Jouney-3.png" type="image/png">
 									<img src="/dist/images/Mc-Jouney-3.png">
 							</picture>
 							</a><p class="cap-tion-mc"> Why is GhostBed Different than the Competition</p></div>
 						<div class="col-md-4 col-sm-4"><a data-fancybox="gallery" href="https://vimeo.com/339147278">
 							<picture>
-									<source srcset="/dist/images/Mc-Jouney-1.png.webp" type="image/webp">
+									<source srcset="/dist/images/Mc-Jouney-1.webp" type="image/webp">
 									<source srcset="/dist/images/Mc-Jouney-1.png" type="image/png">
 									<img src="/dist/images/Mc-Jouney-1.png">
 							</picture>
@@ -205,7 +205,7 @@ get_header();
 			</div>
 		<style>
 		.webp #marc-journey {
-		    background-image: url(/dist/images/Marc-journey-bg-l.jpg.webp);
+		    background-image: url(/dist/images/Marc-journey-bg-l.webp);
 		}
 
 		.no-webp #marc-journey {
@@ -254,14 +254,14 @@ get_header();
 		                    <a data-fancybox="gallery" class="reviewpreview"
 		                        href="https://www.youtube.com/embed/sK-bEK_hk64">
 		                        <picture>
-		                            <source srcset="/dist/images/playbutton.png.webp" type="image/webp">
+		                            <source srcset="/dist/images/playbutton.webp" type="image/webp">
 		                            <source srcset="/dist/images/playbutton.png" type="image/png">
 		                            <img src="/dist/images/playbutton.png">
 		                        </picture>
 		                    </a>
 		                    <div>
 		                        <picture>
-		                            <source srcset="/dist/images/the_sleep_judge_icon.png.webp" type="image/webp">
+		                            <source srcset="/dist/images/the_sleep_judge_icon.webp" type="image/webp">
 		                            <source srcset="/dist/images/the_sleep_judge_icon.png" type="image/png">
 		                            <img src="/dist/images/the_sleep_judge_icon.png">
 		                        </picture>
@@ -277,14 +277,14 @@ get_header();
 		                    <a data-fancybox="gallery" class="reviewpreview1"
 		                        href="https://www.youtube.com/embed/05bL2zC7Dzs">
 		                        <picture>
-		                            <source srcset="/dist/images/playbutton.png.webp" type="image/webp">
+		                            <source srcset="/dist/images/playbutton.webp" type="image/webp">
 		                            <source srcset="/dist/images/playbutton.png" type="image/png">
 		                            <img src="/dist/images/playbutton.png">
 		                        </picture>
 		                    </a>
 		                    <div>
 		                        <picture>
-		                            <source srcset="/dist/images/reviewlogo3.png.webp" type="image/webp">
+		                            <source srcset="/dist/images/reviewlogo3.webp" type="image/webp">
 		                            <source srcset="/dist/images/reviewlogo3.png" type="image/png">
 		                            <img src="/dist/images/reviewlogo3.png">
 		                        </picture>
@@ -301,14 +301,14 @@ get_header();
 		                    <a data-fancybox="gallery" class="reviewpreview2"
 		                        href="https://www.youtube.com/embed/QRxLtZZUelw">
 		                        <picture>
-		                            <source srcset="/dist/images/playbutton.png.webp" type="image/webp">
+		                            <source srcset="/dist/images/playbutton.webp" type="image/webp">
 		                            <source srcset="/dist/images/playbutton.png" type="image/png">
 		                            <img src="/dist/images/playbutton.png">
 		                        </picture>
 		                    </a>
 		                    <div>
 		                        <picture>
-		                            <source srcset="/dist/images/reviewlogo1.png.webp" type="image/webp">
+		                            <source srcset="/dist/images/reviewlogo1.webp" type="image/webp">
 		                            <source srcset="/dist/images/reviewlogo1.png" type="image/png">
 		                            <img src="/dist/images/reviewlogo1.png">
 		                        </picture>
@@ -365,7 +365,7 @@ get_header();
 		                        <div>
 		                            <span class="socialpic1"></span>
 		                            <picture>
-		                                <source srcset="/dist/images/instagram-icon.png.webp" type="image/webp">
+		                                <source srcset="/dist/images/instagram-icon.webp" type="image/webp">
 		                                <source srcset="/dist/images/instagram-icon.png"
 		                                    type="image/png">
 		                                <img src="/dist/images/instagram-icon.png">
@@ -375,7 +375,7 @@ get_header();
 		                                <b>#daddy #dadsofinstagram #baby #babiesofinstagram #picoftheday</b></p>
 		                            <div>
 		                                <picture>
-		                                    <source srcset="/dist/images/igpic1.png.webp" type="image/webp">
+		                                    <source srcset="/dist/images/igpic1.webp" type="image/webp">
 		                                    <source srcset="/dist/images/igpic1.png"
 		                                        type="image/png">
 		                                    <img src="/dist/images/igpic1.png">
@@ -393,7 +393,7 @@ get_header();
 		                        <div>
 		                            <span class="socialpic2"></span>
 		                            <picture>
-		                                <source srcset="/dist/images/instagram-icon.png.webp" type="image/webp">
+		                                <source srcset="/dist/images/instagram-icon.webp" type="image/webp">
 		                                <source srcset="/dist/images/instagram-icon.png"
 		                                    type="image/png">
 		                                <img src="/dist/images/instagram-icon.png">
@@ -403,7 +403,7 @@ get_header();
 		                                it.</p>
 		                            <div>
 		                                <picture>
-		                                    <source srcset="/dist/images/igpic2.png.webp" type="image/webp">
+		                                    <source srcset="/dist/images/igpic2.webp" type="image/webp">
 		                                    <source srcset="/dist/images/igpic2.png"
 		                                        type="image/png">
 		                                    <img src="/dist/images/igpic2.png">
@@ -420,7 +420,7 @@ get_header();
 		                        <div>
 		                            <span class="socialpic3"></span>
 		                            <picture>
-		                                <source srcset="/dist/images/instagram-icon.png.webp" type="image/webp">
+		                                <source srcset="/dist/images/instagram-icon.webp" type="image/webp">
 		                                <source srcset="/dist/images/instagram-icon.png"
 		                                    type="image/png">
 		                                <img src="/dist/images/instagram-icon.png">
@@ -428,7 +428,7 @@ get_header();
 		                            <p>We got the GhostBed mattress and adjustable base and couldn’t love it more</p>
 		                            <div>
 		                                <picture>
-		                                    <source srcset="/dist/images/igpic3.png.webp" type="image/webp">
+		                                    <source srcset="/dist/images/igpic3.webp" type="image/webp">
 		                                    <source srcset="/dist/images/igpic3.png"
 		                                        type="image/png">
 		                                    <img src="/dist/images/igpic3.png">
@@ -445,7 +445,7 @@ get_header();
 		                        <div>
 		                                <span class="socialpic4"></span>
 		                            <picture>
-		                                <source srcset="/dist/images/instagram-icon.png.webp" type="image/webp">
+		                                <source srcset="/dist/images/instagram-icon.webp" type="image/webp">
 		                                <source srcset="/dist/images/instagram-icon.png"
 		                                    type="image/png">
 		                                <img src="/dist/images/instagram-icon.png">
@@ -453,7 +453,7 @@ get_header();
 		                            <p>Someone is loving her new bed! &#x2764;&#xfe0f;<b>#ghostbed</b></p>
 		                            <div>
 		                                <picture>
-		                                    <source srcset="/dist/images/igpic4.png.webp" type="image/webp">
+		                                    <source srcset="/dist/images/igpic4.webp" type="image/webp">
 		                                    <source srcset="/dist/images/igpic4.png"
 		                                        type="image/png">
 		                                    <img src="/dist/images/igpic4.png">
@@ -470,7 +470,7 @@ get_header();
 		                        <div>
 		                                <span class="socialpic5"></span>
 		                            <picture>
-		                                <source srcset="/dist/images/instagram-icon.png.webp" type="image/webp">
+		                                <source srcset="/dist/images/instagram-icon.webp" type="image/webp">
 		                                <source srcset="/dist/images/instagram-icon.png"
 		                                    type="image/png">
 		                                <img src="/dist/images/instagram-icon.png">
@@ -479,7 +479,7 @@ get_header();
 		                                thanks for the good z"s <b>#bernesepuppy #bernerlife</b></p>
 		                            <div>
 		                                <picture>
-		                                    <source srcset="/dist/images/igpic5.png.webp" type="image/webp">
+		                                    <source srcset="/dist/images/igpic5.webp" type="image/webp">
 		                                    <source srcset="/dist/images/igpic5.png"
 		                                        type="image/png">
 		                                    <img src="/dist/images/igpic5.png">
@@ -496,7 +496,7 @@ get_header();
 		                        <div>
 		                            <span class="socialpic6"></span>
 		                            <picture>
-		                                <source srcset="/dist/images/instagram-icon.png.webp" type="image/webp">
+		                                <source srcset="/dist/images/instagram-icon.webp" type="image/webp">
 		                                <source srcset="/dist/images/instagram-icon.png"
 		                                    type="image/png">
 		                                <img src="/dist/images/instagram-icon.png">
@@ -505,7 +505,7 @@ get_header();
 		                                    #roadie #Slay #ghostbed</b></p>
 		                            <div>
 		                                <picture>
-		                                    <source srcset="/dist/images/igpic6.png.webp" type="image/webp">
+		                                    <source srcset="/dist/images/igpic6.webp" type="image/webp">
 		                                    <source srcset="/dist/images/igpic6.png"
 		                                        type="image/png">
 		                                    <img src="/dist/images/igpic6.png">
@@ -530,7 +530,7 @@ get_header();
 		            <div class="col-md-6">
 		                <figure>
 		                    <picture>
-		                        <source srcset="/dist/images/gb_team_update.jpg.webp" type="image/webp">
+		                        <source srcset="/dist/images/gb_team_update.webp" type="image/webp">
 		                        <source srcset="/dist/images/gb_team_update.jpg" type="image/jpg">
 		                        <img style="border-radius: 17px;" src="/dist/images/gb_team_update.jpg">
 		                    </picture>
@@ -558,7 +558,7 @@ get_header();
 		            super easy and we received the pillows and bed in a few days."</p>
 		        <span>GhostBed Owner – Joshua E., 5-star review
 		            <picture>
-		                <source srcset="/dist/images/STARS-copy.png.webp" type="image/webp">
+		                <source srcset="/dist/images/STARS-copy.webp" type="image/webp">
 		                <source srcset="/dist/images/STARS-copy.png" type="image/png">
 		                <img style="position: relative;vertical-align: bottom; width: 140px;"
 		                    src="/dist/images/STARS-copy.png"></a>
@@ -576,7 +576,7 @@ get_header();
 		                    href="https://www.menshealth.com/technology-gear/a23335798/ghostbed-luxe-mattress-review/"
 		                    rel="noopener noreferrer">
 		                    <picture>
-		                        <source srcset="/dist/images/menshealth.png.webp" type="image/webp">
+		                        <source srcset="/dist/images/menshealth.webp" type="image/webp">
 		                        <source srcset="/dist/images/menshealth.png" type="image/png">
 		                        <img src="/dist/images/menshealth.png">
 		                    </picture>
@@ -589,7 +589,7 @@ get_header();
 		                <a target="_blank" href="https://cbsaustin.com/features/we-are-austin/ghostbed-11-21-2016"
 		                    rel="noopener noreferrer">
 		                    <picture>
-		                        <source srcset="/dist/images/cbs.png.webp" type="image/webp">
+		                        <source srcset="/dist/images/cbs.webp" type="image/webp">
 		                        <source srcset="/dist/images/cbs.png" type="image/png">
 		                        <img src="/dist/images/cbs.png">
 		                    </picture>
@@ -603,7 +603,7 @@ get_header();
 		                <a target="_blank" href="https://www.inc.com/nina-ojeda/2-key-ways-to-stay-competitive-online.html"
 		                    rel="noopener noreferrer">
 		                    <picture>
-		                        <source srcset="/dist/images/inc.png.webp" type="image/webp">
+		                        <source srcset="/dist/images/inc.webp" type="image/webp">
 		                        <source srcset="/dist/images/inc.png" type="image/png">
 		                        <img src="/dist/images/inc.png">
 		                    </picture>
@@ -615,7 +615,7 @@ get_header();
 		            <span>
 		                <a target="_blank" href="https://www.entrepreneur.com/article/281629" rel="noopener noreferrer">
 		                    <picture>
-		                        <source srcset="/dist/images/entre.png.webp" type="image/webp">
+		                        <source srcset="/dist/images/entre.webp" type="image/webp">
 		                        <source srcset="/dist/images/entre.png" type="image/png">
 		                        <img src="/dist/images/entre.png">
 		                    </picture>
@@ -630,7 +630,7 @@ get_header();
 		                    href="https://www.forbes.com/sites/steveolenski/2016/11/16/why-brands-must-never-lose-sight-of-quality/#37970fd66147"
 		                    rel="noopener noreferrer">
 		                    <picture>
-		                        <source srcset="/dist/images/forbes.png.webp" type="image/webp">
+		                        <source srcset="/dist/images/forbes.webp" type="image/webp">
 		                        <source srcset="/dist/images/forbes.png" type="image/png">
 		                        <img src="/dist/images/forbes.png">
 		                    </picture>
@@ -661,7 +661,7 @@ get_header();
 		        <div class="row">
 		            <div class="col-md-6">
 		                <picture>
-		                    <source srcset="/dist/images/truck-logo.png.webp" type="image/webp">
+		                    <source srcset="/dist/images/truck-logo.webp" type="image/webp">
 		                    <source srcset="/dist/images/truck-logo.png" type="image/png">
 		                    <img src="/dist/images/truck-logo.png">
 		                </picture>
@@ -671,7 +671,7 @@ get_header();
 		            </div>
 		            <div class="col-md-6">
 		                <picture>
-		                    <source srcset="/dist/images/shipping-box.png.webp" type="image/webp">
+		                    <source srcset="/dist/images/shipping-box.webp" type="image/webp">
 		                    <source srcset="/dist/images/shipping-box.png" type="image/png">
 		                    <img src="/dist/images/shipping-box.png">
 		                </picture>
@@ -700,7 +700,7 @@ get_header();
 		                                                    <span class="reviewheader1" ></span>
 
 		                                                <picture>
-		                                                    <source srcset="/dist/images/stars.png.webp"
+		                                                    <source srcset="/dist/images/stars.webp"
 		                                                        type="image/webp">
 		                                                    <source srcset="/dist/images/stars.png"
 		                                                        type="image/png">
@@ -724,7 +724,7 @@ get_header();
 		                                                    <span class="reviewheader2" ></span>
 
 		                                                <picture>
-		                                                    <source srcset="/dist/images/stars.png.webp"
+		                                                    <source srcset="/dist/images/stars.webp"
 		                                                        type="image/webp">
 		                                                    <source srcset="/dist/images/stars.png"
 		                                                        type="image/png">
@@ -747,7 +747,7 @@ get_header();
 		                                                    <span class="reviewheader3" ></span>
 		                                                    >
 		                                                <picture>
-		                                                    <source srcset="/dist/images/stars.png.webp"
+		                                                    <source srcset="/dist/images/stars.webp"
 		                                                        type="image/webp">
 		                                                    <source srcset="/dist/images/stars.png"
 		                                                        type="image/png">
@@ -773,7 +773,7 @@ get_header();
 		                                                    <span class="reviewheader1" ></span>
 
 		                                                <picture>
-		                                                    <source srcset="/dist/images/stars.png.webp"
+		                                                    <source srcset="/dist/images/stars.webp"
 		                                                        type="image/webp">
 		                                                    <source srcset="/dist/images/stars.png"
 		                                                        type="image/png">
@@ -797,7 +797,7 @@ get_header();
 		                                                    <span class="reviewheader2" ></span>
 
 		                                                <picture>
-		                                                    <source srcset="/dist/images/stars.png.webp"
+		                                                    <source srcset="/dist/images/stars.webp"
 		                                                        type="image/webp">
 		                                                    <source srcset="/dist/images/stars.png"
 		                                                        type="image/png">
@@ -836,7 +836,7 @@ get_header();
 		        </ul>
 
 		        <picture>
-		            <source srcset="/dist/images/Affirm_Logo_Full_medium.png.webp" type="image/webp">
+		            <source srcset="/dist/images/Affirm_Logo_Full_medium.webp" type="image/webp">
 		            <source srcset="/dist/images/Affirm_Logo_Full_medium.png" type="image/png">
 		            <img class="affirm-site-modal essbis_reset" data-promo-id="promo_set_pq_2" href="#"
 		                style="cursor: pointer;margin:0 auto;max-width: 235px;display:block;margin-bottom: 20px;"
@@ -847,21 +847,21 @@ get_header();
 
 		        <div id="payments-container">
 		            <picture>
-		                <source srcset="/dist/images/1-2.png.webp" type="image/webp">
+		                <source srcset="/dist/images/1-2.webp" type="image/webp">
 		                <source srcset="/dist/images/1-2.png" type="image/png">
 		                <img data-toggle="tooltip" data-placement="top" data-container="body" title="Amazon PaymentsYou can easily pay with Amazon Payments when placing an order on our website.
 		We offer the ability for Amazon Users to pay at checkout with their Amazon Account Information."
 		                    src="/dist/images/1-2.png">
 		            </picture>
 		            <picture>
-		                <source srcset="/dist/images/1-36.png.webp" type="image/webp">
+		                <source srcset="/dist/images/1-36.webp" type="image/webp">
 		                <source srcset="/dist/images/1-36.png" type="image/png">
 		                <img data-toggle="tooltip" data-placement="top" data-container="body"
 		                    title="You can easily pay with Paypal at checkout when placing an order on our website. At checkout, select “Paypal” as the payment method, which will then redirect you to PayPal to make payment. You can pay with your credit card if you don’t have a Paypal account."
 		                    src="/dist/images/1-36.png">
 		            </picture>
 		            <picture>
-		                <source srcset="/dist/images/applepaylogo.png.webp" type="image/webp">
+		                <source srcset="/dist/images/applepaylogo.webp" type="image/webp">
 		                <source srcset="/dist/images/applepaylogo.png" type="image/png">
 		                <img style="background: white;padding: 17px 17px !important;width: 75px;border-radius: 3px;"
 		                    data-toggle="tooltip" data-placement="top" data-container="body"
@@ -869,7 +869,7 @@ get_header();
 		                    src="/dist/images/applepaylogo.png">
 		            </picture>
 		            <picture>
-		                <source srcset="/dist/images/googlepaylogo.png.webp" type="image/webp">
+		                <source srcset="/dist/images/googlepaylogo.webp" type="image/webp">
 		                <source srcset="/dist/images/googlepaylogo.png" type="image/png">
 		                <img style="background: white;padding:9px 0 !important;width: 75px;border-radius: 3px;"
 		                    data-toggle="tooltip" data-placement="top" data-container="body"
@@ -877,22 +877,22 @@ get_header();
 		                    src="/dist/images/googlepaylogo.png">
 		            </picture>
 		            <picture>
-		                <source srcset="/dist/images/1-50.png.webp" type="image/webp">
+		                <source srcset="/dist/images/1-50.webp" type="image/webp">
 		                <source srcset="/dist/images/1-50.png" type="image/png">
 		                <img src="/dist/images/1-50.png">
 		            </picture>
 		            <picture>
-		                <source srcset="/dist/images/1-30.png.webp" type="image/webp">
+		                <source srcset="/dist/images/1-30.webp" type="image/webp">
 		                <source srcset="/dist/images/1-30.png" type="image/png">
 		                <img src="/dist/images/1-30.png">
 		            </picture>
 		            <picture>
-		                <source srcset="/dist/images/1-4.png.webp" type="image/webp">
+		                <source srcset="/dist/images/1-4.webp" type="image/webp">
 		                <source srcset="/dist/images/1-4.png" type="image/png">
 		                <img src="/dist/images/1-4.png">
 		            </picture>
 		            <picture>
-		                <source srcset="/dist/images/1-19.png.webp" type="image/webp">
+		                <source srcset="/dist/images/1-19.webp" type="image/webp">
 		                <source srcset="/dist/images/1-19.png" type="image/png">
 		                <img src="/dist/images/1-19.png">
 		            </picture>
