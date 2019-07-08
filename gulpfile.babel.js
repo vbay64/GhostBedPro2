@@ -43,7 +43,10 @@ export const styles = () => {
 export const images = () => {
   return src('src/images/**/*.{jpg,jpeg,png,svg,gif,webp}')
     .pipe(gulpif(PRODUCTION, imagemin()))
-    .pipe(gulpif(PRODUCTION, webp()))
+    .pipe(gulpif(PRODUCTION, webp({
+          quality: 75,
+          lossless: true
+        })))
     .pipe(dest('dist/images'));
 }
 
