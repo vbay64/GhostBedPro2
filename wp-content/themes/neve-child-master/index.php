@@ -901,7 +901,7 @@ get_header();
 
 
 		    <script>
-		        $(document).ready(function () {
+		        jquery(document).ready(function ($) {
 		            $('.carousel-inner, .carousel-inner2').slick({
 		                centerMode: true,
 		                centerPadding: '60px',
