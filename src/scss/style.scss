@@ -36,7 +36,7 @@ h6 {
 /*temp add*/
 
 .row {
-    margin: 0 !important;
+    margin: 0 auto !important;
 }
 
 
@@ -264,6 +264,10 @@ body {
     .row .primary-menu-ul .sub-menu {
         max-width: 200px;
     }
+    .neve-main>.container .col {
+        max-width: 100%;
+        padding: 0;
+    }
 }
 
 @media (min-width: 961px) {
@@ -292,3 +296,5 @@ body {
         font-size: 13px;
     }
 }
+
+.nv-page-title-wrap.nv-big-title .nv-page-title {display:none;}
