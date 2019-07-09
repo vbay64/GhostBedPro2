@@ -1,5 +1,9 @@
 <?php
 
+/***********************************************************************************************
+enqueues Section
+************************************************************************************************/
+
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
@@ -13,8 +17,6 @@ function _themename_assets() {
 	wp_enqueue_style( 'neve-child-master-min', '/wp-content/themes/neve-child-master/style.min.css', array() );
 	//footer stylesMain
 	wp_enqueue_style( 'neve-child-footer-styles', '/dist/css/footer_styles_2019.css', array(), NEVE_VERSION );
-	wp_enqueue_style('slick-css', '//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css');
-	wp_enqueue_style('bootstrap4', 'https://stackpath.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css');
 	//wp_enqueue_style( '_themename-stylesheet', get_template_directory_uri() . '/dist/css/bundle.css', array(), '1.0.0', 'all' );
 	//wp_enqueue_script( '_themename-scripts', get_template_directory_uri() . '/dist/js/bundle.js', array(), '1.0.0', true );
 }
@@ -24,8 +26,10 @@ function my_scripts() {
 	wp_enqueue_script( 'boot1','//code.jquery.com/jquery-3.3.1.min.js', array( 'jquery' ),'',false );
 	wp_enqueue_script( 'slickm','//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js', array(),'',false );
 
+ wp_enqueue_style('slick-css', '//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css');
+	wp_enqueue_style('bootstrap4', 'https://stackpath.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css');
 
-	wp_enqueue_script( 'boot3','https://stackpath.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js', array(),'',true );
+	wp_enqueue_script( 'boot3','https://stackpath.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js', array( 'jquery' ),'',true );
 }
 add_action( 'wp_enqueue_scripts', 'my_scripts' );
 
@@ -43,10 +47,37 @@ function enqueue_load_fa() {wp_enqueue_style( 'load-fa', 'https://use.fontawesom
 //enqueues js for webp
 add_action( 'wp_enqueue_scripts', 'enqueue_load_modeniz' );
 function enqueue_load_modeniz() {	wp_enqueue_script( 'mod','/src/js/modernizr-custom.js', array(),'',false );}
+/* **********************************************************************************************
+End for above
+************************************************************************************************/
 
+/***********************************************************************************************
+Dequeu Section
+************************************************************************************************/
+
+function wpdocs_dequeue_script() {
+	if ( is_front_page() ) {
+         //wp_dequeue_style( '' );
+        // wp_dequeue_script( '' );
+         wp_dequeue_style( 'woocommerce-layout' );
+				 wp_dequeue_style( 'woocommerce-smallscreen' );
+				 wp_dequeue_style( 'woocommerce-general' );
+				 wp_dequeue_style( 'woocommerce-inline' );
+				 wp_dequeue_style( 'wc-bundle-style' );
+
+				 wp_dequeue_script( 'heateor_sss_sharing_js' );
+    }
+}
+add_action( 'wp_enqueue_scripts', 'wpdocs_dequeue_script', 100 );
+
+/* **********************************************************************************************
+End for above
+************************************************************************************************/
 
 //remove auto adding p tags
 remove_filter( 'the_content', 'wpautop' );
+
+
 
 
 
@@ -448,6 +479,18 @@ function get_gb_price( $atts ) {
 }
 add_shortcode( 'get_gb_price', 'get_gb_price' );
 
+/************************************************************************************************
+End for above
+*********************************************************************************************** */
+
+
+
+/************************************************************************************************
+Hide footer on Cart and checkout
+*********************************************************************************************** */
+funtion footer_hidden(){
+
+}
 /************************************************************************************************
 End for above
 *********************************************************************************************** */
