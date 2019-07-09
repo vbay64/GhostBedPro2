@@ -56,7 +56,6 @@ Dequeu Section
 ************************************************************************************************/
 
 function wpdocs_dequeue_script() {
-	if ( is_front_page() ) {
          //wp_dequeue_style( '' );
         // wp_dequeue_script( '' );
          wp_dequeue_style( 'woocommerce-layout' );
@@ -64,7 +63,7 @@ function wpdocs_dequeue_script() {
 				 wp_dequeue_style( 'woocommerce-general' );
 				 wp_dequeue_style( 'woocommerce-inline' );
 				 wp_dequeue_style( 'wc-bundle-style' );
-    }
+
 }
 add_action( 'wp_enqueue_scripts', 'wpdocs_dequeue_script', 100 );
 
