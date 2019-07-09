@@ -27,42 +27,31 @@ h6 {
     font-family: 'myriad-pro', sans-serif !important;
     color: $text-black ;
 }
-
 @media (min-width: 1200px){
   .container {
       max-width: unset !important;
       padding:0 !important;
   }
 }
-/*temp add*/
-
 .row {
     margin: 0 auto !important;
 }
-
-
-/*temp add end*/
-
 h2 {
     font-size: 1.5rem;
 }
-
 .is-menu-sidebar:before,
 .is-mobile-form-panel:before {
     z-index: 945;
     visibility: visible;
     opacity: 1;
 }
-
 html {
     margin-top: 0 !important;
 }
-
 .title-holder {
     background: none !important;
     box-shadow: none !important;
 }
-
 .title-holder:before {
     content: '';
     width: 100%;
@@ -251,6 +240,10 @@ body {
 }
 
 @media (min-width: 960px) {
+  .woocommerce-checkout form.woocommerce-checkout {
+      margin: 0 auto;
+      max-width: 1200px;
+  }
     .row .primary-menu-ul>li,
     ul#secondary-menu>li {
         padding: 10px 0;

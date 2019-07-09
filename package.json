@@ -26,6 +26,7 @@
     "gulp-postcss": "^8.0.0",
     "gulp-sass": "^4.0.2",
     "gulp-sourcemaps": "^2.6.5",
+    "gulp-stylus": "^2.7.0",
     "gulp-wp-pot": "^2.3.5",
     "vinyl-named": "^1.1.0",
     "webpack-stream": "^5.2.1",
@@ -37,6 +38,7 @@
     "gulp-webp": "^4.0.1",
     "imagemin-webp": "^5.1.0",
     "mysql": "^2.17.1",
-    "replace-ext": "^1.0.0"
+    "replace-ext": "^1.0.0",
+    "stylus": "^0.54.5"
   }
 }

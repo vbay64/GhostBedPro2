@@ -17,6 +17,7 @@ import imagemin from 'gulp-imagemin';
 const webp = require('gulp-webp');
 import named from 'vinyl-named';
 import rename from 'gulp-rename';
+import stylus from 'gulp-stylus';
 
 //this task will minify and convert the main styles sheet down to css, and that's what will be compiled
 export const stylesMain = () => {
@@ -30,10 +31,24 @@ export const stylesMain = () => {
     .pipe(dest('wp-content/themes/neve-child-master'));
 }
 
+//compiling scss
 export const styles = () => {
   return src(['src/scss/**/*.scss'])
     .pipe(gulpif(!PRODUCTION, sourcemaps.init()))
     .pipe(sass().on('error', sass.logError))
+    .pipe(gulpif(PRODUCTION, postcss([ autoprefixer ])))
+    .pipe(gulpif(PRODUCTION, cleanCss({compatibility:'ie8'})))
+    .pipe(gulpif(!PRODUCTION, sourcemaps.write()))
+    .pipe(dest('dist/css'));
+}
+
+//compiling stylus
+export const styles2 = () => {
+  return src(['src/stylus/**/*.styl'])
+    .pipe(gulpif(!PRODUCTION, sourcemaps.init()))
+    .pipe(stylus({
+      compress: true
+    }))
     .pipe(gulpif(PRODUCTION, postcss([ autoprefixer ])))
     .pipe(gulpif(PRODUCTION, cleanCss({compatibility:'ie8'})))
     .pipe(gulpif(!PRODUCTION, sourcemaps.write()))
