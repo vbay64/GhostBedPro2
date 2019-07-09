@@ -208,7 +208,9 @@ body {
     font-weight: bold;
 }
 
-
+.page-id-13 #gb-footer, .page-id-14 #gb-footer {
+    display: none;
+}
 /*=== ?: Media Queries ===*/
 
 @media (max-width:1215px) {
