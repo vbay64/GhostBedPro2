@@ -204,9 +204,21 @@ body {
     font-weight: bold;
 }
 
+/* Cart and checkout page*/
 .page-id-13 #gb-footer, .page-id-14 #gb-footer {
     display: none;
 }
+
+.nv-single-page-wrap.col {
+    margin-top: 30px;
+    padding: 0;
+}
+#cart-edn .checkout-button {
+    max-width: 240px;
+        float: right;
+}
+
+
 /*=== ?: Media Queries ===*/
 
 @media (max-width:1215px) {
