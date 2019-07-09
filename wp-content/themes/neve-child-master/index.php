@@ -173,11 +173,12 @@ get_header();
 
 			<div class="section" id="marc-journey">
 				<div class="row">
-					<div class="col-md-7 col-md-offset-5">
+					<div class="col-md-7 offset-5">
 						<div class="col-md-12">
 							<h2 class="mc-j-title">Get to Know GhostBed's Founder, Marc Werner</h2>
 							<p class="mc-j-subtitle">"We just make a much better product than most of our competitors"</p>
 						</div>
+						<div class="row">
 						<div class="col-md-4 col-sm-4"><a data-fancybox="gallery" href="https://vimeo.com/339146291">
 							<picture>
 									<source srcset="/dist/images/Mc-Jouney-2.webp" type="image/webp">
@@ -199,6 +200,7 @@ get_header();
 									<img src="/dist/images/Mc-Jouney-1.png">
 							</picture>
 							</a><p class="cap-tion-mc">Marc Werner walks you through The GhostBed</p></div>
+						</div>
 					</div>
 				</div>
 

@@ -95,7 +95,7 @@
     font-size:28px !important;
 }
 .info_btn{
-    color:#fff;
+    color:#fff !important;
     font-size:70px;
 }
 .info_btn span{
@@ -155,6 +155,11 @@
     margin-bottom:40px;
     font-weight:200;
 }
+
+form#email_signup button {
+    background: #76bd1d;
+}
+
 .gb-adjst{
     margin-top:0;
 }
@@ -301,6 +306,7 @@
     }
     .info_btn span{
         font-size:18px;
+
     }
 }
 @media (max-width:1199px){
