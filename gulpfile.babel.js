@@ -108,6 +108,7 @@ export const scripts = () => {
 export const watchChanges = () => {
   watch('src/scss/**/*.scss', styles);
   watch('src/scss/**/*.scss', stylesMain);
+  watch('src/stylus/**/*.styl', styles2);
   watch('src/images/**/*.{jpg,jpeg,png,svg,gif}', images);
   watch(['src/**/*','!src/{images,js,scss}','!src/{images,js,scss}/**/*'], copy);
   watch('src/js/**/*.js', scripts);
