@@ -69,7 +69,7 @@ do_action( 'neve_before_primary_end' );
         <div class="col-md-4 col-sm-12">
             <div class="row" id="chat-section">
               <div class="col-md-12">
-                <h3 style="letter-spacing: 0.05em; font-size: 46px; line-height: 1.2; font-weight: 700;">STILL HAVE
+                <h3>STILL HAVE
                     QUESTIONS? </h3>
                 <h4>We’re here to help!</h4>
               </div>
