@@ -68,9 +68,11 @@ do_action( 'neve_before_primary_end' );
     <div class="row footer-bot">
         <div class="col-md-4 col-sm-12">
             <div class="row" id="chat-section">
+              <div class="col-md-12">
                 <h3 style="letter-spacing: 0.05em; font-size: 46px; line-height: 1.2; font-weight: 700;">STILL HAVE
                     QUESTIONS? </h3>
                 <h4>We’re here to help!</h4>
+              </div>
                 <div class="col-md-6 col-sm-6 col-xs-6">
                     <p>
                         <a class="info_btn" href="javascript:$zopim.livechat.window.show()">
@@ -95,7 +97,7 @@ do_action( 'neve_before_primary_end' );
 
         <div class="col-md-8 col-sm-12">
             <div class="row">
-                <div class="col-md-2 col-sm-3 gb-space">
+                <div class="col-md-3 col-sm-3 gb-space">
                     <div class="col-md-12 col-sm-12 col-xs-6">
                         <a class="gb-f-top-links" href="/mattress/the-ghostbed/">SHOP</a>
                         <ul class="gb-footer-menu">
@@ -138,7 +140,7 @@ do_action( 'neve_before_primary_end' );
                         </ul>
                     </div>
                 </div>
-                <div class="col-md-2 col-sm-3 gb-space">
+                <div class="col-md-3 col-sm-3 gb-space">
                     <div class="col-md-12 col-sm-12 col-xs-6">
                         <a class="gb-f-top-links" href="/the-ghoststory/">ABOUT</a>
                         <ul class="gb-footer-menu">
@@ -175,7 +177,7 @@ do_action( 'neve_before_primary_end' );
                         </ul>
                     </div>
                 </div>
-                <div class="col-md-2 col-sm-3 gb-space">
+                <div class="col-md-3 col-sm-3 gb-space">
                     <div class="col-md-12 col-sm-12 col-xs-6">
                         <a class="gb-f-top-links" href="/faqs/">SUPPORT</a>
                         <ul class="gb-footer-menu">
@@ -194,7 +196,7 @@ do_action( 'neve_before_primary_end' );
                         </ul>
                     </div>
                 </div>
-                <div class="col-md-2 col-sm-3 gb-space">
+                <div class="col-md-3 col-sm-3 gb-space">
                     <div class="col-md-12 col-sm-12 col-xs-6">
                         <a class="gb-f-top-links" href="/education/">EDUCATION</a>
                         <ul class="gb-footer-menu">
