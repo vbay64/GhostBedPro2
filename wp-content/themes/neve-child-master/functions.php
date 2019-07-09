@@ -55,17 +55,7 @@ End for above
 Dequeu Section
 ************************************************************************************************/
 
-function wpdocs_dequeue_script() {
-         //wp_dequeue_style( '' );
-        // wp_dequeue_script( '' );
-         wp_dequeue_style( 'woocommerce-layout' );
-				 wp_dequeue_style( 'woocommerce-smallscreen' );
-				 wp_dequeue_style( 'woocommerce-general' );
-				 wp_dequeue_style( 'woocommerce-inline' );
-				 wp_dequeue_style( 'wc-bundle-style' );
 
-}
-add_action( 'wp_enqueue_scripts', 'wpdocs_dequeue_script', 100 );
 
 /* **********************************************************************************************
 End for above
@@ -482,12 +472,13 @@ End for above
 
 
 
-/************************************************************************************************
-Hide footer on Cart and checkout
-*********************************************************************************************** */
-funtion footer_hidden(){
+/***********************************************************************************************
+ Stripe apple checkout
+************************************************************************************************/
 
-}
+add_filter( 'wc_stripe_show_payment_request_on_checkout', '__return_true' );
+remove_action( 'woocommerce_proceed_to_checkout', array( WC_Stripe_Payment_Request::instance(), 'display_payment_request_button_html' ), 1 );
+remove_action( 'woocommerce_proceed_to_checkout', array( WC_Stripe_Payment_Request::instance(), 'display_payment_request_button_separator_html' ), 2 );
 /************************************************************************************************
 End for above
-*********************************************************************************************** */
+************************************************************************************************/
