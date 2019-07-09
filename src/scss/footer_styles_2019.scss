@@ -31,7 +31,7 @@
 .gb-f-j{
     font-size:22px;
     line-height:1;
-    margin:18px 0;
+    margin:8% 0 5% 0;
     font-weight:200
 }
 .gb-f-q{
@@ -95,13 +95,15 @@
     font-size:28px !important;
 }
 .info_btn{
-    color:#fff !important;
+    color:#fff;
     font-size:70px;
 }
 .info_btn span{
     display:block;
     line-height:1;
     font-size:20px;
+    color:#fff;
+
 }
 .gb-footer-menu{
     margin:14px 0 0;
@@ -155,11 +157,23 @@
     margin-bottom:40px;
     font-weight:200;
 }
-
+form#email_signup {
+    margin: 10px 0;
+}
 form#email_signup button {
     background: #76bd1d;
+    border-radius: 0;
+    margin-left: -5px;
+    height: 41px;
 }
-
+input#k_id_email {
+    border-radius: 0;
+    margin-right: 0px;
+    background: #fff;
+    height: 40px;
+    padding: 0px 25px !important;
+    margin: 5% 0;
+}
 .gb-adjst{
     margin-top:0;
 }

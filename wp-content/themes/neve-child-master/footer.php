@@ -15,6 +15,7 @@ do_action( 'neve_before_primary_end' );
 
 <?php do_action( 'neve_after_primary' ); ?>
 <!--/ Ghostbed original Footer-->
+
 <footer class="container-fluid" id="gb-footer">
     <!--opener for everything-->
     <div class="row footer-top">
@@ -250,6 +251,7 @@ do_action( 'neve_before_primary_end' );
 </footer>
 
 <!--/end of Ghostbed Original Footer-->
+
 <?php
 if ( apply_filters( 'neve_filter_toggle_content_parts', true, 'footer' ) === true ) {
 	neve_before_footer_trigger();

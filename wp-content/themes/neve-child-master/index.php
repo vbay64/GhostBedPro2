@@ -234,10 +234,13 @@ get_header();
 		    font-size: 26px;
 		    font-weight: 100;
 		    font-style: italic;
+				color:#fff;
 		}
 		.cap-tion-mc{
 			padding:10px 0;
 			font-size: 20px;
+			color:#fff;
+
 		}
 		@media (max-width: 991px){
 			#marc-journey{
