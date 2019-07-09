@@ -64,8 +64,6 @@ function wpdocs_dequeue_script() {
 				 wp_dequeue_style( 'woocommerce-general' );
 				 wp_dequeue_style( 'woocommerce-inline' );
 				 wp_dequeue_style( 'wc-bundle-style' );
-
-				 wp_dequeue_script( 'heateor_sss_sharing_js' );
     }
 }
 add_action( 'wp_enqueue_scripts', 'wpdocs_dequeue_script', 100 );
