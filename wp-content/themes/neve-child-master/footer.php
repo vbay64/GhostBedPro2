@@ -65,7 +65,7 @@ do_action( 'neve_before_primary_end' );
             </div>
         </div>
     </div>
-    <div class="row">
+    <div class="row footer-bot">
         <div class="col-md-4 col-sm-12">
             <div class="row" id="chat-section">
                 <h3 style="letter-spacing: 0.05em; font-size: 46px; line-height: 1.2; font-weight: 700;">STILL HAVE

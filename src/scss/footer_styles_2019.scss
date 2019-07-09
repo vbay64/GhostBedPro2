@@ -4,9 +4,9 @@
     background:#333;
     color:#fff;
     margin:0 auto;
-    margin-top:50px;
 }
-#gb-footer {
+.footer-bot {
+    margin-top:50px;
     margin-left: 15px !important;
     margin-right: 15px !important;
 }
@@ -16,6 +16,12 @@
 .footer-top{
     border-bottom:1px solid;
     margin-bottom:0;
+}
+.footer-top span {
+    color: #fff !important;
+}
+.footer-top .col-md-6.col-sm-12.col-xs-12 {
+    text-align: center;
 }
 .gb-f-j{
     font-size:22px;
