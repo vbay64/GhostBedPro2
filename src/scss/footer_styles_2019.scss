@@ -5,7 +5,7 @@
     color:#fff;
     margin:0 auto
 }
-#gb-footer-bot{
+#gb-footer {
     margin-top:50px;
     margin-left: 15px !important;
     margin-right: 15px !important;
@@ -109,7 +109,7 @@
     font-weight:100;
     color:#fff;
 }
-#gb-footer-bot .gb-f-top-links{
+#gb-footer .gb-f-top-links{
     color:#fff;
     text-align:left;
     font-size:20px;
@@ -349,7 +349,7 @@
     .gb-footer-menu li a{
         font-size:16px !important;
     }
-    #gb-footer-bot .gb-f-top-links{
+    #gb-footer .gb-f-top-links{
         font-size:19px;
     }
 }
@@ -363,13 +363,13 @@
     }
 }
 @media (max-width:990px){
-    #gb-footer-bot{
+    #gb-footer{
         margin-top:10px;
     }
-    #gb-footer-bot .col-md-4.col-sm-12{
+    #gb-footer .col-md-4.col-sm-12{
         margin-bottom:20px;
     }
-    #gb-footer-bot .col-sm-3{
+    #gb-footer .col-sm-3{
         width:25%;
     }
     .center{
@@ -443,7 +443,7 @@
 	#gb-footer ._form_1 form ._submit {width: 100% !important;}
 }
 @media (max-width:576px){
-    #gb-footer-bot{
+    #gb-footer{
         margin-top:20px;
     }
     .adjst{
@@ -459,13 +459,13 @@
     .gb-adjst{
         margin-top:34px;
     }
-    #gb-footer-bot .col-sm-3{
+    #gb-footer .col-sm-3{
         width:100%;
     }
     .gb-footer-menu li a{
         font-size:15px !important;
     }
-    #gb-footer-bot .gb-f-top-links{
+    #gb-footer .gb-f-top-links{
         font-size:17px;
     }
     #chat-section h4{
