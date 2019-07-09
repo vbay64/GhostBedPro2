@@ -17,7 +17,7 @@ do_action( 'neve_before_primary_end' );
 <!--/ Ghostbed original Footer-->
 <footer class="container-fluid" id="gb-footer">
     <!--opener for everything-->
-    <div class="row">
+    <div class="row footer-top">
         <div class="col-md-6 col-sm-12 col-xs-12">
             <span style="font-size: 50px; font-weight: 200; letter-spacing: .05em;">Follow Us :</span>
             <spaced class="gb-social-media">
