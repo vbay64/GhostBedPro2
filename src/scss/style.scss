@@ -34,8 +34,11 @@ h6 {
       padding:0 !important;
   }
 }
-.row, .container-fluid>div {
+.row {
     margin: 0 auto !important;
+}
+.container-fluid>div{
+  margin: 0;
 }
 .container-fluid{
   padding: 0 !important;
