@@ -19,6 +19,7 @@ import named from 'vinyl-named';
 import rename from 'gulp-rename';
 import stylus from 'gulp-stylus';
 const gap = require('gulp-append-prepend');
+var newer = require('gulp-newer');
 
 //this task will minify and convert the main styles sheet down to css, and that's what will be compiled
 export const stylesMain = () => {
@@ -58,6 +59,7 @@ export const styles2 = () => {
 
 export const images = () => {
   return src('src/images/**/*.{jpg,jpeg,png,svg,gif,webp}')
+    .pipe(newer('src/images/**/*.{jpg,jpeg,png,svg,gif,webp}'))
     .pipe(gulpif(PRODUCTION, imagemin()))
     .pipe(gulpif(PRODUCTION, webp({
           quality: 75,
