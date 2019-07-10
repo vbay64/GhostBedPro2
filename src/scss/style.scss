@@ -31,6 +31,19 @@ h6 {
   color: $text-black ;
   font-weight:400;
 }
+// Product Title H1. Will need to add this class to each product page's H1.
+.product_heading {
+	line-height: 1.2em;
+	font-size: 36px;
+	letter-spacing: -0.02em;
+	margin-bottom: 5px;
+}
+//For Yotpo Star Reviews. Class is already applied through their widget.
+.yotpo .text-m {
+    font-size: 14px;
+    margin-left: 5px;
+}
+
 @media (min-width: 1200px){
 .container {
     max-width: unset !important;
