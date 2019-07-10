@@ -1,5 +1,7 @@
-/* == Global Css == */
 @import 'variables.scss';
+
+/* == Global Css == */
+
 .bright_cyan {
     color: #2bd2de !important;
 }
@@ -92,7 +94,7 @@ a#main_add_to_cart_1:hover {
 
 #bedprice2 {
     font-weight: 600;
-    color: #76bd1d;
+    color: $gb-green;
 }
 
 .pnpl {
@@ -378,7 +380,7 @@ div#bundle_icons img {
 #bundle_the_luxe li:before {
     content: "\f058";
     font-family: fontawesome;
-    color: #76bd1c;
+    color: $gb-green;
     margin-right: 10px;
 }
 
@@ -439,7 +441,7 @@ div#bundle_icons img {
 #bundle_the_head-to-toe li:before {
     content: "\f058";
     font-family: fontawesome;
-    color: #76bd1c;
+    color: $gb-green;
     margin-right: 10px;
 }
 
@@ -463,7 +465,7 @@ div#bundle_icons img {
 #bundle_the_ghostbed_comfort li:before {
     content: "\f058";
     font-family: fontawesome;
-    color: #76bd1c;
+    color: $gb-green;
     margin-right: 10px;
 }
 
@@ -487,7 +489,7 @@ div#bundle_icons img {
 #bundle_the_ghostbed li:before {
     content: "\f058";
     font-family: fontawesome;
-    color: #76bd1c;
+    color: $gb-green;
     margin-right: 10px;
 }
 

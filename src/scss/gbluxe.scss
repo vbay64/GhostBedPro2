@@ -1,3 +1,5 @@
+@import 'variables.scss';
+
  /*===========
      Global css
      ===========*/
@@ -16,14 +18,14 @@
       } */
  /*Colors*/
  /*Temp add*/
- @import 'variables.scss';
+ 
 
  .free_pillow {
      position: relative;
      right: 0;
      left: 195px;
      width: 120px;
-     color: #76bd1e !important;
+     color: $gb-green !important;
  }
 
  span#discount {
@@ -50,7 +52,7 @@
  }
 
  .strong_green {
-     color: #76bd1e !important;
+     color: $gb-green !important;
  }
 
  /*Colors end*/
@@ -113,7 +115,7 @@
 
  .success-msg {
      font-size: 20px;
-     color: #76bd1d;
+     color: $gb-green;
      padding-top: 14px;
      font-weight: 900;
      letter-spacing: 0.04em;
@@ -1401,7 +1403,7 @@
 
  #success-message {
      font-size: 20px;
-     color: #76bd1d;
+     color: $gb-green;
      padding-top: 14px;
      font-weight: 900;
      letter-spacing: 0.04em;
@@ -4904,7 +4906,7 @@
 
  .success-message {
      font-size: 20px;
-     color: #76bd1d;
+     color: $gb-green;
      padding-top: 0 !important;
      font-weight: 900;
      letter-spacing: 0.04em;
@@ -4983,7 +4985,7 @@
 
  #success-message {
      font-size: 20px;
-     color: #76bd1d;
+     color: $gb-green;
      padding-top: 14px;
      font-weight: 900;
      letter-spacing: 0.04em;
@@ -5112,7 +5114,7 @@
  }
 
  input[type=checkbox]:checked~label {
-     color: #76bd1d;
+     color: $gb-green;
  }
 
  .signature {
@@ -6123,7 +6125,7 @@
 
  /*gbl report Section Css*/
  #gbl_report {
-     background: #76bd1e;
+     background: $gb-green;
      height: 100px;
      padding: 0;
  }
@@ -6229,7 +6231,7 @@
 
  /*gbl made in the usa Section Css */
  #gbl_made_it_usa {
-     background: #76bd1e;
+     background: $gb-green;
      padding: 40px 0;
      text-align: left;
  }
@@ -6391,7 +6393,7 @@
  #bedprice2,
  #bedprice4 {
      font-weight: 600;
-     color: #76bd1d;
+     color: $gb-green;
  }
 
  #main_add_to_cart_2,
@@ -6502,7 +6504,7 @@
 
  /*gbl risk free Section Css end*/
  div#gbl_safely {
-     background: #76bd1e;
+     background: $gb-green;
  }
 
 

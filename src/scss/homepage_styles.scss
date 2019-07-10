@@ -1,6 +1,8 @@
 @import 'variables.scss';
 
 
+
+
 #call-out {
     position: absolute;
     top: 67px;
@@ -983,7 +985,7 @@ a.cta-btn:visited {color:#ffffff !important;}
   text-align: center
 }
  #gbl_report {
-    background: #76bd1e;
+    background: $gb-green;
     height: auto;
     padding: 10px 0;
     position: relative;

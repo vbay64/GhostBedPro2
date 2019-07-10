@@ -18,6 +18,7 @@ const webp = require('gulp-webp');
 import named from 'vinyl-named';
 import rename from 'gulp-rename';
 import stylus from 'gulp-stylus';
+const gap = require('gulp-append-prepend');
 
 //this task will minify and convert the main styles sheet down to css, and that's what will be compiled
 export const stylesMain = () => {
@@ -63,6 +64,12 @@ export const images = () => {
           lossless: true
         })))
     .pipe(dest('dist/images'));
+}
+
+export const prependVariables = () => {
+  return src(['src/scss/**/*.scss'])
+    .pipe(gap.prependText('@import \'variables.scss\';'))
+    .pipe(dest('src/scss/'));
 }
 
 export const copy = () => {

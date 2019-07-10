@@ -1,5 +1,7 @@
 @import 'variables.scss';
 
+
+
 #gbl_r_logo {
     position: absolute;
     top: -49px;
@@ -22,7 +24,7 @@
      padding: 0 20px;
  }
  #gbl_report {
-     background: #76bd1e;
+     background: $gb-green;
      height: 100px;
      padding: 0;
  }

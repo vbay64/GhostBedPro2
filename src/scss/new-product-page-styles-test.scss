@@ -1,5 +1,7 @@
 @import 'variables.scss';
 
+
+
 .pricing {padding-bottom:10px;}
 .show-mobile-sect {display:none;}
 .mdi-sec-title {
@@ -905,7 +907,7 @@ width:100%;
 #main_add_to_cart:after {display:none !important;}
 #success-message {
     font-size: 20px;
-    color: #76bd1d;
+    color: $gb-green;
     padding-top: 14px;
     font-weight: 900;
     letter-spacing: 0.04em;
@@ -3285,7 +3287,7 @@ margin-top:0;
 }
 .success-message {
     font-size: 20px;
-    color: #76bd1d;
+    color: $gb-green;
     padding-top: 0 !important;
     font-weight: 900;
     letter-spacing: 0.04em;
@@ -3342,7 +3344,7 @@ font-weight: 400;
 }
 #success-message {
     font-size: 20px;
-    color: #76bd1d;
+    color: $gb-green;
     padding-top: 14px;
     font-weight: 900;
     letter-spacing: 0.04em;
@@ -3469,7 +3471,7 @@ input[type=checkbox]:checked ~ .check::before{
 }
 
 input[type=checkbox]:checked ~ label{
-  color: #76bd1d;
+  color: $gb-green;
 }
 
 .signature {

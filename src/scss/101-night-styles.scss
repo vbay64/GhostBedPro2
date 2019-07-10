@@ -1,5 +1,7 @@
 @import 'variables.scss';
 
+
+
 h2 {
 	font-size:34px;
 	font-weight:400;
@@ -269,7 +271,7 @@ hr {max-width: 1400px;}
 #mprice, #lprice, #fprice {
     font-size: 19px;
     font-weight: 600;
-    color: #76bd1d;
+    color: $gb-green;
 }
 .shop-now .bed-price {
 	font-size:17px;

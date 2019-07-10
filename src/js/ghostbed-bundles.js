@@ -29,7 +29,7 @@ function luxe_adjustable_discount(obj) {
         var included_items_2 = "A matching fully adjustable, wireless remote-controlled Bed Base ";
         var discount_amount = "$399.50";
 
-        var bundle_id = 465973; // bundle product 
+        var bundle_id = 465973; // bundle product
         totalPrice = new_price;
 
         coupon = "LTLATWINXL"; // coupon code
@@ -43,7 +43,7 @@ function luxe_adjustable_discount(obj) {
         var included_items_2 = "A matching fully adjustable, wireless remote-controlled Bed Base ";
         var discount_amount = "$499.50";
 
-        var bundle_id = 465974; // bundle product 
+        var bundle_id = 465974; // bundle product
         totalPrice = new_price;
 
         coupon = "LTLAQUEEN"; // coupon code
@@ -57,7 +57,7 @@ function luxe_adjustable_discount(obj) {
         var included_items_2 = "A matching fully adjustable, wireless remote-controlled Bed Base ";
         var discount_amount = "$799";
 
-        var bundle_id = 465975; // bundle product 
+        var bundle_id = 465975; // bundle product
         totalPrice = new_price;
 
         coupon = "LTLAKING"; // coupon code
@@ -71,7 +71,7 @@ function luxe_adjustable_discount(obj) {
         var included_items_2 = "2 Twin XL matching fully adjustable, wireless remote-controlled bed base";
         var discount_amount = "$799";
 
-        var bundle_id = 465976; // bundle product 
+        var bundle_id = 465976; // bundle product
         totalPrice = new_price;
 
         coupon = "LTLASPLITKING"; // coupon code
@@ -86,7 +86,7 @@ function luxe_adjustable_discount(obj) {
         var included_items_2 = "A matching fully adjustable, wireless remote-controlled Bed Base ";
         var discount_amount = "$399.50";
 
-        var bundle_id = 465977; // bundle product 
+        var bundle_id = 465977; // bundle product
         totalPrice = new_price;
 
         coupon = "LTFATWINXL"; // coupon code
@@ -101,7 +101,7 @@ function luxe_adjustable_discount(obj) {
         var included_items_2 = "A matching fully adjustable, wireless remote-controlled Bed Base ";
         var discount_amount = "$499.50";
 
-        var bundle_id = 465978; // bundle product 
+        var bundle_id = 465978; // bundle product
         totalPrice = new_price;
 
         coupon = "LTFAQUEEN"; // coupon code
@@ -115,7 +115,7 @@ function luxe_adjustable_discount(obj) {
         var included_items_2 = "A matching fully adjustable, wireless remote-controlled Bed Base ";
         var discount_amount = "$799";
 
-        var bundle_id = 465979; // bundle product 
+        var bundle_id = 465979; // bundle product
         totalPrice = new_price;
 
         coupon = "LTFAKING"; // coupon code
@@ -129,7 +129,7 @@ function luxe_adjustable_discount(obj) {
         var included_items_2 = "2 Twin XL matching fully adjustable, wireless remote-controlled bed base";
         var discount_amount = "$799";
 
-        var bundle_id = 465980; // bundle product 
+        var bundle_id = 465980; // bundle product
         totalPrice = new_price;
 
         coupon = "LTFASPLITKING"; // coupon code
@@ -204,7 +204,7 @@ function head_to_toe_bundle_discount(obj) {
         var discount_amount = "$240";
         discount = 240;
 
-        var bundle_id = 465947; // bundle product 
+        var bundle_id = 465947; // bundle product
       //  totalPrice = new_price;
 
         coupon = "luxebundlexl"; // coupon code
@@ -220,7 +220,7 @@ function head_to_toe_bundle_discount(obj) {
         var discount_amount = "$425";
         discount = 425;
 
-        var bundle_id = 465948; // bundle product 
+        var bundle_id = 465948; // bundle product
       //  totalPrice = new_price;
 
         coupon = "luxebundleqn"; // coupon code
@@ -236,7 +236,7 @@ function head_to_toe_bundle_discount(obj) {
         var discount_amount = "$480";
         discount = 480;
 
-        var bundle_id = 465949; // bundle product 
+        var bundle_id = 465949; // bundle product
       //  totalPrice = new_price;
 
         coupon = "luxebundlekg"; // coupon code
@@ -252,7 +252,7 @@ function head_to_toe_bundle_discount(obj) {
         var discount_amount = "$530";
         discount = 530;
 
-        var bundle_id = 465950; // bundle product 
+        var bundle_id = 465950; // bundle product
       //  totalPrice = new_price;
 
         coupon = "luxebundlesk"; // coupon code
@@ -269,7 +269,7 @@ function head_to_toe_bundle_discount(obj) {
         var included_items_3 = "1 Cooling GhostPillows";
         var discount_amount = "$240";
 
-        var bundle_id = 465951; // bundle product 
+        var bundle_id = 465951; // bundle product
        // totalPrice = new_price;
 
         coupon = "flexbundlexl"; // coupon code
@@ -284,7 +284,7 @@ function head_to_toe_bundle_discount(obj) {
         var included_items_3 = "2 Cooling GhostPillows";
         var discount_amount = "$425";
 
-        var bundle_id = 465952; // bundle product 
+        var bundle_id = 465952; // bundle product
        // totalPrice = new_price;
 
         coupon = "flexbundleqn"; // coupon code
@@ -299,7 +299,7 @@ function head_to_toe_bundle_discount(obj) {
         var discount_amount = "$480";
         discount = 480;
 
-        var bundle_id = 465953; // bundle product 
+        var bundle_id = 465953; // bundle product
        // totalPrice = new_price;
 
         coupon = "flexbundlekg"; // coupon code
@@ -314,7 +314,7 @@ function head_to_toe_bundle_discount(obj) {
         var included_items_3 = "2 Cooling GhostPillows";
         var discount_amount = "$500";
 
-        var bundle_id = 465954; // bundle product 
+        var bundle_id = 465954; // bundle product
        // totalPrice = new_price;
 
         coupon = "flexbundlesk"; // coupon code
@@ -464,7 +464,7 @@ function ghosbed_comfort_bundle(obj) {
     var includegroup_3 = document.getElementById('top-line-p-tgcb_3');
     includegroup_3.innerHTML = included_items_3;
 
-    
+
     // var discrate = document.getElementById('discrate2');
     // discrate.innerHTML = discount_amount;
 

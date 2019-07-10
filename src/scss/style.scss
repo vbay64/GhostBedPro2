@@ -1,4 +1,6 @@
 @import 'variables.scss';
+
+
 @import 'fonts.scss';
 
 html,
@@ -27,6 +29,7 @@ h5,
 h6 {
   font-family: 'Gordita', sans-serif !important;
   color: $text-black ;
+  font-weight:400;
 }
 @media (min-width: 1200px){
 .container {
@@ -43,6 +46,7 @@ margin: 0;
 .container-fluid{
 padding: 0 !important;
 }
+.nv-top-bar a {font-weight:inherit !important;}
 .custom-cart-frame {
   margin: 38px auto 0;
   max-width: 1600px;

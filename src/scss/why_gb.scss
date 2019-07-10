@@ -1,5 +1,7 @@
 @import 'variables.scss';
 
+
+
 .test-container {
 	background: url(https://www.ghostbed.com/wp-content/uploads/2018/11/HERO.jpg);
 	background-position: 41% 53%;
@@ -220,7 +222,7 @@ td+td, th+th{
 #customer-service span {
 	font-size: 18px;
     display: block;
-    color: #76bd1d;
+    color: $gb-green;
     font-weight: 900;
 }
 #customer-service .col-md-6:nth-of-type(2) p:first-child {
@@ -379,7 +381,7 @@ td+td, th+th{
     padding-top: 8px;
     letter-spacing: 0.04em;
 	font-weight: 600;
-    color: #78be20;
+    color: $gb-green;
 }
 .mobile-text {display:none;}
 .mobile {display:none;}
@@ -469,7 +471,7 @@ background-color: #FF9800 !important;
 	}
 
 	.text-green {
-		color: #76bc21;
+		color: $gb-green;
 	}
 
 	.text-lt-blue {
@@ -513,7 +515,7 @@ background-color: #FF9800 !important;
 	.bed-title h3 {
 		font-size:38px;
 		font-weight:700;
-		color:#76bc21;
+		color:$gb-green;
 	}
 
 	.bed-title h4 {
@@ -536,7 +538,7 @@ background-color: #FF9800 !important;
 span.bed-price-discount {
 		font-size:23px !important;
 		font-weight:700;
-		color: #76bc21;
+		color: $gb-green;
 	}
 
 
@@ -1306,7 +1308,7 @@ color: #5a5a5a;
 
 .success-msg {
     font-size: 20px;
-    color: #76bd1d;
+    color: $gb-green;
     padding-top: 14px;
     font-weight: 900;
     letter-spacing: 0.04em;

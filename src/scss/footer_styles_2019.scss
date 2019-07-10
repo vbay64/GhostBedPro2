@@ -1,5 +1,7 @@
 @import 'variables.scss';
 
+
+
 #gb-footer{
     background:#333;
     color:#fff;
@@ -12,7 +14,7 @@
     margin-right: 15px !important;
 }
 #gb-footer a:hover{
-    color:#76bd1d
+    color:$gb-green
 }
 .footer-top{
     border-bottom:1px solid;
@@ -129,7 +131,7 @@
     letter-spacing:.08em;
 }
 .copyinfo{
-    background:#76bd1d;
+    background:$gb-green;
     color:#fff;
     padding:20px 0;
     text-align:center;
@@ -161,7 +163,7 @@ form#email_signup {
     margin: 10px 0;
 }
 form#email_signup button {
-    background: #76bd1d;
+    background: $gb-green;
     border-radius: 0;
     margin-left: -5px;
     height: 41px;

@@ -1,5 +1,7 @@
 @import 'variables.scss';
 
+
+
 h1 {
   font-size: 36px ; line-height: 48px ; font-color: #2d2926 ;
 }
@@ -81,7 +83,7 @@ h1 {
   margin:0 ;
 }
 #out-of-bed .col-md-3 ul {
-    background-color: #76bd1d;
+    background-color: $gb-green;
     margin: -7px;
     width: auto;
     border-radius: 10px;

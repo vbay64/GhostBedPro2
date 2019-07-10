@@ -1,6 +1,8 @@
+@import 'variables.scss';
+
 
     /* 1 - Globle Style*/
-@import 'variables.scss';
+
     .row {
         margin-bottom: 0;
     }
@@ -35,7 +37,7 @@
     }
 
     .text-green {
-        color: #76bc21;
+        color: $gb-green;
         font-size: inherit !important;
     }
 
@@ -95,7 +97,7 @@
     }
 
     a.button:hover {
-        background-color: #76bd1d !important;
+        background-color: $gb-green !important;
     }
 
     span.bed-price {
@@ -108,7 +110,7 @@
     span.bed-price-discount {
         font-size: 23px !important;
         font-weight: 700;
-        color: #76bc21;
+        color: $gb-green;
     }
 
     .custom-dropdown-b select {
@@ -165,7 +167,7 @@
         padding-top: 8px;
         letter-spacing: 0.04em;
         font-weight: 600;
-        color: #78be20;
+        color: $gb-green;
     }
 
     /* 1 - end*/
@@ -528,7 +530,7 @@
     }
 
     #consumer_report .btn {
-        background: #76bd1d;
+        background: $gb-green;
         font-size: 24px;
         color: #fff;
         padding: 0px 20px;
@@ -610,7 +612,7 @@
     }
 
     #compare_features .fa-check-circle {
-        color: #76bd1d;
+        color: $gb-green;
         margin-right: 5px;
     }
 
@@ -633,7 +635,7 @@
     #still-undecided h3 {
         font-size: 38px;
         font-weight: 700;
-        color: #76bc21;
+        color: $gb-green;
     }
 
     #still-undecided h4 {
@@ -824,7 +826,7 @@
         text-align: left;
         padding-bottom: 10px;
         font-weight: 600;
-        color: #76bd1d;
+        color: $gb-green;
     }
 
     #fit-frame span {
@@ -1134,7 +1136,7 @@
 
     .success-msg {
         font-size: 20px;
-        color: #76bd1d;
+        color: $gb-green;
         padding-top: 14px;
         font-weight: 900;
         letter-spacing: 0.04em;
@@ -1152,7 +1154,7 @@
 
     .success-msg {
         font-size: 20px;
-        color: #76bd1d;
+        color: $gb-green;
         padding-top: 14px;
         font-weight: 900;
         letter-spacing: 0.04em;

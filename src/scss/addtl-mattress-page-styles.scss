@@ -1,9 +1,11 @@
+@import 'variables.scss';
+
 $color_1: #333;
 $color_2: black;
 $color_3: #164c77;
 $color_4: #1e547f;
 $color_5: #fff;
-$color_6: #76bd1e;
+$color_6: $gb-green;
 $background_color_1: #f8f8f8;
 
 .tooltip_ {
@@ -154,7 +156,7 @@ $background_color_1: #f8f8f8;
 }
 #gbl_report {
 	padding: 0 20px;
-	background: #76bd1e;
+	background: $gb-green;
 	height: 100px;
 	padding: 0;
 	col-sm-2 {
@@ -327,7 +329,7 @@ $background_color_1: #f8f8f8;
   background: #fff;
 }
 	#exampleModalCenter .btn {
-  background: #76bd1d;
+  background: $gb-green;
 }
 	#exampleModalCenter .modal-header {
   display: -ms-flexbox;
