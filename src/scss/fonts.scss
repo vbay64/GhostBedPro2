@@ -1,3 +1,10 @@
+/*
+100 - 200 : LIGHT
+300 - 400 : REGULAR
+500 - 600 : MEDIUM
+700 - 800 : BOLD
+900       : BLACK (BOLDEST)
+*/
 @font-face {
   font-family: 'Gordita';
   src: url('../../fonts/gordita-light-webfont.woff2') format('woff2'),
@@ -14,17 +21,41 @@
 }
 @font-face {
   font-family: 'Gordita';
-  src: url('../../fonts/gordita-light-webfont.woff2') format('woff2'),
+  src: url('../../fonts/gordita-lightitalic-font.otf') format('opentype');
+  font-weight: 100 ;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Gordita';
+  src: url('../../fonts/gordita-lightitalic-font.otf') format('opentype');
+  font-weight: 200 ;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Gordita';
+  src: url('../../fonts/gordita-regular-font.otf') format('opentype'),
        url('../../fonts/gordita-light-webfont.woff') format('woff') ;
   font-weight: 300 ;
   font-style: normal;
 }
 @font-face {
   font-family: 'Gordita';
-  src: url('../../fonts/gordita-medium-webfont.woff2') format('woff2'),
+  src: url('../../fonts/gordita-regular-font.otf') format('opentype'),
        url('../../fonts/gordita-medium-webfont.woff') format('woff') ;
   font-weight: 400;
   font-style: normal;
+}
+@font-face {
+  font-family: 'Gordita';
+  src: url('../../fonts/gordita-regularitalic-font.otf') format('opentype');
+  font-weight: 300 ;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Gordita';
+  src: url('../../fonts/gordita-regularitalic-font.otf') format('opentype');
+  font-weight: 400 ;
+  font-style: italic;
 }
 @font-face {
   font-family: 'Gordita';
@@ -42,6 +73,18 @@
 }
 @font-face {
   font-family: 'Gordita';
+  src: url('../../fonts/gordita-mediumitalic-font.otf') format('opentype');
+  font-weight: 500 ;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Gordita';
+  src: url('../../fonts/gordita-mediumitalic-font.otf') format('opentype');
+  font-weight: 600 ;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Gordita';
   src: url('../../fonts/gordita-bold-webfont.woff2') format('woff2'),
        url('../../fonts/gordita-bold-webfont.woff') format('woff') ;
   font-weight: 700;
@@ -56,7 +99,27 @@
 }
 @font-face {
   font-family: 'Gordita';
-  src: url('../../fonts/gordita-medium-webfont.woff') format('woff');
+  src: url('../../fonts/gordita-bolditalic-font.otf') format('opentype');
+  font-weight: 700 ;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Gordita';
+  src: url('../../fonts/gordita-bolditalic-font.otf') format('opentype');
+  font-weight: 800 ;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Gordita';
+  src: url('../../fonts/gordita-black-font.otf') format('opentype'),
+       url('../../fonts/gordita-bold-webfont.woff') format('woff') ;
+  font-weight: 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Gordita';
+  src: url('../../fonts/gordita-blackitalic-font.otf') format('opentype'),
+       url('../../fonts/gordita-bolditalic-font.otf') format('opentype') ;
   font-weight: 900;
   font-style: italic;
 }
