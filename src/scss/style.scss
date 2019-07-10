@@ -38,6 +38,9 @@ h6 {
 	letter-spacing: -0.02em;
 	margin-bottom: 5px;
 }
+.nv-content-wrap a:not(.button), .nv-comment-content a {
+    text-decoration: none !important;
+}
 //For Yotpo Star Reviews. Class is already applied through their widget.
 .yotpo .text-m {
     font-size: 14px;
