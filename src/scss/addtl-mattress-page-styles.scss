@@ -46,9 +46,9 @@ $background_color_1: #f8f8f8;
 	span {
 		display: inline-block;
 		color: $color_2;
-		padding: 20px 30px;
+		padding: 20px 50px;
 		vertical-align: bottom;
-		width: 25%;
+		width: max-content;
 		p {
 			font-size: 24px;
 			font-weight: 400;
@@ -184,7 +184,7 @@ $background_color_1: #f8f8f8;
 .fw700 {
 	font-weight: bold;
 }
-@media (max-width:770px) {
+@media (max-width:1182px) {
 	.bed-details {
 		padding: 18px 0;
 		span {
