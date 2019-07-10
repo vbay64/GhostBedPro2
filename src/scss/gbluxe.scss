@@ -1495,8 +1495,15 @@
      width: 888px;
  }
 
+ .no-webp .buffer {
+   background-image: url(/dist/images/ghostbed-asset-no-text.png);
+ }
+
+ .webp .buffer{
+   background-image: url(/dist/images/ghostbed-asset-no-text.webp);
+ }
+
  .buffer {
-     background-image: url(https://2wzy7w43us223kywo2jtmttl-wpengine.netdna-ssl.com/wp-content/uploads/2018/07/ghostbed-asset-no-text.png);
      background-repeat: no-repeat;
      background-size: cover;
      background-position: 15% 77%;
@@ -1665,21 +1672,34 @@
      padding-top: 10px;
  }
 
+ .no-webp  #picture-frame {
+   background-image: url(/dist/images/another-asset.png);
+ }
+
+ .webp  #picture-frame{
+   background-image: url(/dist/images/another-asset.webp);
+ }
+
  #picture-frame {
      width: 650px;
      height: 445px;
-     background-image: url(https://2wzy7w43us223kywo2jtmttl-wpengine.netdna-ssl.com/wp-content/uploads/2018/07/another-asset.png);
      background-size: cover;
      position: absolute;
      top: 84px;
      left: 15%;
      background-position: 10% 31%;
  }
+ .no-webp #picture-frame-2 {
+   background-image: url(/dist/images/couple-on-bed-smaller-image.png);
+ }
+
+ .webp #picture-frame-2{
+   background-image: url(/dist/images/couple-on-bed-smaller-image.png);
+ }
 
  #picture-frame-2 {
      width: 650px;
      height: 445px;
-     background-image: url(https://www.ghostbed.com/wp-content/uploads/2018/07/couple-on-bed-smaller-image.png);
      background-size: cover;
      position: absolute;
      top: 84px;
@@ -2070,6 +2090,8 @@
      z-index: 5;
      position: relative;
  }
+
+
 
  .sleep-trial-info:before {
      content: "";
@@ -4772,25 +4794,54 @@
      border: 1px solid #63636363 !important;
  }
 
- [aria-label="Page dot 1"] {
-     background-image: url(/wp-content/uploads/2018/11/Background.jpg) !important;
+ .no-webp [aria-label="Page dot 1"] {
+     background-image: url(/dist/images/Background.jpg) !important;
  }
 
- [aria-label="Page dot 2"] {
-     background-image: url(/wp-content/uploads/2018/11/2-2.jpg) !important;
+ .webp [aria-label="Page dot 1"] {
+     background-image: url(/dist/images/Background.webp) !important;
  }
 
- [aria-label="Page dot 3"] {
-     background-image: url(/wp-content/uploads/2018/11/4-4.jpg) !important;
+ .no-webp [aria-label="Page dot 2"] {
+     background-image: url(/dist/images/2-2.jpg) !important;
  }
 
- [aria-label="Page dot 4"] {
-     background-image: url(/wp-content/uploads/2018/11/5.jpg) !important;
+ .webp [aria-label="Page dot 2"] {
+     background-image: url(/dist/images/2-2.webp) !important;
  }
 
- [aria-label="Page dot 5"] {
-     background-image: url(/wp-content/uploads/2018/11/3.jpg) !important;
+ .no-webp [aria-label="Page dot 3"] {
+     background-image: url(/dist/images/4-4.jpg) !important;
  }
+
+ .webp [aria-label="Page dot 3"] {
+     background-image: url(/dist/images/4-4.webp) !important;
+ }
+
+ .no-webp [aria-label="Page dot 4"] {
+     background-image: url(/dist/images/5.jpg) !important;
+ }
+
+
+ .webp [aria-label="Page dot 4"] {
+     background-image: url(/dist/images/5.webp) !important;
+ }
+
+
+
+ .no-webp [aria-label="Page dot 5"] {
+     background-image: url(/dist/images/3.jpg) !important;
+ }
+
+ .webp [aria-label="Page dot 5"] {
+     background-image: url(/dist/images/3.webp) !important;
+ }
+
+
+
+
+
+
 
  input[data-name="email"] {
      width: 300px !important;
@@ -5836,13 +5887,20 @@
      padding-top: 0;
  }
 
+ .no-webp .popup>div {
+   background: url(/dist/images/Twin.png);
+ }
+
+ .webp .popup>div{
+   background: url(/dist/images/Twin.png);
+ }
+
  .popup>div {
      transform: translate(-50%, -50%);
      border-radius: 7px;
      position: fixed;
      background: #FFFFFF;
      box-shadow: 0px 0px 15px 0px rgba(0, 0, 0, 0.3);
-     background: url(https://www.ghostbed.com/wp-content/uploads/2018/08/Twin.png);
      background-repeat: no-repeat;
      padding: 8px 15px;
      width: 70%;
@@ -6000,8 +6058,8 @@
  input[type=checkbox]:checked~.check::before {
      border-radius: 1px;
      display: block;
-     -webkit-mask: url(https://www.ghostbed.com/wp-content/uploads/2018/11/check-alt.svg);
-     mask: url(https://www.ghostbed.com/wp-content/uploads/2018/11/check-alt.svg);
+     -webkit-mask: url(https://www.ghostbed.com/dist/images/check-alt.svg);
+     mask: url(https://www.ghostbed.com/dist/images/check-alt.svg);
      -webkit-mask-size: cover;
      mask-size: cover;
      font-weight: 100;
