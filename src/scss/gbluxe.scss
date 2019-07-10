@@ -113,14 +113,14 @@ float:left;
 .add-ons ul{
   border: 1px solid #dadada;
 }
-.button-holder{
+#button-holder{
   display:none; position: relative;
     right: 24px;
     top: -5px;
     width: auto;
     text-align: right;
 }
-.button-holder li{
+#button-holder li{
   display: inline;border: none;
 }
 
