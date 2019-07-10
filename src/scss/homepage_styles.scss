@@ -395,6 +395,7 @@ filter: drop-shadow(0 14px 10px #afafaf) contrast(108%);
     position: relative;
     padding: 60px 0;
     text-align: center;
+    margin:0 auto !important;
 }
 .section h2 {
 	font-weight:400;
@@ -792,7 +793,7 @@ a.cta-btn:visited {color:#ffffff !important;}
 	height:auto;
 	padding:30px 0;
 	text-align:center;
-	margin:0 auto;
+	margin:0 auto !important;
 	color:#ffffff;
 }
 .banner p {color:#ffffff; font-size: 26px; font-style:italic;}
