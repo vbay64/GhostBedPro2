@@ -459,11 +459,11 @@
 
     #testimonials .fa-star {
         color: #78bc33;
-        font-size: 60%;
-        -webkit-text-stroke: 5px #fff;
-        stroke: white;
+        font-size: 20px;
+        -webkit-text-stroke: 1px #fff;
+        stroke: #fff;
         margin: -5px 2px 2px;
-        stroke-width: 35px !important;
+        stroke-width: 35px!important;
     }
 
     @media (max-width:376px) {
