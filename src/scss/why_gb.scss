@@ -1,6 +1,10 @@
 @import 'variables.scss';
 
-
+@media (max-width: 600px){
+	.test-container {
+	    height: 360px !important;
+	}
+}
 
 .test-container {
 	background: url(https://www.ghostbed.com/wp-content/uploads/2018/11/HERO.jpg);
