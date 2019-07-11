@@ -268,21 +268,51 @@ span.gbl_cs_caption {
 		width: 180px;
 	}
 }
-[aria-label="Page dot 1"] {
+
+
+.no-webp [aria-label="Page dot 1"] {
 	background-image: url(https://www.ghostbed.com/wp-content/uploads/2019/01/main-flex-image.jpg) !important;
 }
-[aria-label="Page dot 2"] {
+
+.webp [aria-label="Page dot 1"] {
+	background-image: url(https://www.ghostbed.com/wp-content/uploads/2019/01/main-flex-image.webp) !important;
+}
+
+.no-webp [aria-label="Page dot 2"] {
 	background-image: url(https://www.ghostbed.com/wp-content/uploads/2019/01/hero-image-Flex-B.jpg) !important;
 }
-[aria-label="Page dot 3"] {
+
+.webp [aria-label="Page dot 2"] {
+	background-image: url(https://www.ghostbed.com/wp-content/uploads/2019/01/hero-image-Flex-B.webp) !important;
+}
+
+.no-webp [aria-label="Page dot 3"] {
 	background-image: url(https://www.ghostbed.com/wp-content/uploads/2019/01/hero-image-Flex-C.jpg) !important;
 }
-[aria-label="Page dot 4"] {
+
+.webp [aria-label="Page dot 3"] {
+	background-image: url(https://www.ghostbed.com/wp-content/uploads/2019/01/hero-image-Flex-C.webp) !important;
+}
+
+.no-webp [aria-label="Page dot 4"] {
 	background-image: url(https://www.ghostbed.com/wp-content/uploads/2019/01/hero-image-Flex-A.jpg) !important;
 }
-[aria-label="Page dot 5"] {
+
+
+.webp [aria-label="Page dot 4"] {
+	background-image: url(https://www.ghostbed.com/wp-content/uploads/2019/01/hero-image-Flex-A.webp) !important;
+}
+
+.no-webp [aria-label="Page dot 5"] {
 	background-image: url(https://www.ghostbed.com/wp-content/uploads/2019/01/flex_adjustable_thumbnail.jpg) !important;
 }
+
+.webp [aria-label="Page dot 5"] {
+	background-image: url(https://www.ghostbed.com/wp-content/uploads/2019/01/flex_adjustable_thumbnail.webp) !important;
+}
+
+
+
 .popup {
     background: rgba(23, 23, 23, 0.62);
     position: fixed;
