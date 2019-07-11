@@ -6,7 +6,7 @@ var totalPrice ;
 //desktop url
 var nurl = "";
 
-$("form.custom-cart-variations").on("click change", function(){
+$("form.custom-cart-variations").on("click", function(){
     var nprice = "";
     var nsize = "";
     var nurl = "";
