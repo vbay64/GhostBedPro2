@@ -1,9 +1,6 @@
 @import 'variables.scss';
 
 /*===== carousel code from inline ======*/
-.custom-cart-frame  {
-margin-top: 80px;
-}
 
 .no-webp .vid_img {
 	background-image:url(/dist/images/main-flex-image.jpg);
@@ -38,7 +35,7 @@ background-image:url(/dist/images/flex_adjustable.webp);}
   transform: scale(1);
 }
 .flickity-page-dots .dot {opacity: 0.25;}
-.custom-cart-frame {margin: 20px auto 0;}
+.custom-cart-frame {margin: 80px auto 0;}
 .traditional {
 	margin:50px auto;
 	text-align:center;
