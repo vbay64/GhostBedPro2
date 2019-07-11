@@ -1,6 +1,10 @@
 @import 'variables.scss';
 
 /*===== carousel code from inline ======*/
+.custom-cart-frame {
+margin-top: 80px;
+}
+
 .no-webp .vid_img {
 	background-image:url(/dist/images/main-flex-image.jpg);
 }
