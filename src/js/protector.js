@@ -39,9 +39,7 @@ $(document).on('click', '#main_add_to_cart_protector', function(e){
     return false;
 });
 
-
-function generateLinks(obj){
-
+$("form.custom-cart-variations").on("click change", function(){
     var nprice = "";
     var nsize = "";
     var nurl = "";
@@ -97,4 +95,4 @@ function generateLinks(obj){
     'brand': 'GhostBed'
   });
 
-}
+});

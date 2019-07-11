@@ -103,7 +103,7 @@ export const scripts = () => {
       ]
     },
     mode: PRODUCTION ? 'production' : 'development',
-    devtool: !PRODUCTION ? 'inline-source-map' : false,
+    devtool: 'inline-source-map' ,
     output: {
       filename: '[name].js'
     },
