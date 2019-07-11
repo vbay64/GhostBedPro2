@@ -36,7 +36,6 @@ $(document).on('click', '#main_add_to_cart_protector', function(e){
             updateCart();
         }
     });
-    return false;
 });
 
 $("form.custom-cart-variations").on("click change", function(){
