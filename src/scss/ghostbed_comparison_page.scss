@@ -77,7 +77,57 @@
         line-height: 1;
     }
 
-
+    .flex-badge {
+        width: 166px;
+        position: absolute;
+        top: -20px;
+        right: -53px;
+    }
+    @media (max-width: 1440px)
+    {
+    .flex-badge {
+        width: 127px;
+        right: -35px;
+    }
+    }
+    @media (max-width: 1024px)
+    {
+    .flex-badge {
+        width: 107px;
+        right: -33px;
+    }
+    }
+    @media (max-width: 991px)
+    {
+    .flex-badge {
+        top: 20px;
+        width: 150px;
+        right: 46px;
+    }
+    }
+    @media (max-width: 768px)
+    {
+    .flex-badge {
+        width: 135px;
+        right: -15px;
+        top: 4px;
+    }
+    }
+    @media (max-width: 425px)
+    {
+    .flex-badge {
+        width: 115px;
+        right: 0px;
+        top: 100px;
+    }
+    }
+    @media (max-width: 320px)
+    {
+    .flex-badge {
+        width: 92px;
+        right: 10px;
+    }
+    }
 
     /********** Shopping cart button & dropdown **********/
 
