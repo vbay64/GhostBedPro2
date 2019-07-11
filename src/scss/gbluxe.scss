@@ -110,9 +110,7 @@ float:left;
 .sz_2{
   float:right;
 }
-.add-ons ul{
-  border: 1px solid #dadada;
-}
+
 .bh_top{
   display:none; position: relative;
     right: 24px;
@@ -124,9 +122,6 @@ float:left;
   display: inline;border: none;
 }
 
-label [for=grey], label [for=white]{
-padding: 20px 18px 0 37px;
-}
 .no-webp #white-check {
 background-image:url(/dist/images/white-sheets-background.png);}
 
@@ -7292,3 +7287,167 @@ background-image:url(/dist/images/white-sheets-background.png);}
  /*gbl report Section Css */
 
  /*gbl report Section Css end*/
+
+
+
+ /* Modal */
+ #exampleModalCenter .modal-body {
+           background: #fff;
+       }
+
+       #exampleModalCenter .btn {
+           background: #76bd1d;
+       }
+
+       #exampleModalCenter .modal-header {
+           display: -ms-flexbox;
+           display: flex;
+           -ms-flex-align: start;
+           align-items: flex-start;
+           -ms-flex-pack: justify;
+           justify-content: space-between;
+           padding: 1rem;
+           border-bottom: 1px solid #e9ecef;
+           border-top-left-radius: .3rem;
+           border-top-right-radius: .3rem;
+           position: relative;
+       }
+
+       #exampleModalCenter .close:not(:disabled):not(.disabled) {
+           cursor: pointer;
+       }
+
+       #exampleModalCenter .modal-header .close {
+           padding: 1rem;
+           margin: -1rem -1rem -1rem auto;
+       }
+
+       #exampleModalCenter .modal-body {
+           height: 100% !important;
+       }
+
+       #exampleModalCenter .modal-guide-button {
+           font-weight: bold;
+           display: inline-block;
+           color: #7ac108;
+           float: right;
+           text-align: right;
+       }
+       /* General */
+
+       #exampleModalCenter .guided-color,
+       #exampleModalCenter .guided-title {
+           text-transform: uppercase;
+           font-weight: 400;
+           font-size: 20px;
+           margin: 0;
+       }
+
+       #exampleModalCenter .guided-title {
+           color: #4c4c4c;
+           font-size: 2em !important;
+       }
+
+       #exampleModalCenter .guided-color {
+           font-size: 1em;
+           color: #36d1dc;
+       }
+
+       #exampleModalCenter h2.sub-heading {
+           position: absolute;
+           top: 45px;
+           left: 16px;
+           font-weight: 300;
+           font-size: 15px !important;
+           line-height: 16px
+       }
+
+       .table-header-color {
+           background: #36d1dc;
+           border-color: #6ec1c7;
+           color: #fff !important;
+       }
+
+       .table>thead>tr>th,
+       .table>tbody>tr>th,
+       .table>tfoot>tr>th,
+       .table>thead>tr>td,
+       .table>tbody>tr>td,
+       .table>tfoot>tr>td {
+           border-color: #6ec1c7;
+       }
+
+       #exampleModalCenter span.hide-rst {
+           margin-left: -2px;
+       }
+       /* Media Queries */
+
+       @media (min-width: 768px) {
+           #exampleModalCenter .modal-dialog {
+               width: 400px;
+           }
+       }
+
+       @media (max-width: 768px) {
+           #exampleModalCenter .modal-body {
+               height: 100% !important;
+           }
+       }
+
+       @media (max-width: 375px) {
+           #exampleModalCenter .modal-header {
+               padding-bottom: 2rem;
+           }
+           #exampleModalCenter .table>thead:first-child>tr:first-child>th {
+               text-align: center !important;
+           }
+       }
+
+       @media (max-width:1082px) and (min-width:767px) {
+           #exampleModalCenter .modal-guide-button {
+               float: none;
+           }
+       }
+
+       @media (max-width:320px) {
+           #exampleModalCenter .modal-guide-button {
+               float: none;
+           }
+       }
+
+       #exampleModalCenter td,
+       #exampleModalCenter th {
+           color: #333 !important;
+       }
+/*flickity*/
+.gbl_rf_title {
+            line-height: 1;
+        }
+.flickity-page-dots .dot {
+           width: 62px !important;
+           height: 45px !important;
+           margin: 0 8px !important;
+           opacity: 0.8 !important;
+           background-size: cover !important;
+           border-radius: 0 !important;
+           border: none !important;
+       }
+
+       .flickity-page-dots .dot.is-selected {
+           opacity: 1 !important;
+           border: 2px solid #00d6e1 !important;
+           filter: brightness(101%);
+           box-sizing: content-box;
+       }
+
+       @media (max-width: 650px) {
+           .flickity-page-dots .dot {
+               width: 36px !important;
+               height: 26px !important;
+               border: 0 !important;
+           }
+           .flickity-page-dots .dot.is-selected {
+               opacity: 1 !important;
+               border: 2px solid #00d6e1 !important;
+           }
+       }
