@@ -4,6 +4,33 @@ $color_1: #FFF;
 $background_color_1: #fff;
 $background_color_2: #ffffff;
 
+
+.iframe-design {
+  display:none;
+  width:100%;
+  height:100%;
+  background:#000000;
+}
+#play-button-luxe {cursor:pointer;}
+#video-close {
+  position: absolute;
+  right: 18px;
+  top: 18px;
+  font-size: 22px;
+  background-color: #ffffff;
+  color: #000;
+  width: 34px;
+  height: 34px;
+  display: inline;
+  border: 1px solid #9e9d9d;
+  box-shadow: 2px 4px 7px rgba(0, 0, 0, 0.47058823529411764);
+  display:none;
+}
+#call-out {
+  width: 150px;
+  filter: drop-shadow(0 0 25px #ffffff) brightness(97%) contrast(106%);
+}
+
 .woocommerce {
 	a.added_to_cart {
 		display: none !important;
