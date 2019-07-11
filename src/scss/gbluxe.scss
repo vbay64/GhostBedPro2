@@ -113,18 +113,18 @@ float:left;
 .add-ons ul{
   border: 1px solid #dadada;
 }
-#button-holder{
+.bh_top{
   display:none; position: relative;
     right: 24px;
     top: -5px;
     width: auto;
     text-align: right;
 }
-#button-holder li{
+.bh_top li{
   display: inline;border: none;
 }
 
-label [for="grey"], label [for="white"]{
+label [for=grey], label [for=white]{
 padding: 20px 18px 0 37px;
 }
 .no-webp #white-check {
