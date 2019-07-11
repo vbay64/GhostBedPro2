@@ -18,7 +18,7 @@ background-image:url(/dist/images/hero-image-Flex-B.webp);}
 background-image:url(/dist/images/hero-image-Flex-C.jpg);}
 
 .webp .dot_2{
-background-image:url(/dist/images/hero-image-Flex-C.webp);} 
+background-image:url(/dist/images/hero-image-Flex-C.webp);}
 .no-webp .dot_3 {
 background-image:url(/dist/images/hero-image-Flex-A.jpg);}
 
@@ -30,6 +30,9 @@ background-image:url(/dist/images/flex_adjustable.jpg);}
 .webp .dot_4{
 background-image:url(/dist/images/flex_adjustable.webp);}
 
+.dot_4{
+  transform: scale(1);
+}
 .flickity-page-dots .dot {opacity: 0.25;}
 .custom-cart-frame {margin: 20px auto 0;}
 .traditional {
@@ -332,11 +335,11 @@ span.gbl_cs_caption {
 }
 
 .no-webp [aria-label="Page dot 5"] {
-	background-image: url(/dist/images/flex_adjustable_thumbnail.jpg) !important;
+	background-image: url(/dist/images/flex_adjustable.jpg) !important;
 }
 
 .webp [aria-label="Page dot 5"] {
-	background-image: url(/dist/images/flex_adjustable_thumbnail.webp) !important;
+	background-image: url(/dist/images/flex_adjustable.webp) !important;
 }
 
 
