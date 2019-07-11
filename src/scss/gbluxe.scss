@@ -3,61 +3,15 @@
  /*===========
 Css from the page
      ===========*/
-.custom-cart-frame {margin: 20px auto 0;}
-.iframe-design {
-                    display: none;
-                    width: 100%;
-                    height: 100%;
-                    background: #000000;
-                }
-
-#play-button-luxe {cursor: pointer;}
-
-#video-close {
-                    position: absolute;
-                    right: 18px;
-                    top: 18px;
-                    font-size: 22px;
-                    background-color: #ffffff;
-                    color: #000;
-                    width: 34px;
-                    height: 34px;
-                    display: inline;
-                    border: 1px solid #9e9d9d;
-                    box-shadow: 2px 4px 7px rgba(0, 0, 0, 0.47058823529411764);
-                    display: none;
-                }
                 /*===== carousel code from inline ======*/
-                .no-webp #video-div {
+                .no-webp .vid_img {
                   background-image:url(/dist/images/Background.jpg);
                 }
 
-                .webp #video-div{
+                .webp .vid_img{
                   background-image:url(/dist/images/Background.webp);
                 }
-                #video-div{
-                   background-size: cover;
-                   background-position: center;
-                  background-repeat:no-repeat;
-                    position:relative;
-                }
-#video-close i{
-  display: inline;
-  vertical-align: -webkit-baseline-middle;
-}
-#play-button-luxe{
-  border-radius: 50%;
-  position: absolute;
-  border: 3px solid rgba(118, 189, 29, 0.45);
-  width: 80px;
-  height: 80px;
-  top: 43%;
-  left: 0;
-  right: 0;
-  filter: brightness(118%);
-  background: rgba(118, 189, 29, 0.63);
-  margin: 0 auto;
-}
+
 .no-webp .dot_1 {
 background-image:url(/dist/images/2-2.jpg);}
 
@@ -110,18 +64,6 @@ float:left;
 .sz_2{
   float:right;
 }
-
-.bh_top{
-  display:none; position: relative;
-    right: 24px;
-    top: -5px;
-    width: auto;
-    text-align: right;
-}
-.bh_top li{
-  display: inline;border: none;
-}
-
 .no-webp #white-check {
 background-image:url(/dist/images/white-sheets-background.png);}
 
@@ -7287,7 +7229,3 @@ background-image:url(/dist/images/white-sheets-background.png);}
  /*gbl report Section Css */
 
  /*gbl report Section Css end*/
-
-
-
- 
