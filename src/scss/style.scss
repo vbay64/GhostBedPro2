@@ -102,10 +102,10 @@ label.vhbutton {
 }
 .custom-cart-list {
     list-style-type: none;
-    font-size: 22px;
+    font-size: 17px;
     font-weight: 200;
-    margin-bottom: 15px;
-    line-height: 26px;
+    margin-bottom: 15px !important;
+    line-height: 26px !important;
 }
 //For Yotpo Star Reviews. Class is already applied through their widget.
 .yotpo .text-m {
