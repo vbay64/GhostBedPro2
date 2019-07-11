@@ -82,6 +82,20 @@ label.vhbutton {
     font-weight: 400;
     letter-spacing: -0.04em;
 }
+.custom-cart-ul {
+    margin: 0 0 1.5em 2em !important;
+    margin-top: 10px !important;
+    margin-left: 13px !important;
+    list-style: none;
+    line-height: 1.5em;
+}
+.custom-cart-list {
+    list-style-type: none;
+    font-size: 22px;
+    font-weight: 200;
+    margin-bottom: 15px;
+    line-height: 26px;
+}
 //For Yotpo Star Reviews. Class is already applied through their widget.
 .yotpo .text-m {
     font-size: 14px;
@@ -114,7 +128,7 @@ padding: 0 !important;
   padding-bottom: 0px;
 }
 .custom-cart-pleft {
-  width: 100%;
+  width: inherit;
   vertical-align: top;
   display: table-cell;
   padding: 0 35px;
