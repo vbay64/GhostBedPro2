@@ -70,6 +70,29 @@ label.vhbutton {
     display: block;
     padding-top: 5px;
 }
+.custom-cart-chat {
+    line-height: 34px;
+    font-weight: 200;
+}
+.cc-greybar {
+    border-top: 1px solid #d5d7d8;
+    border-bottom: 1px solid #eceded;
+    background-color: #fcfcfc;
+}
+.cc-greybar2 {
+    background-color: #fcfcfc;
+    text-align: center;
+    padding: 35px 10px;
+    margin: 0px auto;
+    color: #333 !important;
+}
+.custom-cart-reviews {
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 30px;
+}
 .custom-cart-variations input[type=radio]:checked+label, .custom-cart-variations input[type=checkbox]:checked+label {
     background-image: none;
     outline: 0;
