@@ -6169,8 +6169,10 @@ background-image:url(/dist/images/white-sheets-background.png);}
  /*gbl coolest Section Css*/
 
  .gbl_c_title {
-     font-size: 45px;
-     margin-bottom: 20px;
+   Font-size: 40px;
+   Line-height: 1.2;
+   Font-weight: 600;
+   Letter-spacing: -0.02em ;
  }
 
  .gbl_c_logo {
@@ -6188,8 +6190,10 @@ background-image:url(/dist/images/white-sheets-background.png);}
  }
 
  .gbl_c_b_title {
-     font-size: 40px;
-     margin-bottom: 30px;
+   Font-size: 40px;
+   Line-height: 1.2;
+   Font-weight: 600;
+   Letter-spacing: -0.02em ;
  }
 
  p.gbl_c_b_end {
@@ -6197,7 +6201,7 @@ background-image:url(/dist/images/white-sheets-background.png);}
  }
 
  h2.gbl_c_b_title span {
-     font-weight: 600;
+     font-weight: inherit;
  }
 
  /*gbl coolest Section Css end*/
@@ -6219,7 +6223,10 @@ background-image:url(/dist/images/white-sheets-background.png);}
      color: #fff;
      float: left;
      font-size: 1.5rem;
-
+     Font-size: 40px;
+     Line-height: 1.2;
+     Font-weight: 600;
+     Letter-spacing: -0.02em ;
  }
 
  .gbl_r_title span {
@@ -6283,14 +6290,15 @@ background-image:url(/dist/images/white-sheets-background.png);}
      font-size: 20px;
  }
  .gbl_sc_title {
-     font-size: 2.2em;
-     line-height: 1 !important;
+   Font-size: 40px;
+   Line-height: 1.2 !important;
+   Font-weight: 600;
+   Letter-spacing: -0.02em ;
      margin-bottom: 1em !important;
-     font-weight: 500;
  }
 
  .gbl_sc_title span {
-     font-weight: 600;
+     font-weight: inherit;
  }
 
  .gbl_sc_subtitle {
@@ -6330,8 +6338,10 @@ background-image:url(/dist/images/white-sheets-background.png);}
  .gbl_miu_title {
      text-align: left;
      color: #fff;
-     font-size: 3.5em;
-     line-height: 1.1;
+     Font-size: 40px;
+     Line-height: 1.2;
+     Font-weight: 600;
+     Letter-spacing: -0.02em ;
      margin-top: 4%;
      margin-bottom: 25px;
  }
@@ -6348,12 +6358,14 @@ background-image:url(/dist/images/white-sheets-background.png);}
 
  /*gbl sizzing Section Css */
  .gbl_sz_title {
-     font-size: 3.5em;
-     line-height: 1 !important;
+   Font-size: 40px;
+   Line-height: 1.2 !important;
+   Font-weight: 600;
+   Letter-spacing: -0.02em ;
  }
 
  .gbl_sz_title span {
-     font-weight: 600;
+     font-weight: inherit;
  }
 
  .gbl_sz_subtitle {
@@ -6400,10 +6412,11 @@ background-image:url(/dist/images/white-sheets-background.png);}
 
  /*gbl 101-rate Section Css end*/
  h2.gbl_1rate_title {
-     font-size: 3em;
-     line-height: 1;
+   Font-size: 40px;
+   Line-height: 1.2;
+   Font-weight: 600;
+   Letter-spacing: -0.02em ;
      margin-bottom: 0;
-     font-weight: normal;
  }
 
  p.gbl_1rate_subtitle {
@@ -6455,8 +6468,10 @@ background-image:url(/dist/images/white-sheets-background.png);}
  }
 
  h2.gbl_floa_title {
-     font-size: 2em;
-     line-height: 1;
+   Font-size: 40px;
+   Line-height: 1.2;
+   Font-weight: 600;
+   Letter-spacing: -0.02em ;
  }
 
  .gbl_floa_subtitle {
@@ -6506,8 +6521,10 @@ background-image:url(/dist/images/white-sheets-background.png);}
 
  /*gbl feel Section Css */
  .gbl_fl_title {
-     font-size: 2.2em;
-     line-height: 1;
+   Font-size: 40px;
+   Line-height: 1.2;
+   Font-weight: 600;
+   Letter-spacing: -0.02em ;
 
  }
 
@@ -6580,8 +6597,11 @@ background-image:url(/dist/images/white-sheets-background.png);}
  }
 
  .gbl_rf_title {
-     font-size: 3em;
-     text-align: center;
+   Font-size: 40px;
+   Line-height: 1.2;
+   Font-weight: 600;
+   Letter-spacing: -0.02em ;
+        text-align: center;
      margin-bottom: 50px;
  }
 
@@ -6601,12 +6621,14 @@ background-image:url(/dist/images/white-sheets-background.png);}
  }
 
  #gbl_safely h2 {
-     font-size: 4em;
-     line-height: 1;
+
      margin-bottom: 40px;
      color: #fff;
-     font-weight: 100;
- }
+     Font-size: 40px;
+     Line-height: 1.2;
+     Font-weight: 600;
+     Letter-spacing: -0.02em ;
+    }
 
  #gbl_safely h3 {
      text-align: left;
@@ -6642,15 +6664,16 @@ background-image:url(/dist/images/white-sheets-background.png);}
  }
 
  #gbl_return h2 {
-     font-size: 2.2em;
-     font-weight: 400;
-     line-height: 1;
+   Font-size: 40px;
+   Line-height: 1.2;
+   Font-weight: 600;
+   Letter-spacing: -0.02em ;
 
  }
 
  #gbl_return h2 span,
  #gbl_return h3 span {
-     font-weight: 600;
+     font-weight: inherit;;
  }
 
  #gbl_return .col-sm-5.col-sm-offset-1 {
@@ -6693,8 +6716,10 @@ background-image:url(/dist/images/white-sheets-background.png);}
  }
 
  div#gbl_super-fast h2 {
-     font-size: 3em;
-     line-height: 1;
+   Font-size: 40px;
+   Line-height: 1.2;
+   Font-weight: 600;
+   Letter-spacing: -0.02em ;
  }
 
  #gbl_super-fast .col-md-12 {
@@ -6718,8 +6743,10 @@ background-image:url(/dist/images/white-sheets-background.png);}
  }
 
  #gbl_customer-service h2 {
-     font-size: 2.2em;
-     line-height: 1;
+   Font-size: 40px;
+   Line-height: 1.2;
+   Font-weight: 600;
+   Letter-spacing: -0.02em ;
      margin-bottom: 40px;
  }
 
@@ -6728,7 +6755,7 @@ background-image:url(/dist/images/white-sheets-background.png);}
      text-align: left;
  }
 
- #gbl_customer-service h3 {
+ #gbl_customer-service h4 {
      font-weight: 600;
      font-size: 22px;
      line-height: 1.3;
@@ -6801,8 +6828,10 @@ background-image:url(/dist/images/white-sheets-background.png);}
 
  /*gbl reviews Section Css */
  #gbl_reviews h2 {
-     font-size: 3em;
-     line-height: 1;
+   Font-size: 40px;
+   Line-height: 1.2;
+   Font-weight: 600;
+   Letter-spacing: -0.02em ;
      margin: 20px 0 30px 0;
  }
 
@@ -6811,12 +6840,7 @@ background-image:url(/dist/images/white-sheets-background.png);}
 }
  /*gbl reviews Section Css end*/
 
-h2{
-  Font-size: 40px!important;
-  Line-height: 1.2!important;
-  Font-weight: 600!important;
-  Letter-spacing: -0.02em!important ;
-}
+
  /*=================
      Section css end ==
     ===================*/
