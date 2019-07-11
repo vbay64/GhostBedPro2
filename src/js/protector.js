@@ -6,38 +6,6 @@ var totalPrice ;
 //desktop url
 var nurl = "";
 
-function updateCart (){
-    $(".cartcontents").load(window.location.href + " .cartcontents", function() {
-       $(this).children(':first').unwrap();
-    });
-}
-
-//protector button on click
-$(document).on('click', '#main_add_to_cart_protector', function(e){
-    e.preventDefault();
-    var url = $("#main_add_to_cart_protector").attr("href");
-    $('#loader_protector').show();
-
-    //ajax add on click and reload the button
-    $.ajax({
-        type: 'GET',
-        url:  url,
-        complete: function(text) {
-          //show success message
-          $('#loader_protector').hide();
-          $("#view_cart_protector").fadeIn(1000);
-          $("#success-message-protector").css('visibility','visible').hide().show("slide", { direction: "left" }, 900);
-
-          //reloads the div from the page back into the div, then removes the parent, which is the old div
-           $("#main_add_to_cart_protector").load(window.location.href + " #main_add_to_cart_protector", function() {
-                $(this).children(':first').attr( "data-product_id", nurl ) ;
-                $(this).children(':first').unwrap();
-            });
-            updateCart();
-        }
-    });
-});
-
 $("form.custom-cart-variations").on("click change", function(){
     var nprice = "";
     var nsize = "";
@@ -94,4 +62,36 @@ $("form.custom-cart-variations").on("click change", function(){
     'brand': 'GhostBed'
   });
 
+});
+
+function updateCart (){
+    $(".cartcontents").load(window.location.href + " .cartcontents", function() {
+       $(this).children(':first').unwrap();
+    });
+}
+
+//protector button on click
+$(document).on('click', '#main_add_to_cart_protector', function(e){
+    e.preventDefault();
+    var url = $("#main_add_to_cart_protector").attr("href");
+    $('#loader_protector').show();
+
+    //ajax add on click and reload the button
+    $.ajax({
+        type: 'GET',
+        url:  url,
+        complete: function(text) {
+          //show success message
+          $('#loader_protector').hide();
+          $("#view_cart_protector").fadeIn(1000);
+          $("#success-message-protector").css('visibility','visible').hide().show("slide", { direction: "left" }, 900);
+
+          //reloads the div from the page back into the div, then removes the parent, which is the old div
+           $("#main_add_to_cart_protector").load(window.location.href + " #main_add_to_cart_protector", function() {
+                $(this).children(':first').attr( "data-product_id", nurl ) ;
+                $(this).children(':first').unwrap();
+            });
+            updateCart();
+        }
+    });
 });
