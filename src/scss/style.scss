@@ -311,11 +311,6 @@ body.admin-bar .site-header {
   top: 32px;
 }
 
-.row .primary-menu-ul .sub-menu li a {
-  text-align: left;
-  justify-content: left;
-}
-
 body {
   padding-top: 81px;
 }
@@ -323,10 +318,25 @@ body {
 
 /* left align nav items */
 
-.nv-nav-wrap {
+.nv-nav-wrap, .row .primary-menu-ul .sub-menu li a {
   justify-content: left !important;
 }
 
+.row .primary-menu-ul>.menu-item-has-children>.sub-menu {
+    right: -100px;
+}
+
+.builder-item.col-1.col-md-1.col-sm-1.hfg-item-left.hfg-item-last {
+    max-width: 4%;
+    position: relative;
+    right: -4%;
+}
+.builder-item.col-5.col-md-5.col-sm-5.hfg-item-right {
+    right: -4.5%;
+}
+.is-menu-sidebar:before, .is-mobile-form-panel:before {
+    z-index: 99999 !important;
+}
 .col-md-6 {
   float: left;
 }
@@ -382,6 +392,26 @@ body {
   }
 }
 
+@media (max-width:1024px) {
+
+.hide-on-tablet {
+    display: none;
+}
+
+.hfg-grid .hide-on-desktop, .hide-on-desktop {
+    display: block;
+}
+.header-menu-sidebar {
+    display: block;
+}
+.site-logo img {
+    max-width: 140px;
+}
+.is-menu-sidebar:before, .is-mobile-form-panel:before {
+    z-index: 99999 !important;
+
+}
+}
 @media (max-width: 992px) {
   .ghoststory-content {
       font-size: 14px;
