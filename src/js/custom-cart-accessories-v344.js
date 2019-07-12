@@ -62,7 +62,7 @@ function generateLinksRemote(obj){
         }
         else if($('.remote-size').val() == 'three' ){
             price = 299.97;
-            quantity = 3;        
+            quantity = 3;
         }
         else if($('.remote-size').val() == 'four' ){
             price = 399.96;
@@ -79,8 +79,7 @@ function generateLinksRemote(obj){
 }*/
 
 //for the shirts
-function generateLinks(obj){
-	
+$("form#shirts-section, form#shirts-section .custom-radios").on("click", function(){
     var shirtType = '' ;
     var shirtSize = '';
     var nprice = '';
@@ -122,7 +121,7 @@ function generateLinks(obj){
     nprice = m.getAccessoryPrice_shirt(shirtType, shirtSize);
     nurl = m.getAccessoryID_shirt(shirtType, shirtSize);
 
-   
+
     var dprice = document.getElementById('dpriceshirt');
     dprice.innerHTML = "$"+nprice;
     var dcolor = document.getElementById('dcolorshirt');
@@ -136,9 +135,9 @@ function generateLinks(obj){
     //update for mattress add to cart
     $("#main_add_to_cart_shirt").attr( "data-product_id", nurl ) ;
     $("#main_add_to_cart_shirt").attr("href", "/?add-to-cart="+nurl);
-}
+});
 
-function generateLinksProtector(obj){
+$("form#protector-section").on("click", function(){
     var nprice = "";
     var nurl = "";
     var size = $('.p-size').val() == 'twin' ? 1
@@ -155,7 +154,7 @@ function generateLinksProtector(obj){
 
     var dprice = document.getElementById('dpriceprotector');
     dprice.innerHTML = "$"+nprice;
-	
+
     currentID = nurl ;
      //update for mattress add to cart
     $("#main_add_to_cart_protector").attr( "data-product_id", nurl ) ;
@@ -168,4 +167,4 @@ function generateLinksProtector(obj){
       'price': nprice,
       'brand': 'GhostBed'
     });
-}
+}) ;

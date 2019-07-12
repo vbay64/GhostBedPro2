@@ -40,9 +40,13 @@ function neve_child_load_css() {
 endif;
 add_action( 'wp_enqueue_scripts', 'neve_child_load_css', 10 );
 
+
+function enqueue_load_fa() 
+{
+	wp_enqueue_style( 'load-fa', 'https://use.fontawesome.com/releases/v5.0.13/css/all.css' );
+}
 //enqueues our external font awesome stylesheet
 add_action( 'wp_enqueue_scripts', 'enqueue_load_fa' );
-function enqueue_load_fa() {wp_enqueue_style( 'load-fa', 'https://use.fontawesome.com/releases/v5.0.13/css/all.css' );}
 
 //enqueues js for webp
 add_action( 'wp_enqueue_scripts', 'enqueue_load_modeniz' );
