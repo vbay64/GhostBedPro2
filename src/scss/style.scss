@@ -145,6 +145,25 @@ label.vhbutton {
     margin-bottom: 15px !important;
     line-height: 26px !important;
 }
+.luxury_tshop_button {
+    color: #656666;
+    background: #FFF;
+    text-transform: uppercase;
+    border: 1px solid #656666;
+    font-size: 14px;
+    line-height: 20px;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    margin: 0;
+    padding: 4px 13px;
+    display: inline-block;
+    vertical-align: bottom;
+    -o-transition: color .2s ease-out, background 0.5s ease-in;
+    -ms-transition: color .2s ease-out, background 0.5s ease-in;
+    -moz-transition: color .2s ease-out, background 0.5s ease-in;
+    -webkit-transition: color .2s ease-out, background 0.5s ease-in;
+    transition: color .2s ease-out, background 0.5s ease-in;
+}
 //For Yotpo Star Reviews. Class is already applied through their widget.
 .yotpo .text-m {
     font-size: 14px;
