@@ -140,7 +140,7 @@ background-image:url(/dist/images/white-sheets-background.png);}
 
  /*Colors end*/
  .max-w {
-     max-width: 1200px;
+     max-width: 1400px;
      margin: 0 auto;
      text-align: center
  }
@@ -157,6 +157,10 @@ background-image:url(/dist/images/white-sheets-background.png);}
      text-align: center
  }
 
+.col-pad-lr50{
+padding: 0 50px;
+}
+
  #gbl_coolest,
  #gbl_report,
  #gbl_staycool,
@@ -171,7 +175,7 @@ background-image:url(/dist/images/white-sheets-background.png);}
  #gbl_customer-service,
  #gbl_faqs,
  #gbl_reviews {
-     margin: 50px 0px;
+     margin: 60px 0px;
  }
 
  #gbl_safely,
@@ -6734,10 +6738,10 @@ background-image:url(/dist/images/white-sheets-background.png);}
  }
 
  .gbl_sf_subtitle {
-     font-size: 1.33em !important;
-     line-height: 1 !important;
-     margin-top: 15px;
- }
+    font-size: 22px!important;
+    line-height: 1.2!important;
+    margin-top: 15px;
+}
 
  /*gbl super fast Section Css end*/
 
