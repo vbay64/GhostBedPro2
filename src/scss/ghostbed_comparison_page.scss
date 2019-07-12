@@ -344,7 +344,9 @@
         margin: 25px 0;
         display: inline-block;
     }
-
+    #which_gb_is_r4u ol li {
+        line-height: 1.4;
+    }
     ol {
         list-style: none;
         color: #36D1DC;
@@ -363,7 +365,7 @@
     }
 
     li p {
-        font-size: 14pt;
+        font-size: 18px;
         font-weight: 100;
         color: #555;
         padding-left: 40px;
@@ -439,6 +441,7 @@
         background: rgb(61, 154, 223);
         background: linear-gradient(27deg, rgba(61, 154, 223, 1) 0%, rgba(58, 170, 222, 1) 51%, rgba(28, 219, 232, 1) 100%);
         color: #fff;
+        padding:40px 0;
     }
 
     #testimonials .row {
@@ -553,8 +556,8 @@
     }
 
     #in-common p {
-        font-size: 22px;
-        font-weight: 100;
+      font-size: 16px;
+      font-weight: 400;
     }
 
     /* 5 - end*/
@@ -632,6 +635,7 @@
     #compare_features {
         background: #f8f5f2;
         padding: 100px 0;
+        margin-top: 0px;
     }
 
     #compare_features h2 {
@@ -792,7 +796,9 @@
         left: 8px;
         top: 0px;
     }
-
+#sleep-safely ol li{
+  line-height: 1.4;
+}
     ol li {
         font-size: 28pt;
         font-weight: 700;
