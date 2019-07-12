@@ -971,13 +971,32 @@
         font-weight: 700;
         font-size: 48px;
     }
+    .hidden-md{
+      display: none;
+    }
+    @media (max-width:1024px) {
+        .visible-xs, .visible-sm, .visible-md, .visible-lg {
+            display: none !important;
+        }
 
+    }
+
+    @media (max-width:768px) {
+        .hidden-sm{
+          display: none;
+        }
+        .hidden-md{
+          display: block;
+        }
+    }
     @media (max-width:376px) {
         #super-fast h1 {
             font-size: 38px;
             margin-top: 0;
         }
-
+        .visible-xs, .visible-sm, .visible-md, .visible-lg {
+            display: none !important;
+        }
         #super-fast h2 {
             font-size: 38px;
             margin-top: 20px;
