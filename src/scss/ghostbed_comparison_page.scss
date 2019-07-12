@@ -974,9 +974,15 @@
     .hidden-md{
       display: none;
     }
+    .hidden-lg{
+      display: none;
+    }
     @media (max-width:1024px) {
         .visible-xs, .visible-sm, .visible-md, .visible-lg {
             display: none !important;
+        }
+        .hidden-lg{
+          display: block;
         }
 
     }
@@ -988,6 +994,7 @@
         .hidden-md{
           display: block;
         }
+
     }
     @media (max-width:376px) {
         #super-fast h1 {
