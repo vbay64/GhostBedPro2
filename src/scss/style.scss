@@ -29,41 +29,6 @@ h6 {
   color: $text-black ;
   font-weight:400;
 }
-.woocommerce .woocommerce-message, .woocommerce-page .woocommerce-message {
-  background:$gb-green !important;
-  background-color: $gb-green !important;
-}
-
-a {color:$gb-blue_dark;}
-.custom-cart-shop {
-    display: block;
-    border-radius: 5px;
-    background: $gb-orange !important;
-    text-transform: capitalize;
-    color: #FFF;
-    font-size: 21px;
-    line-height: 40px;
-    max-width: 100%;
-    position: relative;
-    text-align: center;
-    letter-spacing: 0.04em;
-    font-weight: 600;
-    padding: 3px 20px;
-    transition: none;
-    -o-transition: color .2s ease-out, background 0.5s ease-in;
-    -ms-transition: color .2s ease-out, background 0.5s ease-in;
-    -moz-transition: color .2s ease-out, background 0.5s ease-in;
-    -webkit-transition: color .2s ease-out, background 0.5s ease-in;
-    transition: color .2s ease-out, background 0.5s ease-in;
-}
-.custom-cart-buyblock {
-    width: 100%;
-    text-align: center;
-    display: block;
-    margin: 0 !important;
-    margin-bottom: 5px;
-    position: unset !important;
-}
 // Product Title H1. Will need to add this class to each product page's H1.
 .product_heading {
 	line-height: 1.2em;
