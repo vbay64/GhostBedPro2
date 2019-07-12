@@ -395,14 +395,14 @@ body {
 @media (max-width:1024px) {
 
 .hide-on-tablet {
-    display: none;
+    display: none !important;
 }
 
 .hfg-grid .hide-on-desktop, .hide-on-desktop {
-    display: block;
+    display: block !important;
 }
 .header-menu-sidebar {
-    display: block;
+    display: block !important;
 }
 .site-logo img {
     max-width: 140px;
