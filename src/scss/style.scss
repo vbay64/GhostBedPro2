@@ -337,6 +337,10 @@ body {
 .is-menu-sidebar:before, .is-mobile-form-panel:before {
     z-index: 99999 !important;
 }
+.row .primary-menu-ul>.menu-item-has-children>.sub-menu {
+    left: 0;
+    width: 230px !important;
+}
 .col-md-6 {
   float: left;
 }
