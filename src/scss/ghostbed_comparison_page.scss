@@ -459,11 +459,13 @@
         line-height: 1;
         color: white;
     }
-
+    #testimonials p:nth-of-type(2) {
+        font-size: 18px;
+    }
     #testimonials .fa-star {
         color: #78bc33;
-        font-size: 20px;
-        -webkit-text-stroke: 1px #fff;
+        font-size: 16px;
+        -webkit-text-stroke: .5px #fff;
         stroke: #fff;
         margin: -5px 2px 2px;
         stroke-width: 35px!important;
@@ -984,18 +986,15 @@
         .hidden-lg{
           display: block;
         }
-
-    }
-
-    @media (max-width:768px) {
         .hidden-sm{
           display: none;
         }
         .hidden-md{
           display: block;
         }
-
     }
+
+
     @media (max-width:376px) {
         #super-fast h1 {
             font-size: 38px;
