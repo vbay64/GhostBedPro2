@@ -401,12 +401,13 @@ body {
 .hfg-grid .hide-on-desktop, .hide-on-desktop {
     display: block !important;
 }
-.header-menu-sidebar {
+#header-menu-sidebar .header-menu-sidebar {
     display: block !important;
 }
-.site-logo img {
-    max-width: 140px;
+#header-grid .site-logo img {
+    max-width: 140px !important;
 }
+
 .is-menu-sidebar:before, .is-mobile-form-panel:before {
     z-index: 99999 !important;
 
@@ -457,7 +458,7 @@ body {
 
 @media (min-width: 961px) {
   .site-logo img {
-      max-width: 100% !important;
+      max-width: 100%;
   }
 }
 
