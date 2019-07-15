@@ -23,6 +23,7 @@ var newer = require('gulp-newer');
 var concat = require('gulp-concat');
 var uglify = require('gulp-uglify');
 var pipeline = require('readable-stream').pipeline;
+var purge = require('gulp-css-purge');
 
 //this task will minify and convert the main styles sheet down to css, and that's what will be compiled
 export const stylesMain = () => {
@@ -45,10 +46,15 @@ export const styles = () => {
     .pipe(gulpif(PRODUCTION, cleanCss({compatibility:'ie8'})))
     .pipe(gulpif(!PRODUCTION, sourcemaps.write()))
     .pipe(concat('main.css'))
+    .pipe(purge({
+        trim : true,
+        shorten : true,
+        verbose : true
+    }))
     .pipe(rename({
-      basename: "main",
-      suffix: ".min",
-      extname: ".css"
+        basename: "main",
+        suffix: ".min",
+        extname: ".css"
     }))
     .pipe(dest('dist/css'));
 }
