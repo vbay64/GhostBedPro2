@@ -45,6 +45,12 @@ export const styles = () => {
     .pipe(gulpif(PRODUCTION, postcss([ autoprefixer ])))
     .pipe(gulpif(PRODUCTION, cleanCss({compatibility:'ie8'})))
     .pipe(gulpif(!PRODUCTION, sourcemaps.write()))
+    .pipe(dest('dist/css'));
+}
+
+//compiling all scss to one unified main css file in dist
+export const stylesUnify = () => {
+  return src(['dist/css/**/*.css'])
     .pipe(concat('main.css'))
     .pipe(purge({
         trim : true,
@@ -133,6 +139,7 @@ export const watchChanges = () => {
   watch('src/scss/**/*.scss', styles);
   watch('src/scss/**/*.scss', stylesMain);
   watch('src/stylus/**/*.styl', styles2);
+  watch('src/scss/**/*.scss',  stylesUnify);
   watch('src/images/**/*.{jpg,jpeg,png,svg,gif}', images);
   watch(['src/**/*','!src/{images,js,scss}','!src/{images,js,scss}/**/*'], copy);
   watch('src/js/**/*.js', scripts);
