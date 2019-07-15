@@ -22,31 +22,15 @@ do_action( 'woocommerce_before_cart' ); ?>
 <!-- New header for the cart page-->
 <div id="cart-head" class="row header-rwo">
 	<div class="col-lg-12 text-center">
-	<p class="header-cart">You have <span class="header-cart-count"><?php echo WC()->cart->get_cart_contents_count(); ?></span> items in your cart: <span class="header-cart-money-count"><?php echo WC()->cart->get_cart_subtotal(); ?></span></p>	
+	<p class="header-cart">You have <span class="header-cart-count"><?php echo WC()->cart->get_cart_contents_count(); ?></span> items in your cart: <span class="header-cart-money-count"><?php echo WC()->cart->get_cart_subtotal(); ?></span></p>
 		<p class="header-checkout-btn">
 			<?php do_action( 'woocommerce_proceed_to_checkout' ); ?>
 		</p>
-	<p class="header-cart-subtitle">Free shipping & hassle-free returns on every order</p>	
-    
+	<p class="header-cart-subtitle">Free shipping & hassle-free returns on every order</p>
+
 	</div>
 
 </div>
-<style>
-#cart-head.header-rwo{background: #F5F5F5;margin-top: -32px; padding:50px 0;}
-#cart-head .header-cart{font-size: 2em;font-weight: 100; margin-bottom: 20px;  line-height: 1.2;}
-#cart-head .header-cart span { font-size: inherit;font-weight: 500; margin-bottom: 10px;}
-#cart-head .header-checkout-btn {margin-bottom: 10px; margin:0 auto; max-width:400px;}
-#cart-head .header-checkout-btn .checkout-button.button.alt.wc-forward {font-size: 1.3em;}
-#cart-head .header-cart-subtitle{font-size: .9em}
-a.checkout-button.button.alt.wc-forward {background: #76bd1d;}
-a.checkout-button.button.alt.wc-forward:before {font-family: fontawesome; font-size: inherit;color: inherit;content: '\f023'; vertical-align: middle;}
-table.shop_table.shop_table_responsive.cart.woocommerce-cart-form__contents {border: none;}
-.woocommerce table.shop_table.cart thead{background:none;}
-.woocommerce a.remove{color:#76bd1d !important;}
-.woocommerce a.remove:hover {background-color: #76bd1d !important;}
-.woocommerce .quantity .qty {width: 4.631em;    text-align: center;}
-@media (max-width:768px ){.woocommerce table.cart .product-thumbnail, .woocommerce-page #content table.cart .product-thumbnail, .woocommerce-page table.cart .product-thumbnail{display:none !important} .woocommerce-page table.shop_table_responsive tr:nth-child(even) {background: #f5f5f5 } .woocommerce table.shop_table.cart td{background:none!important;} .order-1{order:2;}.col-md-6.col-md-pull-6.col-sm-6.order-1.col-12 {margin: 10px 0;text-align: center;}}
-</style>
 <!--end for above-->
 
 <div class="row" style="max-width: 1200px !important;margin: 0 auto;   margin-top: 20px;">
@@ -193,7 +177,7 @@ table.shop_table.shop_table_responsive.cart.woocommerce-cart-form__contents {bor
 			<span class="help-line"><strong>Need Assistance?</strong><br /> Have a question? <a href="javascript:$zopim.livechat.window.show()">Start a live chat</a> or call us at <a href="tel:+18558554499" title="Contact via Phone">1-855-855-4499</a></span>
 
 			</div>
-			
+
 		</div>
 	</div>
 </div>
@@ -204,7 +188,7 @@ table.shop_table.shop_table_responsive.cart.woocommerce-cart-form__contents {bor
 		 *
 		 * @hooked woocommerce_cross_sell_display
 		 * @hooked woocommerce_cart_totals - 10
-		 * 
+		 *
 		 */
 		//do_action( 'woocommerce_cart_collaterals' );
 	?>
