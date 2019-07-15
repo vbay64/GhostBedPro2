@@ -169,11 +169,11 @@ do_action( 'woocommerce_before_cart' ); ?>
 
 <div id="cart-edn" class="col-12">
 	<div class="row">
-			<div class="col-md-6 col-md-push-6 col-sm-6 order-2 col-12 text-right">
+			<div class="col-md-6 col-sm-6 order-2 col-12 text-right">
 			<?php do_action( 'woocommerce_proceed_to_checkout' ); ?>
 
 			</div>
-			<div class="col-md-6 col-md-pull-6 col-sm-6 order-1 col-12">
+			<div class="col-md-6 col-sm-6 order-1 col-12">
 			<span class="help-line"><strong>Need Assistance?</strong><br /> Have a question? <a href="javascript:$zopim.livechat.window.show()">Start a live chat</a> or call us at <a href="tel:+18558554499" title="Contact via Phone">1-855-855-4499</a></span>
 
 			</div>
