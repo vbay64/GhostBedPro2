@@ -29,6 +29,27 @@ h6 {
   color: $text-black ;
   font-weight:400;
 }
+ul, ol {
+    margin: 0 0 1.5em 3em;
+    li {
+      font-size: 16px;
+    }
+}
+.press-previous li {
+    padding-bottom: 5px;
+}
+.site-main p {
+    margin: 0 0 24px;
+}
+article {
+    text-align: left;
+}
+dfn, cite, em, i {
+    font-style: italic;
+}
+.entry-footer {
+    display: none;
+}
 // Product Title H1. Will need to add this class to each product page's H1.
 .product_heading {
 	line-height: 1.2em;
@@ -107,6 +128,21 @@ label.vhbutton {
     text-align: center;
     padding-top: 50px;
     padding-bottom: 30px;
+}
+.entry-content {
+    margin: 1em 0 0;
+      p {
+      font-size: 18px;
+      line-height: 28px;
+      color: #333;
+  }
+}
+h2.content-category {
+    color: #000;
+    font-weight: 700;
+    font-size: 24px !important;
+    margin: 30px 0px;
+    text-transform: uppercase;
 }
 .custom-cart-variations input[type=radio]:checked+label, .custom-cart-variations input[type=checkbox]:checked+label {
     background-image: none;
