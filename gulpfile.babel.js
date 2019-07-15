@@ -20,6 +20,9 @@ import rename from 'gulp-rename';
 import stylus from 'gulp-stylus';
 const gap = require('gulp-append-prepend');
 var newer = require('gulp-newer');
+var concat = require('gulp-concat');
+var uglify = require('gulp-uglify');
+var pipeline = require('readable-stream').pipeline;
 
 //this task will minify and convert the main styles sheet down to css, and that's what will be compiled
 export const stylesMain = () => {
@@ -41,6 +44,12 @@ export const styles = () => {
     .pipe(gulpif(PRODUCTION, postcss([ autoprefixer ])))
     .pipe(gulpif(PRODUCTION, cleanCss({compatibility:'ie8'})))
     .pipe(gulpif(!PRODUCTION, sourcemaps.write()))
+    .pipe(concat('main.css'))
+    .pipe(rename({
+      basename: "main",
+      suffix: ".min",
+      extname: ".css"
+    }))
     .pipe(dest('dist/css'));
 }
 

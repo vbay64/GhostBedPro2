@@ -15,6 +15,7 @@ function _themename_assets() {
 	wp_enqueue_style( 'neve-child-master', get_template_directory_uri() . '/style.css', array(), NEVE_VERSION );
 	wp_enqueue_style( 'neve-child-master', '/wp-content/themes/neve-child-master/style.css', array(), NEVE_VERSION );
 	wp_enqueue_style( 'neve-child-master-min', '/wp-content/themes/neve-child-master/style.min.css', array() );
+	wp_enqueue_style( 'compiled-main-file', '/dis/css/main.min.css', array() );
 	//footer stylesMain
 	wp_enqueue_style( 'neve-child-footer-styles', '/dist/css/footer_styles_2019.css', array(), NEVE_VERSION );
 	//wp_enqueue_style( '_themename-stylesheet', get_template_directory_uri() . '/dist/css/bundle.css', array(), '1.0.0', 'all' );
@@ -41,7 +42,7 @@ endif;
 add_action( 'wp_enqueue_scripts', 'neve_child_load_css', 10 );
 
 
-function enqueue_load_fa() 
+function enqueue_load_fa()
 {
 	wp_enqueue_style( 'load-fa', 'https://use.fontawesome.com/releases/v5.0.13/css/all.css' );
 }
