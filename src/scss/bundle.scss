@@ -5,7 +5,17 @@
 .bright_cyan {
     color: #2bd2de !important;
 }
+.luxe_option_color{
+  color:#007dc1;
+}
 
+.flex_option_color{
+  color:#57920e;
+}
+
+.buy_subtitle{
+  font-weight: bold;color: #f51100;margin-top: 20px !important;
+}
 
 /*Colors end*/
 
@@ -100,6 +110,26 @@ a#main_add_to_cart_1:hover {
 .pnpl {
     text-align: center;
     margin-top: 10px;
+    position: relative;display: block;height: auto;
+}
+#second-block{
+  text-align:center; vertical-align:top;
+}
+#ogchange_1, #ogchange_2, #ogchange_3, #ogchange_4{
+  margin-left:4px; color:#f51100; font-weight:600;
+
+}
+.plpn_sep{
+  text-align:center; vertical-align:top; border-left: 1px solid #00000042;
+}
+.affirm-as-low-as{
+  cursor: pointer; display:block;margin-bottom: 0;
+}
+.loader-custom{
+  top: 15px;right: 37px;
+}
+.custom-cart-buyblock{
+  display: block !important; background:transparent; padding:0;
 }
 
 span.ortxt {
