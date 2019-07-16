@@ -848,27 +848,6 @@ body {
 .custom-cart-shop:hover {
   background-color: #c37800 !important; }
 
-.custom-cart-shop {
-  display: block;
-  border-radius: 5px;
-  background: #FF9800 !important;
-  text-transform: uppercase;
-  color: #FFF;
-  font-size: 21px;
-  line-height: 40px;
-  max-width: 100%;
-  position: relative;
-  text-align: center;
-  letter-spacing: 0.04em;
-  font-weight: 600;
-  padding: 3px 20px;
-  transition: none;
-  -o-transition: color .2s ease-out, background 0.5s ease-in;
-  -ms-transition: color .2s ease-out, background 0.5s ease-in;
-  -moz-transition: color .2s ease-out, background 0.5s ease-in;
-  -webkit-transition: color .2s ease-out, background 0.5s ease-in;
-  transition: color .2s ease-out, background 0.5s ease-in; }
-
 .top-promo-bar {
   width: 100%;
   position: fixed;
@@ -2923,20 +2902,6 @@ p.faq-answer {
     margin-top: 0 !important;
     right: 0;
     position: relative; }
-  .custom-cart-shop {
-    margin-top: 10px;
-    display: block;
-    border-radius: 5px;
-    letter-spacing: 0.05em;
-    background: linear-gradient(#5db9da, #147eb8);
-    text-transform: uppercase;
-    color: #FFF;
-    font-size: 16px;
-    line-height: 33px;
-    max-width: 100%;
-    text-align: center;
-    padding: 3px 15px;
-    transition: none; }
   .custom-cart-shop:hover {
     background-color: #c37800 !important; }
   .icon-paragraph {

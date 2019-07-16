@@ -15,12 +15,6 @@
 .gbl_r_title {
   font-weight: 100; }
 
-.max-w div:nth-of-type(2) p:last-of-type {
-  position: absolute;
-  font-weight: 100;
-  left: 16px;
-  top: 59px; }
-
 .max-w {
   max-width: 1200px;
   margin: 0 auto;
@@ -84,21 +78,11 @@
     text-align: center;
     float: none;
     padding-left: 0; }
-  .max-w div:nth-of-type(2) p:last-of-type {
-    left: 0 !important;
-    right: 0;
-    font-size: 15px;
-    top: inherit !important;
-    bottom: -20px; } }
+}
 
 @media screen and (min-width: 769px) and (max-width: 991px) {
   #gbl_report {
-    height: 160px; }
-  .max-w div:nth-of-type(2) p:last-of-type {
-    left: 0;
-    right: 0;
-    top: inherit;
-    bottom: -31px; } }
+    height: 160px; }}
 
 @media screen and (max-width: 768px) {
   .gbl_r_title {
@@ -110,13 +94,7 @@
     text-align: center !important;
     padding-left: 0;
     padding: 0;
-    float: none; }
-  .max-w div:nth-of-type(2) p:last-of-type {
-    left: 0 !important;
-    right: 0 !important;
-    bottom: -20px;
-    font-size: 14px;
-    top: inherit !important; } }
+    float: none; }}
 
 @media screen and (min-width: 577px) and (max-width: 767px) {
   #gbl_report .col-md-10.col-sm-8 {
@@ -133,8 +111,6 @@
   .gbl_r_title {
     font-size: 1.6em !important;
     line-height: 1.2; }
-  .max-w div:nth-of-type(2) p:last-of-type {
-    bottom: -47px !important; }
   #gbl_r_logo {
     position: static !important; } }
 
