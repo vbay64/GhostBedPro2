@@ -64,7 +64,7 @@ export const stylesUnify = () => {
         suffix: ".min",
         extname: ".css"
     }))
-    .pipe(dest('dist/css'));
+    .pipe(dest('dist/'));
 }
 
 //compiling stylus
@@ -77,7 +77,7 @@ export const styles2 = () => {
     .pipe(gulpif(PRODUCTION, postcss([ autoprefixer ])))
     .pipe(gulpif(PRODUCTION, cleanCss({compatibility:'ie8'})))
     .pipe(gulpif(!PRODUCTION, sourcemaps.write()))
-    .pipe(dest('dist/css'));
+    .pipe(dest('dist/'));
 }
 
 export const images = () => {
