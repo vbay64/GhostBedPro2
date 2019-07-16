@@ -1,13 +1,17 @@
 @import 'variables.scss';
 
+// Converted Variables
+
+
+// Custom Media Query Variables
 
 
 .top-header {
   background-image: url(https://www.ghostbed.com/wp-content/uploads/2019/05/store-locater-header.jpg);
-  background-size:cover;
-  height:400px;
-  background-position: 16% 100%;
-}
+  background-size: cover;
+  height: 400px;
+  background-position: 16% 100%; }
+
 .top-header h1 {
   font-size: 70px;
   font-weight: 100;
@@ -17,86 +21,91 @@
   right: 0px;
   left: 0;
   top: 34%;
-  color: #ffffff;
-}
+  color: #ffffff; }
+
 .search-area {
   background-color: #e7f5f6;
-  text-align:center;
-  margin:0 auto;
-  padding: 50px 0;
-}
+  text-align: center;
+  margin: 0 auto;
+  padding: 50px 0; }
+
 .search-area h3 {
-  color: #333333fa;
+  color: $gb-black;
   font-weight: 100;
   font-size: 25px;
   text-align: center;
-  padding-bottom: 30px;
-}
-  /* Search bar section*/
-  #search-container{
-      margin-top:10px;
-  }
+  padding-bottom: 30px; }
 
-  .stylish-input-group {
-    max-width: 500px;
-    margin: 0 auto;
-  }
+/* Search bar section*/
+#search-container {
+  margin-top: 10px; }
 
-  .stylish-input-group .input-group-addon{
-      background: white !important;
-      font-family: 'myriad-pro', sans-serif !important;
-      padding:0;
-  }
-  .stylish-input-group .form-control{
-    border-right: 0;
-    box-shadow: 0 0 0;
-    border-color: #ccc;
-    height: auto;
-    padding-left: 16px;
-    font-size: 25px;
-    border-radius: 6px;
-    font-family: 'myriad-pro', sans-serif !important;
-  }
-  .stylish-input-group button{
-      border: 0;
-      background: transparent;
-      font-size: 12px;
-  }
-  .stylish-input-group button:hover {
-    background-color: none !important;
-  }
-  .fa-search{
-    color: #333;
-  }
+.stylish-input-group {
+  max-width: 500px;
+  margin: 0 auto; }
 
-  #results-text {
-    display:none;
-    font-size: 24px;
-    color: #0b7d85;
-  }
+.stylish-input-group .input-group-addon {
+  background: white !important;
+  font-family: 'myriad-pro', sans-serif !important;
+  padding: 0; }
 
-  .contact-area .col-md-6 {
-    padding: 30px;
-    text-align: center;
-    margin: 0 auto;
-    height: 100%;
-  }
-  .contact-area .col-md-6:first-of-type {background-color:#10a7bb;}
-  .contact-area .col-md-6:nth-of-type(2) {background-color:#45c3d1;}
-  .contact-area .col-md-6 img {width: 85px;}
-  .contact-area .col-md-6 p {
-    font-size: 44px;
-    color: #ffffff;
-    margin: 65px 0 46px 0;
-  }
-  .contact-area .row {
-    margin-bottom:0;
-    height:100%;
-  }
-  .contact-area.container {
-    padding: 0;
-    width: 100%;
-    height: 350px;
-  }
-  form {display: inherit;}
-  .results-area .row {margin-bottom:0;}
+.stylish-input-group .form-control {
+  border-right: 0;
+  box-shadow: 0 0 0;
+  border-color: #ccc;
+  height: auto;
+  padding-left: 16px;
+  font-size: 25px;
+  border-radius: 6px;
+  font-family: 'myriad-pro', sans-serif !important; }
+
+.stylish-input-group button {
+  border: 0;
+  background: transparent;
+  font-size: 12px; }
+
+.stylish-input-group button:hover {
+  background-color: none !important; }
+
+.fa-search {
+  color: $gb-black; }
+
+#results-text {
+  display: none;
+  font-size: 24px;
+  color: #0b7d85; }
+
+.contact-area .col-md-6 {
+  padding: 30px;
+  text-align: center;
+  margin: 0 auto;
+  height: 100%; }
+
+.contact-area .col-md-6:first-of-type {
+  background-color: #10a7bb; }
+
+.contact-area .col-md-6:nth-of-type(2) {
+  background-color: #45c3d1; }
+
+.contact-area .col-md-6 img {
+  width: 85px; }
+
+.contact-area .col-md-6 p {
+  font-size: 44px;
+  color: #ffffff;
+  margin: 65px 0 46px 0; }
+
+.contact-area .row {
+  margin-bottom: 0;
+  height: 100%; }
+
+.contact-area.container {
+  padding: 0;
+  width: 100%;
+  height: 350px; }
+
+form {
+  display: inherit; }
+
+.results-area .row {
+  margin-bottom: 0; }

@@ -1,18 +1,25 @@
 @import 'variables.scss';
 
-.carousel-review-date { display: none; }
+// Converted Variables
+
+
+// Custom Media Query Variables
+
+
+.carousel-review-date {
+  display: none; }
+
 @media (max-width: 500px) {
-  .review-full-bg {height: 400px;
-    width: 103%;}
+  .review-full-bg {
+    height: 400px;
+    width: 103%; }
   #changethis {
     padding: 46px 0 !important;
-    padding-top: 194px !important;
-  }
+    padding-top: 194px !important; }
   #yotpo-div {
     bottom: -182px !important;
-    margin-bottom:0 !important;
-  }
-}
+    margin-bottom: 0 !important; } }
+
 .review-full-bg {
   background: url(//www.ghostbed.com/images/ReviewBG.jpg) no-repeat center top;
   -webkit-background-size: cover;
@@ -25,13 +32,12 @@
   text-align: center;
   display: table;
   position: relative;
-  background-position: 62% 0%;
-}
+  background-position: 62% 0%; }
+
 .consumer-reports-banner {
   width: 100%;
   height: auto;
   padding: 11px 10px;
   background: $gb-green;
   color: #ffffff;
-  position: relative;
-}
+  position: relative; }

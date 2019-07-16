@@ -24,6 +24,8 @@ var concat = require('gulp-concat');
 var uglify = require('gulp-uglify');
 var pipeline = require('readable-stream').pipeline;
 var purge = require('gulp-css-purge');
+const cssScss = require('gulp-css-scss');
+var sassbeautify = require('gulp-sassbeautify');
 
 //this task will minify and convert the main styles sheet down to css, and that's what will be compiled
 export const stylesMain = () => {
@@ -37,7 +39,7 @@ export const stylesMain = () => {
     .pipe(dest('wp-content/themes/neve-child-master'));
 }
 
-//compiling scss
+//compiling scss down to css
 export const styles = () => {
   return src(['src/scss/**/*.scss'])
     .pipe(gulpif(!PRODUCTION, sourcemaps.init()))

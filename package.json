@@ -29,6 +29,7 @@
     "gulp-newer": "^1.4.0",
     "gulp-postcss": "^8.0.0",
     "gulp-sass": "^4.0.2",
+    "gulp-sassbeautify": "^0.1.0",
     "gulp-sourcemaps": "^2.6.5",
     "gulp-stylus": "^2.7.0",
     "gulp-uglify": "^3.0.2",
@@ -39,6 +40,7 @@
   },
   "dependencies": {
     "acorn": "^6.1.1",
+    "gulp-css-scss": "^0.1.0",
     "gulp-rename": "^1.4.0",
     "gulp-webp": "^4.0.1",
     "imagemin-webp": "^5.1.0",
