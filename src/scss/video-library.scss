@@ -8,19 +8,19 @@
   display: block;
 }
 
-.max-w div:nth-of-type(2) p:last-of-type {
-    position: unset;
+.page-id-42163 .max-w div:nth-of-type(2) p:last-of-type {
+    position: unset !important;
     left: 16px;
     top: 59px;
     font-weight: inherit;
     margin-bottom: 0;
     display: block;
     text-align: left;
-    color: #000;
+    color: #000 !important;
 }
 
 .btn {
-  padding: 6px 3px; }
+  padding: 6px 0px; }
 
 .fancybox-content {
   overflow: hidden !important; }
@@ -41,10 +41,16 @@
 
 #gb_vl_main_header .col-md-6.col-md-pull-6 {
   text-align: left; }
+.no-webp #gb_vl_main_header{
+  background: url(/dist/images/Video-gallery-background.jpg);
 
+}
+.webp #gb_vl_main_header {
+  background: url(/dist/images/Video-gallery-background.webp);
+
+}
 #gb_vl_main_header {
   text-align: left;
-  background: url(/wp-content/uploads/2018/11/Video-gallery-background.jpg);
   padding: 30px 0;
   background-repeat: no-repeat;
   background-size: cover;
@@ -109,7 +115,7 @@ hr.gb_vl_title_line {
 .btn {
   background-color: #76bd1c;
   color: #fff;
-  font-size: 17px; }
+  font-size: 12px; }
 
 #gb_vl_filter span {
   width: 100%;
