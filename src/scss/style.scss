@@ -29,6 +29,11 @@ h6 {
   color: $text-black ;
   font-weight:400;
 }
+#button-holder input[type=checkbox]:checked ~ .check {
+    border: 5px solid #0DFF92;
+    background: #1d75bb;
+}
+
 ul, ol {
     margin: 0 0 1.5em 3em;
     li {
