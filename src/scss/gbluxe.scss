@@ -11,6 +11,11 @@ Css from the page
      ===========*/
 .custom-cart-frame {
   margin-top: 80px; }
+  /*===== Conflict fix for all css merge ======*/
+  .page-id-21109 .max-w div:nth-of-type(2) p:last-of-type {
+      position: unset !important;
+      color: #000 !important;
+  }
 
 /*===== carousel code from inline ======*/
 .no-webp .vid_img {
@@ -4889,6 +4894,9 @@ h2.gbl_c_b_title span {
 /*gbl stay cool Section Css*/
 #gbl_staycool {
   text-align: center; }
+  .page-id-21109 #gbl_staycool{
+    background: none !important;
+  }
 
 #gbl_staycool .col-sm-4 {
   vertical-align: middle; }
