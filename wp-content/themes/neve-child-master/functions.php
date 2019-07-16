@@ -11,6 +11,18 @@ if ( ! function_exists( 'neve_child_load_css' ) ):
 /**
 	 * Load CSS file.
 	 */
+
+
+	 // include custom jQuery
+function shapeSpace_include_custom_jquery() {
+
+	wp_deregister_script('jquery');
+	wp_enqueue_script('jquery', 'https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js', array(), null, true);
+
+}
+add_action('wp_enqueue_scripts', 'shapeSpace_include_custom_jquery');
+
+
 function _themename_assets() {
 	wp_enqueue_style( 'neve-child-master', get_template_directory_uri() . '/style.css', array(), NEVE_VERSION );
 	wp_enqueue_style( 'neve-child-master', '/wp-content/themes/neve-child-master/style.css', array(), NEVE_VERSION );
@@ -21,7 +33,6 @@ function _themename_assets() {
 	wp_enqueue_style( 'slick-theme-css', '//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css', array() );
 	wp_enqueue_script( 'slick-js','//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js', array(),'', true );
 
-	wp_enqueue_script( 'jquery-custom', '//code.jquery.com/jquery-3.3.1.min.js', array(), '' , true );
 	wp_enqueue_style('bootstrap4', '//stackpath.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css');
 
 	wp_enqueue_script( 'boot3','//stackpath.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js', array(),'' ,true );
