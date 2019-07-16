@@ -16,6 +16,11 @@ function _themename_assets() {
 	wp_enqueue_style( 'neve-child-master', '/wp-content/themes/neve-child-master/style.css', array(), NEVE_VERSION );
 	wp_enqueue_style( 'neve-child-master-min', '/wp-content/themes/neve-child-master/style.min.css', array() );
 	wp_enqueue_style( 'compiled-main-file', '/dist/css/main.min.css', array() );
+	//enqueue slick for the review carousels
+	wp_enqueue_style( 'slick-css', '//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css', array() );
+	wp_enqueue_style( 'slick-theme-css', '//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css', array() );
+	wp_enqueue_script( 'slick-js','//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js', array(),'',false );
+
 	
 	//footer stylesMain
 //	wp_enqueue_style( 'neve-child-footer-styles', '/dist/css/footer_styles_2019.css', array(), NEVE_VERSION );
@@ -26,9 +31,6 @@ add_action('wp_enqueue_scripts', '_themename_assets', 10);
 
 function my_scripts() {
 	wp_enqueue_script( 'boot1','//code.jquery.com/jquery-3.3.1.min.js', array( 'jquery' ),'',false );
-	wp_enqueue_script( 'slickm','//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js', array(),'',false );
-
- wp_enqueue_style('slick-css', '//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css');
 	wp_enqueue_style('bootstrap4', 'https://stackpath.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css');
 
 	wp_enqueue_script( 'boot3','https://stackpath.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js', array( 'jquery' ),'',true );
