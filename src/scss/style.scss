@@ -659,6 +659,18 @@ body {
 .education_gray_background img, .education_white_background img {max-width: 500px;margin: 0 auto;vertical-align: inherit;}
 .educatelinks {color: #1c252c;margin: 0 0 1.5em 1em;line-height: 30px;}
 .ghoststory-content {color: #1c1e1f;font-weight: 400;font-size: 16px;}
+.row.education_w {
+    max-width: 1200px;
+    text-align: left;
+}
+ul.educatelinks li {
+    list-style: disc !important;
+}
+.education_gray_background h2, .education_white_background h2 {
+    text-align: left;
+    margin: 0;
+    line-height: 1;
+}
 /* education page end css*/
 
 /* Cart page css*/
