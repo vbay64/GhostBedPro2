@@ -26,10 +26,10 @@
 .footer-top span {
   color: #fff !important; }
 
-.footer-top .col-md-6.col-sm-12.col-xs-12 {
+.footer-top .col-md-6.col-sm-12.col-12 {
   text-align: center; }
 
-.footer-top .col-md-6.col-sm-12.col-xs-12:first-child {
+.footer-top .col-md-6.col-sm-12.col-12:first-child {
   border-right: solid 1px #9E9E9E; }
 
 .gb-f-j {
@@ -410,7 +410,7 @@ input#k_id_email {
     margin: 0 auto; } }
 
 @media (max-width: 767px) and (min-width: 577px) {
-  .col-md-12.col-sm-12.col-xs-6 {
+  .col-md-12.col-sm-12.col-6 {
     width: 100%; } }
 
 @media (max-width: 667px) {
@@ -429,7 +429,7 @@ input#k_id_email {
   .gb-space {
     padding-top: 20px !important;
     padding-bottom: 20px !important; }
-  .gb-space .col-md-12.col-sm-12.col-xs-6 {
+  .gb-space .col-md-12.col-sm-12.col-6 {
     padding-left: 0; }
   .gb-adjst {
     margin-top: 34px; }
