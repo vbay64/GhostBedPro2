@@ -57,22 +57,18 @@
 .luxury_tshop_button {
   background: transparent; }
 
-.title-holder {
-  position: absolute;
-  top: 27%;
-  margin: 3px auto;
-  display: inline-block;
-  text-align: center;
-  z-index: 0;
-  /* border-radius: 44%; */
-  /* right: 0; */
-  background: #ffffffc7;
-  width: 620px;
-  left: 9%;
-  /* border: 1px solid #ffffff47; */
-  box-shadow: 0 0 109px 38px #ffffffe0;
-  padding: 20px;
-  text-align: left; }
+  .title-holder {
+      box-shadow: none;
+      position: absolute;
+      color: #ffffff;
+      background: transparent;
+      width: auto;
+      right: 0;
+      left: 7%;
+      top: 19%;
+      padding: 20px;
+      text-align: left;
+  }
 
 .title-holder p {
   font-size: 30px;
