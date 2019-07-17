@@ -2017,48 +2017,14 @@ label.vhbutton {
   background-color: #e3e3e3;
   border-bottom: none !important; }
 
-.custom-dropdown::after {
-  color: rgba(0, 0, 0, 0.4); }
-
 #gbl_faqs .custom-dropdown-b {
   width: 25%; }
-
-.custom-dropdown-b::before,
-.custom-dropdown-b::after {
-  content: "";
-  position: absolute;
-  pointer-events: none; }
-
-.custom-dropdown-b::after {
-  /*  Custom dropdown arrow */
-  content: "\25BC" !important;
-  height: 1em;
-  font-size: .625em;
-  line-height: 1;
-  right: 1.2em;
-  top: 50%;
-  margin-top: -.5em; }
-
-.custom-dropdown-b::before {
-  /*  Custom dropdown arrow cover */
-  width: 2.3em;
-  right: 0;
-  top: 0;
-  bottom: 0;
-  border-radius: 4px; }
 
 .custom-dropdown-b select[disabled] {
   color: rgba(0, 0, 0, 0.3); }
 
 .custom-dropdown-b select[disabled]::after {
   color: rgba(0, 0, 0, 0.1); }
-
-.custom-dropdown-b::before {
-  background-color: #e3e3e3;
-  border-bottom: none !important; }
-
-.custom-dropdown-b::after {
-  color: rgba(0, 0, 0, 0.4); }
 
 .limited-item {
   margin: 0; }
