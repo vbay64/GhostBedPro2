@@ -51,7 +51,7 @@ $(document).ready(function(){
 		var discount = "";
 		var finalPrice = "";
 
-		var sizeNum = "";
+		var sizeNum = "" ; 
 
 		if ($(object).find("select").val() == 'twnmat' ){price = m.getTwinPrice(); discount = m.getCouponDiscount(1); sizeNum = 1;}
 		else if ($(object).find("select").val() == 'xlmat' ){price = m.getTwinXLPrice(); discount = m.getCouponDiscount(2); sizeNum = 2;}
