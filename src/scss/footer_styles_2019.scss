@@ -177,7 +177,9 @@ form#email_signup button {
   background: $gb-green;
   border-radius: 0;
   margin-left: -5px;
-  height: 41px; }
+  height: 40px;
+  margin-top: -3px;
+}
 
 input#k_id_email {
   border-radius: 0;
@@ -185,7 +187,10 @@ input#k_id_email {
   background: #fff;
   height: 40px;
   padding: 0px 25px !important;
-  margin: 5% 0; }
+  margin: 5% 0;
+  width: 100%;
+  max-width: 250px;
+}
 
 .gb-adjst {
   margin-top: 0; }
