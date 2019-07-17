@@ -19,7 +19,7 @@ do_action( 'neve_before_primary_end' );
 <footer class="container-fluid" id="gb-footer">
     <!--opener for everything-->
     <div class="row footer-top">
-        <div class="col-md-6 col-sm-12 col-xs-12">
+        <div class="col-md-6 col-sm-12 col-12">
             <span style="font-size: 50px; font-weight: 200; letter-spacing: .05em;">Follow Us :</span>
             <spaced class="gb-social-media">
                 <a title="Like GhostBed on FaceBook" href="https://www.facebook.com/ghostbed"><i
@@ -35,13 +35,13 @@ do_action( 'neve_before_primary_end' );
 
             </spaced>
         </div>
-        <div class="col-md-6 col-sm-12 col-xs-12">
+        <div class="col-md-6 col-sm-12 col-12">
             <div class="row">
-                <div class="col-md-7 col-sm-12 col-xs-12">
+                <div class="col-md-7 col-sm-12 col-12">
                     <span class="gb-f-j" style="display: block;">Join our email list for updates and promotions!</span>
 
                 </div>
-                <div class="col-md-5 col-sm-12 col-xs-12 ">
+                <div class="col-md-5 col-sm-12 col-12 ">
                     <form id="email_signup" class="klaviyo_styling klaviyo_gdpr_embed_LIST_ID"
                         action="//manage.kmail-lists.com/subscriptions/subscribe" data-ajax-submit="//manage.kmail-
 						lists.com/ajax/subscriptions/subscribe" method="GET" target="_blank" novalidate="novalidate">
@@ -74,7 +74,7 @@ do_action( 'neve_before_primary_end' );
                     QUESTIONS? </h3>
                 <h4>We’re here to help!</h4>
               </div>
-                <div class="col-md-6 col-sm-6 col-xs-6">
+                <div class="col-md-6 col-sm-6 col-6">
                     <p>
                         <a class="info_btn" href="javascript:$zopim.livechat.window.show()">
                             <i class="far fa-comments incon"></i>
@@ -84,7 +84,7 @@ do_action( 'neve_before_primary_end' );
                         </a>
                     </p>
                 </div>
-                <div class="col-md-6 col-sm-6 col-xs-6">
+                <div class="col-md-6 col-sm-6 col-6">
                     <p>
                         <a class="info_btn" href="tel:1-855-855-4499">
                             <i class="fas fa-phone incon"></i>
@@ -99,7 +99,7 @@ do_action( 'neve_before_primary_end' );
         <div class="col-md-8 col-sm-12">
             <div class="row">
                 <div class="col-md-3 col-sm-3 gb-space">
-                    <div class="col-md-12 col-sm-12 col-xs-6">
+                    <div class="col-md-12 col-sm-12 col-6">
                         <a class="gb-f-top-links" href="/mattress/the-ghostbed/">SHOP</a>
                         <ul class="gb-footer-menu">
                             <li>
@@ -121,7 +121,7 @@ do_action( 'neve_before_primary_end' );
                             </li>
                         </ul>
                     </div>
-                    <div class="col-md-12 col-sm-12 col-xs-6">
+                    <div class="col-md-12 col-sm-12 col-6">
                         <ul class="gb-footer-menu gb-adjst">
                             <li>
                                 <a href="/bedding/ghostpillow/" title="GhostPillow">GhostPillow</a>
@@ -142,7 +142,7 @@ do_action( 'neve_before_primary_end' );
                     </div>
                 </div>
                 <div class="col-md-3 col-sm-3 gb-space">
-                    <div class="col-md-12 col-sm-12 col-xs-6">
+                    <div class="col-md-12 col-sm-12 col-6">
                         <a class="gb-f-top-links" href="/the-ghoststory/">ABOUT</a>
                         <ul class="gb-footer-menu">
                             <li>
@@ -159,7 +159,7 @@ do_action( 'neve_before_primary_end' );
                             </li>
                         </ul>
                     </div>
-                    <div class="col-md-12 col-sm-12 col-xs-6">
+                    <div class="col-md-12 col-sm-12 col-6">
                         <ul class="gb-footer-menu gb-adjst">
                             <li>
                                 <a href="/mattress-design-innovation/" title="101 Night Risk Free Sleep Trial">101-Night
@@ -179,7 +179,7 @@ do_action( 'neve_before_primary_end' );
                     </div>
                 </div>
                 <div class="col-md-3 col-sm-3 gb-space">
-                    <div class="col-md-12 col-sm-12 col-xs-6">
+                    <div class="col-md-12 col-sm-12 col-6">
                         <a class="gb-f-top-links" href="/faqs/">SUPPORT</a>
                         <ul class="gb-footer-menu">
                             <li>
@@ -198,7 +198,7 @@ do_action( 'neve_before_primary_end' );
                     </div>
                 </div>
                 <div class="col-md-3 col-sm-3 gb-space">
-                    <div class="col-md-12 col-sm-12 col-xs-6">
+                    <div class="col-md-12 col-sm-12 col-6">
                         <a class="gb-f-top-links" href="/education/">EDUCATION</a>
                         <ul class="gb-footer-menu">
                             <li>
@@ -221,7 +221,7 @@ do_action( 'neve_before_primary_end' );
                             </li>
                         </ul>
                     </div>
-                    <div class="col-md-12 col-sm-12 col-xs-6 adjst">
+                    <div class="col-md-12 col-sm-12 col-6 adjst">
                         <a class="gb-f-top-links" href="/share-the-love/">REWARD PROGRAMS</a>
                         <ul class="gb-footer-menu">
                             <li>
