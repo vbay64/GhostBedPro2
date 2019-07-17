@@ -448,17 +448,6 @@ span.bed-price-discount {
     position: relative;
 }
 
-.custom-dropdown-b:after {
-    content: '\f078';
-    font: normal normal normal 17px/1 FontAwesome;
-    right: 11px;
-    top: -12px;
-    height: 34px;
-    padding: 15px 0px 0px 8px;
-    position: absolute;
-    pointer-events: none;
-}
-
 /* IE11 hide native button (thanks Matt!) */
 
 select::-ms-expand {
