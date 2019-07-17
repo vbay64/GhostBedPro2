@@ -224,22 +224,21 @@ span.pay-text {
   letter-spacing: 0.02em;
   color: #1d75bb; }
 
-.custom-dropdown-b select {
-  background-color: transparent;
-  color: #5a5a5a;
-  font-size: 18px;
-  padding: 0.5em;
-  width: 100%;
-  display: block;
-  font-color: black;
-  letter-spacing: 0.03em;
-  padding-right: -0.5em;
-  border: none !important;
-  margin: 0;
-  border-radius: 3px;
-  text-indent: 0.01px;
-  text-overflow: '';
-  -webkit-appearance: button; }
+  .custom-dropdown-b select {
+      background-color: transparent;
+      color: #5a5a5a;
+      font-size: 18px;
+      padding: 0.5em;
+      width: 100%;
+      display: block;
+      letter-spacing: 0.03em;
+      padding-right: -0.5em;
+      border: none !important;
+      margin: 0;
+      border-radius: 3px;
+      text-indent: 0.01px;
+      -webkit-appearance: button;
+  }
 
 #linksContainer1 .button {
   margin: 0px; }
@@ -312,7 +311,9 @@ span.pay-text {
 /* == GhostBed Bundles Header Css End == */
 /* == GhostBed Bundles bellow Header Hero Css == */
 #bundle_bab p {
-  font-size: 28px; }
+  font-size: 28px;
+  text-align:center;
+}
 
 /* == GhostBed Bundles bellow Header Hero Css End == */
 /* == GhostBed Bundles icon Css == */
@@ -329,7 +330,11 @@ div#bundle_icons p {
   line-height: 1.2; }
 
 div#bundle_icons img {
-  width: 150px; }
+  width: 150px;
+  text-align: center;
+  display: block;
+  margin: 0 auto;
+}
 
 @media (min-width: 768px) {
   .col-sm-4 {
