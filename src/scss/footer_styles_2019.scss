@@ -5,6 +5,9 @@
 
 // Custom Media Query Variables
 
+.item--inner.builder-item--footer_copyright p, .item--inner.builder-item--footer_copyright p a {
+    color: #fff !important;
+}
 
 #gb-footer {
   background: $gb-black;
@@ -278,7 +281,7 @@ input#k_id_email {
   .hide-this {
     display: none; }
   .col-sm-3 {
-    width: 100%;
+    width: 100% !important;
     padding: 0 10px;
     border-bottom: 1px solid #5a5a5a; }
   .min-div {

@@ -155,7 +155,7 @@ do_action( 'neve_before_primary_end' );
                                 <a href="/design/" title="Design Perfection">Design</a>
                             </li>
                             <li>
-                                <a href="/warranty/" title="20-25 Year Warranty">20-25 Year Warranty</a>
+                                <a href="/warranty-the-ghostbed/" title="20-25 Year Warranty">20-25 Year Warranty</a>
                             </li>
                         </ul>
                     </div>
