@@ -2020,18 +2020,9 @@ label.vhbutton {
 .custom-dropdown::after {
   color: rgba(0, 0, 0, 0.4); }
 
-/* Custom dropdown-b */
-.custom-dropdown-b {
-  position: relative;
-  display: inline-block;
-  vertical-align: middle;
-  border: 1px solid #dadada;
-  width: 60%;
-  margin: 10px 0 !important; }
-
 #gbl_faqs .custom-dropdown-b {
   width: 25%; }
-  
+
 .custom-dropdown-b::before,
 .custom-dropdown-b::after {
   content: "";
