@@ -20,9 +20,13 @@ Css from the page
     text-align: initial;
     font-weight: inherit;
 }
-  .page-id-21109 #gbl_staycool{
-    background: none !important;
-  }
+.page-id-21109 #gbl_coolest {
+  background: none !important;
+}
+  .select-bed-wrap {
+    width: 100% !important;
+    margin: auto;
+}
 /*===== carousel code from inline ======*/
 .no-webp .vid_img {
   background-image: url(/dist/images/Background.jpg); }
@@ -166,7 +170,7 @@ span#discount {
 
 /*Colors end*/
 .max-w {
-  max-width: 1400px;
+  max-width: 1400px !important;
   margin: 0 auto;
   text-align: center; }
 
