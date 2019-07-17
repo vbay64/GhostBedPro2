@@ -1,0 +1,617 @@
+@import 'variables.scss';
+
+// Converted Variables
+/* Global Css */
+
+.max-w {
+    max-width: 1300px;
+    margin: 0 auto;
+}
+.max-w-lvl-2 {
+    max-width: 1800px;
+    margin: 0 auto;
+}
+#gb_seynmn,
+#gb_emc,
+#gb_mdo,
+#gb_mrht,
+#gb_mst,
+#gb_mdc, #masthead {
+    padding: 75px 0;
+    margin: 50px 0;
+}
+section#masthead {
+padding: 0;
+}
+#gb_seynmn {
+    padding: 75px 0;
+    margin-top: 0;
+}
+
+@media(max-width:768px) {
+    .ti {
+        text-align: center !important;
+    }
+}
+
+@media(max-width:450px) {
+
+    #gb_seynmn,
+    #gb_emc,
+    #gb_mdo,
+    #gb_mrht,
+    #gb_mst,
+    #gb_mdc {
+        padding: 50px 0;
+    }
+}
+
+#gb_seynmn a {
+    color: #fff;
+}
+
+/* End */
+
+/* Hero Header = HH */
+#gb_hh {
+    text-align: center;
+    background: url(/dist/images/Gb_mrheader-image.jpg);
+    padding: 20px 0;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: -40px;
+}
+#gb_hh .row{
+  justify-content:center;
+    margin-bottom: 0px;
+    display:unset;
+}
+
+#gb_hh h1 {
+    color: #fff;
+    font-weight: 200;
+    font-size: 4em !important;
+    line-height: 1;
+}
+
+#gb_hh p {
+    font-size: 2em;
+    color: #000;
+}
+.text-lt-blue{
+color: #34d1dc;
+font-size: inherit;
+}
+#gb_seynmn,
+#gb_mdo,
+#gb_mst {
+    background: #f2f9fa;
+}
+
+.Number-L,
+.Number-R {
+    background: #2eccd8;
+    color: #fff !important;
+    border-radius: 40px;
+    border: 1px solid #fff;
+    font-size: 5em !important;
+    width: 80px;
+    height: 80px;
+    font-weight: 700;
+    text-align: center !important;
+    line-height: .88 !important;
+    vertical-align: middle;
+    margin: 0 0 40px 0;
+}
+
+.Number-R {
+    float: right;
+}
+
+#gb_emc h2,
+#gb_mdo h2,
+#gb_mrht h2,
+#gb_mst h2,
+#gb_mdc h2 {
+    font-size: 2em;
+    font-weight: 400;
+    line-height: 1;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.line-top {
+    margin: 50px 0;
+}
+
+.line-top-2 {
+    margin: 10px 0;
+}
+@media(max-width:990px){
+    .Number-L{
+        float:left;
+
+    }
+    .Number-N{
+        float:left;
+        margin: 3% 1%;
+        clear: inherit;
+    }
+    .Number-c{
+        clear:both;
+    }
+}
+@media(max-width:450px){
+    .Number-L{
+        float:left;
+        width: 50px;
+        height: 50px;
+        font-size: 3em !important;
+
+    }
+    .Number-N{
+        float:left;
+        margin: 3% 1%;
+        clear: inherit;
+    }
+    .Number-c{
+        clear:both;
+    }
+}
+@media(max-width:320px){
+    .Number-L {
+float: left;
+width: 40px;
+height: 40px;
+font-size: 2.5em !important;
+}
+
+}
+/* End */
+/* Start Enjoying Your New Mattress Now = SEYNMN ---Style */
+
+
+#gb_seynmn h2 {
+    text-align: center;
+    font-weight: 300;
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+#gb_seynmn .col-md-12 {
+    background: #0ea6ba;
+    border-radius: 50px;
+    padding: 50px;
+    color: #fff;
+}
+
+#gb_seynmn p {
+    font-size: 20px;
+    color: #fff;
+}
+
+#gb_seynmn .col-md-2 {
+    background: #2fccd8;
+    margin: 0% 1.65%;
+    padding: 2%;
+    border-radius: 10px;
+    text-align: center;
+    height: 210px;
+}
+
+span.c-number {
+    position: absolute;
+    top: -20px;
+    left: -20px;
+    background: #2eccd8;
+    border-radius: 40px;
+    border: 1px solid;
+    padding: 8px 5px;
+    font-size: 2em;
+    height: 40px;
+    width: 40px;
+    font-weight: 700;
+line-height: .8;
+    color: #fff;
+}
+
+#gb_seynmn .col-md-2 p {
+    font-size: 25px;
+    line-height: 1.2;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+@media (max-width:768px) {
+    #gb_seynmn .col-md-2 {
+        margin: 5% 1.65%;
+
+    }
+}
+
+@media (max-width:450px) {
+    #gb_seynmn .col-md-2 {
+        margin: 15% 1.65%;
+
+    }
+}
+
+/* End */
+
+/* Evaluate Mattress Condition = EMC  ---Style */
+
+div#gb_emc .col-md-6 {
+    text-align: center;
+}
+
+div#gb_emc .col-md-6 p {
+    text-align: left;
+}
+
+
+/* End */
+
+/* Mattress Donation Options = MDO  ---Style */
+
+div#gb_mdo h3 {
+    font-size: 1.5em;
+    font-weight: 800;
+    letter-spacing: 1px;
+    word-spacing: 1px;
+    margin-bottom: 30px;
+}
+
+#gb_mdo .col-md-3 img {
+    width: 150px;
+    margin-bottom: 30px;
+}
+
+#gb_mdo h4 {
+    font-weight: 800;
+}
+
+div#gb_mdo .col-md-3 p {
+    font-size: 16px !important;
+    line-height: 1.5;
+}
+
+#gb_mdo .gb_top {
+    text-align: center !important;
+}
+
+/*  .mage{
+    color: #fff !important;
+line-height: 1.1 !important;
+margin: 0;
+text-align: center;
+vertical-align: -webkit-baseline-middle;
+display: inline-block;
+} */
+/* End */
+
+/* Mattress Recycling How-Tos = MRHT ---Style */
+#gb_mrht .col-md-6 img {
+    position: relative;
+    top: -40px;
+}
+
+#gb_mrht .col-md-6 {
+    text-align: center;
+}
+
+#gb_mrht h3,
+#gb_mrht p {
+    text-align: left !important;
+}
+
+#gb_mrht h3 {
+    margin-bottom: 30px;
+    line-height: 1;
+    font-weight: 600;
+    font-size: 1.55em;
+}
+
+.mrht-adjust-i {
+    vertical-align: text-bottom;
+}
+
+.mrht-adjust-i-1 {
+    vertical-align: top;
+}
+
+.mrht-adjust-t p {
+    font-size: 15px;
+}
+
+#gb_mrht .mddg_gb_title {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+div#gb_mrht .Number-L {
+    text-align: center !important;
+}
+
+/* End */
+
+/* Mattress Selling Tips = MST  ---Style */
+#gb_mst .col-md-12.gb_top p {
+    text-align: left;
+}
+
+#gb_mst h3 {
+    font-weight: 600;
+    line-height: 1;
+    margin-bottom: 20px;
+    text-align: left;
+
+}
+
+#gb_mst .col-md-4 img {
+    position: relative;
+}
+
+#gb_mst .col-md-4 {
+    text-align: left;
+}
+
+#gb_mst .col-md-6.col-sm-6 {
+    vertical-align: top;
+}
+
+@media(max-width:450px) {
+    #gb_mst h3 {
+        margin-bottom: 0px;
+    }
+
+    #gb_mst .col-md-4 {
+        text-align: center;
+    }
+
+    #gb_mst .col-md-4 img {
+        margin-bottom: 40px;
+    }
+
+    /* #gb_mst .col-md-6.col-sm-6 .col-md-8 h3, #gb_mst .col-md-6.col-sm-6 .col-md-8 p {
+    text-align: center !important;
+} */
+
+}
+
+/* End */
+
+/* Mattress Disposal Choices = MDC  ---Style */
+#gb_mdc h4 {
+    font-weight: 800;
+    margin-top: 40px;
+    line-height: 1;
+    margin-bottom: 0;
+    font-size: 1.3em;
+}
+
+#gb_mdc .col-md-4 p {
+    font-size: 17px;
+    line-height: 1.25;
+}
+
+#gb_mdc .gb_top {
+    text-align: center;
+}
+
+#gb_mdc .col-md-12 .col-md-4 p {
+    text-align: center;
+    padding: 0 0px;
+}
+
+#gb_mdc .col-md-12 .col-md-4 {
+    text-align: center;
+}
+
+/* End */
+
+/********** Shopping cart button & dropdown **********/
+
+a.added_to_cart {
+    display: block !important;
+}
+
+a.button {
+    background-color: #FF9800 !important;
+    color: white !important;
+    font-weight: 900 !important;
+    letter-spacing: 0.04em !important;
+    font-size: 20px !important;
+    margin-top: 20px !important;
+    text-transform: capitalize;
+    padding: 10px !important;
+}
+
+a.button:hover {
+    background-color: #76bd1d !important;
+}
+
+span.bed-price {
+    font-size: 19px !important;
+    font-weight: 700;
+    text-decoration: line-through;
+    color: #a2a2a2;
+}
+
+span.bed-price-discount {
+    font-size: 23px !important;
+    font-weight: 700;
+    color: #76bc21;
+}
+
+.custom-dropdown-b select {
+    background-color: #f6f6f6;
+    color: #4c4c4c;
+    font-size: 14px;
+    padding: 0.5em 0.5em 0.5em 1em;
+    width: 195px;
+    color: #000;
+    letter-spacing: 0.03em;
+    border: 1px solid #e5e5e5;
+    margin: 0;
+    border-radius: 3px;
+    text-indent: 0.01px;
+    text-overflow: '';
+    -webkit-appearance: button;
+}
+
+.custom-dropdown-b {
+    position: relative;
+}
+
+.custom-dropdown-b:after {
+    content: '\f078';
+    font: normal normal normal 17px/1 FontAwesome;
+    right: 11px;
+    top: -12px;
+    height: 34px;
+    padding: 15px 0px 0px 8px;
+    position: absolute;
+    pointer-events: none;
+}
+
+/* IE11 hide native button (thanks Matt!) */
+
+select::-ms-expand {
+    display: none;
+}
+
+a.btn-order:hover {
+    background: #75eaf2;
+}
+
+.product-link {
+    margin-top: 10px;
+}
+
+.product-link a {
+    color: #36D1DC;
+}
+
+.freesheets {
+    margin-bottom: 5px;
+    padding-top: 8px;
+    letter-spacing: 0.04em;
+    font-weight: 600;
+    color: #78be20;
+}
+
+/* 1 - end*/
+
+/* 2 - Compared all 3 Ghostbed Mattresses*/
+
+
+#masthead h2 {
+    font-size: 2.5em;
+    margin-bottom: 50px;
+    line-height: 1.2;
+    font-weight: 300;
+}
+
+.gb-ca3gm {
+    background: #f8f4f1;
+    max-width: 30%;
+    margin: 0 1.6%;
+    padding: 50px 0;
+}
+
+.gb-ca3gm h3 {
+    font-weight: 300;
+    font-size: 35px;
+}
+
+.flex-badge {
+    width: 100px;
+    position: absolute;
+    top: 20px;
+    right: 40px;
+}
+
+/* 2 - Compared all 3 Ghostbed Mattresses _ Media Queries*/
+
+@media (max-width:1440px) {
+    .flex-badge {
+        width: 50px;
+
+    }
+}
+
+@media (max-width:1024px) {
+    #masthead h2 {
+        font-size: 2em;
+    }
+
+    .flex-badge {
+        width: 50px;
+        right: 10px;
+
+    }
+}
+
+@media(max-width:991px) {
+    .gb-ca3gm {
+        width: 100%;
+        margin: 1.8% 0;
+    }
+
+    .flex-badge {
+        width: 80px;
+        right: 100px;
+    }
+}
+
+@media (max-width:768px) {
+    #masthead h2 {
+        font-size: 2em;
+    }
+
+    .flex-badge {
+        width: 78px;
+        right: 25px;
+
+    }
+}
+
+@media (max-width:425px) {
+
+    .flex-badge {
+        width: 60px;
+        right: 10px;
+
+    }
+}
+
+
+@media (max-width:320px) {
+    #masthead h2 {
+        font-size: 2em;
+    }
+
+    .flex-badge {
+        width: 40px;
+        right: 10px;
+
+    }
+}
+.success-msg {
+    font-size: 20px;
+    color: #76bd1d;
+    padding-top: 14px;
+    font-weight: 900;
+    letter-spacing: 0.04em;
+    visibility: hidden;
+    display: none;
+}
+/* 2 - Compared all 3 Ghostbed Mattresses _ Media Queries end*/
+
+/* 2 - end*/
+
+
+/* Hero Footer = HF  ---Style */
+
+/* End */
