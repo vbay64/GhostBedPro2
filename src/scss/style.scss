@@ -139,6 +139,7 @@ label.vhbutton {
 }
 .entry-content {
     margin: 1em 0 0;
+    margin-top:0;
       p {
       font-size: 18px;
       line-height: 28px;
@@ -401,10 +402,6 @@ h2 {
 html {
   margin-top: 0 !important;
 }
-.title-holder {
-  background: none !important;
-  box-shadow: none !important;
-}
 .title-holder:before {
   content: '';
   width: 100%;
@@ -571,7 +568,7 @@ body {
 }
 
 .nv-single-page-wrap.col {
-  margin-top: 70px;
+  margin-top: 60px;
   padding: 0;
 }
 #cart-edn .checkout-button {
