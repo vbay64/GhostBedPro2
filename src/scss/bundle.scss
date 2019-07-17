@@ -199,7 +199,8 @@ a.video_1 img {
 
 #bundle_bab h2 {
   font-size: 4.5em;
-  line-height: 1; }
+  line-height: 1;
+text-align:center;}
 
 .custom-cart-shop:hover {
   background: none;
@@ -251,19 +252,15 @@ span.pay-text {
   width: 100%;
   margin: 0 !important; }
 
-.custom-dropdown-b::before {
-  background-color: #e3e3e3;
-  border-bottom: none !important; }
-
-.custom-dropdown-b::before {
-  width: 2.3em;
-  right: 0;
-  top: 0;
-  bottom: 0;
-  border-radius: 0px; }
-
-.custom-dropdown-b::after {
-  color: rgba(0, 0, 0, 0.4); }
+  .custom-dropdown-b::before {
+      width: 2.3em;
+      right: 0;
+      top: 0;
+      bottom: 0;
+      border-radius: 0px;
+      background-color: #e3e3e3;
+      border-bottom: none !important;
+  }
 
 .custom-dropdown-b::after {
   content: "\25BC" !important;
@@ -272,7 +269,8 @@ span.pay-text {
   line-height: 1;
   right: 1.2em;
   top: 50%;
-  margin-top: -.5em; }
+  margin-top: -.5em;
+  color: rgba(0, 0, 0, 0.4);  }
 
 .custom-dropdown-b::before,
 .custom-dropdown-b::after {
@@ -327,7 +325,9 @@ div#bundle_icons {
 div#bundle_icons p {
   font-weight: 600;
   font-size: 22px;
-  line-height: 1.2; }
+  line-height: 1.2;
+  text-align:center;
+}
 
 div#bundle_icons img {
   width: 150px;
