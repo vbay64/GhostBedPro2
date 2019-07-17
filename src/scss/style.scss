@@ -55,6 +55,11 @@ dfn, cite, em, i {
 .entry-footer {
     display: none;
 }
+@media (min-width: 960px){
+  .nv-single-post-wrap:not(:only-child), .nv-single-page-wrap:not(:only-child), .nv-index-posts:not(:only-child) {
+      padding-right: 0 !important;
+  }
+}
 // Product Title H1. Will need to add this class to each product page's H1.
 .product_heading {
 	line-height: 1.2em;
