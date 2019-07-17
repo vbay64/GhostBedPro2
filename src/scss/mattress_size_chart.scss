@@ -35,6 +35,7 @@
     width: 100%;
     text-align: center;
     display: block;
+    margin-top: -50px !important;
 }
 
 .guided-title {
@@ -93,11 +94,11 @@
 .size-chart {
     margin-bottom: 10px;
 }
-.wepb .image-chart{
+.webp .image-chart{
   background-image: url(/dist/images/GhsotBed-Dimension-Size-version-two.png);
 
 }
-.no-wepb .image-chart{
+.no-webp .image-chart{
   background-image: url(/dist/images/GhsotBed-Dimension-Size-version-two.png);
 
 }
