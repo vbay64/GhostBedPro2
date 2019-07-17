@@ -37,7 +37,9 @@
     display: block;
     margin-top: -50px !important;
 }
-
+#first-section td+td {
+    display: table-cell;
+}
 .guided-title {
     text-transform: uppercase;
     color: #4c4c4c;
