@@ -84,7 +84,7 @@
   color: #ffffff; }
 
 .banner p {
-  color: #ffffff;
+  color: #ffffff !important;
   font-size: 26px;
   font-style: italic; }
 
@@ -104,6 +104,8 @@
 .banner p:first-of-type {
   padding-bottom: 15px;
   margin-bottom: 0 !important; }
+
+.banner span {color:#ffffff;}
 
 .banner > div {
   text-align: left;

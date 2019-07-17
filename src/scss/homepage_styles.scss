@@ -1240,12 +1240,6 @@ a.cta-btn:visited {
     min-height: auto;
     height: 514px !important;
     background-position: 29% 0px !important; }
-  .title-holder {
-    bottom: 166px !important;
-    width: auto;
-    top: inherit !important;
-    overflow: hidden;
-    left: 0 !important; }
   .title-holder h1 {
     font-size: 33px !important;
     line-height: 34px !important;
@@ -1310,16 +1304,7 @@ a.cta-btn:visited {
   .title-holder h1 b {
     font-size: 23px !important; }
   .title-holder p {
-    display: none !important; }
-  .title-holder {
-    text-align: center !important;
-    right: 0;
-    left: 0 !important;
-    margin: 0 auto;
-    color: white;
-    bottom: -33px !important;
-    background: #84848482 !important;
-    box-shadow: 0 0 109px 38px #84848491 !important; } }
+    display: none !important; } }
 
 @media (max-width: 1400px) {
   #industry-critics .col-md-4 {

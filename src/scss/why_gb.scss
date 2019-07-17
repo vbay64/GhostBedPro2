@@ -1202,13 +1202,6 @@ thead th {
     margin: 0 auto !important;
     line-height: 1;
     font-size: 22px; }
-  .title-holder {
-    top: 59px !important;
-    background: #464646c7 !important;
-    bottom: unset !important;
-    height: auto !important;
-    box-shadow: 0 0 109px 38px #84848491 !important;
-    padding: inherit; }
   .title-holder p br {
     display: none; }
   .title-holder p b:first-of-type {
@@ -1217,13 +1210,6 @@ thead th {
     font-weight: 100;
     margin-top: 10px;
     display: block; }
-  .title-holder {
-    top: 44px !important;
-    background: #464646c7 !important;
-    bottom: unset !important;
-    /* background-position: 20% 20% !important; */
-    height: auto !important;
-    box-shadow: 0 0 109px 38px #84848491 !important; }
   .test-container {
     background-position: 73% 14px !important;
     margin-top: 0 !important;
@@ -1339,3 +1325,4 @@ td:first-child {
   border-bottom: 1px solid #dcdcdc;
   margin-bottom: 20px;
   padding-bottom: 20px; }
+  #compare-mattresses.whygb .col-md.4 {height:auto !important;}

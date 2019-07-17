@@ -427,11 +427,6 @@ html {
       left: auto;
       width: 223px !important;
   }
-
-  .title-holder {
-      overflow: inherit;
-bottom: 88px !important;
-  }
 .test-container {
 min-height: auto;
 height: 505px !important;
@@ -449,10 +444,6 @@ background-position: 28% 0 !important;
 @media (max-width: 600px) {
   .title-holder:before {
       display: none;
-  }
-
-  .title-holder {
-      bottom: 0 !important;
   }
 
   .buttonTest a {
