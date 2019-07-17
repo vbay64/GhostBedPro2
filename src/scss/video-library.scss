@@ -7,6 +7,31 @@
 .nav {
   display: block;
 }
+#gb_vl_review .dropdown-menu{
+  background: none !important;
+      border: none;
+}
+#gb_vl_review .nav {
+    background: #fff!important;
+        border: solid 1px #9E9E9E !important;
+}
+#gb_vl_review .dropdown-menu .nav li {
+    text-align: right;
+    padding: 5px 5px;
+}
+h2#dLabel {
+    -webkit-appearance: none;
+}
+.page-id-42163 .max-w div:nth-of-type(2) p:last-of-type {
+    position: unset !important;
+    left: 16px;
+    top: 59px;
+    font-weight: inherit;
+    margin-bottom: 0;
+    display: block;
+    text-align: left;
+    color: #000 !important;
+}
 
 .btn {
   padding: 6px 0px;
