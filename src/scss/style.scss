@@ -547,8 +547,10 @@ body {
     display: flex;
     height: 45px;}
 
+.laborblue .text_ {display:inline-flex;}
 
-.header-top {display:block !important;}
+
+.header-top.hide-on-tablet {display:block !important;}
 
 /* left align nav items */
 
