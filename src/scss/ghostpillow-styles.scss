@@ -88,14 +88,14 @@
   font-size: 26px;
   font-style: italic; }
 
-.banner p:last-of-type {
-  font-size: 17px;
-  max-width: 800px;
-  text-align: left;
-  display: block;
-  margin: 0 auto;
-  margin-bottom: 30px;
-  padding: 0 14px; }
+  .banner p:last-of-type {
+      max-width: 800px;
+      text-align: left;
+      display: block;
+      margin: 0 auto;
+      margin-bottom: 30px;
+      padding: 0;
+  }
 
 .banner {
   background: linear-gradient(to top, #3d9bdf, #2adce8);
@@ -112,10 +112,6 @@
   max-width: 1000px;
   margin: 0 auto;
   padding: 0 20px; }
-
-.banner p:last-of-type {
-  max-width: unset;
-  padding: 0; }
 
 .custom-cart-list {
   list-style-type: none;
