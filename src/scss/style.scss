@@ -510,6 +510,26 @@ body {
   padding-top: 81px;
 }
 
+/*TOP PROMO BAR STYLES*/
+#chnge_h {height:38px;}
+#msg1, #msg2 {font-size:20px; vertical-align: text-top;}
+@media (max-width:1007px){
+  #chnge_h {height:55px;}
+  .text_ {
+    position: relative;
+    display: inline;
+  }
+  #msg1, #msg2 {
+    vertical-align: -webkit-baseline-middle;
+      padding: 0 6px;
+  }
+}
+@media (max-width:660px){
+  #msg1, #msg2 {
+        font-size: 14px;
+  }
+}
+
 
 /* left align nav items */
 
