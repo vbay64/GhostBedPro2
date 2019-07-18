@@ -45,6 +45,8 @@ function include_custom_jquery() {
 
 	//wp_deregister_script('jquery');
 	wp_enqueue_script('jquery-custom', '//ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js', array(), '', false);
+	wp_enqueue_script('jquery-ui-dialog');
+
 
 }
 add_action('wp_enqueue_scripts', 'include_custom_jquery');
@@ -579,6 +581,7 @@ End for above
 Woocomerce coupon added at 4:59pm on 7/18/2019
 ************************************************************************************************/
 remove_action( 'woocommerce_before_checkout_form', 'woocommerce_checkout_coupon_form');
+//add_action( 'woocommerce_after_checkout_form', 'woocommerce_checkout_coupon_form' );
 /**
  * Need the jQuery UI library for dialogs.
  **/
