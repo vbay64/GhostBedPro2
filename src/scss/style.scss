@@ -633,10 +633,6 @@ table td, table th {
       width: 80px;
     background: none !important;
   }
-  .woocommerce table.shop_table.cart td {
-    background: transparent !important;
-    border-top: 0;
-}
   .woocommerce #content table.cart .product-thumbnail img, .woocommerce table.cart .product-thumbnail img, .woocommerce-page #content table.cart .product-thumbnail img, .woocommerce-page table.cart .product-thumbnail img {
     width: 150px !important;
     max-width: 200px;
@@ -672,7 +668,7 @@ td.product-name {
 }
 td.product-price {
     position: absolute;
-    left: 25%;
+    left: 200px;
     margin: 0 !important;
     border: none !important;
     display: block!important;
@@ -690,7 +686,7 @@ td.product-subtotal {
     border: none !important;
     display: block!important;
     padding: 0 !important;
-    margin-top: 65px !important;
+margin: -100px 0 0 0!important;
 }
 td.product-quantity {
     position: absolute;
@@ -700,6 +696,9 @@ td.product-quantity {
     display: block!important;
     padding: 0 !important;
     margin-top: 115px !important;
+}
+.woocommerce table.shop_table.cart td {
+    background: #fff0 !important;
 }
 }
 @media (max-width:375px){#cart-head .header-checkout-btn .checkout-button.button.alt.wc-forward {font-size: .9em;}}
