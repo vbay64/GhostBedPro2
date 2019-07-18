@@ -260,6 +260,8 @@ if ( apply_filters( 'neve_filter_toggle_content_parts', true, 'footer' ) === tru
 }
 ?>
 
+<script src="/dist/js/rotate_banner.js"></script>
+
 </div>
 <!--/.wrapper-->
 <?php wp_footer(); ?>
