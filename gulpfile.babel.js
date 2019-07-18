@@ -39,9 +39,9 @@ export const stylesMain = () => {
     .pipe(dest('wp-content/themes/neve-child-master'));
 }
 
-//compiling scss down to css
+//compiling scss down to css, except for style.scss because thats getting compiled somewhere different than the rest
 export const styles = () => {
-  return src(['src/scss/**/*.scss'])
+  return src(['src/scss/**/*.scss', '!src/scss/style.scss'])
     .pipe(gulpif(!PRODUCTION, sourcemaps.init()))
     .pipe(sass().on('error', sass.logError))
     .pipe(gulpif(PRODUCTION, postcss([ autoprefixer ])))
