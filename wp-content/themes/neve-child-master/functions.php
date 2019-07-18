@@ -495,3 +495,60 @@ remove_action( 'woocommerce_proceed_to_checkout', array( WC_Stripe_Payment_Reque
 /************************************************************************************************
 End for above
 ************************************************************************************************/
+
+/***********************************************************************************************
+ Reorder checkout page added at 4:14pm on 7/18/2019
+************************************************************************************************/
+function gb_move_checkout_field( $fields  ) {
+    $fields['billing_email']['priority'] = 25;
+    $fields['billing_phone']['priority'] = 26;
+    return $fields;
+}
+
+add_filter( 'woocommerce_billing_fields', 'gb_move_checkout_field', 10, 1 );
+
+// Hook in
+add_filter( 'woocommerce_checkout_fields' , 'gb_label_side_by_side_checkout_fields' );
+
+// Our hooked in function - $fields is passed via the filter!
+function gb_label_side_by_side_checkout_fields( $fields ) {
+    $fields['billing']['billing_email']['class'] = array('form-row-first');
+    $fields['billing']['billing_phone']['class'] = array('form-row-last');
+    $fields['billing']['billing_state']['class'] = array('form-row-first');
+    $fields['billing']['billing_postcode']['class'] = array('form-row-last');
+    return $fields;
+}
+
+// Hook in
+add_filter( 'woocommerce_checkout_fields' , 'gb_label_side_by_side_shipping_fields' );
+
+// Our hooked in function - $fields is passed via the filter!
+function gb_label_side_by_side_shipping_fields( $fields ) {
+    $fields['shipping']['shipping_state']['class'] = array('form-row-first');
+    $fields['shipping']['shipping_postcode']['class'] = array('form-row-last');
+    return $fields;
+}
+
+
+
+
+/************************************************************************************************
+End for above
+************************************************************************************************/
+
+/* **********************************************************************************************
+Woocommerce checkout Page remove the order note field athe bottom
+************************************************************************************************/
+
+// Hook in
+add_filter( 'woocommerce_checkout_fields' , 'custom_override_checkout_fields' );
+
+// Our hooked in function - $fields is passed via the filter!
+function custom_override_checkout_fields( $fields ) {
+     unset($fields['order']['order_comments']);
+
+     return $fields;
+}
+/************************************************************************************************
+End for above
+*********************************************************************************************** */
