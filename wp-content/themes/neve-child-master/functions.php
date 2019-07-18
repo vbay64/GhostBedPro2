@@ -552,3 +552,25 @@ function custom_override_checkout_fields( $fields ) {
 /************************************************************************************************
 End for above
 *********************************************************************************************** */
+
+
+/* **********************************************************************************************
+Woocommerce cart and ceckout Page to auto update the quantity  added at 4:46pm on 7/18/2019
+************************************************************************************************/
+add_action( 'wp_footer', 'bbloomer_cart_refresh_update_qty' );
+
+function bbloomer_cart_refresh_update_qty() {
+    if (is_checkout() || is_cart()) {
+        ?>
+        <script type="text/javascript">
+            jQuery('div.woocommerce').on('click', 'input.qty', function(){
+                jQuery("[name='update_cart']").trigger("click");
+            });
+        </script>
+        <?php
+    }
+}
+
+/************************************************************************************************
+End for above
+*********************************************************************************************** */
