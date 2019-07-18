@@ -334,7 +334,7 @@ td + td, th + th {
   display: list-item;
   color: #ffffff;
   font-size: 18px;
-  padding: 16px 20px;
+  padding: 0 20px 9px 0;
   text-align: left;
   padding-left: 0;
   margin-left: 0; }
@@ -345,7 +345,7 @@ td + td, th + th {
   right: -260px;
   padding-top: 30px;
   vertical-align: middle;
-  height: 366px;
+  height: auto;
   width: 100%; }
 
 #ult-comfort .col-md-6:nth-of-type(2) > div p {
