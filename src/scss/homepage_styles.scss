@@ -418,9 +418,10 @@
 
 .section h3 {
   font-size: 30px;
-  margin-bottom: 5px;
   line-height: 32px;
-  color: $gb-black; }
+  color: $gb-black;
+  margin-bottom: 15px;
+  padding: 0;}
 
 .section .grid {
   display: grid;
@@ -482,18 +483,6 @@
   font-size: 27px;
   letter-spacing: 0.04em;
   font-weight: 600; }
-
-.cta-btn {
-  color: #ffffff;
-  background: #FF9800;
-  padding: 15px 35px;
-  border-radius: 4px;
-  font-weight: 600;
-  letter-spacing: 0.05em;
-  font-size: 19px;
-  margin: 15px auto;
-  display: inline-block;
-  text-transform: capitalize; }
 
 a.cta-btn:visited {
   color: #ffffff !important; }
@@ -741,7 +730,9 @@ a.cta-btn:visited {
   display: block;
   font-size: 20px;
   line-height: 1.5;
-  letter-spacing: 0.02em; }
+  letter-spacing: 0.02em;
+  color:#ffffff;
+ }
 
 #sleep-trial div {
   position: absolute;
@@ -1253,7 +1244,7 @@ a.cta-btn:visited {
 
 @media (max-width: 600px) {
   .section h3 {
-    font-size: 26px;
+    font-size: 18px;
     padding: 0 10px; }
   .section h2 {
     font-size: 37px !important; }
@@ -1307,6 +1298,10 @@ a.cta-btn:visited {
 @media (max-width: 1222px) {
   #compare-mattresses .col-md-4 {
     border: 6px solid #ffffff; } }
+
+@media (max-width: 1222px) {
+  #marc-journey .offset-5 {
+    margin-left: 0 !important; } }
 
 @media (max-width: 480px) {
   .section h2 {
