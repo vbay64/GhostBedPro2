@@ -510,6 +510,12 @@ body {
   padding-top: 81px;
 }
 
+
+#msg1 {display:none;}
+#msg1 > div, #msg2 > div {position:relative;display: inline-block; margin-right:10px;}
+
+#msg2 {display:inline-block;}
+
 /*TOP PROMO BAR STYLES*/
 #chnge_h {height:38px;}
 #msg1, #msg2 {font-size:20px; vertical-align: text-top;}
@@ -529,8 +535,6 @@ body {
         font-size: 14px;
   }
 }
-
-#msg1 {display:none;}
 
 /* left align nav items */
 
