@@ -262,7 +262,7 @@ hr {
   position: relative; }
 
 .shop-now .col-md-4 > div::after {
-  font-family: "FontAwesome";
+  font-family: $font-awesome-fam;
   content: "\f0d7";
   position: absolute;
   display: block;

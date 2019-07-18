@@ -125,7 +125,7 @@
   line-height: 1; }
 
 .custom-cart-list:before {
-  font-family: "FontAwesome";
+  font-family: $font-awesome-fam;
   color: #78c541;
   font-size: 23px;
   vertical-align: top;
@@ -395,9 +395,6 @@
   text-align: left;
   margin-bottom: 25px;
   font-weight: 100; }
-
-thead th {
-  font-size: 19px; }
 
 .section-title {
   font-size: 43px;
