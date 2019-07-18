@@ -25,9 +25,6 @@
   padding: 30px 10px;
   padding-top: 0; }
 
-.section .col-md-6 {
-  background: transparent !important; }
-
 #bones-section .col-md-8 {
   text-align: left; }
 
@@ -47,12 +44,6 @@
   margin: 0;
   font-weight: 100;
   font-size: 21px; }
-
-.title-holder p {
-  font-size: 27px;
-  color: #ffffff;
-  max-width: 500px;
-  margin-left: 0; }
 
 #compare-mattresses h3 {
   background-color: #f6f6f6;
@@ -285,10 +276,6 @@ td + td, th + th {
   max-width: 1000px;
   margin: 0 auto;
   padding: 0 20px; }
-
-.banner p:last-of-type {
-  max-width: unset;
-  padding: 0; }
 
 #ult-comfort img {
   max-width: 788px;
@@ -1176,7 +1163,7 @@ thead th {
   margin-left: 45px; }
 
 @media (max-width: 600px) {
-  #compare-mattresses .col-md-4 {
+  #compare-mattresses.whygb .col-md-4 {
     height: auto !important; }
   .title-holder h1 {
     font-weight: 400;
