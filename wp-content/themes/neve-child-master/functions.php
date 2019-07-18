@@ -537,7 +537,7 @@ End for above
 ************************************************************************************************/
 
 /* **********************************************************************************************
-Woocommerce checkout Page remove the order note field athe bottom
+Woocommerce checkout Page remove the order note field athe bottom added at 4:14pm on 7/18/2019
 ************************************************************************************************/
 
 // Hook in
