@@ -579,7 +579,6 @@ End for above
 Woocomerce coupon added at 4:59pm on 7/18/2019
 ************************************************************************************************/
 remove_action( 'woocommerce_before_checkout_form', 'woocommerce_checkout_coupon_form');
-add_action( 'woocommerce_after_checkout_form', 'woocommerce_checkout_coupon_form' );
 /**
  * Need the jQuery UI library for dialogs.
  **/
