@@ -632,10 +632,13 @@ table td, table th {
       text-align: left !important;
       width: 80px;
     background: none !important;
+    padding: 10px 0 !important;
   }
   .woocommerce #content table.cart .product-thumbnail img, .woocommerce table.cart .product-thumbnail img, .woocommerce-page #content table.cart .product-thumbnail img, .woocommerce-page table.cart .product-thumbnail img {
     width: 150px !important;
     max-width: 200px;
+    border: none !important;
+
 
 }
 .woocommerce table.shop_table_responsive tr td::before, .woocommerce-page table.shop_table_responsive tr td::before {
@@ -654,7 +657,7 @@ td.product-remove {
     background: 0 0!important;
     border: none!important;
     right: 0;
-    margin-top: 70px;
+    margin-top: 70px ;
 }
 td.product-name {
     position: absolute;
@@ -707,6 +710,10 @@ td.product-quantity {
 }
 }
 @media (max-width:425px){
+  .woocommerce table.shop_table_responsive tr, .woocommerce-page table.shop_table_responsive tr {
+    display: table-row;
+    height: 150px;
+}
 .woocommerce #content table.cart .product-thumbnail img, .woocommerce table.cart .product-thumbnail img, .woocommerce-page #content table.cart .product-thumbnail img, .woocommerce-page table.cart .product-thumbnail img {
   width: 100px !important;
 }
@@ -715,13 +722,13 @@ td.product-remove {
     font-size: 14px !important;
 }
 td.product-name {
-    left: 140px;
-    margin: -110px 0 0 0!important;
+    left: 125px;
+    margin: -115px 0 0 0!important;
     font-size: 14px !important;
 }
 td.product-price {
-    left: 140px;
-    margin-top: -85px !important;
+    left: 125px;
+    margin-top: -80px !important;
     font-size: 14px !important;
 }
 td.product-price:before {
@@ -729,16 +736,22 @@ td.product-price:before {
     font-size: inherit !important;
 }
 td.product-subtotal {
-    left: 140px;
-margin: -60px 0 0 0!important;
+    left: 125px;
+margin: -55px 0 0 0!important;
 font-size: 14px !important;
 }
 td.product-quantity {
-    left: 200px;
-    margin-top: -65px !important;
+    left: 125px;
+    margin-top: -30px !important;
     font-size: 14px !important;
 }
-
+#cart-edn .checkout-button{
+      font-size: 13px!important;
+      margin-bottom: 10px !important;
+}
+#cart-head .header-checkout-btn .checkout-button.button.alt.wc-forward {
+    font-size: 15px !important;
+}
 }
 
 @media (max-width:375px){#cart-head .header-checkout-btn .checkout-button.button.alt.wc-forward {font-size: .9em;}}
