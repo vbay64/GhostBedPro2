@@ -207,16 +207,15 @@ hr {
   display: inline; }
 
 .cta-btn {
-  color: #ffffff !important;
-  background: #FF9800;
+  background: #ff9800;
   padding: 15px 35px;
   border-radius: 4px;
-  font-weight: 600;
-  letter-spacing: 0.05em;
-  font-size: 19px;
+  letter-spacing: .05em;
   margin: 15px auto;
   display: inline-block;
-  text-transform: capitalize; }
+  text-transform: capitalize;
+  color: #fff!important;
+  text-align: center; }
 
 .returns {
   background: #f9f9f9;
