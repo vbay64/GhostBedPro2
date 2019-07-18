@@ -275,7 +275,7 @@ article, aside, details, figcaption, figure, footer, header, main, nav, section 
 .right-column .th-timeline-arrow:before {
     color: #FFF;
     content: '\f0d9';
-    font-family: "FontAwesome";
+    font-family: $font-awesome-fam;
     font-size: 28px;
     position: absolute;
     top: -7px;
@@ -284,7 +284,7 @@ article, aside, details, figcaption, figure, footer, header, main, nav, section 
 .left-column .th-timeline-arrow:before {
     color: #FFF;
     content: '\f0da';
-    font-family: "FontAwesome";
+    font-family: $font-awesome-fam;
     font-size: 28px;
     position: absolute;
     top: -7px;

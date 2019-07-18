@@ -50,7 +50,7 @@
 
 .main-text ul li:before {
   content: '\f00c';
-  font-family: "FontAwesome";
+  font-family: $font-awesome-fam;
   color: #78be00;
   padding-right: 10px;
   position: absolute;
