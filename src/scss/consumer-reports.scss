@@ -199,12 +199,12 @@ a.cta-btn:visited {
   display: block; }
 
 #compare-mattresses h3 {
-  background-color: #f6f6f6;
-  border-radius: 5px;
-  padding: 12px 41px;
-  margin: 0 47px;
-  margin-bottom: 29px;
-  font-weight: 900; }
+    background-color: transparent;
+    /* border-radius: 5px; */
+    padding: 12px 41px;
+    margin: 0 42px 0;
+    font-weight: 800;
+}
 
 #compare-mattresses li {
   position: relative;
