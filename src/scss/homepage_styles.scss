@@ -671,15 +671,19 @@ a.cta-btn:visited {
   position: relative;
   box-shadow: inset -10px -19px 164px -37px black; }
 
-#compare-mattresses .col-md-4 a, #compare-mattresses .col-md-4 > div {
+  #compare-mattresses .col-md-4 a {
+      bottom: 30px;
+      width: 100%;
+      position: absolute;
+      font-size: 15px;
+      max-width: 59%;
+  }
+
+#compare-mattresses .col-md-4 > div {
   position: absolute;
   margin: 0 auto;
   right: 0;
   left: 0; }
-
-#compare-mattresses .col-md-4 a {
-  bottom: 57px;
-  width: max-content; }
 
 #compare-mattresses .col-md-4 > div {
   top: 0;
