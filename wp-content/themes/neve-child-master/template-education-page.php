@@ -11,6 +11,13 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 
 get_header();
 ?>
+<style>
+.container-fluid {
+  max-width: 1170px;
+  margin-top: 5%;
+}
+.nv-page-title-wrap.nv-big-title .nv-page-title {display:block !important;}
+</style>
 
 <div class="<?php echo esc_attr( $container_class ); ?> single-page-container">
   <div class="row">
