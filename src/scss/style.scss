@@ -809,9 +809,34 @@ td.product-quantity {
 
 /*cart page csss end*
 
-
-
-
+/*checkout page csss*/
+table.shop_table.woocommerce-checkout-review-order-table thead {display: none;}
+.woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table tr, .woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table td, .woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table th {
+border-bottom: 1px solid #f0f0f0;
+    padding: 10px 10px !important;
+}
+table.shop_table.woocommerce-checkout-review-order-table .quantity {
+    left: 0;
+    top: 0 !important;
+}
+table.shop_table.woocommerce-checkout-review-order-table .product-name {
+    padding: 0 !important;
+    vertical-align: top;
+}
+#content table.shop_table a.remove {
+    float: right !important;
+    top: 15px;
+    position: relative;
+    right: -60px;
+}
+table.shop_table.woocommerce-checkout-review-order-table .product-total {
+    padding: 0 !important;
+    position: relative;
+    /* bottom: 0; */
+    vertical-align: bottom;
+    z-index: -1;
+}
+/*checkout page csss end*
 
 
 /*=== ?: Media Queries ===*/
