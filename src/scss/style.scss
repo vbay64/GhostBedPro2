@@ -519,6 +519,8 @@ body {
 #msg1 i, #msg1 p,
 #msg2 i, #msg2 p {
   display:inline;
+  color: #fff;
+  font-size: 15px;
 }
 
 /*TOP PROMO BAR STYLES*/
@@ -545,10 +547,12 @@ body {
     height: max-content;
     line-height: 16px;
     display: flex;
-    height: 45px;}
+    height: 30px;}
 
 .laborblue .text_ {display:inline-flex;}
-
+.header-top-inner.light-mode {
+    background-color: #34567c;
+}
 
 .header-top.hide-on-tablet {display:block !important;}
 
