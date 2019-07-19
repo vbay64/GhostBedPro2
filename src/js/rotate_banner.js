@@ -1,4 +1,8 @@
 $(document).ready(function() {
+    $('#laborblue').attr('href', '#');
+    $('#laborblue').attr('data-toggle', 'modal');
+    $('#laborblue').attr('data-target', '#LaborDayBundlePopover18');
+
     var myVar = setInterval(function(e) {
         if ($('#msg2').css('display') == 'none') {
             $("#msg1").slideToggle("fast", function() {
