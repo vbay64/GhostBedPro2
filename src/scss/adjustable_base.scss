@@ -203,8 +203,25 @@
 #size-dimension{
     float: left; bottom: 0 !important;
 }
+.faq-section hr {
+    background-color: #00bff3;
+    border: 0;
+    height: 1px;
+    width: 90px;
+    margin: 0 auto;
+    margin-bottom: 3.5em;
+    display: block; 
+}
+.faq-section .subtitle {
+    color: #000;
+    font-size: 35px;
+    padding-top: 25px;
+}
 .faqs_btn{
-    text-decoration: none; border: 1px solid #777777; padding: 9px 15px; margin-top: 16px; margin-bottom: 34px; display: inline-block; letter-spacing: 0.07em; color: #777;
+    text-decoration: none; border: 1px solid #777777; padding: 9px 15px; margin-top: 16px; margin-bottom: 34px; display:block; letter-spacing: 0.07em;
+     color: #777;
+     width: 170px;
+    margin: 0 auto;
 }
 .faqs_btn span{
     display:inline-block;
