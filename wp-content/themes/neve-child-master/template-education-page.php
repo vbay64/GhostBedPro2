@@ -13,6 +13,7 @@ get_header();
 ?>
 
 <div class="<?php echo esc_attr( $container_class ); ?> single-page-container">
+  <div class="row">
 <div class="content-left-wrap col-md-8">
 <div id="top-ad" style="display:none; color:#FFF;">
 
@@ -219,6 +220,7 @@ get_header();
 
 	</div>
 </div><!-- .sidebar-wrap -->
+</div> <!-- row wrap -->
 </div>
 
 <div style="background: #f7f8fa; margin:0 auto; padding-bottom:20px; border-top:1px solid #d0d7ca; text-align:center;">
