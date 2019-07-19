@@ -40,6 +40,26 @@ $header_classes = apply_filters( 'nv_header_classes', 'header' );
 	<?php do_action( 'neve_before_primary' ); ?>
 
 	<main id="content" class="neve-main" role="main">
+		<!-- Modal for top promo bar-->
+		<div class="modal fade" id="LaborDayBundlePopover18" tabindex="-1" role="dialog" aria-labelledby="BlackFridayPopover18Title" aria-hidden="true">
+		  <div class="modal-dialog modal-dialog-centered" role="document">
+		    <div class="modal-content" style="">
+		      <div class="modal-header">
+		        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+		          <span aria-hidden="true" style="font-size:30px;">&times;</span>
+		        </button>
+		      </div>
+		      <div class="modal-body">
+		        <img id="desktop-pop" src="https://www.ghostbed.com/wp-content/uploads/2019/05/POPOVER-Double-Offer.jpg">
+				<img id="mobile-pop" src="https://www.ghostbed.com/wp-content/uploads/2019/05/POPOVER-Double-Offer.jpg">
+		      </div>
+		      <div class="modal-footer">
+		        <a href="/mattress/the-ghostbed/" title="Shop and Save up to $200 Off + Up to 2 Free Pillows"><button type="button" class="popovercta btn btn-primary">Shop Now</button></a>
+		      </div>
+		    </div>
+		  </div>
+		</div>
+		<!-- End Modal -->
 
 <?php
 do_action( 'neve_after_primary_start' );
