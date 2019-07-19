@@ -40,6 +40,26 @@ $header_classes = apply_filters( 'nv_header_classes', 'header' );
 	<?php do_action( 'neve_before_primary' ); ?>
 
 	<main id="content" class="neve-main" role="main">
+	<style>
+	#desktop-pop {display:block;}
+	#mobile-pop {display:none;}
+	@media (max-width:667px){
+		.popup2 input[data-name="email"] {width:100% !important;}
+		.popup2 ._button-wrapper {
+			text-align: center !important;
+			float: none !important;
+			margin: 0 auto !important;
+		}
+		#desktop-pop {display:none;}
+		#mobile-pop {
+			    display: block;
+	    width: 400px;
+	    margin: 0 auto;
+	    height: auto !important;
+	    text-align: center;
+		}
+	}
+	</style>
 		<!-- Modal for top promo bar-->
 		<div class="modal fade" id="LaborDayBundlePopover18" tabindex="-1" role="dialog" aria-labelledby="BlackFridayPopover18Title" aria-hidden="true">
 		  <div class="modal-dialog modal-dialog-centered" role="document">
