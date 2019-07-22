@@ -460,9 +460,14 @@ max-width: 100%; } }
   #gb-footer form ._button-wrapper {
     float: none !important; }
   #gb-footer ._form_1 form ._submit {
-    width: 100% !important; } }
+    width: 100% !important; }
+    .incon {
+        font-size: 50px;
+        margin: 10px;
+    }
+   }
 
-@media (max-width: 576px) {
+@media (max-width: 577px) {
   #gb-footer {
     margin-top: 20px; }
   .adjst {
@@ -488,4 +493,28 @@ max-width: 100%; }
   .info_btn {
     font-size: 40px; }
   .info_btn span {
-    font-size: 15px; } }
+    font-size: 15px; }
+
+    .gb-space {
+    border-bottom: thin solid #f0f0f0;
+    margin-bottom: 30px;
+}
+.gb-space:last-child {
+    border-bottom: none;
+}
+   }
+    @media (max-width: 425px) {
+      #gb-footer .gb-f-top-links {
+      font-size: 13px;
+  }
+  .gb-footer-menu li a {
+    font-size: 13px!important;
+}
+#chat-section h3 {
+    font-size: 25px;
+
+}
+.incon {
+    font-size: 40px;
+}
+ }
