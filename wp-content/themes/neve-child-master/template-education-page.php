@@ -17,6 +17,10 @@ get_header();
   margin-top: 5%;
 }
 .nv-page-title-wrap.nv-big-title .nv-page-title {display:block !important;}
+  @media (max-width:660px)
+  {
+    .container-fluid{margin-top:14%;}
+  }
 </style>
 
 <div class="<?php echo esc_attr( $container_class ); ?> single-page-container">

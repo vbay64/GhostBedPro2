@@ -29,6 +29,10 @@ h6 {
   color: $text-black ;
   font-weight:400;
 }
+.fa, .far, .fas {
+    font-family: $font-awesome-fam;
+    font-weight: 900 !important;
+}
 #button-holder input[type=checkbox]:checked ~ .check {
     border: 5px solid #0DFF92;
     background: #1d75bb;
@@ -550,11 +554,33 @@ background-position: 28% 0 !important;
       font-size: 18px;
   }
 
+
   .test-container {
       height: 569px !important;
       background-position: 71% 29px !important;
       margin-top: 0 !important;
   }
+
+  .title-holder {
+    text-align: center !important;
+    right: 0;
+    left: 0 !important;
+    margin: 0 auto;
+    color: white;
+    bottom: 0 !important;
+    background: #84848482 !important;
+    box-shadow: 0 0 109px 38px #84848491 !important;
+  }
+  .title-holder h1 {
+      font-size: 30px !important;
+  }
+  .title-holder h1, .title-holder h1 b {
+    line-height: 36px !important;
+    font-weight: 400;
+    line-height: 1 !important;
+    margin-bottom: 0;
+    text-align: center;
+}
 
   .test-container img {
       top: 58px !important;
@@ -1145,3 +1171,7 @@ table.shop_table.woocommerce-checkout-review-order-table .product-total {
 }
 
 .nv-page-title-wrap.nv-big-title .nv-page-title {display:none;}
+
+.header-main li.menu-item a:hover, .header-main li.menu-item a span:hover {
+    color:$gb-green !important;
+}
