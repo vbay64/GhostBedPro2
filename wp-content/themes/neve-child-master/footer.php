@@ -99,6 +99,7 @@ do_action( 'neve_before_primary_end' );
         <div class="col-md-8 col-sm-12">
             <div class="row">
                 <div class="col-md-3 col-sm-3 gb-space">
+                  <div class="row">
                     <div class="col-md-12 col-sm-12 col-6">
                         <a class="gb-f-top-links" href="/mattress/the-ghostbed/">SHOP</a>
                         <ul class="gb-footer-menu">
@@ -140,8 +141,10 @@ do_action( 'neve_before_primary_end' );
                             </li>
                         </ul>
                     </div>
+                  </div>
                 </div>
                 <div class="col-md-3 col-sm-3 gb-space">
+                  <div class="row">
                     <div class="col-md-12 col-sm-12 col-6">
                         <a class="gb-f-top-links" href="/the-ghoststory/">ABOUT</a>
                         <ul class="gb-footer-menu">
@@ -176,9 +179,11 @@ do_action( 'neve_before_primary_end' );
                                 <a href="/press/" title="In the News">Press</a>
                             </li>
                         </ul>
+                      </div>
                     </div>
                 </div>
                 <div class="col-md-3 col-sm-3 gb-space">
+                  <div class="row">
                     <div class="col-md-12 col-sm-12 col-6">
                         <a class="gb-f-top-links" href="/faqs/">SUPPORT</a>
                         <ul class="gb-footer-menu">
@@ -196,8 +201,11 @@ do_action( 'neve_before_primary_end' );
                             </li>
                         </ul>
                     </div>
+                  </div>
                 </div>
                 <div class="col-md-3 col-sm-3 gb-space">
+                   <div class="row">
+
                     <div class="col-md-12 col-sm-12 col-6">
                         <a class="gb-f-top-links" href="/education/">EDUCATION</a>
                         <ul class="gb-footer-menu">
@@ -245,6 +253,7 @@ do_action( 'neve_before_primary_end' );
                         </ul>
                     </div>
                 </div>
+              </div>
             </div>
         </div>
     </div>
