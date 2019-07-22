@@ -29,6 +29,9 @@ h6 {
   color: $text-black ;
   font-weight:400;
 }
+.hfg-item-left #secondary-menu, .hfg-item-left .component-wrap, .hfg-item-left .nv-nav-wrap, .hfg-item-left .site-logo {
+    justify-content: flex-end;
+}
 .fa, .far, .fas {
     font-family: $font-awesome-fam;
     font-weight: 900 !important;

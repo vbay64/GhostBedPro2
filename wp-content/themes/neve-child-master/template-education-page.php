@@ -237,9 +237,9 @@ get_header();
 <div style="background: #f7f8fa; margin:0 auto; padding-bottom:20px; border-top:1px solid #d0d7ca; text-align:center;">
 <div style="margin:20px 0;"><span style="font-weight:400;" class="bottomlinetext">TRY THE GHOSTBED AND EXPERIENCE SUPERNATURAL COMFORT</span></div>
 
-<div class="mec-fullrow">
+<div style="max-width:1200px;" class="mec-fullrow row">
 
-<div style="font-weight:600;" class="mec-subcol">
+<div style="font-weight:600;margin-bottom: 90px;" class="mec-subcol col-md-6">
 <img src="//www.ghostbed.com/images/education/question2.jpg" style="padding:13px; border:1px solid #434244; border-radius:30px;" />
 <h2 style="font-weight:400;" class="education-intro">Flex Payments</h2>
 36 Month Flex Pay Option <br />
@@ -248,7 +248,7 @@ Order ships within 24 Hours <br />
 <a href="/flex-pay"><span class="luxury_button" title="Shop Now for your GhostBed Mattress">SHOP NOW</span></a>
 </div>
 
-<div style="font-weight:600;" class="mec-subcol mec-right">
+<div style="font-weight:600;" class="mec-subcol mec-right col-md-6">
 <img src="//www.ghostbed.com/images/education/question1.jpg" style="padding:13px; border:1px solid #434244; border-radius:30px;" />
 <h2 style="font-weight:400;" class="education-intro">One Time Payment</h2>
 Pay All At Once <br />
