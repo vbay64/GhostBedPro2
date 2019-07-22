@@ -60,7 +60,7 @@ dfn, cite, em, i {
 .education-ghalf {
     padding: 10px;
     color: #fff;
-    background: linear-gradient(90deg, $gb-green 49%, #fff 49%);
+    background: $gb-green;
 }
 .edu-thin {
     font-size: 24px;
@@ -82,7 +82,7 @@ dfn, cite, em, i {
     margin-top: 10px;
 }
 .education-rtitle {
-    font-size: 24px;
+    font-size: 20px;
     font-weight: 700;
     color:#fff;
 }
@@ -630,7 +630,8 @@ body {
     height: max-content;
     line-height: 16px;
     display: flex;
-    height: 30px;}
+    height: 30px;
+    cursor: pointer !important;}
 
 /*TOP PROMO BAR STYLES*/
 #chnge_h {height:38px;}
@@ -642,11 +643,19 @@ body {
       padding: 0 6px;
   }
 }
-@media (max-width:660px){
-  #msg1 p, #msg2 p {
-        font-size: 13px;
+@media (max-width: 480px){
+  h1 {
+      font-size: 21px !important;
   }
-  .laborblue {height:40px;}
+  h2 {
+      font-size: 20px !important;
+  }
+}
+@media (max-width:660px){
+  #msg1 p, #msg2 p  {
+        font-size: 11px;
+  }
+  .laborblue {height:60px;}
 }
 
 
@@ -1086,7 +1095,7 @@ table.shop_table.woocommerce-checkout-review-order-table .product-total {
   .row .primary-menu-ul>li,
   ul#secondary-menu>li {
       padding: 10px 0;
-      font-size: 14px;
+      font-size: 16px;
   }
   .caret-wrap {
       padding: 0 8px 0 6px;
