@@ -20,7 +20,7 @@ do_action( 'neve_before_primary_end' );
     <!--opener for everything-->
     <div class="row footer-top">
         <div class="col-md-6 col-sm-12 col-12">
-            <span style="font-size: 50px; font-weight: 200; letter-spacing: .05em;">Follow Us :</span>
+            <span class="gb_ffl" style="">Follow Us :</span>
             <spaced class="gb-social-media">
                 <a title="Like GhostBed on FaceBook" href="https://www.facebook.com/ghostbed"><i
                         class="fab fa-facebook-square gb-f-smedia" aria-hidden="true"></i></a>
@@ -37,11 +37,11 @@ do_action( 'neve_before_primary_end' );
         </div>
         <div class="col-md-6 col-sm-12 col-12">
             <div class="row">
-                <div class="col-md-7 col-sm-12 col-12">
+                <div class="col-lg-7 col-md-12 col-sm-12 col-12">
                     <span class="gb-f-j" style="display: block;">Join our email list for updates and promotions!</span>
 
                 </div>
-                <div class="col-md-5 col-sm-12 col-12 ">
+                <div class="col-lg-5 col-md-12 col-sm-12 col-12 ">
                     <form id="email_signup" class="klaviyo_styling klaviyo_gdpr_embed_LIST_ID"
                         action="//manage.kmail-lists.com/subscriptions/subscribe" data-ajax-submit="//manage.kmail-
 						lists.com/ajax/subscriptions/subscribe" method="GET" target="_blank" novalidate="novalidate">

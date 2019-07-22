@@ -13,8 +13,11 @@
   background: $gb-black;
   color: #fff;
   margin: 0 auto;
-  max-width:unset;}
-
+  max-width:unset;
+}
+.gb_ffl{
+  font-size: 50px; font-weight: 200; letter-spacing: .05em;
+}
 .footer-bot {
   margin-top: 50px !important;
   margin-left: 15px !important;
@@ -253,7 +256,8 @@ input#k_id_email {
     text-align: center;
     display: inline-block !important; }
   .col-sm-3 {
-    width: 30%; }
+    flex: 0 0 30%;
+max-width: 30%; }
   #form-container {
     margin: 0 auto;
     width: auto !important; }
@@ -280,7 +284,8 @@ input#k_id_email {
   .hide-this {
     display: none; }
   .col-sm-3 {
-    width: 100% !important;
+    flex: 0 0 100% !important;
+max-width: 100% !important;
     padding: 0 10px;
     border-bottom: 1px solid #5a5a5a; }
   .min-div {
@@ -338,6 +343,9 @@ input#k_id_email {
 @media (max-width: 1129px) {
   #gb-social-center h2, .gb-f-smedia {
     font-size: 40px; }
+    .gb_ffl{
+      font-size: 40px;
+    }
   .gb-f-j {
     font-size: 1.1em;
     margin: 8px 0; }
@@ -352,7 +360,7 @@ input#k_id_email {
   .info_btn span {
     font-size: 14px; }
   .gb-footer-menu li a {
-    font-size: 16px !important; }
+    font-size: 14px !important; }
   #gb-footer .gb-f-top-links {
     font-size: 19px; } }
 
@@ -363,13 +371,25 @@ input#k_id_email {
     font-size: 1.02em;
     margin: 8px 0; } }
 
-@media (max-width: 990px) {
+    @media (max-width: 1024px) {
+      #gb-social-center h2, .gb-f-smedia {
+        font-size: 35px; }
+      .gb-f-j {
+        font-size: 1.02em;
+        .gb-footer-menu li a {
+            font-size: 13px!important;
+        }
+        margin: 8px 0; }
+      }
+
+@media (max-width: 991px) {
   #gb-footer {
     margin-top: 10px; }
   #gb-footer .col-md-4.col-sm-12 {
     margin-bottom: 20px; }
   #gb-footer .col-sm-3 {
-    width: 25%; }
+    flex: 0 0 25%;
+max-width: 25%; }
   .center {
     text-align: center; }
   #gb-social-center h2 {
@@ -393,7 +413,18 @@ input#k_id_email {
   .info_btn {
     font-size: 70px; }
   .info_btn span {
-    font-size: 20px; } }
+    font-size: 20px; }
+    .row.footer-bot .col-md-4.col-sm-12 {
+        max-width: 100%;
+        width: 100%;
+        flex: 0 0 100%;
+    }
+    .row.footer-bot .col-md-8.col-sm-12 {
+        max-width: 100%;
+        width: 100%;
+        flex: 0 0 100%;
+    }
+   }
 
 @media (max-width: 912px) {
   .center {
@@ -413,7 +444,8 @@ input#k_id_email {
 
 @media (max-width: 767px) and (min-width: 577px) {
   .col-md-12.col-sm-12.col-6 {
-    width: 100%; } }
+    flex: 0 0 100%;
+max-width: 100%; } }
 
 @media (max-width: 667px) {
   #gb-footer form ._form-content {
@@ -436,7 +468,8 @@ input#k_id_email {
   .gb-adjst {
     margin-top: 34px; }
   #gb-footer .col-sm-3 {
-    width: 100%; }
+    flex: 0 0 100%;
+max-width: 100%; }
   .gb-footer-menu li a {
     font-size: 15px !important; }
   #gb-footer .gb-f-top-links {
