@@ -633,9 +633,10 @@ body {
   }
 }
 @media (max-width:660px){
-  #msg1, #msg2 {
-        font-size: 14px;
+  #msg1 p, #msg2 p {
+        font-size: 13px;
   }
+  .laborblue {height:40px;}
 }
 .laborblue {
     align-items: center;
@@ -793,6 +794,7 @@ ul.educatelinks li {
     margin: 0;
     line-height: 1;
 }
+.education-body {padding:30px 0;}
 /* education page end css*/
 
 
