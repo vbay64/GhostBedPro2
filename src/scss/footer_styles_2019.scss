@@ -117,7 +117,10 @@
   color: #fff;
   font-size: 70px;
   text-decoration: none !important;}
-
+.incon{
+  font-size: 70px;
+  margin: 10px 10px;
+}
 .info_btn span {
   display: block;
   line-height: 1;
@@ -142,7 +145,6 @@
   color: #fff;
   text-align: left;
   font-size: 20px;
-  /* font-family:\'myriad-pro\',sans-serif;*/
   font-weight: 700;
   letter-spacing: .08em; }
 
@@ -241,6 +243,13 @@ input#k_id_email {
     font-size: 27px  !important; } }
 
 @media (max-width: 991px) {
+  #chat-section {
+    margin: 0 !important;
+}
+.incon {
+    font-size: 70px;
+    margin: 10px 10px;
+}
   .adjsts {
     margin: 20px 0; }
   #changecenter, #form-container {
@@ -410,10 +419,8 @@ max-width: 25%; }
     font-size: 2em; }
   #chat-section h4 {
     font-size: 1.5em; }
-  .info_btn {
-    font-size: 70px; }
   .info_btn span {
-    font-size: 20px; }
+    font-size: 30px; }
     .row.footer-bot .col-md-4.col-sm-12 {
         max-width: 100%;
         width: 100%;
