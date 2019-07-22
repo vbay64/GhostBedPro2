@@ -75,6 +75,7 @@ dfn, cite, em, i {
     margin: 0;
     font-weight: bold;
     font-size: 20px;
+    margin-bottom:0;
 }
 .edu-topchart {
     text-align: center;
@@ -83,6 +84,22 @@ dfn, cite, em, i {
 .education-rtitle {
     font-size: 24px;
     font-weight: 700;
+}
+.edu-rcat {
+    display: inline-block;
+    width: 49%;
+    color: $gb-green;
+    vertical-align: middle;
+}
+.edu-greencut {
+    display: inline-block;
+    width: 49%;
+    color: $gb-green;
+    border-right: 1px solid #ccc;
+    vertical-align: middle;
+}
+h2.edu-score {
+    font-size: 36px;
 }
 .table-reflow {
     border-bottom: 1px solid #ededed;
@@ -110,6 +127,11 @@ dfn, cite, em, i {
 }
 .entry-footer {
     display: none;
+}
+.edu-greenbord {
+    background-color: #f7f8fa;
+    text-align: center;
+    padding: 10px;
 }
 .yotpo {
     direction: LTR;
