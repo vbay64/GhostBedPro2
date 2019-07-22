@@ -58,9 +58,9 @@ get_header();
         <h3 style="padding-top: 20px;" class="panel-title">EXCLUSIVE OFFER</h3>
       <div class="panel-body text-center">
         <span style="color:#5db9da; font-size:26px;">BUY A MATTRESS<br> <b>GET UP TO $200 OFF</b></span><br />
-        <span style="font-size:32px; line-height:40px; display:block;">+</span>
-        <span style="font-size:22px;">0% APR* Up To 36 Months Payment Plans Available</span>
-        <a href="/luxe/" class="btn btn-primary btn-lg" style="margin-top:20px;background:#5db9da;color:#fff;font-size:18px;font-weight:bold;border:1px solid #5db9da;padding:15px 25px;">
+        <span style="font-size:32px;color:#fff; line-height:40px; display:block;">+</span>
+        <span style="font-size:22px;color:#fff;">0% APR* Up To 36 Months Payment Plans Available</span>
+        <a href="/luxe/" class="btn btn-primary btn-lg" style="margin-top:20px;margin-bottom: 20px;background:#5db9da;color:#fff;font-size:18px;font-weight:bold;border:1px solid #5db9da;padding:15px 25px;">
           GET THE DEAL!</a>
         </span>
       </div>
@@ -70,8 +70,8 @@ get_header();
 
       	<div class="panel-body text-center row" style="margin-bottom:0; padding:4px;">
       	<div class="col-md-6" style="width: 64%; float: left; padding: 0; padding-left: 0; line-height: 18px;">
-	        <span style="font-size:16px;">0% APR* Up To 36 Months</span>
-	        <span style="font-size:16px; line-height:15px; display:block;">+</span>
+	        <span style="font-size:16px;color:#fff;">0% APR* Up To 36 Months</span>
+	        <span style="font-size:16px; line-height:15px;color:#fff; display:block;">+</span>
 	        <span style="font-size:16px;"><span style="color:#5db9da; font-weight:bold;font-size:16px;">BUY A MATTRESS, GET UP TO $200 OFF</span></span>
         </div>
         <a href="/luxe/" class="btn btn-primary btn-lg col-md-6" style="margin-top: 37px; background: #5db9da; color: #fff; width: 86px; font-size: 11px; font-weight: bold; border: 1px solid #5db9da; padding: 6px 6px;">GET THE DEAL!</a>
