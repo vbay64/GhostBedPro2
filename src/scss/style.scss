@@ -52,8 +52,92 @@ article {
 dfn, cite, em, i {
     font-style: italic;
 }
+.edu-head {
+    font-size: 24px !important;
+    line-height: 35px;
+    font-weight: bold;
+}
+.education-ghalf {
+    padding: 10px;
+    color: #fff;
+    background: linear-gradient(90deg, $gb-green 49%, #fff 49%);
+}
+.edu-thin {
+    font-size: 24px;
+    line-height: 35px;
+    font-weight: bold;
+    color: $gb-green;
+}
+.edu-topbord {
+    border-top: 3px solid $gb-green;
+}
+.edu-pcat {
+    margin: 0;
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom:0;
+}
+.edu-topchart {
+    text-align: center;
+    margin-top: 10px;
+}
+.education-rtitle {
+    font-size: 24px;
+    font-weight: 700;
+    color:#fff;
+}
+.edu-rcat {
+    display: inline-block;
+    width: 49%;
+    color: $gb-green;
+    vertical-align: middle;
+}
+.edu-greencut {
+    display: inline-block;
+    width: 49%;
+    color: $gb-green;
+    border-right: 1px solid #ccc;
+    vertical-align: middle;
+}
+h2.edu-score {
+    font-size: 36px;
+}
+.table-reflow {
+    border-bottom: 1px solid #ededed;
+    border-collapse: collapse;
+    border-spacing: 0;
+    font-size: 14px;
+    line-height: 2;
+    margin: 0 0 20px;
+    width: 100%;
+}
+.table-grn {
+    background: $gb-green;
+    border-color: $gb-green;
+    color: #fff !important;
+}
+.edu-tbledge {
+    border: 1px solid #dddddd !important;
+}
+.edu-smltxt {
+    font-size: 13px;
+    font-weight: 100;
+}
+.table-reflow > tbody > tr > td {
+    padding: 15px;
+}
 .entry-footer {
     display: none;
+}
+.edu-greenbord {
+    background-color: #f7f8fa;
+    text-align: center;
+    padding: 10px;
+}
+.yotpo {
+    direction: LTR;
+    clear: both;
+    text-align: left;
 }
 @media (min-width: 960px){
   .nv-single-post-wrap:not(:only-child), .nv-single-page-wrap:not(:only-child), .nv-index-posts:not(:only-child) {
