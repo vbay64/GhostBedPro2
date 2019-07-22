@@ -621,6 +621,16 @@ body {
   color: #fff;
   font-size: 15px;
 }
+.laborblue {
+    align-items: center;
+    justify-content: center;
+    font-weight: 100;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    height: max-content;
+    line-height: 16px;
+    display: flex;
+    height: 30px;}
 
 /*TOP PROMO BAR STYLES*/
 #chnge_h {height:38px;}
@@ -638,16 +648,7 @@ body {
   }
   .laborblue {height:40px;}
 }
-.laborblue {
-    align-items: center;
-    justify-content: center;
-    font-weight: 100;
-    letter-spacing: 0.09em;
-    text-transform: uppercase;
-    height: max-content;
-    line-height: 16px;
-    display: flex;
-    height: 30px;}
+
 
 .laborblue .text_ {display:inline-flex;}
 .header-top-inner.light-mode {
