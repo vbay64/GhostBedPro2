@@ -496,11 +496,11 @@ max-width: 100%; }
     font-size: 15px; }
 
     .gb-space {
-    border-bottom: 1px solid #f0f0f0;
-    margin-bottom: 30px;
+    border-bottom: 1px solid #f0f0f0 !important;
+    margin-bottom: 30px !important;
 }
 .gb-space:last-child {
-    border-bottom: none;
+    border-bottom: none !important;
 }
    }
     @media (max-width: 425px) {
