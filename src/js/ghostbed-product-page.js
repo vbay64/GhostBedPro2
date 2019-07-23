@@ -56,10 +56,10 @@ $(document).ready(function(){
     //upon page finish loading, add to cart link will always be dyanmically set to add the queen size for current mattress page, as well as apply latest coupon (coupon is defined in main template file)
     //this line sets the add to cart link one more time just in case if master file fails
     /*for the ghostbed page */
-    if ($(location).attr('href').indexOf('/mattress/the-ghostbed/') > 1) { 
+    if ($(location).attr('href').indexOf('/mattress/the-ghostbed/') > 1) {
     	m = new Bed(1); //linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + m.getProductID(4) + "," + "&apply_coupon=" + m.getCouponCode(3) +"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
     	//REMOVED ONCHANGE FROM HTML, DEFINING IT HERE INSTEAD
-	    $(".desktop-form, .add-ons form").on("change", function(event) { 
+	    $(".desktop-form, .add-ons form").on("change", function(event) {
 	         generateLinks(this);
 	         affirmUpdate(this);
 	    });
@@ -67,10 +67,10 @@ $(document).ready(function(){
 		generateLinks($(".desktop-form, .add-ons form"));
 		affirmUpdate($(".desktop-form, .add-ons form"));
     }
-    else if ($(location).attr('href').indexOf('/mattress/main-mattress-copy-test/') > 1) { 
+    else if ($(location).attr('href').indexOf('/mattress/main-mattress-copy-test/') > 1) {
       m = new Bed(1); //linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + m.getProductID(4) + "," + "&apply_coupon=" + m.getCouponCode(3) +"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
       //REMOVED ONCHANGE FROM HTML, DEFINING IT HERE INSTEAD
-      $(".desktop-form, .add-ons form").on("change", function(event) { 
+      $(".desktop-form, .add-ons form").on("change", function(event) {
          generateLinks(this);
          affirmUpdate(this);
       });
@@ -82,7 +82,7 @@ $(document).ready(function(){
     else if ($(location).attr('href').indexOf('/mattress/ghostbed-luxe/') > 1) {
     	m = new Bed(2); //linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + m.getProductID(4) + "," + "&apply_coupon=" + m.getCouponCode(3) +"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
     	//REMOVED ONCHANGE FROM HTML, DEFINING IT HERE INSTEAD
-	    $(".desktop-form, .add-ons form").on("change", function(event) { 
+	    $(".desktop-form, .add-ons form").on("change", function(event) {
 	         generateLinks(this);
 	         affirmUpdate(this);
 	    });
@@ -94,7 +94,7 @@ $(document).ready(function(){
     else if ($(location).attr('href').indexOf('/mattress/luxe-mattress-copy-test/') > 1) {
       m = new Bed(2); //linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + m.getProductID(4) + "," + "&apply_coupon=" + m.getCouponCode(3) +"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
       //REMOVED ONCHANGE FROM HTML, DEFINING IT HERE INSTEAD
-      $(".desktop-form, .add-ons form").on("change", function(event) { 
+      $(".desktop-form, .add-ons form").on("change", function(event) {
            generateLinks(this);
            affirmUpdate(this);
       });
@@ -106,7 +106,7 @@ $(document).ready(function(){
     else if ($(location).attr('href').indexOf('/mattress/ghostbed-flex/') > 1) {
     	m = new Bed(3); //linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + m.getProductID(4) + "," + "&apply_coupon=" + m.getCouponCode(3) +"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
     	//REMOVED ONCHANGE FROM HTML, DEFINING IT HERE INSTEAD
-	    $(".desktop-form, .add-ons form").on("change", function(event) { 
+	    $(".desktop-form, .add-ons form").on("change", function(event) {
 	         generateLinks(this);
 	         affirmUpdate(this);
 	    });
@@ -117,7 +117,7 @@ $(document).ready(function(){
     else if ($(location).attr('href').indexOf('/mattress/flex-mattress-copy-test/') > 1) {
       m = new Bed(3); //linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + m.getProductID(4) + "," + "&apply_coupon=" + m.getCouponCode(3) +"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
       //REMOVED ONCHANGE FROM HTML, DEFINING IT HERE INSTEAD
-      $(".desktop-form, .add-ons form").on("change", function(event) { 
+      $(".desktop-form, .add-ons form").on("change", function(event) {
            generateLinks(this);
            affirmUpdate(this);
       });
@@ -130,7 +130,7 @@ $(document).ready(function(){
     	m = new Bed(1);
     	//linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + m.getProductID(checkPage()) + "," + "&apply_coupon=" + m.getCouponCode(3) +"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
     	//REMOVED ONCHANGE FROM HTML, DEFINING IT HERE INSTEAD
-	    $(".desktop-form, .add-ons form").on("change", function(event) { 
+	    $(".desktop-form, .add-ons form").on("change", function(event) {
 	         generateLinks_mini(this);
 	         affirmUpdate(this);
 	    });
@@ -182,12 +182,12 @@ $(document).ready(function(){
           //if white sheets
           if($('#white').is(':checked')){
             sheetsID = m.getAccessoryID(2, sizeIndex);
-            sheetsPrice = m.getAccessoryPrice(2, sizeIndex); 
+            sheetsPrice = m.getAccessoryPrice(2, sizeIndex);
           }
           //if grey sheets
           else if($('#grey').is(':checked')){
             sheetsID = m.getAccessoryID(3, sizeIndex);
-            sheetsPrice = m.getAccessoryPrice(3, sizeIndex); 
+            sheetsPrice = m.getAccessoryPrice(3, sizeIndex);
           }
           sheetsAmount = document.getElementById("sheets-quantity").value ;
         }
@@ -217,7 +217,7 @@ $(document).ready(function(){
 		      saletext = "$"+discount+" Off";
 		      //dynamically set the sale text
 		      //$("#twofree b").text(salenum);
-		      //update the rest of the prices on the ui based on the 
+		      //update the rest of the prices on the ui based on the
 		      pillow_price.innerHTML = "$"+m.getAccessoryPrice(1, 0);
 		      sheets_price.innerHTML = "$"+m.getAccessoryPrice(3, sizeNumber);
 		      protector_price.innerHTML = "$"+m.getAccessoryPrice(4, sizeNumber);
@@ -254,9 +254,9 @@ $(document).ready(function(){
 		 // else{$('#twofree').css("display","none");}
 
 		  if($('#addfoundation').is(':checked') == false) {foundationPrice = 0 ;foundationAmount = -1 ; foundationID = "";}
-		  if($('#addprotector').is(':checked') == false) {protectorPrice = 0 ;protectorAmount = -1 ;protectorID="";} 
+		  if($('#addprotector').is(':checked') == false) {protectorPrice = 0 ;protectorAmount = -1 ;protectorID="";}
 		  if($('#addsheets').is(':checked') == false) {sheetsPrice = 0 ;sheetsAmount = -1 ;sheetsID = "";}
-		  if($('#addadjustable').is(':checked') == false) {adjustablePrice = 0 ;adjustableAmount = -1 ;adjustableID ="";} 
+		  if($('#addadjustable').is(':checked') == false) {adjustablePrice = 0 ;adjustableAmount = -1 ;adjustableID ="";}
 		}
 
 		function calculateTotal (){
@@ -278,12 +278,12 @@ $(document).ready(function(){
           //if white sheets
           if($('#white').is(':checked')){
             sheetsID = m.getAccessoryID(2, sizeIndex);
-            sheetsPrice = m.getAccessoryPrice(2, sizeIndex); 
+            sheetsPrice = m.getAccessoryPrice(2, sizeIndex);
           }
           //if grey sheets
           else if($('#grey').is(':checked')){
             sheetsID = m.getAccessoryID(3, sizeIndex);
-            sheetsPrice = m.getAccessoryPrice(3, sizeIndex); 
+            sheetsPrice = m.getAccessoryPrice(3, sizeIndex);
           }
           sheetsAmount = document.getElementById("sheets-quantity").value ;
         }
@@ -310,7 +310,7 @@ $(document).ready(function(){
 
     //last function called in generateLinks(), updates the UI with all the correct prices and add to cart link
 
-    //called to show/hide the adjustable row, only visible if user selected the 
+    //called to show/hide the adjustable row, only visible if user selected the
     function adjustAdjustableRow (show){
       var style = show == true ? 'block' : 'none' ;
 
@@ -430,29 +430,29 @@ $(document).ready(function(){
 	//	console.log("product id is this: "+mattressID) ;
 	//	console.log("selected coupon test::::   "+coupon);
 	//	console.log("selected coupon discount test::::   "+discount);
-       
+
     }
 
     //# sourceURL=pen.js
     function affirmUpdate (obj) {
-    	
-    	$(".affirm-as-low-as").attr("data-amount", discountedPrice+"00");  
+
+    	$(".affirm-as-low-as").attr("data-amount", discountedPrice+"00");
 
     	if (discountedPrice <= '1000') {
-    	    $(".affirm-as-low-as").attr("data-promo-id","promo_set_pq_1");  
+    	    $(".affirm-as-low-as").attr("data-promo-id","promo_set_pq_1");
     	}
     	else if (discountedPrice <= '1500') {
-    	    $(".affirm-as-low-as").attr("data-promo-id","promo_set_pq_2");  
+    	    $(".affirm-as-low-as").attr("data-promo-id","promo_set_pq_2");
     	}
     	else if (discountedPrice <= '2450') {
-    	    $(".affirm-as-low-as").attr("data-promo-id","promo_set_pq_3");  
-    	}   
+    	    $(".affirm-as-low-as").attr("data-promo-id","promo_set_pq_3");
+    	}
     	else if (discountedPrice > '2451') {
-    	    $(".affirm-as-low-as").attr("data-promo-id","promo_set_pq_4");  
-    	}            
+    	    $(".affirm-as-low-as").attr("data-promo-id","promo_set_pq_4");
+    	}
 
       //refresh the UI
-      affirm.ui.refresh(); 
+      affirm.ui.refresh();
     }
 
     //use this for mini add to cart sections throughout pages where the user only adds the mattress to cart
@@ -560,7 +560,7 @@ $(document).ready(function(){
           //saletext = "$"+discount+" Off";
           //dynamically set the sale text
           //$("#twofree b").text(salenum);
-          //update the rest of the prices on the ui based on the 
+          //update the rest of the prices on the ui based on the
           pillow_price.innerHTML = "$"+m.getAccessoryPrice(1, 0);
           sheets_price.innerHTML = "$"+m.getAccessoryPrice(3, sizeNumber);
           protector_price.innerHTML = "$"+m.getAccessoryPrice(4, sizeNumber);
@@ -587,4 +587,329 @@ $(document).ready(function(){
           linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + mattressID + "," + pillowAmount + "x" + pillowID + "," + foundationID + "," + adjustableID + "," + sheetsAmount + "x" + sheetsID + "," + protectorAmount + "x" + protectorID + "," + "&apply_coupon="+coupon+"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
     }
 
+});
+
+$('.options').click(function(){
+    if(!$(this).is(':checked')) {
+         if (this.id=="addpillow")
+         {
+         	$('#swal-pillow').prop('checked', false);
+         }
+         else if (this.id=="addfoundation")
+         {
+         	$('#swal-pillow').prop('checked', false);
+         }
+         else if (this.id=="addsheets")
+         {
+         	$('#swal-pillow').prop('checked', false);
+         }
+         else if (this.id=="addprotector")
+         {
+         	$('#swal-pillow').prop('checked', false);
+         }
+    }
+    else if($(this).is(':checked')) {
+         if (this.id=="addpillow")
+         {
+			$('#swal-pillow').prop('checked', true);
+         }
+         else if (this.id=="addfoundation")
+         {
+         	$('#swal-foundation').prop('checked', true);
+         }
+         else if (this.id=="addsheets")
+         {
+         	$('#swal-sheets').prop('checked', true);
+         }
+         else if (this.id=="addprotector")
+         {
+         	$('#swal-protector').prop('checked', true);
+         }
+    }
+
+    $('.swal2-input').change(function() {
+      if (!$(this).is(':checked') && $('.swal2-confirm').html() == 'Added to Order'){
+        $('.swal2-confirm').innerHTML('Remove from Order');
+      }
+      else if ($(this).is(':checked') && $('.swal2-confirm').html() == 'Remove from Order'){
+        $('.swal2-confirm').innerHTML('Added to Order');
+      }
+
+    });
+    //on click of the underlined link to show the popup
+    //will either load witht he checkbox checked or unchecked depending if the itme has already been added or not
+    $('#button-holder li a').click(function() {
+
+      var tagID = this.attributes["id"].value;
+
+      //flip between 1 and 0 for the checkboxes on modals
+      function changeValue (value){
+        if (value == 1){return 0;}
+        else {return 1;}
+      }
+
+      if (tagID=="pillow"){
+        //if the pillow has already been checked
+        if ( $('#addpillow').prop('checked') ) {
+          swal({
+            title: "GhostPillow",
+            showCloseButton: true,
+           // input: 'checkbox',
+            html:'<p>GhostPillow’s patent-pending, heat-sensitive Phase Change material adjusts to your body heat to keep your sleep environment cool as a cucumber no matter what time it is.</p><p class="popup-pillow-price">$'+m.getAccessoryPrice(1, 0)+'</p>',
+            inputPlaceholder: 'Add GhostPillow',
+            imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2017/10/pillow-feature-home.png',
+              imageWidth: 400,
+              imageHeight: 200,
+              allowOutsideClick: true,
+              confirmButtonText: "Remove from Order",
+              imageAlt: 'Custom image'
+          }).then(function(result) {
+            if (result.value){
+              if ($('#addpillow').is(':checked')) {
+                  $('#addpillow').click();
+                  $('#addpillow').prop('checked', false);
+                  swal({type: 'success', text: 'Item Removed!'});
+              }
+                else {console.log('modal was dismissed by ${result.dismiss}');}
+            }
+          })
+        }
+        //if the pillow has not already been checked
+        else {
+          swal({
+            title: "GhostPillow",
+            showCloseButton: true,
+           // input: 'checkbox',
+            html:'<p>GhostPillow’s patent-pending, heat-sensitive Phase Change material adjusts to your body heat to keep your sleep environment cool as a cucumber no matter what time it is.</p><p class="popup-pillow-price">$'+m.getAccessoryPrice(1, 0)+'</p>',
+            inputPlaceholder: 'Add GhostPillow',
+            imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2017/10/pillow-feature-home.png',
+              imageWidth: 400,
+              imageHeight: 200,
+              confirmButtonText: "Add to Order",
+              allowOutsideClick: true,
+              imageAlt: 'Custom image'
+          }).then(function(result) {
+            if (result.value){
+                if (!$('#addpillow').is(':checked')) {
+                  $('#addpillow').click();
+                  $('#addpillow').prop('checked', true);
+                  swal({type: 'success', text: 'Added Successfully!'});
+                }
+
+              else {console.log('modal was dismissed by ${result.dismiss}');}
+          }
+          })
+        }
+      }
+
+      else if (tagID=="foundation"){
+        //if the pillow has already been checked
+        if ( $('#addfoundation').prop('checked') ) {
+          swal({
+            title: "GhostBed Foundation",
+            showCloseButton: true,
+           // input: 'checkbox',
+            html:'<p>The GhostBed Foundation is 9” high, made with 100% Canadian Spruce Wood and very supportive to help increase your mattress’s longevity and prevent sagging. The foundation can easily be assembled within minutes. </p><p class="popup-pillow-price">$'+m.getAccessoryPrice(6, sizeNumber)+'</p><p class="popup-size">Size: '+m.getNSize(sizeNumber)+'</p>',
+            inputPlaceholder: 'Add Foundation',
+            imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2018/07/foundation-summer-sale.png',
+              imageWidth: 400,
+              imageHeight: 200,
+              confirmButtonText: "Remove from Order",
+              imageAlt: 'Custom image'
+          }).then(function(result) {
+          if (result.value){
+            if ($('#addfoundation').is(':checked')) {
+              $('#addfoundation').click();
+              $('#addfoundation').prop('checked', false);
+              swal({type: 'success', text: 'Item Removed!'});
+            }
+            else {console.log('modal was dismissed by ${result.dismiss}');}
+
+          }
+          })
+        }
+        //if the pillow has not already been checked
+        else {
+          swal({
+            title: "GhostBed Foundation",
+            showCloseButton: true,
+           // input: 'checkbox',
+            html:'<p>The GhostBed Foundation is 9” high, made with 100% Canadian Spruce Wood and very supportive to help increase your mattress’s longevity and prevent sagging. The foundation can easily be assembled within minutes. </p><p class="popup-pillow-price">$'+m.getAccessoryPrice(6, sizeNumber)+'</p><p class="popup-size">Size: '+m.getNSize(sizeNumber)+'</p>',
+            inputPlaceholder: 'Add GhostPillow',
+            imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2018/07/foundation-summer-sale.png',
+              imageWidth: 400,
+              imageHeight: 200,
+              confirmButtonText: "Add to Order",
+              imageAlt: 'Custom image'
+          }).then(function(result) {
+            if (result.value){
+                if (!$('#addfoundation').is(':checked')) {
+                  $('#addfoundation').click();
+                  $('#addfoundation').prop('checked', true);
+                  swal({type: 'success', text: 'Added Successfully!'});
+                }
+                else {console.log('modal was dismissed by ${result.dismiss}');}
+
+            }
+          })
+        }
+      }
+
+      else if (tagID=="sheets"){
+        //if the pillow has already been checked
+        if ( $('#addsheets').prop('checked') ) {
+          swal({
+            title: "GhostBed Sheets",
+            showCloseButton: true,
+           // input: 'checkbox',
+            html:'<p>The GhostBed Luxury Sheet Set comes with pillow cases, top & fitted sheet - made from premium Supima Cotton and revolutionary Tencel Fiber, with 50% more absorbance than regular cotton, complete with a silky smooth feel.</p><p class="popup-pillow-price">$'+m.getAccessoryPrice(2, sizeNumber)+'</p><p class="popup-size">Size: '+m.getNSize(sizeNumber)+'</p>',
+            inputPlaceholder: 'Add Sheets',
+            imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2018/08/transparent-sheets.png',
+              imageWidth: 400,
+              imageHeight: 200,
+              confirmButtonText: "Remove from Order",
+              imageAlt: 'Custom image'
+          }).then(function(result) {
+          if (result.value){
+            if ($('#addsheets').is(':checked')) {
+              $('#addsheets').click();
+              $('#addsheets').prop('checked', false);
+              swal({type: 'success', text: 'Item Removed!'});
+            }
+            else {console.log('modal was dismissed by ${result.dismiss}');}
+
+          }
+          })
+        }
+        //if the pillow has not already been checked
+        else {
+          swal({
+            title: "GhostBed Sheets",
+            showCloseButton: true,
+           // input: 'checkbox',
+            html:'<p>The GhostBed Luxury Sheet Set comes with pillow cases, top & fitted sheet - made from premium Supima Cotton and revolutionary Tencel Fiber, with 50% more absorbance than regular cotton, complete with a silky smooth feel.</p><p class="popup-pillow-price">$'+m.getAccessoryPrice(2, sizeNumber)+'</p><p class="popup-size">Size: '+m.getNSize(sizeNumber)+'</p>',
+            inputPlaceholder: 'Add Sheets',
+            imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2018/08/transparent-sheets.png',
+              imageWidth: 400,
+              imageHeight: 200,
+              confirmButtonText: "Add to Order",
+              imageAlt: 'Custom image'
+          }).then(function(result) {
+          if (result.value){
+            if (!$('#addsheets').is(':checked')) {
+              $('#addsheets').click();
+              $('#addsheets').prop('checked', true);
+              swal({type: 'success', text: 'Added Successfully!'});
+            }
+            else {console.log('modal was dismissed by ${result.dismiss}');}
+           }
+          })
+        }
+      }
+
+      else if (tagID=="adjustable"){
+        //if the pillow has already been checked
+        if ( $('#addadjustable').prop('checked') ) {
+          swal({
+            title: "GhostBed Adjustable Base",
+            showCloseButton: true,
+           // input: 'checkbox',
+            html:'<p>Complete with full head and foot adjustability, the GhostBed Adjustable Power Base Bed Frame provides infinite ergonomic positions, whisper-like quiet massage technology, under bed LED lighting, USB ports, wireless remote control and more. </p><p class="popup-pillow-price">$'+m.getAccessoryPrice(5, sizeNumber)+'</p><p class="popup-size">Size: '+m.getNSize(sizeNumber)+'</p>',
+            inputPlaceholder: 'Add Adjustable Base',
+            imageUrl: 'https://2wzy7w43us223kywo2jtmttl-wpengine.netdna-ssl.com/images/main_adjustable.png',
+              imageWidth: 400,
+              imageHeight: 200,
+              confirmButtonText: "Remove from Order",
+              imageAlt: 'Custom image'
+          }).then(function(result) {
+            var value =  $("#swal-adjustable").attr('value');
+            if (!$('#swal-adjustable').is(':checked')){value = changeValue(value);}
+
+          if (result.value){
+            if ($('#addadjustable').is(':checked')) {
+              $('#addadjustable').click();
+              $('#addadjustable').prop('checked', false);
+              swal({type: 'success', text: 'Item Removed!'});
+            }
+            else {console.log('modal was dismissed by ${result.dismiss}');}
+          }
+          })
+        }
+        //if the pillow has not already been checked
+        else {
+          swal({
+            title: "GhostBed Adjustable Base",
+            showCloseButton: true,
+           // input: 'checkbox',
+            html:'<p>Complete with full head and foot adjustability, the GhostBed Adjustable Power Base Bed Frame provides infinite ergonomic positions, whisper-like quiet massage technology, under bed LED lighting, USB ports, wireless remote control and more. </p><p class="popup-pillow-price">$'+m.getAccessoryPrice(5, sizeNumber)+'</p><p class="popup-size">Size: '+m.getNSize(sizeNumber)+'</p>',
+            inputPlaceholder: 'Add Adjustable Base',
+            imageUrl: 'https://2wzy7w43us223kywo2jtmttl-wpengine.netdna-ssl.com/images/main_adjustable.png',
+              imageWidth: 400,
+              imageHeight: 200,
+              confirmButtonText: "Add to Order",
+              imageAlt: 'Custom image'
+          }).then(function(result) {
+          if (result.value){
+            if (!$('#addadjustable').is(':checked')) {
+              $('#addadjustable').click();
+              $('#addadjustable').prop('checked', true);
+              swal({type: 'success', text: 'Added Successfully!'});
+            }
+            else {console.log('modal was dismissed by ${result.dismiss}');}
+          }
+          })
+        }
+      }
+
+      else if (tagID=="protector"){
+        //if the pillow has already been checked
+        if ( $('#addprotector').prop('checked') ) {
+          swal({
+            title: "GhostBed Protector",
+            showCloseButton: true,
+           // input: 'checkbox',
+            html:'<p>The GhostBed Mattress Protector is 100% waterproof with cooling features to keep you comfortable throughout the night. The protector offers premium protection, helping your mattress stay clean and dry.</p><p class="popup-pillow-price">$'+m.getAccessoryPrice(4, sizeNumber)+'</p><p class="popup-size">Size: '+m.getNSize(sizeNumber)+'</p>',
+            inputPlaceholder: 'Add Protector',
+            imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2018/08/transparent-protector-set.png',
+              imageWidth: 400,
+              imageHeight: 200,
+              confirmButtonText: "Remove from Order",
+              imageAlt: 'Custom image'
+          }).then(function(result) {
+          if (result.value){
+            if ($('#addprotector').is(':checked')) {
+              $('#addprotector').click();
+              $('#addprotector').prop('checked', false);
+              swal({type: 'success', text: 'Item Removed!'});
+            }
+            else {console.log('modal was dismissed by ${result.dismiss}');}
+          }
+          })
+        }
+        //if the pillow has not already been checked
+        else {
+          swal({
+            title: "GhostBed Protector",
+            showCloseButton: true,
+           // input: 'checkbox',
+            html:'<p>The GhostBed Mattress Protector is 100% waterproof with cooling features to keep you comfortable throughout the night. The protector offers premium protection, helping your mattress stay clean and dry.</p><p class="popup-pillow-price">$'+m.getAccessoryPrice(4, sizeNumber)+'</p><p class="popup-size">Size: '+m.getNSize(sizeNumber)+'</p>',
+            inputPlaceholder: 'Add Protector',
+            imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2018/08/transparent-protector-set.png',
+              imageWidth: 400,
+              imageHeight: 200,
+              confirmButtonText: "Add to Order",
+              imageAlt: 'Custom image'
+          }).then(function(result) {
+          if (result.value){
+            if (!$('#addprotector').is(':checked')) {
+              $('#addprotector').click();
+              $('#addprotector').prop('checked', true);
+              swal({type: 'success', text: 'Added Successfully!'});
+            }
+            else {console.log('modal was dismissed by ${result.dismiss}');}
+          }
+          })
+        }
+      }
+    });
 });
