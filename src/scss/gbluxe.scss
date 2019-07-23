@@ -3929,7 +3929,7 @@ input[data-name="email"] {
   -webkit-transition: background 0.25s linear; }
 
 input[type=checkbox]:checked ~ .check {
-  border: 5px solid #0DFF92; }
+  border:none; }
 
 input[type=checkbox]:checked ~ .check::before {
   background: #8BC34A; }
@@ -3944,7 +3944,6 @@ input[type=checkbox]:checked ~ label {
 
 .signature p {
   text-align: center;
-  font-family: Helvetica, Arial, Sans-Serif;
   font-size: 0.85em;
   color: #AAAAAA; }
 
@@ -3984,7 +3983,6 @@ input[type=checkbox]:checked ~ label {
 
 .alert {
   box-sizing: border-box;
-  background-color: #0DFF92;
   width: 100%;
   position: relative;
   top: 0;
@@ -4108,7 +4106,7 @@ input[type=checkbox]:checked ~ label {
   display: none; }
 
 #sale-sign {
-  background: #4d9fe0e6;
+  background: #34567c;
   text-align: center;
   padding: 10px 10px;
   display: block;
@@ -4117,8 +4115,8 @@ input[type=checkbox]:checked ~ label {
   margin-bottom: 20px;
   font-size: 18px;
   width: 100%;
-  border-radius: 8px;
-  /* font-weight: 600; */
+  border-radius: 6px;
+  font-weight: 400;
   letter-spacing: .04em; }
 
 @media (max-width: 650px) {
@@ -4707,7 +4705,6 @@ input[type=radio]:checked ~ .check::before {
   border: 5px solid #007ec2; }
 
 input[type=checkbox]:checked ~ .check {
-  border: 5px solid #0DFF92;
   background: #1d75bb; }
 
 input[type=checkbox]:checked ~ .check::before {

@@ -960,22 +960,6 @@ label.vhbutton {
 #innovation-pic2 {
   display: none; }
 
-#shop-sect {
-  text-align: left;
-  z-index: 17;
-  /* position: absolute; */
-  right: 33px;
-  border-radius: 19px;
-  height: auto;
-  top: 24px;
-  margin: 15px;
-  padding: 17px;
-  /* border: 2px solid #e6e5e5; */
-  /* box-shadow: -8px 17px 28px -5px rgba(0,0,0,0.26); */
-  width: min-content;
-  background: white;
-  max-width: 490px; }
-
 #main_add_to_cart {
   display: block !important;
   display: block;
@@ -3679,7 +3663,6 @@ body {
   -webkit-transition: background 0.25s linear; }
 
 input[type=checkbox]:checked ~ .check {
-  border: 5px solid #0DFF92;
   background: #1d75bb; }
 
 input[type=checkbox]:checked ~ .check::before {
@@ -3689,12 +3672,12 @@ input[type=checkbox]:checked ~ .check::before {
   mask: url(https://www.ghostbed.com/wp-content/uploads/2018/11/check-alt.svg);
   -webkit-mask-size: cover;
   mask-size: cover;
-  font-weight: 100;
+  font-weight: 900;
   padding: 10px;
   background-color: white;
   padding: 12px;
   font-size: 16px;
-  font-family: FontAwesome; }
+  font-family: $font-awesome-fam; }
 
 input[type=checkbox]:checked ~ label {
   color: $gb-green; }
@@ -3746,7 +3729,6 @@ input[type=checkbox]:checked ~ label {
 
 .alert {
   box-sizing: border-box;
-  background-color: #0DFF92;
   width: 100%;
   position: relative;
   top: 0;

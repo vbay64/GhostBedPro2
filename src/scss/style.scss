@@ -36,11 +36,6 @@ h6 {
     font-family: $font-awesome-fam;
     font-weight: 900 !important;
 }
-#button-holder input[type=checkbox]:checked ~ .check {
-    border: 5px solid #0DFF92;
-    background: #1d75bb;
-}
-
 ul, ol {
     margin: 0 0 1.5em 3em;
     li {

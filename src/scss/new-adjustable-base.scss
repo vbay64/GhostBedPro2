@@ -195,7 +195,6 @@ input[type=radio]:checked ~ .check::before {
   border: 5px solid #007ec2; }
 
 input[type=checkbox]:checked ~ .check {
-  border: 5px solid #0DFF92;
   background: #1d75bb; }
 
 input[type=checkbox]:checked ~ .check::before {
