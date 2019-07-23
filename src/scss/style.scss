@@ -841,8 +841,8 @@ ul.educatelinks li {
 
 
 /* Cart page css*/
-
-#cart-head.header-rwo{background: #F5F5F5;padding:50px 0;margin-top: -30px !important;}
+.nv-single-page-wrap.col {width: 100%;padding: 0 !important;}
+#cart-head.header-rwo{background: #F5F5F5;padding:50px 0;margin-top: 100px !important;}
 #cart-head .header-cart{font-size: 2em;font-weight: 100; margin-bottom: 20px;  line-height: 1.2;}
 #cart-head .header-cart span { font-size: inherit;font-weight: 500; margin-bottom: 10px;}
 #cart-head .header-checkout-btn {margin-bottom: 10px; margin:0 auto; max-width:400px;}
@@ -883,6 +883,7 @@ td.product-remove {
     font-size: 14px !important;
 }
 @media (max-width:768px ){
+  #cart-head.header-rwo { margin-top: 70px!important;}
   .woocommerce table.cart .product-thumbnail, .woocommerce-page #content table.cart .product-thumbnail, .woocommerce-page table.cart .product-thumbnail{display:none !important} .woocommerce-page table.shop_table_responsive tr:nth-child(even) {background: #f5f5f5 } .woocommerce table.shop_table.cart td{background:none!important;} .order-1{order:2;}.col-md-6.col-md-pull-6.col-sm-6.order-1.col-12 {margin: 10px 0;text-align: center;}
   .blog-timeline .right-column {float: none !important; clear: none !important; width: 100%; padding: 15px; margin: 0 auto; margin-top: 0;}
   .woocommerce table.cart .product-thumbnail, .woocommerce-page #content table.cart .product-thumbnail, .woocommerce-page table.cart .product-thumbnail {
@@ -968,6 +969,8 @@ td.product-quantity {
 }
 }
 @media (max-width:425px){
+  #cart-head.header-rwo { margin-top: 100px!important;}
+
   .woocommerce table.shop_table_responsive tr, .woocommerce-page table.shop_table_responsive tr {
     display: table-row;
     height: 150px;
@@ -1047,6 +1050,16 @@ table.shop_table.woocommerce-checkout-review-order-table .product-total {
     /* bottom: 0; */
     vertical-align: bottom;
     z-index: -1;
+}
+@media (max-width:768px){
+#content table.shop_table a.remove {
+    float: right !important;
+    left: 530px;
+    right: 0;
+    top: 25px;
+    position: absolute;
+    text-align: left;
+}
 }
 /*checkout page csss end*
 

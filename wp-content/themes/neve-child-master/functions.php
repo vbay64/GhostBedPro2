@@ -532,14 +532,12 @@ function gb_label_side_by_side_shipping_fields( $fields ) {
 }
 
 
-
-
 /************************************************************************************************
 End for above
 ************************************************************************************************/
 
 /* **********************************************************************************************
-Woocommerce checkout Page remove the order note field athe bottom added at 4:14pm on 7/18/2019
+Woocommerce checkout Page remove the order note and more field athe bottom added at 4:14pm on 7/18/2019
 ************************************************************************************************/
 
 // Hook in
@@ -548,7 +546,7 @@ add_filter( 'woocommerce_checkout_fields' , 'custom_override_checkout_fields' );
 // Our hooked in function - $fields is passed via the filter!
 function custom_override_checkout_fields( $fields ) {
      unset($fields['order']['order_comments']);
-
+		 unset($fields['billing']['billing_country']);
      return $fields;
 }
 /************************************************************************************************
