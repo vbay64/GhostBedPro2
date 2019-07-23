@@ -490,6 +490,14 @@ padding: 0 !important;
   margin: 0 auto;
   padding-bottom: 0px;
 }
+.custom-cart-frame.mattress {
+  max-width:unset !important;
+  width:100%;
+}
+.custom-cart-frame.mattress .custom-cart-pleft {
+  width: auto !important;
+}
+#shop-sect {display:inline-block;}
 .custom-cart-pleft {
   width: inherit;
   vertical-align: top;
