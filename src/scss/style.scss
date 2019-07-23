@@ -30,7 +30,7 @@ h6 {
   font-weight:400;
 }
 .hfg-item-left #secondary-menu, .hfg-item-left .component-wrap, .hfg-item-left .nv-nav-wrap, .hfg-item-left .site-logo {
-    justify-content: flex-end;
+    justify-content: flex-end !important;
 }
 .fa, .far, .fas {
     font-family: $font-awesome-fam;
