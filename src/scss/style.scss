@@ -1047,6 +1047,23 @@ h3#ship-to-different-address span {
         border-bottom: 1px solid #f0f0f0 !important;
         margin-bottom: 20px !important;
     }
+
+    table.shop_table.woocommerce-checkout-review-order-table .product-thumbnail {
+    width: 100px!important;
+}
+.woocommerce .quantity .qty {
+    position: relative;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    right: auto;
+}
+table.shop_table.woocommerce-checkout-review-order-table .product-total {
+    padding: 0!important;
+    position: relative;
+    vertical-align: bottom;
+    z-index: -1;
+}
 /*checkout page csss end*
 
 /* article page css*/
