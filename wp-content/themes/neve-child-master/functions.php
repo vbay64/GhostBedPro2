@@ -531,7 +531,12 @@ function gb_label_side_by_side_shipping_fields( $fields ) {
     return $fields;
 }
 
+function custom_override_checkout_fields( $fields ) {
+unset($fields['billing']['billing_country']);
+return $fields;
+}
 
+add_filter('woocommerce_checkout_fields','custom_override_checkout_fields');
 
 
 /************************************************************************************************
