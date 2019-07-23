@@ -1049,14 +1049,20 @@ h3#ship-to-different-address span {
     }
 
     table.shop_table.woocommerce-checkout-review-order-table .product-thumbnail {
-    width: 100px!important;
+        width: 100px!important;
+        padding: 10px !important;
+    }
+    span.cqoc_product_name {
+    position: relative;
+    top: -15px;
+    left: -10px;
 }
 .woocommerce .quantity .qty {
-    position: relative;
-    left: 0;
-    top: 0;
-    bottom: 0;
-    right: auto;
+  position: relative !important;
+top: -10px !important;
+left: -20px;
+bottom: 0;
+right: auto;
 }
 table.shop_table.woocommerce-checkout-review-order-table .product-total {
     padding: 0!important;
