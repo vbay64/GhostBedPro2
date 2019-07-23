@@ -29,7 +29,7 @@ h6 {
   color: $text-black ;
   font-weight:400;
 }
-.hfg-item-right #secondary-menu {
+.hfg-item-right #secondary-menu, .hfg-item-left .component-wrap {
     justify-content: flex-end !important;
 }
 .fa, .far, .fas {
