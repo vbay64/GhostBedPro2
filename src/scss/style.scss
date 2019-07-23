@@ -876,7 +876,7 @@ table td, table th {
 .woocommerce table.shop_table_responsive tr, .woocommerce-page table.shop_table_responsive tr {
     display: table-row;
 }
-td.product-remove {
+.woocommerce-cart-form td.product-remove {
     position: absolute;
     border: none !important;
     right: 0;
@@ -908,20 +908,20 @@ td.product-remove {
     font-weight: 700;
     float: left;
 }
-td.product-name:before {
+.woocommerce-cart-form td.product-name:before {
     display: none;
 }
 .woocommerce table.shop_table_responsive tr td, .woocommerce-page table.shop_table_responsive tr td {
     text-align: left!important;
 }
-td.product-remove {
+.woocommerce-cart-form td.product-remove {
     position: absolute;
     background: 0 0!important;
     border: none!important;
     right: 0;
     margin-top: 70px!important ;
 }
-td.product-name {
+.woocommerce-cart-form td.product-name {
     position: absolute;
     left: 200px;
     background: none !important;
@@ -931,7 +931,7 @@ td.product-name {
     border: none !important;
     display: block !important;
 }
-td.product-price {
+.woocommerce-cart-form td.product-price {
     position: absolute;
     left: 200px;
     margin: 0 !important;
@@ -940,11 +940,11 @@ td.product-price {
     padding: 0 !important;
     margin-top: -130px !important;
 }
-td.product-price:before {
+.woocommerce-cart-form td.product-price:before {
     content: 'Price:' !important;
     font-size: inherit !important;
 }
-td.product-subtotal {
+.woocommerce-cart-form td.product-subtotal {
     position: absolute;
     left: 200px;
     margin: 0 !important;
@@ -953,7 +953,7 @@ td.product-subtotal {
     padding: 0 !important;
 margin: -100px 0 0 0!important;
 }
-td.product-quantity {
+.woocommerce-cart-form td.product-quantity {
     position: absolute;
     left: 200px;
     margin: 0 !important;
@@ -981,30 +981,30 @@ td.product-quantity {
 .woocommerce #content table.cart .product-thumbnail img, .woocommerce table.cart .product-thumbnail img, .woocommerce-page #content table.cart .product-thumbnail img, .woocommerce-page table.cart .product-thumbnail img {
   width: 100px !important;
 }
-td.product-remove {
+.woocommerce-cart-form td.product-remove {
     margin-top: 45px!important;
     font-size: 14px !important;
 }
-td.product-name {
+.woocommerce-cart-form td.product-name {
     left: 125px;
     margin: -115px 0 0 0!important;
     font-size: 14px !important;
 }
-td.product-price {
+.woocommerce-cart-form td.product-price {
     left: 125px;
     margin-top: -80px !important;
     font-size: 14px !important;
 }
-td.product-price:before {
+.woocommerce-cart-form td.product-price:before {
     content: 'Price:' !important;
     font-size: inherit !important;
 }
-td.product-subtotal {
+.woocommerce-cart-form td.product-subtotal {
     left: 125px;
 margin: -55px 0 0 0!important;
 font-size: 14px !important;
 }
-td.product-quantity {
+.woocommerce-cart-form td.product-quantity {
     left: 125px;
     margin-top: -30px !important;
     font-size: 14px !important;
@@ -1052,14 +1052,20 @@ h3#ship-to-different-address span {
     }
 
     table.shop_table.woocommerce-checkout-review-order-table .product-thumbnail {
-    width: 100px!important;
-}
-.woocommerce .quantity .qty {
+        width: 100px!important;
+        padding: 10px !important;
+    }
+    span.cqoc_product_name {
     position: relative;
-    left: 0;
-    top: 0;
-    bottom: 0;
-    right: auto;
+    top: -15px;
+    left: -10px;
+}
+.woocommerce-checkout-review-order-table .product-name .quantity {
+  position: relative !important;
+top: -10px !important;
+left: -20px;
+bottom: 0;
+right: auto;
 }
 table.shop_table.woocommerce-checkout-review-order-table .product-total {
     padding: 0!important;
@@ -1067,6 +1073,8 @@ table.shop_table.woocommerce-checkout-review-order-table .product-total {
     vertical-align: bottom;
     z-index: -1;
 }
+.woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table tr{
+  border-bottom: 1px solid #f0f0f0 !important;}
 /*checkout page csss end*
 
 /* article page css*/
