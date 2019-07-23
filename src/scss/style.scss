@@ -1047,6 +1047,46 @@ table.shop_table.woocommerce-checkout-review-order-table .product-total {
 }
 /*checkout page csss end*
 
+/* article page css*/
+.edu-subhead {
+    border-left: 3px solid #77bd1e;
+    background-color: #e1e1e1;
+    padding: 10px;
+    margin: 20px 0;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.edu-content {
+    font-size: 18px;
+    line-height: 28px;
+    color: #333;
+}
+
+.education-ghalf {
+    padding: 10px;
+    color: #fff;
+    background: linear-gradient(90deg, #77bd1e 49%, #fff 49%);
+}
+
+.table-grn {
+    background: #76bd1d;
+    border-color: #76bd1d;
+    color: #fff !important;
+}
+.go-left {
+    text-align: left !important;
+}
+.tbl-szm {
+    max-width: 650px;
+}
+a.anchor {
+    display: block;
+    position: relative;
+    top: -150px;
+    visibility: hidden;
+}
+/* article page css end*/
 
 /*=== ?: Media Queries ===*/
 
