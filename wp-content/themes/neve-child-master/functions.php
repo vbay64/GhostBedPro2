@@ -547,6 +547,8 @@ add_filter( 'woocommerce_checkout_fields' , 'custom_override_checkout_fields' );
 function custom_override_checkout_fields( $fields ) {
      unset($fields['order']['order_comments']);
 		 unset($fields['billing']['billing_country']);
+		 unset($fields['shipping']['shipping_country']);
+
      return $fields;
 }
 /************************************************************************************************

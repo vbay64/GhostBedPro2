@@ -1021,46 +1021,32 @@ td.product-quantity {
 /*cart page csss end*
 
 /*checkout page csss*/
-table.shop_table.woocommerce-checkout-review-order-table thead {display: none;}
-.woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table tr, .woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table td, .woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table th {
-border-bottom: 1px solid #f0f0f0 !important;
-    padding: 10px 10px !important;
+.form-row {
+    flex-flow: column;
 }
-table.shop_table.woocommerce-checkout-review-order-table .product-thumbnail {
-    width: 100px !important;
+.woocommerce-checkout #customer_details{border:none !important;}
+.woocommerce form .form-row label {
+    line-height: 1;
 }
-table.shop_table.woocommerce-checkout-review-order-table .quantity {
-    left: 0;
-    top: 0 !important;
+h3#ship-to-different-address span {
+    margin-left: 10px;
 }
-table.shop_table.woocommerce-checkout-review-order-table .product-name {
-    padding: 0 !important;
-    vertical-align: top;
-    margin-top: 0px !important;
+.woocommerce-checkout .woocommerce-shipping-fields h3 {
+    border: none;
+    padding: 0;
 }
-#content table.shop_table a.remove {
-    float: right !important;
-    top: 15px;
-    position: relative;
-    right: -60px;
+.woocommerce-checkout .woocommerce-shipping-fields .woocommerce-shipping-fields__field-wrapper{
+  border: none !important;
 }
-table.shop_table.woocommerce-checkout-review-order-table .product-total {
-    padding: 0 !important;
-    position: relative;
-    /* bottom: 0; */
-    vertical-align: bottom;
-    z-index: -1;
-}
-@media (max-width:768px){
-#content table.shop_table a.remove {
-    float: right !important;
-    left: 530px;
-    right: 0;
-    top: 25px;
-    position: absolute;
-    text-align: left;
-}
-}
+.woocommerce-checkout .woocommerce-shipping-fields {
+    padding: 0;}
+
+    .woocommerce-shipping-fields__field-wrapper h3 {
+        line-height: 2;
+        font-size: 20px;
+        border-bottom: 1px solid #f0f0f0 !important;
+        margin-bottom: 20px !important;
+    }
 /*checkout page csss end*
 
 /* article page css*/
