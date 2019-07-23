@@ -503,12 +503,14 @@ padding: 0 !important;
 h2 {
   font-size: 1.5rem;
 }
+#button-holder .quantity input {display:none;}
 .is-menu-sidebar:before,
 .is-mobile-form-panel:before {
   z-index: 945;
   visibility: visible;
   opacity: 1;
 }
+
 html {
   margin-top: 0 !important;
 }
