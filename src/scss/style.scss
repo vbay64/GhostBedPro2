@@ -1031,7 +1031,22 @@ td.product-quantity {
 h3#ship-to-different-address span {
     margin-left: 10px;
 }
+.woocommerce-checkout .woocommerce-shipping-fields h3 {
+    border: none;
+    padding: 0;
+}
+.woocommerce-checkout .woocommerce-shipping-fields .woocommerce-shipping-fields__field-wrapper{
+  border: none !important;
+}
+.woocommerce-checkout .woocommerce-shipping-fields {
+    padding: 0;}
 
+    .woocommerce-shipping-fields__field-wrapper h3 {
+        line-height: 2;
+        font-size: 20px;
+        border-bottom: 1px solid #f0f0f0 !important;
+        margin-bottom: 20px !important;
+    }
 /*checkout page csss end*
 
 /* article page css*/
