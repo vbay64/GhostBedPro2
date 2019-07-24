@@ -1083,6 +1083,140 @@ table.shop_table.woocommerce-checkout-review-order-table .product-total {
 }
 /*checkout page csss end*
 
+/*Express checkout section on checkout*/
+
+		.ec p {
+		    position: relative;
+		    top: -15px;
+		    background: #FFF;
+		    width: 170px;
+		    margin: 0 auto;
+		    text-align: center;
+		}
+
+		.ec {
+		    border: 1px solid #E0E0E0;
+		    text-align: center !important;
+		    margin-bottom: 60px;
+		}
+
+		hr.ecs {
+		    margin: 0;
+		    position: relative;
+		    top: 55px;
+		    height: 2px;
+		    background: #000;
+		}
+
+		.eco {
+		    font-weight: 900;
+		    background: #fff;
+		    position: relative;
+		    top: 64px;
+		    z-index: 2;
+		    padding: 0 10px;
+		    color: #000;
+		}
+
+		p#wc-stripe-payment-request-button-separator {
+		    display: none !important;
+		}
+
+		div#wc-stripe-payment-request-wrapper {
+		    padding-bottom: 1.5em;
+		}
+
+		.woocommerce-page .woocommerce #order_review {
+		    position: relative;
+		    top: -227px;
+		    left: 50px;
+		    background: #FAFAFA;
+		    border: none;
+		}
+
+		.woocommerce-page .woocommerce #payment {
+		    background: none repeat scroll 0% 0% #fff;
+		}
+
+		.woocommerce-page .woocommerce #payment div.payment_box {
+		    background-color: #fff;
+		}
+
+		.woocommerce-page .woocommerce .woocommerce-error {
+		    position: absolute;
+		    top: 60px;
+		    width: 92% !important;
+		}
+
+		@media(max-width:991px) {
+		    .woocommerce-page .woocommerce #order_review {
+		        position: initial;
+		    }
+		    #paypal_ec_button {
+		        min-width: 58%;
+		    }
+		}
+
+		div#checkout_paypal_message {
+		    display: block !important;
+		    background: none;
+		    margin-top: 0 !IMPORTANT;
+		}
+
+		a.paypal_checkout_button {
+		    padding: 0 !important;
+		}
+
+		body.woocommerce-checkout .woocommerce #checkout_paypal_message #paypal_box_button>div img {
+		    min-width: 100% !important;
+		    width: 250px !important;
+		}
+
+		#paypal_ec_button {
+		    min-width: 79% !important;
+		    max-width: 100%;
+		}
+
+		body.woocommerce-checkout .woocommerce #checkout_paypal_message #paypal_box_button img {
+		    content: url(https://www.ghostbed.com/wp-content/uploads/2019/06/paypal-button.png);
+		    width: 250px !important;
+		    border-radius: 5px;
+		}
+
+		p.checkoutStatus {
+		    display: none;
+		}
+
+		.woocommerce-page .entry-content {
+		    margin: 5em 0 0;
+		}
+
+		div#pay_with_amazon,
+		div#checkout_paypal_message {
+		    float: left;
+		    margin: 0 auto;
+		    width: 50%;
+		    padding: 0 15px !important;
+		}
+
+		#pay_with_amazon img {
+		    content: url(https://www.ghostbed.com/wp-content/uploads/2019/06/amazong-button.png);
+		    border-radius: 5px;
+		    width: 250px !important;
+		}
+
+		.angelleye_smart_button_checkout_top {
+		    min-width: 120px;
+		}
+
+		.paypal-button.paypal-button-shape-rect {
+		    height: 50px;
+		    display: none;
+		}
+		/*Express checkout section on checkout end*/
+
+
+
 /* article page css*/
 .edu-subhead {
     border-left: 3px solid #77bd1e;
