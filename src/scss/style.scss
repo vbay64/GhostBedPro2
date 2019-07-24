@@ -1024,8 +1024,24 @@ font-size: 14px !important;
 /*cart page csss end*
 
 /*checkout page csss*/
+.woocommerce {
+    margin-top: 8%;
+}
 .form-row {
     flex-flow: column;
+}
+.woocommerce-checkout h3 {
+    border-bottom: 1px solid #f0f0f0;
+    padding: 10px 12px;
+    margin-bottom: 30px;
+    background-color: transparent;
+}
+.woocommerce-checkout #neve-checkout-coupon .woocommerce-info {
+    width: 50%;
+    float: left;
+    display: grid;
+    justify-content: center;
+    border: none;
 }
 .woocommerce-checkout #customer_details{border:none !important;}
 .woocommerce form .form-row label {
@@ -1040,6 +1056,9 @@ h3#ship-to-different-address span {
 }
 .woocommerce-checkout .woocommerce-shipping-fields .woocommerce-shipping-fields__field-wrapper{
   border: none !important;
+}
+.woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table thead {
+    display: none;
 }
 .woocommerce-checkout .woocommerce-shipping-fields {
     padding: 0;}
@@ -1099,8 +1118,16 @@ table.shop_table.woocommerce-checkout-review-order-table .product-total {
 		    text-align: center !important;
 		    margin-bottom: 60px;
 		}
+    p.checkoutStatus {
+      display: none;
+        font-size: 10px;
+        width: 100%;
+        position: initial;
+        margin: 0 auto;
+        justify-content: center;
+        text-align: center;
+    }
 
-		
 		/*Express checkout section on checkout end*/
 
 
