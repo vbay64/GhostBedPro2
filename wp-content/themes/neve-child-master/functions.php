@@ -670,13 +670,17 @@ function ouput_closing_div() {
     </div>
     <!-- /.express-section -->';
 }
-add_action( 'woocommerce_before_checkout_billing_form', 'output_opening_div', 1 );
+function new_billing_details(){
+	echo '<h3>Billing Details</h3>';
+}
+add_action( 'woocommerce_before_checkout_billing_form', 'output_opening_div', 2 );
 add_action( 'woocommerce_before_checkout_billing_form', 'ouput_closing_div', 25 );
+add_action( 'woocommerce_before_checkout_billing_form', 'new_billing_details', 32 );
 
 remove_action( 'woocommerce_checkout_before_customer_details', array( WC_Stripe_Payment_Request::instance(), 'display_payment_request_button_html' ), 1 );
 remove_action( 'woocommerce_checkout_before_customer_details', array( WC_Stripe_Payment_Request::instance(), 'display_payment_request_button_separator_html' ), 2 );
 
-add_action( 'woocommerce_before_checkout_billing_form', array( WC_Stripe_Payment_Request::instance(), 'display_payment_request_button_html' ), 10 );
+add_action( 'woocommerce_before_checkout_billing_form', array( WC_Stripe_Payment_Request::instance(), 'display_payment_request_button_html' ), 1 );
 add_action( 'woocommerce_before_checkout_billing_form', array( WC_Stripe_Payment_Request::instance(), 'display_payment_request_button_separator_html' ), 30 );
 
 function move_amazon_pay() {

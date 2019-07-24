@@ -843,7 +843,7 @@ ul.educatelinks li {
 
 /* Cart page css*/
 .nv-single-page-wrap.col {width: 100%;padding: 0 !important;}
-#cart-head.header-rwo{background: #F5F5F5;padding:50px 0;margin-top: 100px !important;}
+#cart-head.header-rwo{background: #F5F5F5;padding:50px 0;}
 #cart-head .header-cart{font-size: 2em;font-weight: 100; margin-bottom: 20px;  line-height: 1.2;}
 #cart-head .header-cart span { font-size: inherit;font-weight: 500; margin-bottom: 10px;}
 #cart-head .header-checkout-btn {margin-bottom: 10px; margin:0 auto; max-width:400px;}
@@ -863,7 +863,7 @@ table td, table th {
     display: table-cell !important;
     text-align: left !important;
 }
-.quantity{position: unset !important;}
+.quantity{display:block !important; position: unset !important;}
 .woocommerce .quantity .qty {
     position: relative;
     left: 0;
@@ -949,7 +949,7 @@ table td, table th {
     border: none !important;
     display: block!important;
     padding: 0 !important;
-margin: -100px 0 0 0!important;
+    margin: -100px 0 0 0!important;
 }
 .woocommerce-cart-form td.product-quantity {
     position: absolute;
@@ -1028,18 +1028,28 @@ font-size: 14px !important;
 .form-row {
     flex-flow: column;
 }
+.woocommerce-checkout h3:first-child {
+    display: none;
+}
+#wc-stripe-payment-request-wrapper {
+    padding-top: 0 !important;
+    margin-bottom: 40px;
+}
+.woocommerce ul#shipping_method li label {
+    float: right;
+    font-size: inherit;
+}
 .woocommerce-checkout h3 {
-    border-bottom: 1px solid #f0f0f0;
-    padding: 10px 12px;
-    margin-bottom: 30px;
-    background-color: transparent;
+    padding: 10px 12px!important;
+    margin-bottom: 30px!important;
+    background-color: transparent!important;
 }
 .woocommerce-checkout #neve-checkout-coupon .woocommerce-info {
     width: 50%;
     float: left;
     display: grid;
     justify-content: center;
-    border: none;
+    border: none !important;
 }
 .woocommerce-checkout #customer_details{border:none !important;}
 .woocommerce form .form-row label {
@@ -1114,7 +1124,6 @@ table.shop_table.woocommerce-checkout-review-order-table .product-total {
 		.ec {
 		    border: 1px solid #E0E0E0;
 		    text-align: center !important;
-		    margin-bottom: 60px;
 		}
     p.checkoutStatus {
       display: none;
