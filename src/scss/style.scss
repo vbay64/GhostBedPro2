@@ -949,7 +949,7 @@ table td, table th {
     border: none !important;
     display: block!important;
     padding: 0 !important;
-margin: -100px 0 0 0!important;
+    margin: -100px 0 0 0!important;
 }
 .woocommerce-cart-form td.product-quantity {
     position: absolute;
@@ -1027,6 +1027,17 @@ font-size: 14px !important;
 }
 .form-row {
     flex-flow: column;
+}
+.woocommerce-checkout h3:first-child {
+    display: none;
+}
+#wc-stripe-payment-request-wrapper {
+    padding-top: 0 !important;
+    margin-bottom: 40px;
+}
+.woocommerce ul#shipping_method li label {
+    float: right;
+    font-size: inherit;
 }
 .woocommerce-checkout h3 {
     padding: 10px 12px!important;
