@@ -645,7 +645,7 @@ $(document).ready(function(){
 $('#button-holder li a').click(function() {
 
   var tagID = this.attributes["id"].value;
-
+    console.log ("it worked") ;
   //flip between 1 and 0 for the checkboxes on modals
   function changeValue (value){
     if (value == 1){return 0;}
