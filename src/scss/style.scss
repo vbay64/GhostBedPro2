@@ -843,7 +843,7 @@ ul.educatelinks li {
 
 /* Cart page css*/
 .nv-single-page-wrap.col {width: 100%;padding: 0 !important;}
-#cart-head.header-rwo{background: #F5F5F5;padding:50px 0;margin-top: 100px !important;}
+#cart-head.header-rwo{background: #F5F5F5;padding:50px 0;}
 #cart-head .header-cart{font-size: 2em;font-weight: 100; margin-bottom: 20px;  line-height: 1.2;}
 #cart-head .header-cart span { font-size: inherit;font-weight: 500; margin-bottom: 10px;}
 #cart-head .header-checkout-btn {margin-bottom: 10px; margin:0 auto; max-width:400px;}
@@ -863,7 +863,7 @@ table td, table th {
     display: table-cell !important;
     text-align: left !important;
 }
-.quantity{position: unset !important;}
+.quantity{display:block !important; position: unset !important;}
 .woocommerce .quantity .qty {
     position: relative;
     left: 0;

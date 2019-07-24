@@ -676,7 +676,7 @@ add_action( 'woocommerce_before_checkout_billing_form', 'ouput_closing_div', 25 
 remove_action( 'woocommerce_checkout_before_customer_details', array( WC_Stripe_Payment_Request::instance(), 'display_payment_request_button_html' ), 1 );
 remove_action( 'woocommerce_checkout_before_customer_details', array( WC_Stripe_Payment_Request::instance(), 'display_payment_request_button_separator_html' ), 2 );
 
-add_action( 'woocommerce_before_checkout_billing_form', array( WC_Stripe_Payment_Request::instance(), 'display_payment_request_button_html' ), 10 );
+add_action( 'woocommerce_before_checkout_billing_form', array( WC_Stripe_Payment_Request::instance(), 'display_payment_request_button_html' ), 28 );
 add_action( 'woocommerce_before_checkout_billing_form', array( WC_Stripe_Payment_Request::instance(), 'display_payment_request_button_separator_html' ), 30 );
 
 function move_amazon_pay() {
