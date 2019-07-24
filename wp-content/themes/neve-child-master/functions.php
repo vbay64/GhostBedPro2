@@ -582,7 +582,7 @@ End for above
 Woocomerce coupon added at 4:59pm on 7/18/2019
 ************************************************************************************************/
 remove_action( 'woocommerce_before_checkout_form', 'woocommerce_checkout_coupon_form');
-//add_action( 'woocommerce_after_checkout_form', 'woocommerce_checkout_coupon_form' );
+add_action( 'woocommerce_after_checkout_form', 'woocommerce_checkout_coupon_form' );
 /**
  * Need the jQuery UI library for dialogs.
  **/
@@ -637,7 +637,7 @@ function gb_wc_show_coupon_js() {
                        }
                        return false;});');
 }
-add_action('woocommerce_before_checkout_form', 'gb_wc_show_coupon_js', 10);
+add_action('woocommerce_after_checkout_form', 'gb_wc_show_coupon_js', 10);
 
 
 /**
@@ -662,27 +662,26 @@ End for above
 Express checkout section  added 7/24/2019 at 10:26am
 ************************************************************************************************/
   function output_opening_div() {
-    echo'<div class="log-out-az" style="display:none;"><a href="/checkout/?amazon_payments_advanced=true&amp;amazon_logout=true" id="amazon-logout">Log out »</a></div>';
-    echo '<div class="ec col-md-7"> <p>Express Checkout</p>';
+    //echo'<div class="log-out-az" style="display:none;"><a href="/checkout/?amazon_payments_advanced=true&amp;amazon_logout=true" id="amazon-logout">Log out »</a></div>';
+    echo '<div class="ec col"> <p>Express Checkout</p>';
 }
 function ouput_closing_div() {
     echo '
-    <span class="eco">OR</span>
-    <hr class="ecs"/></div>
+    </div>
     <!-- /.express-section -->';
 }
-add_action( 'woocommerce_before_checkout_form', 'output_opening_div', 4 );
-add_action( 'woocommerce_before_checkout_form', 'ouput_closing_div', 5 );
+add_action( 'woocommerce_before_checkout_billing_form', 'output_opening_div', 1 );
+add_action( 'woocommerce_before_checkout_billing_form', 'ouput_closing_div', 25 );
 
-remove_action( 'woocommerce_proceed_to_checkout', array( WC_Stripe_Payment_Request::instance(), 'display_payment_request_button_html' ), 1 );
-remove_action( 'woocommerce_proceed_to_checkout', array( WC_Stripe_Payment_Request::instance(), 'display_payment_request_button_separator_html' ), 2 );
+remove_action( 'woocommerce_checkout_before_customer_details', array( WC_Stripe_Payment_Request::instance(), 'display_payment_request_button_html' ), 1 );
+remove_action( 'woocommerce_checkout_before_customer_details', array( WC_Stripe_Payment_Request::instance(), 'display_payment_request_button_separator_html' ), 2 );
 
-add_action( 'woocommerce_before_checkout_form', array( WC_Stripe_Payment_Request::instance(), 'display_payment_request_button_html' ), 1 );
-add_action( 'woocommerce_before_checkout_form', array( WC_Stripe_Payment_Request::instance(), 'display_payment_request_button_separator_html' ), 2 );
+add_action( 'woocommerce_before_checkout_billing_form', array( WC_Stripe_Payment_Request::instance(), 'display_payment_request_button_html' ), 10 );
+add_action( 'woocommerce_before_checkout_billing_form', array( WC_Stripe_Payment_Request::instance(), 'display_payment_request_button_separator_html' ), 24 );
 
 function move_amazon_pay() {
-    remove_action( 'woocommerce_before_checkout_form', array( wc_apa(), 'checkout_message' ), 5 );
-    add_action( 'woocommerce_before_checkout_form', array( wc_apa(), 'checkout_button' ), 4 );
+    remove_action( 'woocommerce_before_checkout_billing_form', array( wc_apa(), 'checkout_message' ), 5 );
+    add_action( 'woocommerce_before_checkout_billing_form', array( wc_apa(), 'checkout_button' ), 4 );
 
 }
 add_action( 'woocommerce_checkout_init', 'move_amazon_pay', 10 );
