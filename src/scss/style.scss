@@ -1031,17 +1031,16 @@ font-size: 14px !important;
     flex-flow: column;
 }
 .woocommerce-checkout h3 {
-    border-bottom: 1px solid #f0f0f0;
-    padding: 10px 12px;
-    margin-bottom: 30px;
-    background-color: transparent;
+    padding: 10px 12px!important;
+    margin-bottom: 30px!important;
+    background-color: transparent!important;
 }
 .woocommerce-checkout #neve-checkout-coupon .woocommerce-info {
     width: 50%;
     float: left;
     display: grid;
     justify-content: center;
-    border: none;
+    border: none !important;
 }
 .woocommerce-checkout #customer_details{border:none !important;}
 .woocommerce form .form-row label {
@@ -1116,7 +1115,6 @@ table.shop_table.woocommerce-checkout-review-order-table .product-total {
 		.ec {
 		    border: 1px solid #E0E0E0;
 		    text-align: center !important;
-		    margin-bottom: 60px;
 		}
     p.checkoutStatus {
       display: none;
