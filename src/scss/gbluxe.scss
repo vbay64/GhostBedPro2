@@ -1197,7 +1197,9 @@ label.vhbutton {
   /* box-shadow: -8px 17px 28px -5px rgba(0,0,0,0.26); */
   width: min-content;
   background: white;
-  max-width: 490px; }
+  max-width: 490px;
+  margin-top: 0;
+  padding-top: 0; }
 
 #shop-sect h1 {
   line-height: 1.3em;
@@ -3360,9 +3362,6 @@ option {
   padding: 10px 0;
   height: auto;
   border-bottom: 1px solid #d8d8d8; }
-
-.iconz span {
-  padding: 0 45px; }
 
 .consumer-reports-section h2 {
   font-size: 50px;
