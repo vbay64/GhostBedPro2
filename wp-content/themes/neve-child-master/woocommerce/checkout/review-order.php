@@ -179,9 +179,6 @@ if ( ! defined( 'ABSPATH' ) ) {
 	/*moves the item remove x at checkout page*/
 	#content table.shop_table a.remove {
 		float: right !important;
-		right: -63px;
-		top: 15px;
-		position: relative;
 	}
 	.cqoc_product_name {
 		margin-bottom: 14px;
