@@ -670,7 +670,7 @@ function ouput_closing_div() {
     </div>
     <!-- /.express-section -->';
 }
-funtion new_billing_details(){
+function new_billing_details(){
 	echo '<h3>Billing Details</h3>';
 }
 add_action( 'woocommerce_before_checkout_billing_form', 'output_opening_div', 2 );
