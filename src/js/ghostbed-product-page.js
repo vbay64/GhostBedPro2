@@ -597,320 +597,322 @@ $(document).ready(function(){
              }
              else if (this.id=="addfoundation")
              {
-             	$('#swal-pillow').prop('checked', false);
+             	$('#swal-foundation').prop('checked', false);
              }
              else if (this.id=="addsheets")
              {
-             	$('#swal-pillow').prop('checked', false);
+             	$('#swal-sheets').prop('checked', false);
              }
              else if (this.id=="addprotector")
              {
-             	$('#swal-pillow').prop('checked', false);
+             	$('#swal-protector').prop('checked', false);
              }
         }
         else if($(this).is(':checked')) {
              if (this.id=="addpillow")
              {
-    			$('#swal-pillow').prop('checked', true);
+    			        $('#swal-pillow').prop('checked', true);
              }
              else if (this.id=="addfoundation")
              {
-             	$('#swal-foundation').prop('checked', true);
+             	 $('#swal-foundation').prop('checked', true);
              }
              else if (this.id=="addsheets")
              {
-             	$('#swal-sheets').prop('checked', true);
+             	  $('#swal-sheets').prop('checked', true);
              }
              else if (this.id=="addprotector")
              {
-             	$('#swal-protector').prop('checked', true);
+             	    $('#swal-protector').prop('checked', true);
              }
         }
-
-        $('.swal2-input').change(function() {
-          if (!$(this).is(':checked') && $('.swal2-confirm').html() == 'Added to Order'){
-            $('.swal2-confirm').innerHTML('Remove from Order');
-          }
-          else if ($(this).is(':checked') && $('.swal2-confirm').html() == 'Remove from Order'){
-            $('.swal2-confirm').innerHTML('Added to Order');
-          }
-
-        });
-        //on click of the underlined link to show the popup
-        //will either load witht he checkbox checked or unchecked depending if the itme has already been added or not
-        $('#button-holder li a').click(function() {
-
-          var tagID = this.attributes["id"].value;
-
-          //flip between 1 and 0 for the checkboxes on modals
-          function changeValue (value){
-            if (value == 1){return 0;}
-            else {return 1;}
-          }
-
-          if (tagID=="pillow"){
-            //if the pillow has already been checked
-            if ( $('#addpillow').prop('checked') ) {
-              swal({
-                title: "GhostPillow",
-                showCloseButton: true,
-               // input: 'checkbox',
-                html:'<p>GhostPillow’s patent-pending, heat-sensitive Phase Change material adjusts to your body heat to keep your sleep environment cool as a cucumber no matter what time it is.</p><p class="popup-pillow-price">$'+m.getAccessoryPrice(1, 0)+'</p>',
-                inputPlaceholder: 'Add GhostPillow',
-                imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2017/10/pillow-feature-home.png',
-                  imageWidth: 400,
-                  imageHeight: 200,
-                  allowOutsideClick: true,
-                  confirmButtonText: "Remove from Order",
-                  imageAlt: 'Custom image'
-              }).then(function(result) {
-                if (result.value){
-                  if ($('#addpillow').is(':checked')) {
-                      $('#addpillow').click();
-                      $('#addpillow').prop('checked', false);
-                      swal({type: 'success', text: 'Item Removed!'});
-                  }
-                    else {console.log('modal was dismissed by ${result.dismiss}');}
-                }
-              })
-            }
-            //if the pillow has not already been checked
-            else {
-              swal({
-                title: "GhostPillow",
-                showCloseButton: true,
-               // input: 'checkbox',
-                html:'<p>GhostPillow’s patent-pending, heat-sensitive Phase Change material adjusts to your body heat to keep your sleep environment cool as a cucumber no matter what time it is.</p><p class="popup-pillow-price">$'+m.getAccessoryPrice(1, 0)+'</p>',
-                inputPlaceholder: 'Add GhostPillow',
-                imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2017/10/pillow-feature-home.png',
-                  imageWidth: 400,
-                  imageHeight: 200,
-                  confirmButtonText: "Add to Order",
-                  allowOutsideClick: true,
-                  imageAlt: 'Custom image'
-              }).then(function(result) {
-                if (result.value){
-                    if (!$('#addpillow').is(':checked')) {
-                      $('#addpillow').click();
-                      $('#addpillow').prop('checked', true);
-                      swal({type: 'success', text: 'Added Successfully!'});
-                    }
-
-                  else {console.log('modal was dismissed by ${result.dismiss}');}
-              }
-              })
-            }
-          }
-
-          else if (tagID=="foundation"){
-            //if the pillow has already been checked
-            if ( $('#addfoundation').prop('checked') ) {
-              swal({
-                title: "GhostBed Foundation",
-                showCloseButton: true,
-               // input: 'checkbox',
-                html:'<p>The GhostBed Foundation is 9” high, made with 100% Canadian Spruce Wood and very supportive to help increase your mattress’s longevity and prevent sagging. The foundation can easily be assembled within minutes. </p><p class="popup-pillow-price">$'+m.getAccessoryPrice(6, sizeNumber)+'</p><p class="popup-size">Size: '+m.getNSize(sizeNumber)+'</p>',
-                inputPlaceholder: 'Add Foundation',
-                imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2018/07/foundation-summer-sale.png',
-                  imageWidth: 400,
-                  imageHeight: 200,
-                  confirmButtonText: "Remove from Order",
-                  imageAlt: 'Custom image'
-              }).then(function(result) {
-              if (result.value){
-                if ($('#addfoundation').is(':checked')) {
-                  $('#addfoundation').click();
-                  $('#addfoundation').prop('checked', false);
-                  swal({type: 'success', text: 'Item Removed!'});
-                }
-                else {console.log('modal was dismissed by ${result.dismiss}');}
-
-              }
-              })
-            }
-            //if the pillow has not already been checked
-            else {
-              swal({
-                title: "GhostBed Foundation",
-                showCloseButton: true,
-               // input: 'checkbox',
-                html:'<p>The GhostBed Foundation is 9” high, made with 100% Canadian Spruce Wood and very supportive to help increase your mattress’s longevity and prevent sagging. The foundation can easily be assembled within minutes. </p><p class="popup-pillow-price">$'+m.getAccessoryPrice(6, sizeNumber)+'</p><p class="popup-size">Size: '+m.getNSize(sizeNumber)+'</p>',
-                inputPlaceholder: 'Add GhostPillow',
-                imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2018/07/foundation-summer-sale.png',
-                  imageWidth: 400,
-                  imageHeight: 200,
-                  confirmButtonText: "Add to Order",
-                  imageAlt: 'Custom image'
-              }).then(function(result) {
-                if (result.value){
-                    if (!$('#addfoundation').is(':checked')) {
-                      $('#addfoundation').click();
-                      $('#addfoundation').prop('checked', true);
-                      swal({type: 'success', text: 'Added Successfully!'});
-                    }
-                    else {console.log('modal was dismissed by ${result.dismiss}');}
-
-                }
-              })
-            }
-          }
-
-          else if (tagID=="sheets"){
-            //if the pillow has already been checked
-            if ( $('#addsheets').prop('checked') ) {
-              swal({
-                title: "GhostBed Sheets",
-                showCloseButton: true,
-               // input: 'checkbox',
-                html:'<p>The GhostBed Luxury Sheet Set comes with pillow cases, top & fitted sheet - made from premium Supima Cotton and revolutionary Tencel Fiber, with 50% more absorbance than regular cotton, complete with a silky smooth feel.</p><p class="popup-pillow-price">$'+m.getAccessoryPrice(2, sizeNumber)+'</p><p class="popup-size">Size: '+m.getNSize(sizeNumber)+'</p>',
-                inputPlaceholder: 'Add Sheets',
-                imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2018/08/transparent-sheets.png',
-                  imageWidth: 400,
-                  imageHeight: 200,
-                  confirmButtonText: "Remove from Order",
-                  imageAlt: 'Custom image'
-              }).then(function(result) {
-              if (result.value){
-                if ($('#addsheets').is(':checked')) {
-                  $('#addsheets').click();
-                  $('#addsheets').prop('checked', false);
-                  swal({type: 'success', text: 'Item Removed!'});
-                }
-                else {console.log('modal was dismissed by ${result.dismiss}');}
-
-              }
-              })
-            }
-            //if the pillow has not already been checked
-            else {
-              swal({
-                title: "GhostBed Sheets",
-                showCloseButton: true,
-               // input: 'checkbox',
-                html:'<p>The GhostBed Luxury Sheet Set comes with pillow cases, top & fitted sheet - made from premium Supima Cotton and revolutionary Tencel Fiber, with 50% more absorbance than regular cotton, complete with a silky smooth feel.</p><p class="popup-pillow-price">$'+m.getAccessoryPrice(2, sizeNumber)+'</p><p class="popup-size">Size: '+m.getNSize(sizeNumber)+'</p>',
-                inputPlaceholder: 'Add Sheets',
-                imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2018/08/transparent-sheets.png',
-                  imageWidth: 400,
-                  imageHeight: 200,
-                  confirmButtonText: "Add to Order",
-                  imageAlt: 'Custom image'
-              }).then(function(result) {
-              if (result.value){
-                if (!$('#addsheets').is(':checked')) {
-                  $('#addsheets').click();
-                  $('#addsheets').prop('checked', true);
-                  swal({type: 'success', text: 'Added Successfully!'});
-                }
-                else {console.log('modal was dismissed by ${result.dismiss}');}
-               }
-              })
-            }
-          }
-
-          else if (tagID=="adjustable"){
-            //if the pillow has already been checked
-            if ( $('#addadjustable').prop('checked') ) {
-              swal({
-                title: "GhostBed Adjustable Base",
-                showCloseButton: true,
-               // input: 'checkbox',
-                html:'<p>Complete with full head and foot adjustability, the GhostBed Adjustable Power Base Bed Frame provides infinite ergonomic positions, whisper-like quiet massage technology, under bed LED lighting, USB ports, wireless remote control and more. </p><p class="popup-pillow-price">$'+m.getAccessoryPrice(5, sizeNumber)+'</p><p class="popup-size">Size: '+m.getNSize(sizeNumber)+'</p>',
-                inputPlaceholder: 'Add Adjustable Base',
-                imageUrl: 'https://2wzy7w43us223kywo2jtmttl-wpengine.netdna-ssl.com/images/main_adjustable.png',
-                  imageWidth: 400,
-                  imageHeight: 200,
-                  confirmButtonText: "Remove from Order",
-                  imageAlt: 'Custom image'
-              }).then(function(result) {
-                var value =  $("#swal-adjustable").attr('value');
-                if (!$('#swal-adjustable').is(':checked')){value = changeValue(value);}
-
-              if (result.value){
-                if ($('#addadjustable').is(':checked')) {
-                  $('#addadjustable').click();
-                  $('#addadjustable').prop('checked', false);
-                  swal({type: 'success', text: 'Item Removed!'});
-                }
-                else {console.log('modal was dismissed by ${result.dismiss}');}
-              }
-              })
-            }
-            //if the pillow has not already been checked
-            else {
-              swal({
-                title: "GhostBed Adjustable Base",
-                showCloseButton: true,
-               // input: 'checkbox',
-                html:'<p>Complete with full head and foot adjustability, the GhostBed Adjustable Power Base Bed Frame provides infinite ergonomic positions, whisper-like quiet massage technology, under bed LED lighting, USB ports, wireless remote control and more. </p><p class="popup-pillow-price">$'+m.getAccessoryPrice(5, sizeNumber)+'</p><p class="popup-size">Size: '+m.getNSize(sizeNumber)+'</p>',
-                inputPlaceholder: 'Add Adjustable Base',
-                imageUrl: 'https://2wzy7w43us223kywo2jtmttl-wpengine.netdna-ssl.com/images/main_adjustable.png',
-                  imageWidth: 400,
-                  imageHeight: 200,
-                  confirmButtonText: "Add to Order",
-                  imageAlt: 'Custom image'
-              }).then(function(result) {
-              if (result.value){
-                if (!$('#addadjustable').is(':checked')) {
-                  $('#addadjustable').click();
-                  $('#addadjustable').prop('checked', true);
-                  swal({type: 'success', text: 'Added Successfully!'});
-                }
-                else {console.log('modal was dismissed by ${result.dismiss}');}
-              }
-              })
-            }
-          }
-
-          else if (tagID=="protector"){
-            //if the pillow has already been checked
-            if ( $('#addprotector').prop('checked') ) {
-              swal({
-                title: "GhostBed Protector",
-                showCloseButton: true,
-               // input: 'checkbox',
-                html:'<p>The GhostBed Mattress Protector is 100% waterproof with cooling features to keep you comfortable throughout the night. The protector offers premium protection, helping your mattress stay clean and dry.</p><p class="popup-pillow-price">$'+m.getAccessoryPrice(4, sizeNumber)+'</p><p class="popup-size">Size: '+m.getNSize(sizeNumber)+'</p>',
-                inputPlaceholder: 'Add Protector',
-                imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2018/08/transparent-protector-set.png',
-                  imageWidth: 400,
-                  imageHeight: 200,
-                  confirmButtonText: "Remove from Order",
-                  imageAlt: 'Custom image'
-              }).then(function(result) {
-              if (result.value){
-                if ($('#addprotector').is(':checked')) {
-                  $('#addprotector').click();
-                  $('#addprotector').prop('checked', false);
-                  swal({type: 'success', text: 'Item Removed!'});
-                }
-                else {console.log('modal was dismissed by ${result.dismiss}');}
-              }
-              })
-            }
-            //if the pillow has not already been checked
-            else {
-              swal({
-                title: "GhostBed Protector",
-                showCloseButton: true,
-               // input: 'checkbox',
-                html:'<p>The GhostBed Mattress Protector is 100% waterproof with cooling features to keep you comfortable throughout the night. The protector offers premium protection, helping your mattress stay clean and dry.</p><p class="popup-pillow-price">$'+m.getAccessoryPrice(4, sizeNumber)+'</p><p class="popup-size">Size: '+m.getNSize(sizeNumber)+'</p>',
-                inputPlaceholder: 'Add Protector',
-                imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2018/08/transparent-protector-set.png',
-                  imageWidth: 400,
-                  imageHeight: 200,
-                  confirmButtonText: "Add to Order",
-                  imageAlt: 'Custom image'
-              }).then(function(result) {
-              if (result.value){
-                if (!$('#addprotector').is(':checked')) {
-                  $('#addprotector').click();
-                  $('#addprotector').prop('checked', true);
-                  swal({type: 'success', text: 'Added Successfully!'});
-                }
-                else {console.log('modal was dismissed by ${result.dismiss}');}
-              }
-              })
-            }
-          }
-        });
     });
+
+
+            $('.swal2-input').change(function() {
+              if (!$(this).is(':checked') && $('.swal2-confirm').html() == 'Added to Order'){
+                $('.swal2-confirm').innerHTML('Remove from Order');
+              }
+              else if ($(this).is(':checked') && $('.swal2-confirm').html() == 'Remove from Order'){
+                $('.swal2-confirm').innerHTML('Added to Order');
+              }
+
+            });
+            //on click of the underlined link to show the popup
+            //will either load witht he checkbox checked or unchecked depending if the itme has already been added or not
+
+});
+$('#button-holder li a').click(function() {
+
+  var tagID = this.attributes["id"].value;
+    console.log ("it worked") ;
+  //flip between 1 and 0 for the checkboxes on modals
+  function changeValue (value){
+    if (value == 1){return 0;}
+    else {return 1;}
+  }
+
+  if (tagID=="pillow"){
+    //if the pillow has already been checked
+    if ( $('#addpillow').prop('checked') ) {
+      swal({
+        title: "GhostPillow",
+        showCloseButton: true,
+       // input: 'checkbox',
+        html:'<p>GhostPillow’s patent-pending, heat-sensitive Phase Change material adjusts to your body heat to keep your sleep environment cool as a cucumber no matter what time it is.</p><p class="popup-pillow-price">$'+m.getAccessoryPrice(1, 0)+'</p>',
+        inputPlaceholder: 'Add GhostPillow',
+        imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2017/10/pillow-feature-home.png',
+          imageWidth: 400,
+          imageHeight: 200,
+          allowOutsideClick: true,
+          confirmButtonText: "Remove from Order",
+          imageAlt: 'Custom image'
+      }).then(function(result) {
+        if (result.value){
+          if ($('#addpillow').is(':checked')) {
+              $('#addpillow').click();
+              $('#addpillow').prop('checked', false);
+              swal({type: 'success', text: 'Item Removed!'});
+          }
+            else {console.log('modal was dismissed by ${result.dismiss}');}
+        }
+      })
+    }
+    //if the pillow has not already been checked
+    else {
+      swal({
+        title: "GhostPillow",
+        showCloseButton: true,
+       // input: 'checkbox',
+        html:'<p>GhostPillow’s patent-pending, heat-sensitive Phase Change material adjusts to your body heat to keep your sleep environment cool as a cucumber no matter what time it is.</p><p class="popup-pillow-price">$'+m.getAccessoryPrice(1, 0)+'</p>',
+        inputPlaceholder: 'Add GhostPillow',
+        imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2017/10/pillow-feature-home.png',
+          imageWidth: 400,
+          imageHeight: 200,
+          confirmButtonText: "Add to Order",
+          allowOutsideClick: true,
+          imageAlt: 'Custom image'
+      }).then(function(result) {
+        if (result.value){
+            if (!$('#addpillow').is(':checked')) {
+              $('#addpillow').click();
+              $('#addpillow').prop('checked', true);
+              swal({type: 'success', text: 'Added Successfully!'});
+            }
+
+          else {console.log('modal was dismissed by ${result.dismiss}');}
+      }
+      })
+    }
+  }
+
+  else if (tagID=="foundation"){
+    //if the pillow has already been checked
+    if ( $('#addfoundation').prop('checked') ) {
+      swal({
+        title: "GhostBed Foundation",
+        showCloseButton: true,
+       // input: 'checkbox',
+        html:'<p>The GhostBed Foundation is 9” high, made with 100% Canadian Spruce Wood and very supportive to help increase your mattress’s longevity and prevent sagging. The foundation can easily be assembled within minutes. </p><p class="popup-pillow-price">$'+m.getAccessoryPrice(6, sizeNumber)+'</p><p class="popup-size">Size: '+m.getNSize(sizeNumber)+'</p>',
+        inputPlaceholder: 'Add Foundation',
+        imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2018/07/foundation-summer-sale.png',
+          imageWidth: 400,
+          imageHeight: 200,
+          confirmButtonText: "Remove from Order",
+          imageAlt: 'Custom image'
+      }).then(function(result) {
+      if (result.value){
+        if ($('#addfoundation').is(':checked')) {
+          $('#addfoundation').click();
+          $('#addfoundation').prop('checked', false);
+          swal({type: 'success', text: 'Item Removed!'});
+        }
+        else {console.log('modal was dismissed by ${result.dismiss}');}
+
+      }
+      })
+    }
+    //if the pillow has not already been checked
+    else {
+      swal({
+        title: "GhostBed Foundation",
+        showCloseButton: true,
+       // input: 'checkbox',
+        html:'<p>The GhostBed Foundation is 9” high, made with 100% Canadian Spruce Wood and very supportive to help increase your mattress’s longevity and prevent sagging. The foundation can easily be assembled within minutes. </p><p class="popup-pillow-price">$'+m.getAccessoryPrice(6, sizeNumber)+'</p><p class="popup-size">Size: '+m.getNSize(sizeNumber)+'</p>',
+        inputPlaceholder: 'Add GhostPillow',
+        imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2018/07/foundation-summer-sale.png',
+          imageWidth: 400,
+          imageHeight: 200,
+          confirmButtonText: "Add to Order",
+          imageAlt: 'Custom image'
+      }).then(function(result) {
+        if (result.value){
+            if (!$('#addfoundation').is(':checked')) {
+              $('#addfoundation').click();
+              $('#addfoundation').prop('checked', true);
+              swal({type: 'success', text: 'Added Successfully!'});
+            }
+            else {console.log('modal was dismissed by ${result.dismiss}');}
+
+        }
+      })
+    }
+  }
+
+  else if (tagID=="sheets"){
+    //if the pillow has already been checked
+    if ( $('#addsheets').prop('checked') ) {
+      swal({
+        title: "GhostBed Sheets",
+        showCloseButton: true,
+       // input: 'checkbox',
+        html:'<p>The GhostBed Luxury Sheet Set comes with pillow cases, top & fitted sheet - made from premium Supima Cotton and revolutionary Tencel Fiber, with 50% more absorbance than regular cotton, complete with a silky smooth feel.</p><p class="popup-pillow-price">$'+m.getAccessoryPrice(2, sizeNumber)+'</p><p class="popup-size">Size: '+m.getNSize(sizeNumber)+'</p>',
+        inputPlaceholder: 'Add Sheets',
+        imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2018/08/transparent-sheets.png',
+          imageWidth: 400,
+          imageHeight: 200,
+          confirmButtonText: "Remove from Order",
+          imageAlt: 'Custom image'
+      }).then(function(result) {
+      if (result.value){
+        if ($('#addsheets').is(':checked')) {
+          $('#addsheets').click();
+          $('#addsheets').prop('checked', false);
+          swal({type: 'success', text: 'Item Removed!'});
+        }
+        else {console.log('modal was dismissed by ${result.dismiss}');}
+
+      }
+      })
+    }
+    //if the pillow has not already been checked
+    else {
+      swal({
+        title: "GhostBed Sheets",
+        showCloseButton: true,
+       // input: 'checkbox',
+        html:'<p>The GhostBed Luxury Sheet Set comes with pillow cases, top & fitted sheet - made from premium Supima Cotton and revolutionary Tencel Fiber, with 50% more absorbance than regular cotton, complete with a silky smooth feel.</p><p class="popup-pillow-price">$'+m.getAccessoryPrice(2, sizeNumber)+'</p><p class="popup-size">Size: '+m.getNSize(sizeNumber)+'</p>',
+        inputPlaceholder: 'Add Sheets',
+        imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2018/08/transparent-sheets.png',
+          imageWidth: 400,
+          imageHeight: 200,
+          confirmButtonText: "Add to Order",
+          imageAlt: 'Custom image'
+      }).then(function(result) {
+      if (result.value){
+        if (!$('#addsheets').is(':checked')) {
+          $('#addsheets').click();
+          $('#addsheets').prop('checked', true);
+          swal({type: 'success', text: 'Added Successfully!'});
+        }
+        else {console.log('modal was dismissed by ${result.dismiss}');}
+       }
+      })
+    }
+  }
+
+  else if (tagID=="adjustable"){
+    //if the pillow has already been checked
+    if ( $('#addadjustable').prop('checked') ) {
+      swal({
+        title: "GhostBed Adjustable Base",
+        showCloseButton: true,
+       // input: 'checkbox',
+        html:'<p>Complete with full head and foot adjustability, the GhostBed Adjustable Power Base Bed Frame provides infinite ergonomic positions, whisper-like quiet massage technology, under bed LED lighting, USB ports, wireless remote control and more. </p><p class="popup-pillow-price">$'+m.getAccessoryPrice(5, sizeNumber)+'</p><p class="popup-size">Size: '+m.getNSize(sizeNumber)+'</p>',
+        inputPlaceholder: 'Add Adjustable Base',
+        imageUrl: 'https://2wzy7w43us223kywo2jtmttl-wpengine.netdna-ssl.com/images/main_adjustable.png',
+          imageWidth: 400,
+          imageHeight: 200,
+          confirmButtonText: "Remove from Order",
+          imageAlt: 'Custom image'
+      }).then(function(result) {
+        var value =  $("#swal-adjustable").attr('value');
+        if (!$('#swal-adjustable').is(':checked')){value = changeValue(value);}
+
+      if (result.value){
+        if ($('#addadjustable').is(':checked')) {
+          $('#addadjustable').click();
+          $('#addadjustable').prop('checked', false);
+          swal({type: 'success', text: 'Item Removed!'});
+        }
+        else {console.log('modal was dismissed by ${result.dismiss}');}
+      }
+      })
+    }
+    //if the pillow has not already been checked
+    else {
+      swal({
+        title: "GhostBed Adjustable Base",
+        showCloseButton: true,
+       // input: 'checkbox',
+        html:'<p>Complete with full head and foot adjustability, the GhostBed Adjustable Power Base Bed Frame provides infinite ergonomic positions, whisper-like quiet massage technology, under bed LED lighting, USB ports, wireless remote control and more. </p><p class="popup-pillow-price">$'+m.getAccessoryPrice(5, sizeNumber)+'</p><p class="popup-size">Size: '+m.getNSize(sizeNumber)+'</p>',
+        inputPlaceholder: 'Add Adjustable Base',
+        imageUrl: 'https://2wzy7w43us223kywo2jtmttl-wpengine.netdna-ssl.com/images/main_adjustable.png',
+          imageWidth: 400,
+          imageHeight: 200,
+          confirmButtonText: "Add to Order",
+          imageAlt: 'Custom image'
+      }).then(function(result) {
+      if (result.value){
+        if (!$('#addadjustable').is(':checked')) {
+          $('#addadjustable').click();
+          $('#addadjustable').prop('checked', true);
+          swal({type: 'success', text: 'Added Successfully!'});
+        }
+        else {console.log('modal was dismissed by ${result.dismiss}');}
+      }
+      })
+    }
+  }
+
+  else if (tagID=="protector"){
+    //if the pillow has already been checked
+    if ( $('#addprotector').prop('checked') ) {
+      swal({
+        title: "GhostBed Protector",
+        showCloseButton: true,
+       // input: 'checkbox',
+        html:'<p>The GhostBed Mattress Protector is 100% waterproof with cooling features to keep you comfortable throughout the night. The protector offers premium protection, helping your mattress stay clean and dry.</p><p class="popup-pillow-price">$'+m.getAccessoryPrice(4, sizeNumber)+'</p><p class="popup-size">Size: '+m.getNSize(sizeNumber)+'</p>',
+        inputPlaceholder: 'Add Protector',
+        imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2018/08/transparent-protector-set.png',
+          imageWidth: 400,
+          imageHeight: 200,
+          confirmButtonText: "Remove from Order",
+          imageAlt: 'Custom image'
+      }).then(function(result) {
+      if (result.value){
+        if ($('#addprotector').is(':checked')) {
+          $('#addprotector').click();
+          $('#addprotector').prop('checked', false);
+          swal({type: 'success', text: 'Item Removed!'});
+        }
+        else {console.log('modal was dismissed by ${result.dismiss}');}
+      }
+      })
+    }
+    //if the pillow has not already been checked
+    else {
+      swal({
+        title: "GhostBed Protector",
+        showCloseButton: true,
+       // input: 'checkbox',
+        html:'<p>The GhostBed Mattress Protector is 100% waterproof with cooling features to keep you comfortable throughout the night. The protector offers premium protection, helping your mattress stay clean and dry.</p><p class="popup-pillow-price">$'+m.getAccessoryPrice(4, sizeNumber)+'</p><p class="popup-size">Size: '+m.getNSize(sizeNumber)+'</p>',
+        inputPlaceholder: 'Add Protector',
+        imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2018/08/transparent-protector-set.png',
+          imageWidth: 400,
+          imageHeight: 200,
+          confirmButtonText: "Add to Order",
+          imageAlt: 'Custom image'
+      }).then(function(result) {
+      if (result.value){
+        if (!$('#addprotector').is(':checked')) {
+          $('#addprotector').click();
+          $('#addprotector').prop('checked', true);
+          swal({type: 'success', text: 'Added Successfully!'});
+        }
+        else {console.log('modal was dismissed by ${result.dismiss}');}
+      }
+      })
+    }
+  }
 });
