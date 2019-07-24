@@ -657,3 +657,36 @@ add_action('woocommerce_review_order_before_payment', 'gb_wc_show_coupon', 10);
 /************************************************************************************************
 End for above
 *********************************************************************************************** */
+
+/************************************************************************************************
+Express checkout section  added 7/24/2019 at 10:26am
+************************************************************************************************/
+  function output_opening_div() {
+    echo'<div class="log-out-az" style="display:none;"><a href="/checkout/?amazon_payments_advanced=true&amp;amazon_logout=true" id="amazon-logout">Log out »</a></div>';
+    echo '<div class="ec col-md-7"> <p>Express Checkout</p>';
+}
+function ouput_closing_div() {
+    echo '
+    <span class="eco">OR</span>
+    <hr class="ecs"/></div>
+    <!-- /.express-section -->';
+}
+add_action( 'woocommerce_before_checkout_form', 'output_opening_div', 4 );
+add_action( 'woocommerce_before_checkout_form', 'ouput_closing_div', 5 );
+
+remove_action( 'woocommerce_proceed_to_checkout', array( WC_Stripe_Payment_Request::instance(), 'display_payment_request_button_html' ), 1 );
+remove_action( 'woocommerce_proceed_to_checkout', array( WC_Stripe_Payment_Request::instance(), 'display_payment_request_button_separator_html' ), 2 );
+
+add_action( 'woocommerce_before_checkout_form', array( WC_Stripe_Payment_Request::instance(), 'display_payment_request_button_html' ), 1 );
+add_action( 'woocommerce_before_checkout_form', array( WC_Stripe_Payment_Request::instance(), 'display_payment_request_button_separator_html' ), 2 );
+
+function move_amazon_pay() {
+    remove_action( 'woocommerce_before_checkout_form', array( wc_apa(), 'checkout_message' ), 5 );
+    add_action( 'woocommerce_before_checkout_form', array( wc_apa(), 'checkout_button' ), 4 );
+
+}
+add_action( 'woocommerce_checkout_init', 'move_amazon_pay', 10 );
+
+/************************************************************************************************
+End for above
+************************************************************************************************/
