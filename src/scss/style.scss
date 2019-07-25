@@ -1119,11 +1119,15 @@ button.ui-button.ui-widget.ui-state-default.ui-corner-all.ui-button-icon-only.ui
 form#ui-id-1 {
     margin-top: 0;
 }
+.woocommerce form.checkout_coupon{
+  padding: 10px !important;
+}
 #show-coupon-form {
     padding: 0 15px;
 }
 a#show-coupon-form {
     color: $gb-green;
+    padding: 0 !important;
 }
 .ui-dialog.ui-widget.ui-widget-content.ui-corner-all.ui-front.coupon-special {
     width: 100% !important;

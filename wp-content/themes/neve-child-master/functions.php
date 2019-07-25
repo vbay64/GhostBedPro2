@@ -693,3 +693,36 @@ add_action( 'woocommerce_checkout_init', 'move_amazon_pay', 10 );
 /************************************************************************************************
 End for above
 ************************************************************************************************/
+
+
+/* **********************************************************************************************
+Icon after order placements button added 7/25/2019 at 10:45am
+************************************************************************************************/
+
+		add_action( 'woocommerce_review_order_after_submit', 'gb_icon_after_order_button', 10 );
+		function gb_icon_after_order_button(){
+			echo '<div id="checkout-iconz" class="row" style="text-align:center;">
+			<br/>
+			<p class="col-12" style="text-align:center;" ><span style="font-weight: bold;">Ships FREE in 24 Hours:</span> Delivered in 2-5 Business Days via FedEx</p>
+			<div class="row">
+			<span class="col-4" >
+				<img alt="101 Night Sleep Trial" src="/dist/images/Vector-Smart-Object.png"><br/>
+				101 Night Sleep Trial
+			</span>
+
+			<span class="col-4">
+				<img alt="20-25 Year Warranty" src="/dist/images/Vector-Smart-Object2.png"><br/>
+				20-25 Year Warranty
+			</span>
+
+			<span class="col-4">
+				<img style="height: 33px;" alt="Free Shipping" src="/dist/images/Vector-Smart-Object3.png"><br/>
+				Free Shipping
+			</span>
+			</div>
+		</div>';
+		}
+
+/* **********************************************************************************************
+End for above
+************************************************************************************************/
