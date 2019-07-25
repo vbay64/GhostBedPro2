@@ -21,7 +21,7 @@ a.gb_main_bc_info_btn:hover {
   box-shadow: none; }
 
 /*Colors end*/
-.max-w {
+.page-id-42155 .max-w {
   max-width: 1200px;
   margin: 0 auto;
   text-align: center; }
@@ -33,15 +33,27 @@ a.gb_main_bc_info_btn:hover {
 #gbl_faqs,
 #gbl_reviews {
   padding: 75px 0px; }
+.page-id-42155 #gbl_faqs{
+  margin:0;
+}
+.webp #gb_main_header_contact{
+  background: url(/dist/images/Video-gallery-background.webp);
+
+}
+
+.no-webp #gb_main_header_contact{
+  background: url(/dist/images/Video-gallery-background.jpg);
+}
 
 #gb_main_header_contact {
-  text-align: left;
-  background: url(/wp-content/uploads/2018/11/Video-gallery-background.jpg);
-  padding: 100px 0;
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center;
-  color: #fff; }
+    text-align: left;
+    padding: 100px 0;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+    background-position: center !important;
+    color: #fff;
+    margin-top: 100px;
+}
 
 #gb_main_header_contact h1,
 #gb_main_header_contact p {
@@ -86,7 +98,8 @@ a.gb_main_bc_info_btn:hover {
   font-weight: 400;
   text-transform: lowercase;
   font-size: 14px;
-  vertical-align: top; }
+  vertical-align: top;
+    color: #fff; }
 
 .gb_main_bc_info_btn_l {
   width: 100%;
@@ -123,7 +136,7 @@ input.wpcf7-form-control.wpcf7-submit.contact-send {
   width: 100%;
   font-size: 25px;
   font-weight: 500;
-  margin-top: -50px; }
+  margin-top: 0px; }
 
 input.contact-send[type="button"],
 input.contact-send[type="submit"] {
@@ -131,7 +144,9 @@ input.contact-send[type="submit"] {
 
 input.contact-send[type="submit"]:hover {
   background-color: #76bd1d; }
-
+  .wpcf7-form-control-wrap {
+      left: 0 !important;
+  }
 #review h2 {
   font-size: 19px;
   margin-bottom: 5px;
