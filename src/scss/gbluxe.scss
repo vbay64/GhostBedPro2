@@ -3511,16 +3511,6 @@ option {
   width: fit-content;
   max-width: 1400px !important; }
 
-.how-made-section div p {
-  position: absolute;
-  width: 385px;
-  z-index: 999;
-  font-size: 15px;
-  letter-spacing: 0.04em;
-  text-align: left;
-  color: $gb-black !important;
-  margin: 0 auto; }
-
 #one {
   top: -29px;
   left: -60px; }
@@ -4481,9 +4471,7 @@ label {
     left: 24px; }
   #one {
     top: -115px;
-    left: 3px; }
-  .how-made-section div p {
-    width: 222px; } }
+    left: 3px; }}
 
 @media (max-width: 650px) {
   .deep-sleep p {
