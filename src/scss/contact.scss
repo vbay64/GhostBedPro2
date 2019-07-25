@@ -21,7 +21,7 @@ a.gb_main_bc_info_btn:hover {
   box-shadow: none; }
 
 /*Colors end*/
-.max-w {
+.page-id-42155 .max-w {
   max-width: 1200px;
   margin: 0 auto;
   text-align: center; }
@@ -33,10 +33,20 @@ a.gb_main_bc_info_btn:hover {
 #gbl_faqs,
 #gbl_reviews {
   padding: 75px 0px; }
+.page-id-42155 #gbl_faqs{
+  margin:0;
+}
+.webp #gb_main_header_contact{
+  background: url(/dist/images/Video-gallery-background.webp);
+
+}
+
+.no-webp #gb_main_header_contact{
+  background: url(/dist/images/Video-gallery-background.jpg);
+}
 
 #gb_main_header_contact {
   text-align: left;
-  background: url(/wp-content/uploads/2018/11/Video-gallery-background.jpg);
   padding: 100px 0;
   background-repeat: no-repeat;
   background-size: cover;
@@ -86,7 +96,8 @@ a.gb_main_bc_info_btn:hover {
   font-weight: 400;
   text-transform: lowercase;
   font-size: 14px;
-  vertical-align: top; }
+  vertical-align: top;
+    color: #fff; }
 
 .gb_main_bc_info_btn_l {
   width: 100%;
@@ -131,7 +142,9 @@ input.contact-send[type="submit"] {
 
 input.contact-send[type="submit"]:hover {
   background-color: #76bd1d; }
-
+  .wpcf7-form-control-wrap {
+      left: 0 !important;
+  }
 #review h2 {
   font-size: 19px;
   margin-bottom: 5px;
