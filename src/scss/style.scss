@@ -1134,7 +1134,7 @@ a#show-coupon-form {
     padding: 0 15px;
 }
 .woocommerce-checkout #payment {
-    background: none repeat scroll 0% 0% #FAFAFA;
+    background:#FAFAFA !important;
 }
 .woocommerce-page .woocommerce #payment div.payment_box {
     background-color: #ECECEC;
@@ -1207,7 +1207,17 @@ li.wc_payment_method.payment_method_stripe {
         justify-content: center;
         text-align: center;
     }
-
+    .woocommerce #checkout_paypal_message #paypal_box_button img {
+        content: url(https://www.ghostbed.com/wp-content/uploads/2019/06/paypal-button.png);
+    }
+    #pay_with_amazon img {
+		    content: url(https://www.ghostbed.com/wp-content/uploads/2019/06/amazong-button.png);
+		    border-radius: 5px;
+		    width: 250px !important;
+		}
+    .woocommerce-checkout #neve-checkout-coupon .woocommerce-info{
+      background: transparent !important;
+    }
 		/*Express checkout section on checkout end*/
 
 
