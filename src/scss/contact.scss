@@ -46,12 +46,14 @@ a.gb_main_bc_info_btn:hover {
 }
 
 #gb_main_header_contact {
-  text-align: left;
-  padding: 100px 0;
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center;
-  color: #fff; }
+    text-align: left;
+    padding: 100px 0;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+    background-position: center !important;
+    color: #fff;
+    margin-top: 100px;
+}
 
 #gb_main_header_contact h1,
 #gb_main_header_contact p {
@@ -134,7 +136,7 @@ input.wpcf7-form-control.wpcf7-submit.contact-send {
   width: 100%;
   font-size: 25px;
   font-weight: 500;
-  margin-top: -50px; }
+  margin-top: 0px; }
 
 input.contact-send[type="button"],
 input.contact-send[type="submit"] {
