@@ -4203,6 +4203,17 @@ label {
 #mobile {
   display: none; }
 
+.how-made-section div p {
+    position: absolute;
+    width: 385px;
+    z-index: 999;
+    font-size: 15px;
+    letter-spacing: 0.04em;
+    text-align: left;
+    color: #333 !important;
+    margin: 0 auto;
+}
+
 @media (max-width: 1325px) {
   #two {
     top: -48px;
