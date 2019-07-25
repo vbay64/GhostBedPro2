@@ -38,19 +38,22 @@ a.gb_main_bc_info_btn:hover {
 }
 .webp #gb_main_header_contact{
   background: url(/dist/images/Video-gallery-background.webp);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
 
 }
 
 .no-webp #gb_main_header_contact{
   background: url(/dist/images/Video-gallery-background.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
 }
 
 #gb_main_header_contact {
     text-align: left;
     padding: 100px 0;
-    background-repeat: no-repeat !important;
-    background-size: cover !important;
-    background-position: center !important;
     color: #fff;
     margin-top: 100px;
 }
