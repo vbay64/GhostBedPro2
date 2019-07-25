@@ -31,7 +31,7 @@ span,
 strong {
   font-size: inherit; }
 
-h2 {
+.row.max-w h2 {
   font-size: 3.5em;
   line-height: 1; }
 
@@ -410,6 +410,7 @@ div#bundle_icons img {
   color: $gb-green;
   margin-right: 10px; }
 
+
 /* == The GhostBed Comfort Bundles Css End == */
 /* == The GhostBed Bundles Css == */
 #bundle_the_ghostbed .col-md-4 {
@@ -423,7 +424,8 @@ div#bundle_icons img {
 
 #bundle_the_ghostbed li:before {
   content: "\f058";
-  font-family: fontawesome;
+  font-family: $font-awesome-fam;
+  font-weight: 900;
   color: $gb-green;
   margin-right: 10px; }
 
