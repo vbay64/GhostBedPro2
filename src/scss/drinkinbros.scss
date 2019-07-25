@@ -5,7 +5,7 @@
 
 // Custom Media Query Variables
 
-
+#d-bros {
 .hero-header {
   height: 460px;
   margin-top: 30px; }
@@ -194,66 +194,7 @@ label {
 p {
   margin-bottom: 0; }
 
-@media screen and (max-width: 580px) {
-  #thisrow {
-    width: 100% !important; }
-  #dude-with-gun {
-    left: 0 !important;
-    width: auto;
-    height: 333px; }
-  .top .top-content {
-    margin-left: auto;
-    width: 302px;
-    bottom: 237px; }
-  .out-holder {
-    width: auto;
-    padding: 0 15px; }
-  #go-btn {
-    width: 100%;
-    padding-bottom: 55px;
-    position: relative;
-    padding-right: 0;
-    padding-left: 0; }
-  .top .top-content p {
-    padding-bottom: 25px; }
-  #title-span {
-    font-size: 50px !important; }
-  .middle-content {
-    width: 100%; }
-  .middle-content p:first-of-type {
-    font-size: 43px;
-    line-height: 1.1em; }
-  .middle-content p:nth-of-type(2) {
-    font-size: 50px;
-    line-height: 1.1em; }
-  .middle-content p:nth-of-type(3) {
-    font-size: 42px !important;
-    line-height: 42px;
-    margin-bottom: 7px; }
-  .middle-content p:nth-of-type(4) {
-    font-size: 45px !important;
-    line-height: 1.1em;
-    margin-top: 13px;
-    margin-bottom: 18px; }
-  #bonus {
-    bottom: -15px !important; } }
 
-@media screen and (max-width: 861px) {
-  .top p {
-    font-size: 40px;
-    line-height: 1.1em; }
-  .white-bar {
-    width: auto; }
-  .item {
-    margin-bottom: 0;
-    display: block !important;
-    padding: 0 5px !important;
-    height: auto;
-    line-height: 32px; } }
-
-@media (max-width: 991px) {
-  #qualify-btn {
-    margin-top: 35px; } }
 
 .close {
   opacity: 1 !important; }
@@ -669,15 +610,17 @@ div#lb-Fourthsection h2 {
 
 .carousel-inner .prev {
   left: -33.333%; }
-
+}
 /* Logo Style end  */
 /* Media Q Style */
 @media (max-width: 1024px) {
+    #d-bros {
   .lcd-cr h2,
   .lcd-cr h2 span {
-    font-size: 40px; } }
+    font-size: 40px; } } }
 
 @media (max-width: 768px) {
+    #d-bros {
   .lcd-cr h2,
   .lcd-cr h2 span {
     text-align: center;
@@ -687,54 +630,26 @@ div#lb-Fourthsection h2 {
     font-weight: 700; }
   .lcd-cr p {
     text-align: center;
-    margin-bottom: 5px; } }
+    margin-bottom: 5px; } } }
 
-@media all and (max-width: 425px) {
-  #lb-Mainheader {
-    padding: 50px 0; }
-  .lb-title-holder h1 {
-    font-size: 54px !important; }
-  #lcd-logo .item img {
-    margin: 0 auto; }
-  .logo-slide.cloneditem-1 {
-    display: block; }
-  #lcd-logo .col-xs-12 {
-    width: 100%; }
-  .logo-slide .col-xs-12 {
-    width: 100%; }
-  .carousel-inner .active.left {
-    left: -100%; }
-  .carousel-inner .active.right {
-    left: 100%; }
-  .carousel-inner .next {
-    left: 100%; }
-  .carousel-inner .prev {
-    left: -100%; }
-  #lb-Fourthsection .col-md-4 {
-    padding-bottom: 25px; } }
-
-@media all and (max-width: 375px) {
-  .col-xs-12 {
-    width: 100%; }
-  #lcd-logo .item img {
-    margin: 0 0%; }
-  .logo-slide .cloneditem-1 {
-    display: none; }
-  .carousel-inner .active.left {
-    left: -100%; }
-  .carousel-inner .active.right {
-    left: 100%; }
-  .carousel-inner .next {
-    left: 100%; }
-  .carousel-inner .prev {
-    left: -100%; } }
-
-@media all and (min-width: 768px) {
-  .logo-slide .cloneditem-1,
-  .logo-slide .cloneditem-2 {
-    display: block; } }
-
+@media screen and (max-width: 1024px) {
+    #d-bros {
+              /*gbl report Section Css */
+              #gbl_report {
+                height: 100px; }
+              .gbl_r_logo {
+                top: -20px; }
+              .gbl_r_title {
+                font-size: 1.8em;
+                padding-top: 10px; }
+              .gbl_r_btn {
+                color: #76bd1e;
+                text-align: center !important;
+                padding-left: 0;
+                padding: 0;
+                float: none; } } }
 @media all and (min-width: 992px) {
+    #d-bros {
   .logo-slide .cloneditem-3,
   .logo-slide .cloneditem-4,
   .logo-slide .cloneditem-5 {
@@ -746,25 +661,9 @@ div#lb-Fourthsection h2 {
   .carousel-inner .next {
     left: 16.666%; }
   .carousel-inner .prev {
-    left: -16.666%; } }
-
-@media screen and (max-width: 1024px) {
-  /*gbl report Section Css */
-  #gbl_report {
-    height: 100px; }
-  .gbl_r_logo {
-    top: -20px; }
-  .gbl_r_title {
-    font-size: 1.8em;
-    padding-top: 10px; }
-  .gbl_r_btn {
-    color: #76bd1e;
-    text-align: center !important;
-    padding-left: 0;
-    padding: 0;
-    float: none; } }
-
+    left: -16.666%; } } }
 @media screen and (min-width: 992px) and (max-width: 1121px) {
+    #d-bros {
   .gbl_r_title {
     font-size: 1.7em;
     padding-top: 0px;
@@ -773,14 +672,19 @@ div#lb-Fourthsection h2 {
     padding: 0;
     text-align: center;
     float: none;
-    padding-left: 0; } }
-
+    padding-left: 0; } } }
 @media screen and (min-width: 769px) and (max-width: 991px) {
+    #d-bros {
   #gbl_report {
     height: 160px;
-    text-align: center; } }
-
+    text-align: center; } } }
+@media all and (min-width: 768px) {
+    #d-bros {
+      .logo-slide .cloneditem-1,
+      .logo-slide .cloneditem-2 {
+        display: block; } } }
 @media screen and (max-width: 768px) {
+    #d-bros {
   /*gbl report Section Css */
   #gbl_report {
     height: 150px;
@@ -796,16 +700,79 @@ div#lb-Fourthsection h2 {
     text-align: center !important;
     padding-left: 0;
     padding: 0;
-    float: none; }
-  /*gbl report Section Css end*/ }
+    float: none; } } }
 
+
+  @media screen and (max-width: 861px) {
+      #d-bros {
+    .top p {
+      font-size: 40px;
+      line-height: 1.1em; }
+    .white-bar {
+      width: auto; }
+    .item {
+      margin-bottom: 0;
+      display: block !important;
+      padding: 0 5px !important;
+      height: auto;
+      line-height: 32px; } } }
+
+  @media (max-width: 991px) {
+      #d-bros {
+    #qualify-btn {
+      margin-top: 35px; } } }
+  @media screen and (max-width: 580px) {
+      #d-bros {
+  #thisrow {
+    width: 100% !important; }
+  #dude-with-gun {
+    left: 0 !important;
+    width: auto;
+    height: 333px; }
+  .top .top-content {
+    margin-left: auto;
+    width: 302px;
+    bottom: 237px; }
+  .out-holder {
+    width: auto;
+    padding: 0 15px; }
+  #go-btn {
+    width: 100%;
+    padding-bottom: 55px;
+    position: relative;
+    padding-right: 0;
+    padding-left: 0; }
+  .top .top-content p {
+    padding-bottom: 25px; }
+  #title-span {
+    font-size: 50px !important; }
+  .middle-content {
+    width: 100%; }
+  .middle-content p:first-of-type {
+    font-size: 43px;
+    line-height: 1.1em; }
+  .middle-content p:nth-of-type(2) {
+    font-size: 50px;
+    line-height: 1.1em; }
+  .middle-content p:nth-of-type(3) {
+    font-size: 42px !important;
+    line-height: 42px;
+    margin-bottom: 7px; }
+  .middle-content p:nth-of-type(4) {
+    font-size: 45px !important;
+    line-height: 1.1em;
+    margin-top: 13px;
+    margin-bottom: 18px; }
+  #bonus {
+    bottom: -15px !important; } } }
 @media screen and (min-width: 577px) and (max-width: 767px) {
+    #d-bros {
   #gbl_report .col-md-10.col-sm-8 {
     width: 70%;
     float: left;
-    font-size: 80%; } }
-
+    font-size: 80%; } } }
 @media screen and (max-width: 576px) {
+    #d-bros {
   /*gbl report Section Css */
   #gbl_report {
     height: 100%;
@@ -818,4 +785,44 @@ div#lb-Fourthsection h2 {
     border: none; }
   .gbl_r_title {
     font-size: 1.6em !important;
-    line-height: 1.2; } }
+    line-height: 1.2; } } }
+@media all and (max-width: 425px) {
+  #d-bros {
+      #lb-Mainheader {
+        padding: 50px 0; }
+      .lb-title-holder h1 {
+        font-size: 54px !important; }
+      #lcd-logo .item img {
+        margin: 0 auto; }
+      .logo-slide.cloneditem-1 {
+        display: block; }
+      #lcd-logo .col-xs-12 {
+        width: 100%; }
+      .logo-slide .col-xs-12 {
+        width: 100%; }
+      .carousel-inner .active.left {
+        left: -100%; }
+      .carousel-inner .active.right {
+        left: 100%; }
+      .carousel-inner .next {
+        left: 100%; }
+      .carousel-inner .prev {
+        left: -100%; }
+      #lb-Fourthsection .col-md-4 {
+        padding-bottom: 25px; } } }
+@media all and (max-width: 375px) {
+  #d-bros {
+      .col-xs-12 {
+        width: 100%; }
+      #lcd-logo .item img {
+        margin: 0 0%; }
+      .logo-slide .cloneditem-1 {
+        display: none; }
+      .carousel-inner .active.left {
+        left: -100%; }
+      .carousel-inner .active.right {
+        left: 100%; }
+      .carousel-inner .next {
+        left: 100%; }
+      .carousel-inner .prev {
+        left: -100%; } } }
