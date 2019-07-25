@@ -1018,7 +1018,7 @@ font-size: 14px !important;
 
 @media (max-width:375px){#cart-head .header-checkout-btn .checkout-button.button.alt.wc-forward {font-size: .9em;}}
 
-.page-id-143 .woocommerce {
+.page-id-13 .woocommerce {
     margin-top: 5%;
 }
 /*cart page csss end*
@@ -1113,6 +1113,70 @@ table.shop_table.woocommerce-checkout-review-order-table .product-total {
 .woocommerce-checkout-review-order-table th {
     width: 100px;
 }
+button.ui-button.ui-widget.ui-state-default.ui-corner-all.ui-button-icon-only.ui-dialog-titlebar-close, .ui-dialog-titlebar.ui-widget-header.ui-corner-all.ui-helper-clearfix {
+    display: none !important;
+}
+form#ui-id-1 {
+    margin-top: 0;
+}
+#show-coupon-form {
+    padding: 0 15px;
+}
+a#show-coupon-form {
+    color: $gb-green;
+}
+.ui-dialog.ui-widget.ui-widget-content.ui-corner-all.ui-front.coupon-special {
+    width: 100% !important;
+    padding: 0 15px;
+}
+.woocommerce-checkout #payment {
+    background: none repeat scroll 0% 0% #FAFAFA;
+}
+.woocommerce-page .woocommerce #payment div.payment_box {
+    background-color: #ECECEC;
+}
+.woocommerce-checkout #payment div.payment_box input.input-text {
+    background: #fff;
+}
+.woocommerce-checkout #payment ul.payment_methods li img {
+    width: 100px;
+    vertical-align: inherit;
+    padding: 0;
+    margin: 0;
+}
+li.wc_payment_method.payment_method_stripe {
+    display: none !important;
+}//to remove stripe payment
+
+.woocommerce-checkout input[type='radio']:after {
+    width: 20px;
+    height: 20px;
+    border-radius: 15px;
+    top: -2px;
+    left: -1px;
+    position: relative;
+    background-color: #fff;
+    content: '';
+    display: inline-block;
+    visibility: visible;
+    border: 2px solid #989898;
+}
+
+.woocommerce-checkout input[type='radio']:checked:after {
+    width: 20px;
+    height: 20px;
+    border-radius: 15px;
+    top: -2px;
+    left: -1px;
+    position: relative;
+    background-color: #76bd1c;
+    content: '';
+    display: inline-block;
+    visibility: visible;
+    border: 2px solid #76bd1c;
+    box-shadow: inset 0px 0px 0 3px #fff;
+}
+
 /*checkout page csss end*
 
 /*Express checkout section on checkout*/
