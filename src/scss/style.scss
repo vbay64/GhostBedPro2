@@ -1024,9 +1024,13 @@ font-size: 14px !important;
 /*cart page csss end*
 
 /*checkout page csss*/
-.page-id-14 .woocommerce {
-    margin-top: 10%;
+.page-id-14 .nv-content-wrap.entry-content {
+    margin-top: 150px;
 }
+@media (max-width:768px){.page-id-14 .nv-content-wrap.entry-content {
+    margin-top: 100px;
+}}
+
 .form-row {
     flex-flow: column;
 }
@@ -1207,7 +1211,7 @@ li.wc_payment_method.payment_method_stripe {
     text-align: center;
 }
 .woocommerce-info.info.wc-amazon-payments-advanced-info, .checkoutStatus {
-    font-size: 14px;
+    font-size: 14px !important;
     line-height: 1;
 }
     .woocommerce #checkout_paypal_message #paypal_box_button img {
