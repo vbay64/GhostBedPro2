@@ -1199,21 +1199,27 @@ li.wc_payment_method.payment_method_stripe {
 		    text-align: center !important;
 		}
     p.checkoutStatus {
-      display: none;
-        font-size: 10px;
-        width: 100%;
-        position: initial;
-        margin: 0 auto;
-        justify-content: center;
-        text-align: center;
-    }
+    width: 100%;
+    position: initial;
+    margin: 0 auto;
+    -webkit-box-pack: center;
+    justify-content: center;
+    text-align: center;
+}
+.woocommerce-info.info.wc-amazon-payments-advanced-info, .checkoutStatus {
+    font-size: 14px;
+    line-height: 1;
+}
     .woocommerce #checkout_paypal_message #paypal_box_button img {
         content: url(https://www.ghostbed.com/wp-content/uploads/2019/06/paypal-button.png);
+        width: 250px !important;
+
     }
     #pay_with_amazon img {
 		    content: url(https://www.ghostbed.com/wp-content/uploads/2019/06/amazong-button.png);
 		    border-radius: 5px;
 		    width: 250px !important;
+        max-height: none !important;
 		}
     .woocommerce-checkout #neve-checkout-coupon .woocommerce-info{
       background: transparent !important;
