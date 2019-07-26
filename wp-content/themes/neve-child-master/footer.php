@@ -165,7 +165,7 @@ do_action( 'neve_before_primary_end' );
                     <div class="col-md-12 col-sm-12 col-6">
                         <ul class="gb-footer-menu gb-adjst">
                             <li>
-                                <a href="/mattress-design-innovation/" title="101 Night Risk Free Sleep Trial">101-Night
+                                <a href="/101-night-sleep-trial/" title="101 Night Risk Free Sleep Trial">101-Night
                                     Sleep Trial</a>
                             </li>
                             <li>

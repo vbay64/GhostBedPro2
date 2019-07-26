@@ -1480,7 +1480,7 @@ a.anchor {
 
 /*The ghoststory*/
 .blog-timeline .th-timeline-line {
-    height: 472%;
+    height: 342%;
         top: auto !important;
 }
 
@@ -1499,11 +1499,12 @@ a.anchor {
 
 .mdi-inter-space h1{
   font-size: 38px;
-  font-weight: 200;
+  font-weight: 300;
   letter-spacing: -0.05em;
   line-height: 60px;
 }
-.mdi-inter-space h1 span{    font-size: 40px;
+.mdi-inter-space h1 span{
+    font-size: 40px;
     font-weight: 500;
     letter-spacing: -0.05em;
     line-height: 60px;
@@ -1586,4 +1587,34 @@ a.anchor {
 .blog-timeline .th-timeline-line{
   display: none;
 }
+}
+
+/*101-night-sleep-trial*/
+.shop-now .col-md-4 > div::after{
+  font-family: $font-awesome-fam;
+  font-weight: 900;
+}
+#_101-nights hr{
+  background-color: #ccc;
+    border: 0;
+    height: 1px;
+    margin-bottom: 1.5em;
+}
+/*eco-commitment*/
+.page-id-42173 .main-body{
+  width: 1170px;
+}
+.page-id-42173 .main-body ul li {
+    text-align: left;
+    list-style: disc;
+    line-height: 1em;
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+.page-id-42173 h4 {
+    text-align: left;
+    line-height: 1;
+}
+.page-id-42173 .main-body .row p{
+  padding-top: 0;
 }
