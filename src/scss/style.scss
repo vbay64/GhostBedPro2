@@ -888,7 +888,7 @@ ul.educatelinks li {
 .education-body {padding:30px 0;}
 .education_white_background:last-child {
     padding-top: 0;
-    border-bottom: none;
+    border-bottom: none !important;
 }
 .education_white_background {
     background: #fff;
@@ -906,6 +906,12 @@ ul.educatelinks li {
 }
 .page-id-42236 .nv-single-page-wrap.col {
     margin-bottom: 0 !important;
+}
+.col-6.education_payment {
+    border-left: 1px solid #cecece;
+}
+.col-6.education_payment:first-child {
+    border-left: none !important;
 }
 /* education page end css*/
 
