@@ -28,7 +28,7 @@ $container_classes[] = 'nav-menu-secondary';
 				'menu_id'        => 'secondary-menu',
 				'menu_class'     => 'primary-menu-ul',
 				'container'      => 'ul',
-				'depth'          => - 2,
+				'depth'          => - 1,
 				'fallback_cb'    => '__return_false',
 			)
 		);
