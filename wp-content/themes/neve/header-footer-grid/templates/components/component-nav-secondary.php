@@ -27,7 +27,7 @@ $container_classes[] = 'nav-menu-secondary';
 				'theme_location' => 'top-bar',
 				'menu_id'        => 'secondary-menu',
 				'container'      => 'ul',
-				'depth'          => - 2,
+				'depth'          => - 1,
 				'fallback_cb'    => '__return_false',
 			)
 		);
