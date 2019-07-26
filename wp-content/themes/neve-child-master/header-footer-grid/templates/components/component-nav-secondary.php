@@ -25,8 +25,8 @@ $container_classes[] = 'nav-menu-secondary';
 		wp_nav_menu(
 			array(
 				'theme_location' => 'top-bar',
-				'menu_id'        => $menu_id,
-				'menu_class'     => 'secondary-menu',
+				'menu_id'        => 'secondary-menu',
+				'menu_class'     => 'primary-menu-ul',
 				'container'      => 'ul',
 				'fallback_cb'    => '__return_false',
 			)
