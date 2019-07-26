@@ -1480,7 +1480,8 @@ a.anchor {
 
 /*The ghoststory*/
 .blog-timeline .th-timeline-line {
-    height: 342%;
+    height: 472%;
+        top: auto !important;
 }
 
 .story-corner {
@@ -1514,6 +1515,10 @@ a.anchor {
     font-weight: 900;
     font-family: $font-awesome-fam;
   }
+  .right-column .th-timeline-arrow:before {
+    top: 18px;
+    left: -11px;
+}
   .left-column .th-timeline-circle:first-child {
     margin-top: 30px;
 
@@ -1545,7 +1550,6 @@ a.anchor {
     font-size: 14px;
     line-height: 40px;
     text-decoration: none;
-    font-family: 'myriad-pro', sans-serif;
     letter-spacing: 2px;
     margin: 0;
     padding: 0 25px;
