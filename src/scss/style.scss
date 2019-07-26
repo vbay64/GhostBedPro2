@@ -734,9 +734,30 @@ body {
 }
 
 .builder-item.col-1.col-md-1.col-sm-1.hfg-item-left.hfg-item-last {
-    max-width: 4%;
-    position: relative;
-    right: -4%;
+    max-width: 3%;
+}
+.builder-item.col-10.col-md-10.col-sm-10.hfg-item-center {
+    max-width: 90%;
+    flex: 0 0 88%;
+}
+.primary-menu-ul a {
+    font-weight: 300 !!important;
+}
+li#menu-item-42884 {//education
+    position: absolute;
+    right: 10px;
+}
+li#menu-item-42883 {// review
+    position: absolute;
+    right: 230px;
+}
+li#menu-item-42882 {//faqs
+    position: absolute;
+    right: 310px;
+}
+li#menu-item-42880 {// why GhostBed
+    position: absolute;
+    right: 370px;
 }
 .builder-item.col-5.col-md-5.col-sm-5.hfg-item-right {
     right: -4.5%;
@@ -750,9 +771,7 @@ body {
     max-width: 250px !important;
 }
 
-#secondary-menu .sub-menu li {
-    padding: 7px 14px;
-}
+
 
 .col-md-6 {
   float: left;
@@ -1406,7 +1425,7 @@ a.anchor {
 
 @media (min-width: 961px) {
   .site-logo img {
-      max-width: 100%;
+      max-width: 100% !important;
   }
 }
 
