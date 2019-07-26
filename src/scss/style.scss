@@ -868,8 +868,6 @@ li#menu-item-42880 {// why GhostBed
 /* education page css*/
 .space_edge{padding-top:50px; padding-bottom:40px; background-color:#f7f8fa; width:100%;}
 .education_intro span{font-size:19px;}
-.education_white_background {background: #FFF; padding-top:20px; margin: 0 auto; border-top:1px solid #d0d7ca;}
-.education_gray_background {background: #f7f8fa; padding:20px 0; border-top:1px solid #d0d7ca; border-bottom:1px solid #d0d7ca; margin: 0 auto;}
 .education_payment img{padding:13px; border:1px solid #434244; border-radius:30px;}
 .education_gray_background img, .education_white_background img {max-width: 500px;margin: 0 auto;vertical-align: inherit;}
 .educatelinks {color: #1c252c;margin: 0 0 1.5em 1em;line-height: 30px;}
@@ -880,6 +878,7 @@ li#menu-item-42880 {// why GhostBed
 }
 ul.educatelinks li {
     list-style: disc !important;
+    line-height: 1em !important;
 }
 .education_gray_background h2, .education_white_background h2 {
     text-align: left;
@@ -887,6 +886,27 @@ ul.educatelinks li {
     line-height: 1;
 }
 .education-body {padding:30px 0;}
+.education_white_background:last-child {
+    padding-top: 0;
+    border-bottom: none;
+}
+.education_white_background {
+    background: #fff;
+    padding-top: 20px;
+    margin: 0 auto;
+    border-top: 1px solid #d0d7ca !important;
+    border-bottom: 1px solid #d0d7ca !important;
+}
+.education_gray_background {
+    background: #f7f8fa;
+    padding: 20px 0;
+    border-top: none !important;
+    border-bottom: none !important;
+    margin: 0 auto;
+}
+.page-id-42236 .nv-single-page-wrap.col {
+    margin-bottom: 0 !important;
+}
 /* education page end css*/
 
 
@@ -1328,6 +1348,7 @@ a.anchor {
     top: -150px;
     visibility: hidden;
 }
+
 /* article page css end*/
 
 /*=== ?: Media Queries ===*/
@@ -1591,8 +1612,8 @@ a.anchor {
 
 /*101-night-sleep-trial*/
 .shop-now .col-md-4 > div::after{
-  font-family: $font-awesome-fam;
-  font-weight: 900;
+  font-family: $font-awesome-fam !important;
+  font-weight: 900 !important;
 }
 #_101-nights hr{
   background-color: #ccc;
@@ -1617,4 +1638,10 @@ a.anchor {
 }
 .page-id-42173 .main-body .row p{
   padding-top: 0;
+}
+/*global*/
+.panel {
+
+    background-color: transparent !important;
+
 }
