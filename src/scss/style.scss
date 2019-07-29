@@ -1328,6 +1328,16 @@ li.wc_payment_method.payment_method_stripe {
     color: #333;
 }
 
+#video-close .fa-times:before {
+    content: "\f00d";
+    font-family: $font-awesome-fam;
+    font-weight:900;
+    top: 6px;
+    position: absolute;
+    left: 0;
+    right: 0;
+}
+
 .education-ghalf {
     padding: 10px;
     color: #fff;
@@ -1446,12 +1456,6 @@ a.anchor {
       padding: 0;
   }
   .nv-sidebar-wrap.nv-right {display:none;}
-}
-
-@media (min-width: 961px) {
-  .site-logo img {
-      max-width: 100% !important;
-  }
 }
 
 @media (min-width: 768px) {
