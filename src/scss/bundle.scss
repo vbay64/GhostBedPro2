@@ -400,9 +400,10 @@ div#bundle_icons img {
 
 #bundle_the_ghostbed_comfort li:before {
   content: "\f058";
-  font-family: fontawesome;
+  font-family: $font-awesome-fam;
   color: $gb-green;
-  margin-right: 10px; }
+  margin-right: 10px;
+  font-weight: 900;}
 
 
 /* == The GhostBed Comfort Bundles Css End == */
