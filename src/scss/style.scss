@@ -1654,28 +1654,26 @@ a.anchor {
 .marc_max_row{
   margin: 0 auto; position: relative; max-width: 1400px;color:#FFF;
 }
-.marc-prodvideo-explain {
-    display: inline-block;
-    width: 55%;
+.marc_prodvideo_explain {
     vertical-align: middle;
     text-align: left;
-    padding: 0px 50px;
     vertical-align: top;
 }
-.marc-prodvideo-title {
+.marc_prodvideo_title {
     font-size: 40px;
     font-weight: 100;
     letter-spacing: -0.05em;
     line-height: 1.2;
     padding-bottom: 10px;
 }
-.marc-prodvideo-subtext {
+.marc_prodvideo_subtext {
     font-style: italic;
     font-size: 24px;
     font-weight: 100;
     line-height: 1.4;
+    color:#fff !important;
 }
-.marc-prodvideo-image {
+.marc_prodvideo_image {
     text-align: center;
     vertical-align: top;
     display: inline-block;
