@@ -33,7 +33,7 @@ h6 {
     margin-top: 110px !important;
 }
 .page .nv-page-title-wrap{
-  margin-top:0 !important; 
+  margin-top:0 !important;
 }
 .hfg-item-right #secondary-menu, .hfg-item-left .component-wrap {
     justify-content: flex-end !important;
@@ -1684,3 +1684,24 @@ a.anchor {
   color:#fff !important;
 }
 /*Marc PVWT end*/
+
+/* Press page */
+div#contentpage-intro {
+    text-align: center;
+        padding: 50px 0;
+}
+div#contentpage-intro .content-category {
+    margin-top: 0;
+    line-height: 1;
+}
+
+.row.press_content ol li {
+    font-weight: 300;
+    font-size: inherit;
+}
+
+.col-md-5.col-12 h2 {
+    text-align: left;
+    line-height: 1;
+    margin-bottom: 10px;
+}
