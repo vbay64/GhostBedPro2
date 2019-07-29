@@ -29,6 +29,12 @@ h6 {
   color: $text-black ;
   font-weight:400;
 }
+.wrapper {
+    margin-top: 110px !important;
+}
+.page .nv-page-title-wrap{
+  margin-top:0 !important;
+}
 .hfg-item-right #secondary-menu, .hfg-item-left .component-wrap {
     justify-content: flex-end !important;
 }
@@ -1089,15 +1095,11 @@ font-size: 14px !important;
 
 @media (max-width:375px){#cart-head .header-checkout-btn .checkout-button.button.alt.wc-forward {font-size: .9em;}}
 
-.page-id-13 .woocommerce {
-    margin-top: 5%;
-}
+
 /*cart page csss end*
 
 /*checkout page csss*/
-.page-id-14 .nv-content-wrap.entry-content {
-    margin-top: 150px;
-}
+
 @media (max-width:768px){.page-id-14 .nv-content-wrap.entry-content {
     margin-top: 100px;
 }}
@@ -1680,4 +1682,28 @@ a.anchor {
     vertical-align: top;
     display: inline-block;
 }
+.marc_prodvideo_image p{
+  color:#fff !important;
+}
 /*Marc PVWT end*/
+
+/* Press page */
+div#contentpage-intro {
+    text-align: center;
+        padding: 50px 0;
+}
+div#contentpage-intro .content-category {
+    margin-top: 0;
+    line-height: 1;
+}
+
+.row.press_content ol li {
+    font-weight: 300;
+    font-size: inherit;
+}
+
+.col-md-5.col-12 h2 {
+    text-align: left;
+    line-height: 1;
+    margin-bottom: 10px;
+}
