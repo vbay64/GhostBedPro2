@@ -37,8 +37,7 @@ $(document).on('click', '#main_add_to_cart', function(e){
 });
 
 
-
-function generateLinks(obj){
+$("#selectf").on("change click", function(){
 
     var selval1 = "";
     var selval2 = "";
@@ -88,6 +87,32 @@ function generateLinks(obj){
     $("#main_add_to_cart").attr( "data-quantity", 1 ) ;
     $("#main_add_to_cart").attr("href", "/?add-to-cart="+nurl);
 
+    if ($('#twnkdf').is(':checked')) {
+         $(".affirm-as-low-as").attr("data-amount","19500");
+         $('.affirm-as-low-as').data('data-amount', '19500');
+    }
+    if ($('#xlkdf').is(':checked')) {
+         $(".affirm-as-low-as").attr("data-amount","21000");
+         $('.affirm-as-low-as').data('amount', '21000');
+    }
+    if ($('#fllkdf').is(':checked')) {
+         $(".affirm-as-low-as").attr("data-amount","22500");
+         $('.affirm-as-low-as').data('amount', '22500');
+    }
+    if ($('#qnnkdf').is(':checked')) {
+         $(".affirm-as-low-as").attr("data-amount","25000");
+         $('.affirm-as-low-as').data('amount', '25000');
+    }
+    if ($('#kngkdf').is(':checked')) {
+         $(".affirm-as-low-as").attr("data-amount","29500");
+         $('.affirm-as-low-as').data('amount', '29500');
+    }
+    if ($('#ckgkdf').is(':checked')) {
+          $(".affirm-as-low-as").attr("data-amount","29500");
+         $('.affirm-as-low-as').data('amount', '29500');
+    }
+    affirm.ui.refresh();
+
    /* var linksContainer=document.getElementById("linksContainer");
     linksContainer.innerHTML="<a href=\"/cart/?add-to-cart=85983&quantity["+nurl+"]=1"+"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";*/
 
@@ -99,33 +124,4 @@ function generateLinks(obj){
     'brand': 'GhostBed'
   });
 
-}
-
-function affirmUpdate (obj) {
-if ($('#twnkdf').is(':checked')) {
-     $(".affirm-as-low-as").attr("data-amount","19500");
-     $('.affirm-as-low-as').data('data-amount', '19500');
-}
-if ($('#xlkdf').is(':checked')) {
-     $(".affirm-as-low-as").attr("data-amount","21000");
-     $('.affirm-as-low-as').data('amount', '21000');
-}
-if ($('#fllkdf').is(':checked')) {
-     $(".affirm-as-low-as").attr("data-amount","22500");
-     $('.affirm-as-low-as').data('amount', '22500');
-}
-if ($('#qnnkdf').is(':checked')) {
-     $(".affirm-as-low-as").attr("data-amount","25000");
-     $('.affirm-as-low-as').data('amount', '25000');
-}
-if ($('#kngkdf').is(':checked')) {
-     $(".affirm-as-low-as").attr("data-amount","29500");
-     $('.affirm-as-low-as').data('amount', '29500');
-}
-if ($('#ckgkdf').is(':checked')) {
-      $(".affirm-as-low-as").attr("data-amount","29500");
-     $('.affirm-as-low-as').data('amount', '29500');
-}
-   affirm.ui.refresh();
-}
-//# sourceURL=pen.js
+});
