@@ -176,10 +176,12 @@ h2.edu-score {
     text-decoration: none !important;
 }
 .custom-cart-mprice {
-    margin-bottom: 0 !important;
-    font-size: 74px;
-    line-height: 80px;
+    margin-bottom: 0!important;
+    line-height: 41px;
+    display: block !important;
     font-weight: 200;
+    padding-left:15px;
+    font-size: 37px !important;
 }
 .custom-cart-pright {
     margin: 25px 35px;

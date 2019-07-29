@@ -3603,15 +3603,6 @@ input[type=number] {
 .flickity-page-dots {
   bottom: 17px !important; }
 
-.flickity-page-dots .dot {
-  width: 52px !important;
-  height: 45px !important;
-  margin: 0 8px !important;
-  opacity: 1;
-  background-size: cover !important;
-  border-radius: 0 !important;
-  border: 1px solid #63636363 !important; }
-
 .no-webp [aria-label="Page dot 1"] {
   background-image: url(/dist/images/Background.jpg) !important; }
 
@@ -4433,15 +4424,14 @@ label {
 
 label.vhbutton {
   display: inline-block;
-  font-family: 'myriad-pro', sans-serif;
   font-weight: 400;
   font-size: 20px !important;
   border: 1px solid #dadada;
   border-radius: 5px;
-  padding: 5px 20px;
-  margin: 5px;
   text-align: center;
-  width: 127px; }
+  padding: 10px 20px;
+  margin: 5px;
+  width: 137px; }
 
 .top img {
   padding-top: 0 !important; }

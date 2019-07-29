@@ -80,7 +80,7 @@
   border-bottom: 1px solid #d8d8d8;
   margin: 0 auto;
   text-align: center;
-  width:1000px;}
+  width:900px;}
 
 .iconz span {
   font-weight: 900;
@@ -473,7 +473,8 @@
   opacity: 0.8 !important;
   background-size: cover !important;
   border-radius: 0 !important;
-  border: none !important; }
+  border: none !important;
+  display:inline-block !important; }
 
 .flickity-page-dots .dot.is-selected {
   opacity: 1 !important;
