@@ -56,9 +56,7 @@
 
 #main_add_to_cart_protector {
   display: block !important;
-  display: block;
   border-radius: 5px;
-  background: linear-gradient(#5db9da, #147eb8);
   text-transform: uppercase;
   color: #FFF;
   font-size: 34px;
@@ -150,25 +148,13 @@
   z-index: 999;
   filter: drop-shadow(0 0 25px #ffffff) brightness(97%) contrast(106%); }
 
-.iconz {
-  background: transparent;
-  padding: 10px 0;
-  height: auto;
-  border-bottom: 1px solid #d8d8d8; }
-
 .flickity-page-dots .dot {
-  width: 52px !important;
-  height: 45px !important;
-  margin: 0 8px !important;
   opacity: 1;
   background-size: cover !important;
   border-radius: 0 !important;
   border: 1px solid #63636363 !important;
   background-color: #ffffff !important;
-  width: 52px !important;
-  height: 45px !important;
   margin: 0 8px !important;
-  opacity: 1;
   background-size: cover !important;
   border-radius: 0 !important;
   border: 1px solid #63636363 !important; }
