@@ -173,7 +173,7 @@ do_action( 'neve_before_primary_end' );
                             </li>
                             <li>
                                 <a href="https://naturessleep.com" rel="noreferrer" target="_blank"
-                                    title="Nature\'s Sleep">Nature\'s Sleep</a>
+                                    title="Nature\'s Sleep">Nature's Sleep</a>
                             </li>
                             <li>
                                 <a href="/press/" title="In the News">Press</a>
@@ -201,6 +201,7 @@ do_action( 'neve_before_primary_end' );
                             </li>
                         </ul>
                     </div>
+                    <div class="col-md-12 col-sm-12 col-6"></div>
                   </div>
                 </div>
                 <div class="col-md-3 col-sm-3 gb-space">
@@ -222,7 +223,7 @@ do_action( 'neve_before_primary_end' );
                             </li>
                             <li>
                                 <a href="/mattress-disposal-and-donation-guide/"
-                                    title="Mattress Disposal & Donation Guide ">Mattress Disposal & Donation </a>
+                                    title="Mattress Disposal & Donation Guide "><span class="hide_md">Mattress</span> Disposal & Donation </a>
                             </li>
                             <li>
                                 <a href="/video-library/" title="Video Library">Video Library</a>
