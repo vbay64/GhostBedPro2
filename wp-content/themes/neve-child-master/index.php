@@ -3,7 +3,7 @@
  * Index template.
  *
  * @package Neve
- */ 
+ */
 
 $container_class = apply_filters( 'neve_container_class_filter', 'container', 'blog-archive' );
 
@@ -246,9 +246,10 @@ get_header();
 			#marc-journey{
 			padding:60px 0;
 		}}
+	#industry-critics.homepage .col-md-4>div.box {height:435px;}
 		</style>
 
-		    <div class="section" id="industry-critics">
+		    <div class="section homepage" id="industry-critics">
 		        <h2>Hear What the Industry Critics Say <b style="font-color:#76bd1e;">About GhostBed®</b></h2>
 
 		        <div class="row">
