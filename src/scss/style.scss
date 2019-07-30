@@ -29,6 +29,8 @@ h6 {
   color: $text-black ;
   font-weight:400;
 }
+.hide_md {    color: #ffffff;
+    font-weight: 100;}
 .wrapper {
     margin-top: 110px !important;
 }
@@ -556,6 +558,7 @@ html {
 }
 
 @media (max-width: 991px) {
+  [class^="col-"], [class*=" col-"] {width:100% !important; display:block !important; }
   .test-container img {
       top: 78px !important;
       right: 12px;
@@ -917,7 +920,6 @@ ul.educatelinks li {
 
 
 /* Cart page css*/
-.quantity {display: block !important;}
 .page-id-13 .quantity {position: unset !important;}
 .nv-single-page-wrap.col {width: 100%;padding: 0 !important;}
 #cart-head.header-rwo{background: #F5F5F5;padding:50px 0;}
