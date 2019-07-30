@@ -289,7 +289,9 @@ input#k_id_email {
     border: 1px solid white;
     padding: 11px 20px;
 }
-
+.hide_md{
+  color:#fff !important;
+}
 @media (max-width: 1256px) and (min-width: 991px) {
     ._form_1>form ._form_element {
         width: 300px !important;
