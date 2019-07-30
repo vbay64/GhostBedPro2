@@ -175,9 +175,9 @@
 #gb-footer .gb-f-top-links {
     color: #fff;
     text-align: left;
-    font-size: 20px;
+    font-size: 16px;
     font-weight: 700;
-    letter-spacing: .08em;
+    letter-spacing: .02em;
 }
 
 .copyinfo {
@@ -253,6 +253,10 @@ input#k_id_email {
     padding: 0;
 }
 
+.item--inner.builder-item--footer_copyright a {
+    margin: 0 10px;
+    color: #fff !important;
+}
 @media only screen and (max-device-width: 480px) {
     html {
         -webkit-text-size-adjust: none;
@@ -360,7 +364,7 @@ input#k_id_email {
         font-weight: 600;
         letter-spacing: .05em;
     }
-    .hide-this {
+    .hide-this, .hide_md {
         display: none;
     }
     .col-sm-3 {

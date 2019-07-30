@@ -1692,9 +1692,22 @@ a.anchor {
 /*Marc PVWT end*/
 
 /* Press page */
+.webp #contentpage-intro {
+  background:linear-gradient(rgba(0, 0, 0, .5), rgba(2, 2, 2, .5), rgba(0, 0, 0, 0.53)), url(/dist/images/GhostBed_Mattress_Room.webp);
+}
+.no-webp #contentpage-intro {
+  background:linear-gradient(rgba(0, 0, 0, .5), rgba(2, 2, 2, .5), rgba(0, 0, 0, 0.53)), url(/dist/images/GhostBed_Mattress_Room.jpg);
+}
 div#contentpage-intro {
     text-align: center;
-        padding: 50px 0;
+        padding: 75px 0;
+        background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 20px;
+}
+div#contentpage-intro h1, #contentpage-intro h2 {
+    color: #fff;
 }
 div#contentpage-intro .content-category {
     margin-top: 0;
