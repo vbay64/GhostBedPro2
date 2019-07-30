@@ -89,7 +89,6 @@
   font-style: italic; }
 
   .banner p:last-of-type {
-      max-width: 800px;
       text-align: left;
       display: block;
       margin: 0 auto;
@@ -159,9 +158,9 @@
 #materials li b:first-child {
   position: absolute;
   color: #00beec;
-  font-size: 36px;
-  left: -5px;
-  top: 16px;
+  font-size: 30px;
+  left: -16px;
+  top: 21px;
   font-weight: 900; }
 
 #materials li b:nth-of-type(2) {
@@ -362,6 +361,7 @@
 .btm-video h2 {
   font-size: 63px;
   text-align: left;
+  line-height:1 ;
   margin-bottom: 25px;
   font-weight: 100; }
 
