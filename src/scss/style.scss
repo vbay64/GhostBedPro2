@@ -1731,7 +1731,7 @@ div#contentpage-intro .content-category {
     padding: 0 3px;
 }
 .item--inner.builder-item--footer_copyright .col-md-1 {
-    padding: 0 10px;
+    padding: 0 10px ;
 }
 /*referral program pages*/
 
@@ -1766,6 +1766,20 @@ background-size: cover;
 padding: 50px 0;
 text-align: center;
 color: #fff;
+}
+a.btw {
+    border: 1px solid;
+    background: #000;
+    color: #fff;
+    border-radius: 5px;
+    padding: 5px 10px;
+    position: relative;
+    top: -16px;
+    font-size: 15px;
+}
+ol.warrantypoints li {
+    font-size: inherit !important;
+    font-weight: 300 !important;
 }
 .ghostbed_w_products {
 max-width: 1400px;
