@@ -1836,9 +1836,9 @@ text-align: left;
     display: inline-block;
     color: #fff!important;
 }
-@media (max-width: 500px){
+@media (max-width: 600px){
 .hero-header > div {
-    top: 0;
+    top: 0 !important;
 }}
 /*share the love pages*/
 
