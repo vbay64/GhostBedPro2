@@ -1836,6 +1836,10 @@ text-align: left;
     display: inline-block;
     color: #fff!important;
 }
+@media (max-width: 500px){
+.hero-header > div {
+    top: 0;
+}}
 /*share the love pages*/
 
 /* Global*/
