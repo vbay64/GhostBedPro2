@@ -282,7 +282,7 @@ h2.edu-score {
     border-bottom: 1px solid #eceded;
 }
 .gstime-full-bg {
-    background: url(//www.ghostbed.com/images/Our-Story-MainClear.jpg) no-repeat center top;
+    background: url(/dist/images/Our-Story-MainClear.jpg) no-repeat center top;
     -webkit-background-size: cover;
     -moz-background-size: cover;
     -o-background-size: cover;
@@ -1510,7 +1510,7 @@ a.anchor {
 
 /*The ghoststory*/
 .blog-timeline .th-timeline-line {
-    height: 342%;
+    height: 300%;
         top: auto !important;
 }
 
@@ -1605,6 +1605,30 @@ a.anchor {
     text-transform: uppercase;
     display: inline-block;
 }
+@media only screen and (max-width: 1299px){
+  .story-bg-white {
+    color: #FFF;
+    font-size: 33px;
+    font-weight: 200;
+    letter-spacing: -0.05em;
+    line-height: 35px;
+}
+.story-bg-green {
+    font-size: 33px;
+    font-weight: 500;
+    letter-spacing: -0.05em;
+    line-height: 35px;
+    color: $gb-green;
+}
+.story-corner {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+    margin-bottom: 199px;
+}}
 @media (max-width: 768px){
 .blog-timeline .left-column {
     float: none!important;
@@ -1616,6 +1640,30 @@ a.anchor {
 }
 .blog-timeline .th-timeline-line{
   display: none;
+}
+.story-corner {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 85%;
+    margin: 0 auto;
+    margin-right: 5px;
+    text-align: center;
+    margin-bottom: 160px;
+}
+.story-bg-white {
+    color: #FFF;
+    font-size: 26px;
+    font-weight: 200;
+    letter-spacing: -0.05em;
+    line-height: 30px;
+}
+.story-bg-green {
+    font-size: 26px;
+    font-weight: 500;
+    letter-spacing: -0.05em;
+    line-height: 30px;
+    color: $gb-green;
 }
 }
 

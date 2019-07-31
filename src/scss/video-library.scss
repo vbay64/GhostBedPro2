@@ -161,8 +161,9 @@ div#gb_vl_main_header .gb_vl_video_discription p {
 
 #gb_vl_review .dropdown-menu {
   right: 12px;
-  float: right;
-  left: unset; }
+  width: 170px;
+  left: unset !important;
+right: 30px !important; }
 
 #gb_vl_review .dropdown-menu .nav li {
   text-align: right; }
@@ -266,7 +267,7 @@ box-shadow: 0 6px 12px rgba(0, 0, 0, .175);
     display: none !important; }
   h1.gb_vl_header_title {
     margin: 30px 0;
-    text-align: center; } 
+    text-align: center; }
 
 @media (max-width: 576px) {
   #gb_vl_how_to_video h2,
