@@ -4,6 +4,15 @@
 
 
 // Custom Media Query Variables
+.wrapper {
+    margin-top: 110px !important;
+    min-height: auto !important;
+}
+.row {
+    margin: 0 auto!important;
+    -webkit-box-pack: start !important;
+    justify-content: initial !important;
+}
 .nav {
   display: block;
 }
@@ -231,18 +240,43 @@ div#gb_vl_main_header .gb_vl_video_discription p {
 @media (max-width: 991px) {
   #gb_vl_review .fa-caret-square-down {
     display: inline-block; }
+  #gb_vl_review .dropdown-menu {
+      position: absolute;
+top: 100%;
+right: 0;
+z-index: 1000;
+font-size: 14px;
+list-style: none;
+background-color: #fff;
+background-clip: padding-box;
+border: 1px solid #ccc;
+border: 1px solid rgba(0, 0, 0, .15);
+border-radius: 4px;
+-webkit-box-shadow: 0 6px 12px rgba(0, 0, 0, .175);
+box-shadow: 0 6px 12px rgba(0, 0, 0, .175);
+}
+}
   #gb_vl_review .nav {
     float: none;
+    float: right !important;
     width: 177px;
     margin: 0 0 5% 05px;
     border: none !important; }
   .hidden-m {
-    display: none; }
+    display: none !important; }
   h1.gb_vl_header_title {
     margin: 30px 0;
-    text-align: center; } }
+    text-align: center; } 
 
 @media (max-width: 576px) {
+  #gb_vl_how_to_video h2,
+  #gb_vl_review h2,
+  #gb_vl_unboxing_video h2,
+  #gb_vl_founder_video h2,
+  #gb_vl_product_video h2,
+  #gb_vl_customer_experience_video h2 {
+    font-size: 30px !important;
+ }
   .col-sm-3 {
     width: 25% !important;
     padding: 0 !important;
@@ -265,4 +299,4 @@ div#gb_vl_main_header .gb_vl_video_discription p {
   #gb_vl_main_header {
     padding: 70px 0; }
   .btn {
-    font-size: 13.5px; } }
+    font-size: 8.5px; } }
