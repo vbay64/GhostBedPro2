@@ -36,7 +36,8 @@
 
 .text-lt-blue {
   color: #36D1DC;
-  font-size: inherit; }
+  font-size: inherit;
+  display:inline !important;}
 
 .text-lt-blue-s {
   color: #36D1DC;
@@ -792,7 +793,8 @@ span.ul-lg-b img {
 
 #customer-service h2 {
   font-size: 28px;
-  font-weight: 700; }
+  font-weight: 700;
+  text-align:center !important;}
 
 #customer-service p {
   font-size: 20px;
