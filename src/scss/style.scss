@@ -1775,6 +1775,18 @@ text-align: left;
 #id-me .panel, #sudemt_id_me .panel, #govermment_id_me .panel, #responder_id_me .panel  {
     border-bottom: 1px solid #cecece !important;
 }
+#id-me .hero-header>div>span:first-of-type, #sudemt_id_me .hero-header>div>span:first-of-type, #govermment_id_me .hero-header>div>span:first-of-type, #responder_id_me .hero-header>div>span:first-of-type {
+    text-transform: uppercase;
+    background: #78be20;
+    padding: 4px 11px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    letter-spacing: .14em;
+    border-radius: 3px;
+    font-size: 15px;
+    display: inline-block;
+    color: #fff!important;
+}
 /*share the love pages*/
 
 /* Global*/

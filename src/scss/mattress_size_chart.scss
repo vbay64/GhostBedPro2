@@ -1,3 +1,5 @@
+@import 'variables.scss';
+
 /*Global Css */
 
 .outer-grey {
@@ -96,8 +98,12 @@
 .size-chart {
     margin-bottom: 10px;
 }
+.chart .go-left {
+    color: #000 !important;
+    text-transform: initial !important;
+}
 .webp .image-chart{
-  background-image: url(/dist/images/GhsotBed_Dimension_Size_version_two.png);
+  background-image: url(/dist/images/GhsotBed_Dimension_Size_version_two.webp);
 
 }
 .no-webp .image-chart{
@@ -135,13 +141,14 @@ left: -3px;
 }
 
 a.btn-order {
-    padding: 12px;
-    /* border-radius: 25px; */
-    background: #36D1DC;
-    color: #fff;
-    font-weight: 700;
-    margin-top: 20px;
-    font-size: 20px;
+  padding: 10px 0;
+min-width: 300px;
+border-radius: 5px;
+background: #36d1dc;
+color: #fff;
+font-weight: 700;
+font-size: 18px;
+margin-top: 20px;
 }
 
 a.btn-order:hover {
@@ -157,28 +164,28 @@ a.btn-order:hover {
 }
 
 .btn-review {
-    background: #f7f8fa;
-    border: 1px solid #d0d7ca;
+    background: #f7f8fa!important;
+    border: 1px solid #d0d7ca!important;
     color: #4c4c4c !important;
-    padding-top: 18px;
-    padding-bottom: 18px;
+    padding-top: 18px!important;
+    padding-bottom: 18px!important;
     transition: background-color 1s ease-out;
 }
 
 .btn-try {
-    background: #36d1dc;
+    background: #36d1dc!important;
     color: #FFF !important;
-    text-align: center;
-    padding: 10px 10px;
-    padding-left: 30px;
-    padding-right: 30px;
-    padding-top: 8px;
-    padding-bottom: 8px;
+    text-align: center!important;
+    padding: 10px 10px!important;
+    padding-left: 30px!important;
+    padding-right: 30px!important;
+    padding-top: 8px!important;
+    padding-bottom: 8px!important;
 }
 
 .btn-review,
 .btn-try {
-    margin: 5px 20px;
+    margin: 5px 20px!important;
 }
 
 a.btn-try:hover {
@@ -218,9 +225,10 @@ a.btn-try:hover {
 
 #info-box-left h2,
 #info-box-right h2 {
-    font-size: 38px;
-    font-weight: 700;
-    color: #76bc21;
+  font-size: 27px;
+font-weight: 700;
+color: $gb-green;
+text-align: left;
 }
 
 .rs span {
