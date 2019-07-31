@@ -119,6 +119,8 @@
   color: $gb-black;
   padding-bottom: 26px; }
 
+.pillow .custom-cart-list:before {margin-left:0 !important;}
+
 #pillow-input {
   background-color: #f8f8f8;
   width: 80px;
@@ -458,24 +460,25 @@ p.faq-answer {
 
 .yotpo-header-element .label-with-tooltip {
   text-align: left !important; }
+.pillow {
+  [aria-label="Page dot 1"] {
+    background-image: url(https://www.ghostbed.com/wp-content/uploads/2018/12/photo1_preview.jpg) !important; }
 
-[aria-label="Page dot 1"] {
-  background-image: url(https://www.ghostbed.com/wp-content/uploads/2018/12/photo1_preview.jpg) !important; }
+  [aria-label="Page dot 2"] {
+    background-image: url(https://www.ghostbed.com/wp-content/uploads/2018/12/photo2_preview.jpg) !important; }
 
-[aria-label="Page dot 2"] {
-  background-image: url(https://www.ghostbed.com/wp-content/uploads/2018/12/photo2_preview.jpg) !important; }
+  [aria-label="Page dot 3"] {
+    background-image: url(https://www.ghostbed.com/wp-content/uploads/2018/12/photo3_preview.jpg) !important; }
 
-[aria-label="Page dot 3"] {
-  background-image: url(https://www.ghostbed.com/wp-content/uploads/2018/12/photo3_preview.jpg) !important; }
+  [aria-label="Page dot 4"] {
+    background-image: url(https://www.ghostbed.com/wp-content/uploads/2018/12/photo4_preview.jpg) !important; }
 
-[aria-label="Page dot 4"] {
-  background-image: url(https://www.ghostbed.com/wp-content/uploads/2018/12/photo4_preview.jpg) !important; }
+  [aria-label="Page dot 5"] {
+    background-image: url(https://www.ghostbed.com/wp-content/uploads/2018/12/photo5_preview.jpg) !important; }
 
-[aria-label="Page dot 5"] {
-  background-image: url(https://www.ghostbed.com/wp-content/uploads/2018/12/photo5_preview.jpg) !important; }
-
-[aria-label="Page dot 6"] {
-  background-image: url(https://www.ghostbed.com/wp-content/uploads/2018/12/photo6_preview.jpg) !important; }
+  [aria-label="Page dot 6"] {
+    background-image: url(https://www.ghostbed.com/wp-content/uploads/2018/12/photo6_preview.jpg) !important; }
+}
 
 .custom-cart-right {
   margin-top: 0; }
@@ -554,7 +557,7 @@ p.faq-answer {
 #gb_vs2 td, #gb_vs2 th, #ult-comfort td, #ult-comfort th {
   text-align: left; }
 
-td + td, th + th {
+#gb_vs2 td + td, #gb_vs2 th + th {
   text-align: center;
   display: none; }
 
@@ -673,7 +676,7 @@ td + td, th + th {
     bottom: -21px;
     left: 0;
     right: 0; }
-  #options {
+  #options.pillow {
     display: block;
     text-align: center;
     margin: 0 auto; }
