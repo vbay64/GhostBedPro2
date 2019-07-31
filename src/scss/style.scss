@@ -1750,9 +1750,42 @@ div#contentpage-intro .content-category {
     -webkit-transition: left .5s;
     transition: left .5s;
 }
+.hero_tagline span{
+  color: #inherit !important;
 
+}
+#id-me .main>p, #sudemt_id_me .main>p, #govermment_id_me .main>p, #responder_id_me .main>p {
+  font-size: 29px;
+text-align: center;
+margin: 0 auto;
+line-height: 1.2;
+padding: 40px 0;
+font-weight: 100;
+text-align: left;
+}
+
+#id-me .main h3, #sudemt_id_me .main h3, #govermment_id_me .main h3, #responder_id_me .main h3 {
+    margin: 35px auto 0;
+    color: #000;
+    text-align: center;
+    font-size: 37px;
+    padding: 0 20px;
+    line-height: 1;
+}
 #id-me .panel, #sudemt_id_me .panel, #govermment_id_me .panel, #responder_id_me .panel  {
     border-bottom: 1px solid #cecece !important;
+}
+#id-me .hero-header>div>span:first-of-type, #sudemt_id_me .hero-header>div>span:first-of-type, #govermment_id_me .hero-header>div>span:first-of-type, #responder_id_me .hero-header>div>span:first-of-type {
+    text-transform: uppercase;
+    background: #78be20;
+    padding: 4px 11px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    letter-spacing: .14em;
+    border-radius: 3px;
+    font-size: 15px;
+    display: inline-block;
+    color: #fff!important;
 }
 /*share the love pages*/
 
