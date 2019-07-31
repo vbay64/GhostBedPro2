@@ -5,7 +5,7 @@
 
 // Custom Media Query Variables
 .wrapper {
-    margin-top: 110px !important;
+    margin-top: 0px !important;
     min-height: auto !important;
 }
 .row {
@@ -131,7 +131,8 @@ h1.gb_vl_header_title {
 hr.gb_vl_title_line {
   margin-top: 0;
   height: 1px;
-  background-color: #535353; }
+  background-color: #535353;
+max-width: 100%; }
 
 .btn {
   background-color: #76bd1c;
