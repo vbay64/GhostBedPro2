@@ -296,7 +296,7 @@
   max-width: 315px;
   margin: 0 auto; }
 
-#options {
+#options.pillow {
   display: inline-block;
   padding: 0; }
 
@@ -305,10 +305,10 @@
   top: -7px;
   margin-right: 20px; }
 
-#size-dimensions {
+#size-dimensions.pillow {
   font-size: 14px;
   position: absolute;
-  bottom: -21px;
+  bottom: -23px;
   left: 2px;
   margin-bottom: 0; }
 
