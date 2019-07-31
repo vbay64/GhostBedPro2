@@ -88,8 +88,8 @@ h4 {
 @media (max-width: 768px) {
   .flex-badge {
     width: 135px;
-    right: -15px;
-    top: 4px; } }
+    right: 0;
+    top: 0; } }
 
 @media (max-width: 425px) {
   .flex-badge {
@@ -170,29 +170,22 @@ a.btn-order:hover {
   font-size: 35px; }
 
 .flex-badge {
-  width: 80px;
+  width: 135px;
   position: absolute;
-  top: 20px;
-  right: 40px; }
-
-/* 2 - Compared all 3 Ghostbed Mattresses _ Media Queries*/
-@media (max-width: 1440px) {
-  .flex-badge {
-    width: 40px; } }
+  top: -10px;
+  right: -26px; }
 
 @media (max-width: 1024px) {
   #masthead h2 {
-    font-size: 2em; }
-  .flex-badge {
-    width: 40px;
-    right: 10px; } }
+    font-size: 2em; } }
 
 @media (max-width: 991px) {
   .gb-ca3gm {
     width: 100%;
-    margin: 1.8% 0; }
+    margin: 1.8% 0;
+    max-width:unset !important; }
   .flex-badge {
-    width: 80px;
+    width: 135px;
     right: 100px; } }
 
 @media (max-width: 768px) {
