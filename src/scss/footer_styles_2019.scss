@@ -19,7 +19,7 @@
     letter-spacing: .05em;
 }
 
-.footer-bot {
+.row.footer-bot {
     margin-top: 50px !important;
     margin-left: 15px !important;
     margin-right: 15px !important;
@@ -290,7 +290,7 @@ input#k_id_email {
     padding: 11px 20px;
 }
 .hide_md{
-  color:#fff !important;
+  color:inherit !important;
       font-weight: inherit !important;
 }
 @media (max-width: 1256px) and (min-width: 991px) {

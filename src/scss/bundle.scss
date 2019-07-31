@@ -38,7 +38,7 @@ strong {
 #bundle_the_head-to-toe,
 #bundle_the_ghostbed_comfort,
 #bundle_the_ghostbed {
-  margin: 50px 0px; }
+  margin: 50px auto; }
 
 #bundle_the_ghostbed ul,
 #bundle_the_ghostbed_comfort ul,
@@ -152,25 +152,25 @@ span.affirm-line-four {
 .ribbons_lab {
   position: absolute;
   top: 12%;
-  right: 1%;
+  right: 4%;
   width: 30%; }
 
 .ribbons_tgb {
   position: absolute;
   top: 20%;
-  right: 3%;
+  right: 5.5%;
   width: 30%; }
 
 .ribbons_htt {
   position: absolute;
   top: 12%;
-  right: 1%;
+  right: 4%;
   width: 30%; }
 
 .ribbons {
   position: absolute;
   top: 12%;
-  right: 3%;
+  right: 5.5%;
   width: 30%; }
 
 a.video_1 img {
@@ -339,7 +339,7 @@ div#bundle_icons img {
 
 #bundle_the_luxe li:before {
   content: "\f058";
-  font-family: fontawesome;
+  font-family: $font-awesome-fam;
   color: $gb-green;
   margin-right: 10px; }
 
@@ -383,7 +383,7 @@ div#bundle_icons img {
 
 #bundle_the_head-to-toe li:before {
   content: "\f058";
-  font-family: fontawesome;
+  font-family: $font-awesome-fam;
   color: $gb-green;
   margin-right: 10px; }
 
