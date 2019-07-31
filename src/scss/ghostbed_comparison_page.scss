@@ -12,7 +12,7 @@
   margin-bottom: 0; }
 
 .space100 {
-  margin: 100px 0; }
+  margin: 0 auto; }
 
 .spaceb50 {
   margin-bottom: 50px; }
@@ -455,12 +455,13 @@ h2.gbl_r_title {
   margin: 20px 0; }
 
 #compare_features ul {
-  margin: 0 0 1em 1em; }
+  margin: 0 0 0.8em 0.4em;
+  text-align:left !important; }
 
 #compare_features li {
   list-style: none;
   margin: 10px 0 0 0;
-  text-indent: -21px; }
+  text-indent: -11px; }
 
 #compare_features .fa-check-circle {
   color: $gb-green;
@@ -682,7 +683,9 @@ th:first-child {
 
 #super-fast h2 {
   font-weight: 700;
-  font-size: 48px; }
+  font-size: 48px;
+  line-height: 1.2;
+  margin: 90px auto; }
 
 .hidden-md {
   display: none; }
@@ -822,7 +825,7 @@ span.ul-lg-b img {
 
 .faq-question {
   color: #000;
-  font-size: 18px;
+  font-size: 15px;
   line-height: 24px; }
 
 .faq-answer {
