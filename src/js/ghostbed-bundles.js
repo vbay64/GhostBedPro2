@@ -30,7 +30,8 @@ $('#adjustable_base_combo').on("click change", function(){
 
 
         coupon = "LTLATWINXL"; // coupon code
-        $("#luxe-or-flex").attr("src", "/dist/images//The_luxe_adjustable_base_combo_v2.jpg");
+        $("#luxe-or-flexs").attr("srcset", "/dist/images/The_luxe_adjustable_base_combo_v2.webp");
+        $("#luxe-or-flex").attr("src", "/dist/images/The_luxe_adjustable_base_combo_v2.jpg");
 
     } else if ($('.mattress-size-la').val() == 'qnnmat') {
         original_price = 2574; // original price
@@ -43,7 +44,8 @@ $('#adjustable_base_combo').on("click change", function(){
 
 
         coupon = "LTLAQUEEN"; // coupon code
-        $("#luxe-or-flex").attr("src", "/dist/images//The_luxe_adjustable_base_combo_v2.jpg");
+        $("#luxe-or-flexs").attr("srcset", "/dist/images/The_luxe_adjustable_base_combo_v2.webp");
+        $("#luxe-or-flex").attr("src", "/dist/images/The_luxe_adjustable_base_combo_v2.jpg");
 
     } else if ($('.mattress-size-la').val() == 'kngmat') {
         original_price = 3483;
@@ -56,7 +58,8 @@ $('#adjustable_base_combo').on("click change", function(){
 
 
         coupon = "LTLAKING"; // coupon code
-        $("#luxe-or-flex").attr("src", "/dist/images//The_luxe_adjustable_base_combo_v2.jpg");
+        $("#luxe-or-flexs").attr("srcset", "/dist/images/The_luxe_adjustable_base_combo_v2.webp");
+        $("#luxe-or-flex").attr("src", "/dist/images/The_luxe_adjustable_base_combo_v2.jpg");
 
     } else if ($('.mattress-size-la').val() == 'spltking') {
         original_price = 4298;
@@ -69,7 +72,8 @@ $('#adjustable_base_combo').on("click change", function(){
 
 
         coupon = "LTLASPLITKING"; // coupon code
-        $("#luxe-or-flex").attr("src", "/dist/images//The_luxe_adjustable_base_combo_v2.jpg");
+        $("#luxe-or-flexs").attr("srcset", "/dist/images/The_luxe_adjustable_base_combo_v2.webp");
+        $("#luxe-or-flex").attr("src", "/dist/images/The_luxe_adjustable_base_combo_v2.jpg");
 
             //here starts the flex options
     } else if ($('.mattress-size-la').val() == 'xlmat-flex') {
@@ -83,8 +87,8 @@ $('#adjustable_base_combo').on("click change", function(){
 
 
         coupon = "LTFATWINXL"; // coupon code
-
-        $("#luxe-or-flex").attr("src", "/dist/images//Flex-Hero-Images-v3.jpg");
+        $("#luxe-or-flexs").attr("srcset", "/dist/images/Flex-Hero-Images-v3.webp");
+        $("#luxe-or-flex").attr("src", "/dist/images/Flex-Hero-Images-v3.jpg");
 
     } else if ($('.mattress-size-la').val() == 'qnnmat-flex') {
         original_price = 2484; // original price
@@ -97,7 +101,8 @@ $('#adjustable_base_combo').on("click change", function(){
 
 
         coupon = "LTFAQUEEN"; // coupon code
-        $("#luxe-or-flex").attr("src", "/dist/images//Flex-Hero-Images-v3.jpg");
+        $("#luxe-or-flexs").attr("srcset", "/dist/images/Flex-Hero-Images-v3.webp");
+        $("#luxe-or-flex").attr("src", "/dist/images/Flex-Hero-Images-v3.jpg");
 
     } else if ($('.mattress-size-la').val() == 'kngmat-flex') {
         original_price = 3383;
@@ -110,7 +115,8 @@ $('#adjustable_base_combo').on("click change", function(){
 
 
         coupon = "LTFAKING"; // coupon code
-        $("#luxe-or-flex").attr("src", "/dist/images//Flex-Hero-Images-v3.jpg");
+        $("#luxe-or-flexs").attr("srcset", "/dist/images/Flex-Hero-Images-v3.webp");
+        $("#luxe-or-flex").attr("src", "/dist/images/Flex-Hero-Images-v3.jpg");
 
     } else if ($('.mattress-size-la').val() == 'spltking-flex') {
         original_price = 4098;
@@ -123,7 +129,8 @@ $('#adjustable_base_combo').on("click change", function(){
 
 
         coupon = "LTFASPLITKING"; // coupon code
-        $("#luxe-or-flex").attr("src", "/dist/images//Flex-Hero-Images-v3.jpg");
+        $("#luxe-or-flexs").attr("srcset", "/dist/images/Flex-Hero-Images-v3.webp");
+        $("#luxe-or-flex").attr("src", "/dist/images/Flex-Hero-Images-v3.jpg");
     }
 
     new_price = original_price - discount;
@@ -201,6 +208,7 @@ $('#head_to_toe_bundle').on("click change", function(){
       //
 
         coupon = "luxebundlexl"; // coupon code
+        $("#luxe-or-flex2s").attr("srcset", "/dist/images/luxe-head-to-toe-ghostbed-bundle-1.webp");
         $("#luxe-or-flex2").attr("src", "/dist/images/luxe-head-to-toe-ghostbed-bundle-1.jpg");
 
     } else if ($('.mattress-size-httb').val() == 'qnnmat') {
@@ -215,6 +223,7 @@ $('#head_to_toe_bundle').on("click change", function(){
       //
 
         coupon = "luxebundleqn"; // coupon code
+        $("#luxe-or-flex2s").attr("srcset", "/dist/images/luxe-head-to-toe-ghostbed-bundle-1.webp");
         $("#luxe-or-flex2").attr("src", "/dist/images/luxe-head-to-toe-ghostbed-bundle-1.jpg");
 
     } else if ($('.mattress-size-httb').val() == 'kngmat') {
@@ -229,6 +238,7 @@ $('#head_to_toe_bundle').on("click change", function(){
       //
 
         coupon = "luxebundlekg"; // coupon code
+        $("#luxe-or-flex2s").attr("srcset", "/dist/images/luxe-head-to-toe-ghostbed-bundle-1.webp");
         $("#luxe-or-flex2").attr("src", "/dist/images/luxe-head-to-toe-ghostbed-bundle-1.jpg");
 
     } else if ($('.mattress-size-httb').val() == 'spltking') {
@@ -243,6 +253,7 @@ $('#head_to_toe_bundle').on("click change", function(){
       //
 
         coupon = "luxebundlesk"; // coupon code
+        $("#luxe-or-flex2s").attr("srcset", "/dist/images/luxe-head-to-toe-ghostbed-bundle-1.webp");
         $("#luxe-or-flex2").attr("src", "/dist/images/luxe-head-to-toe-ghostbed-bundle-1.jpg");
 
     }
@@ -259,6 +270,7 @@ $('#head_to_toe_bundle').on("click change", function(){
        //
 
         coupon = "flexbundlexl"; // coupon code
+        $("#luxe-or-flex2s").attr("srcset", "/dist/images/luxe-head-to-toe-ghostbed-bundle.webp");
         $("#luxe-or-flex2").attr("src", "/dist/images/luxe-head-to-toe-ghostbed-bundle.jpg");
 
     } else if ($('.mattress-size-httb').val() == 'qnnmat-flex') {
@@ -273,6 +285,7 @@ $('#head_to_toe_bundle').on("click change", function(){
        //
 
         coupon = "flexbundleqn"; // coupon code
+        $("#luxe-or-flex2s").attr("srcset", "/dist/images/luxe-head-to-toe-ghostbed-bundle.webp");
         $("#luxe-or-flex2").attr("src", "/dist/images/luxe-head-to-toe-ghostbed-bundle.jpg");
 
     } else if ($('.mattress-size-httb').val() == 'kngmat-flex') {
@@ -287,6 +300,7 @@ $('#head_to_toe_bundle').on("click change", function(){
        //
 
         coupon = "flexbundlekg"; // coupon code
+        $("#luxe-or-flex2s").attr("srcset", "/dist/images/luxe-head-to-toe-ghostbed-bundle.webp");
         $("#luxe-or-flex2").attr("src", "/dist/images/luxe-head-to-toe-ghostbed-bundle.jpg");
 
     } else if ($('.mattress-size-httb').val() == 'spltking-flex') {
@@ -301,6 +315,7 @@ $('#head_to_toe_bundle').on("click change", function(){
        //
 
         coupon = "flexbundlesk"; // coupon code
+        $("#luxe-or-flex2s").attr("srcset", "/dist/images/luxe-head-to-toe-ghostbed-bundle.webp");
         $("#luxe-or-flex2").attr("src", "/dist/images/luxe-head-to-toe-ghostbed-bundle.jpg");
 
     }

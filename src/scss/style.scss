@@ -558,8 +558,11 @@ html {
   top: 0;
 }
 
+#sheets .top {height:auto;}
+
 @media (max-width: 991px) {
-  [class^="col-"], [class*=" col-"] {width:100% !important; display:block !important; }
+  [class^="col-"], [class*=" col-"] {width:100%; display:block !important; }
+  .col-xs-4 {width:33.33333%;}
   .test-container img {
       top: 78px !important;
       right: 12px;
