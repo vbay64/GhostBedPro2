@@ -172,7 +172,7 @@
 #gb_vs td, #gb_vs th, #ult-comfort td, #ult-comfort th {
   border: 2px solid #DDD;
   padding: 2px;
-  empty-cells: show; }
+  empty-cells: show;     text-align: center !important;}
 
 #gb_vs td, #gb_vs th, #ult-comfort td, #ult-comfort th {
   text-align: left; }
@@ -182,7 +182,7 @@ td + td, th + th {
   display: none; }
 
 #gb_vs td.default, #ult-comfort td.default {
-  display: table-cell; }
+  display: table-cell;}
 
 #gb_vs .bg-purple, #ult-comfort .bg-purple {
   border-top: 10px solid #31c863; }
@@ -821,11 +821,13 @@ ul.list-b {
   margin: 0;
   padding: 0;
   line-height: 1.25;
-  margin-top: 50px; }
+  margin-top: 50px;
+list-style-type: none !important;
+}
 
 ul.list-b li {
   position: relative;
-  margin-bottom: 60px; }
+  margin-bottom: 60px !important; }
 
 .list-b li p {
   font-size: 16pt;
