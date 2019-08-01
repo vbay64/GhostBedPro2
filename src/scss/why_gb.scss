@@ -815,7 +815,7 @@ section.still-undecided h2 {
 
 /********** ul list styles **********/
 ul.list-b {
-  list-style: none;
+  list-style: none !important;
   color: #36D1DC;
   text-align: left;
   margin: 0;
@@ -843,7 +843,7 @@ span.ul-lg img {
   width: 80px; }
 
 .spacing-2 {
-  padding-top: 1482px; }
+  padding-top: 142px; }
 
 .spacing-3 {
   padding-top: 85px; }
