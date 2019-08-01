@@ -7,10 +7,7 @@ Template Name: GB Product
  * @since   1.0.0
  */
 
-get_header();
-
-
-
+		get_header();
 		//the gb
 		$main_twn = wc_get_product( 90 ); //twin
 		$main_txl = wc_get_product( 83 ); //twin xl
