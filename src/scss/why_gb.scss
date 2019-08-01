@@ -11,8 +11,11 @@
     background: url(/dist/images/HERO.jpg);
 
 }
-.page-id-34453 .title-holder p, .page-id-34453 .title-holder{
-  color:#fff;
+.page-id-34453 .title-holder {
+    color: #fff;
+}
+.page-id-34453 .title-holder p {
+    color: #fff;
 }
 #compare-mattresses .col-md-4:first-child, #compare-mattresses .col-md-4:nth-child(2) {
   border-right: 1px solid #d6d6d6; }
@@ -314,7 +317,9 @@ article .col-md-6:nth-of-type(2) ul li {
   padding: 0 20px 9px 0;
   text-align: left;
   padding-left: 0;
-  margin-left: 0; }
+  margin-left: 0;
+list-style: disc;
+}
 
 article .col-md-6:nth-of-type(2) > div {
   border-radius: 25px 0 0 25px;
