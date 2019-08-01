@@ -822,7 +822,7 @@ ul.list-b {
   padding: 0;
   line-height: 1.25;
   margin-top: 50px;
-list-style-type: none !important;
+  list-style-type: none !important;
 }
 
 ul.list-b li {
@@ -843,11 +843,14 @@ span.ul-lg img {
   width: 80px; }
 
 .spacing-2 {
-  padding-top: 82px; }
+  padding-top: 1482px; }
 
 .spacing-3 {
-  padding-top: 29px; }
+  padding-top: 85px; }
 
+  .page-id-34453 .custom-dropdown-b {
+      width: auto !important;
+  }
 @media (max-width: 1024px) {
   .spacing-2 {
     padding-top: 0px;
@@ -1287,3 +1290,8 @@ td:first-child {
   padding-bottom: 20px; }
 
   #compare-mattresses.whygb .col-md-4 {height:auto !important;}
+
+  section.still-undecided .bed-title {
+      max-width: 95% !important;
+      margin: 0 auto !important;
+  }
