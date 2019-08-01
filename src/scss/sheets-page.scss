@@ -1,6 +1,12 @@
 @import 'variables.scss';
 
 #sheets {
+  .white-sheets, .grey-sheets {
+    .carousel-cell {
+      background-size: cover;
+      background-position: 54% 53%;
+    }
+  }
   .white-sheets {
     .carousel-cell:first-child {background-image: url("/dist/images/white-sheets-4-2.webp");}
     .carousel-cell:nth-child(2) {background-image: url("/dist/images/white-sheets-6.webp");}

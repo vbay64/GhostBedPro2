@@ -122,11 +122,13 @@ $(".thumbnail-box").hover(function () {
         //check if grey or white sheets is selected
        if ($('#white').is(':checked')) {
          sheetsType = 2;
-         $("#main-carousel").addClass("white-sheets").removeClass("grey-sheets");
+         $("#main-carousel").addClass("white-sheets");
+         $("#main-carousel").removeClass("grey-sheets");
        }
        else {
          sheetsType = 3;
-         $("#main-carousel").addClass("grey-sheets").removeClass("white-sheets");
+         $("#main-carousel").addClass("grey-sheets");
+         $("#main-carousel").removeClass("white-sheets");
        }
 
     //end mattress size selection
@@ -175,7 +177,7 @@ $(".thumbnail-box").hover(function () {
       dataLayer.push({
       'name': 'GhostBed Luxe Mattress',
       'id': nurl,
-      'price': bedPrice,
+      'price': totalPrice,
       'brand': 'GhostBed'
     });
 });
