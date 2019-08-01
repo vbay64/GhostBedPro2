@@ -562,7 +562,7 @@ html {
 
 @media (max-width: 991px) {
   [class^="col-"], [class*=" col-"] {width:100%; display:block !important; }
-  .col-xs-4 {width:33.33333%;}
+  .col-xs-4 {width:33.33333% !important;}
   .test-container img {
       top: 78px !important;
       right: 12px;
@@ -934,17 +934,17 @@ ul.educatelinks li {
 #cart-head .header-cart-subtitle{font-size: .8em}
 .woocommerce table.shop_table.cart thead th {border-bottom: 1px solid #f0f0f0 !important;}
 a.checkout-button.button.alt.wc-forward {background: #76bd1d;}
-a.checkout-button.button.alt.wc-forward:before {font-family: "font awesome 5 free"; font-size: inherit;color: inherit;content: '\f023'; vertical-align: top;}
+a.checkout-button.button.alt.wc-forward:before {font-family: $font-awesome-fam; font-size: inherit;color: inherit;content: '\f023'; vertical-align: top;}
 table.shop_table.shop_table_responsive.cart.woocommerce-cart-form__contents {border: none;}
 .woocommerce a.remove{color:#76bd1d !important;}
 .woocommerce a.remove:hover {background-color: #76bd1d !important;}
 .woocommerce .quantity .qty {width: 4.631em;    text-align: center;}
 .woocommerce table.shop_table.cart thead { background-color: #fff !important; }
-table td, table th {
+article table td, article table th {
     padding: 10px;
     border-bottom: 1px solid #f0f0f0;
-    display: table-cell !important;
-    text-align: left !important;
+    display: table-cell;
+    text-align: left;
 }
 .woocommerce .quantity .qty {
     position: relative;
