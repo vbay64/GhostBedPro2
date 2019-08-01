@@ -85,7 +85,7 @@ $(".thumbnail-box").hover(function () {
   var totalPrice ;
   var m = new Bed();
 
-  $("#main-form #main-form2").on("click", function(){
+  $("#main-form, #main-form2").on("click", function(){
 
       //default prices
     	//desktop price
