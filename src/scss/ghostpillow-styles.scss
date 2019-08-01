@@ -489,7 +489,7 @@ p.faq-answer {
 .custom-cart-pleft {
   display: inline-block; }
 
-#gb_vs2 article, #ult-comfort article {
+article2 article, article article {
   width: 100%;
   max-width: 1000px;
   height: auto;
@@ -499,7 +499,7 @@ p.faq-answer {
   margin: 60px auto;
   outline: 0; }
 
-#gb_vs2 ul, #ult-comfort article ul {
+article2 ul, article article ul {
   display: flex;
   top: 0px;
   margin: 0 auto;
@@ -508,16 +508,16 @@ p.faq-answer {
   width: auto;
   max-width: 100%; }
 
-#gb_vs2 li, #ult-comfort article li {
+article2 li, article article li {
   list-style: none;
   max-width: 100%;
   flex: 1;
   width: auto; }
 
-#gb_vs2 li:last-child, #ult-comfort article li:last-child {
+article2 li:last-child, article article li:last-child {
   border-right: 1px solid #DDD; }
 
-#gb_vs2 button, #ult-comfort button {
+article2 button, article button {
   width: 100%;
   border: 1px solid #DDD;
   border-right: 0;
@@ -532,60 +532,60 @@ p.faq-answer {
   height: 85px;
   color: #999; }
 
-#gb_vs2 li.active button, #ult-comfort li.active button {
+article2 li.active button, article li.active button {
   background: #F5F5F5;
   color: #000; }
 
-#gb_vs2 table, #ult-comfort table {
+article2 table, article table {
   border-collapse: collapse;
   table-layout: fixed;
   width: 100%; }
 
-#gb_vs2 th, #ult-comfort th {
+article2 th, article th {
   background: #F5F5F5;
   display: none; }
 
-#gb_vs2 td, #gb_vs2 th, #ult-comfort td, #ult-comfort th {
+article2 td, article2 th, article td, article th {
   height: 53px;
   vertical-align: middle; }
 
-#gb_vs2 td, #gb_vs2 th, #ult-comfort td, #ult-comfort th {
+article2 td, article2 th, article td, article th {
   border: 2px solid #DDD;
   padding: 2px;
   empty-cells: show; }
 
-#gb_vs2 td, #gb_vs2 th, #ult-comfort td, #ult-comfort th {
+article2 td, article2 th, article td, article th {
   text-align: left; }
 
-#gb_vs2 td + td, #gb_vs2 th + th {
+article2 td + td, article2 th + th {
   text-align: center;
   display: none; }
 
-#gb_vs2 td.default, #ult-comfort td.default {
+article2 td.default, article td.default {
   display: table-cell; }
 
-#gb_vs2 .bg-purple, #ult-comfort .bg-purple {
+article2 .bg-purple, article .bg-purple {
   border-top: 10px solid #31c863; }
 
-#gb_vs2 .bg-blue, #ult-comfort .bg-blue {
+article2 .bg-blue, article .bg-blue {
   border-top: 10px solid #cccccc; }
 
-#gb_vs2 tr td:first-child, #ult-comfort tr td:first-child {
+article2 tr td:first-child, article tr td:first-child {
   background: #f6f6f6;
   padding-left: 17px;
   font-weight: bold; }
 
-#gb_vs2 {
+article2 {
   border-top: 1px solid #dcdcdc; }
 
 @media (min-width: 991px) {
-  #gb_vs2 td + td, #gb_vs2 th + th {
+  article2 td + td, article2 th + th {
     width: auto; }
-  #gb_vs2 td, #gb_vs2 th {
+  article2 td, article2 th {
     display: table-cell !important; }
-  #gb_vs2 td, #gb_vs2 th {
+  article2 td, article2 th {
     width: 330px; }
-  #gb_vs2 article ul {
+  article2 article ul {
     display: none; } }
 
 @media (max-width: 991px) {
