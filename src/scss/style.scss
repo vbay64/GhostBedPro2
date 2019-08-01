@@ -1872,16 +1872,20 @@ ol.warranty_points li {
     font-size: inherit;
     font-weight: inherit;
     list-style-type: decimal;
-    /* border: none; */
+    border: none;
 }
 ul.warranty_points li {
     list-style-type: circle;
     list-style: disc;
+    border: none;
+
 }
 .row.ghostbed_w_products h3 {
     line-height: 1;
     margin-bottom: 0;
     font-weight: 600;
+    color: #000;
+        margin-top: 50px;
 }
 .ghostbed_w_products {
 max-width: 1400px;
