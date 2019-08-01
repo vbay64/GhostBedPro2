@@ -1767,6 +1767,9 @@ div#contentpage-intro .content-category {
 .row.press_content ol li {
     font-weight: 300;
     font-size: inherit;
+    list-style: disc;
+    border: none;
+    margin-left: 30px;
 }
 
 .col-md-5.col-12 h2 {
@@ -1865,9 +1868,24 @@ a.btw {
     top: -16px;
     font-size: 15px;
 }
-ol.warrantypoints li {
-    font-size: inherit !important;
-    font-weight: 300 !important;
+ol.warranty_points li {
+    font-size: inherit;
+    font-weight: inherit;
+    list-style-type: decimal;
+    border: none;
+}
+ul.warranty_points li {
+    list-style-type: circle;
+    list-style: disc;
+    border: none;
+
+}
+.row.ghostbed_w_products h3 {
+    line-height: 1;
+    margin-bottom: 0;
+    font-weight: 600;
+    color: #000;
+        margin-top: 50px;
 }
 .ghostbed_w_products {
 max-width: 1400px;
