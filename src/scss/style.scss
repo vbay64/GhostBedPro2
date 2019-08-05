@@ -1940,6 +1940,12 @@ span.wpcf7-list-item {
 span.wpcf7-list-item-label {
     font-size: 16px;
 }
+.page-id-42276 .custom-cart-variations input[type=radio], .page-id-42276 input[type=checkbox]{
+  display: block !important;
+}
+.form_register {
+    margin: 50px auto !important;
+}
 @media (max-width: 768px) {
 
 span.wpcf7-list-item {
