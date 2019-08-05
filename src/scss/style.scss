@@ -922,6 +922,10 @@ ul.educatelinks li {
 }
 /* education page end css*/
 
+/* General site heading stuff */
+.section h2 b, .col-md-4 p:first-of-type {
+  color: $gb-subtitle-blue ;
+}
 
 /* Cart page css*/
 .page-id-13 .quantity {position: unset !important;}

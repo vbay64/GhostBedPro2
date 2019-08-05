@@ -316,11 +316,6 @@ input[type=checkbox]:checked ~ .check::before {
   font-size: 17px;
   line-height: 1.4em; }
 
-#icons-area .col-md-4 p:first-of-type {
-  margin-bottom: 0;
-  font-size: 20px;
-  font-weight: 900; }
-
 #specs-content, #pricing-content {
   display: none; }
 
@@ -328,9 +323,6 @@ input[type=checkbox]:checked ~ .check::before {
   margin-bottom: 4px; }
 
 #pricing-content .col-md-4 p:first-of-type {
-  font-weight: 900;
-  font-size: 20px;
-  margin-bottom: 6px;
   border-bottom: 1px double #cfcfcf;
   display: inline-block; }
 
@@ -464,12 +456,6 @@ input[type=checkbox]:checked ~ .check::before {
 #shop-others .row {
   max-width: 1400px;
   margin: 0 auto; }
-
-#shop-others .col-md-4 p:first-of-type {
-  margin-bottom: 3px;
-  margin-top: 20px;
-  font-weight: 900;
-  font-size: 22px; }
 
 @media (max-width: 1500px) {
   #small-remote {
