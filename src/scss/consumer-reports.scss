@@ -362,11 +362,15 @@ a.cta-btn:visited {
   text-align: center; }
 
 .section h2 {
-  font-size: 54px;
-  line-height: 1.2;
-  padding: 30px 10px;
-  padding-top: 0;
-  margin-bottom: 60px; }
+  margin: 0 auto;
+  padding: 0 10px 30px;
+  margin-bottom: 10px;
+  font-weight: 500;
+  padding-bottom: 30px;
+  color: $gb-black;
+  text-align: center;
+  font-size: 38px;
+  line-height: 1.2; }
 
 .section h2 b {
   color: #1eddea; }
