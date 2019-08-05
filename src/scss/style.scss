@@ -1943,14 +1943,23 @@ span.wpcf7-list-item-label {
 .page-id-42276 .custom-cart-variations input[type=radio], .page-id-42276 input[type=checkbox]{
   display: block !important;
 }
-.form_register {
-    margin: 50px auto !important;
-}
-@media (max-width: 768px) {
 
+@media (max-width: 768px) {
+  .page-id-42276 .custom-cart-variations input[type=radio], .page-id-42276 input[type=checkbox]{
+    float: left;
+    margin-top: 8px !important;
+    margin-right: 5px;
+  }
 span.wpcf7-list-item {
   float: left;
 width: 40%;
 margin: 0 auto !important;
 }
+}
+
+@media (max-width: 500px) {
+  span.wpcf7-list-item {
+  width: 100%;
+  }
+
 }
