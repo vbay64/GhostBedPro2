@@ -1304,24 +1304,3 @@ article h3, article > p {
       max-width: 95% !important;
       margin: 0 auto !important;
   }
-// Return & register page
-.page-id-43035 .wpcf7-form p, .page-id-42276 .wpcf7-form p {
-    color: #000 !important;
-}
-span.wpcf7-list-item {
-    float: left;
-    width: 25%;
-    margin: 10px auto !important;
-
-}
-span.wpcf7-list-item-label {
-    font-size: 16px;
-}
-@media (max-width: 768px) {
-
-span.wpcf7-list-item {
-  float: left;
-width: 40%;
-margin: 0 auto !important;
-}
-}

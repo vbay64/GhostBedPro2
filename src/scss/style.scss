@@ -1927,3 +1927,24 @@ background-image: linear-gradient(rgba(0, 0, 0, .5), rgba(2, 2, 2, .5), rgba(0, 
 .no-webp #ghostbed_warrenty {
 background-image:linear-gradient(rgba(0, 0, 0, .5), rgba(2, 2, 2, .5), rgba(0, 0, 0, 0.53)),  url(/src/images/FlyingWhiteSheet_3-18_2568.jpg)
 }
+// Return & register page
+.page-id-43035 .wpcf7-form p, .page-id-42276 .wpcf7-form p {
+    color: #000 !important;
+}
+span.wpcf7-list-item {
+    float: left;
+    width: 25%;
+    margin: 10px auto !important;
+
+}
+span.wpcf7-list-item-label {
+    font-size: 16px;
+}
+@media (max-width: 768px) {
+
+span.wpcf7-list-item {
+  float: left;
+width: 40%;
+margin: 0 auto !important;
+}
+}
