@@ -292,9 +292,11 @@
       overflow: auto;
     }
     #button-holder {
-      margin-left:0;
-      margin-bottom: 0 !important;
-      display:inline-block;
+      margin-left: 0;
+      margin-bottom: 0!important;
+      display: inline-block;
+      overflow: inherit;
+      width: auto;
     }
 
     .custom-cart-buyblock {width:300px; margin:inherit;}
