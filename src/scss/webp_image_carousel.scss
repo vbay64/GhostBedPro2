@@ -207,8 +207,21 @@
 
 //Ghostbed Ghostpillow Page
 /*===== carousel code from inline ======*/
+.webp .pillow{
+  [aria-label="Page dot 1"], [aria-label="Page dot 2"], [aria-label="Page dot 3"], [aria-label="Page dot 4"], [aria-label="Page dot 5"], [aria-label="Page dot 6"] {
+      background-position: center !important;
+      background-size: cover !important;
+  }
+}
 
-.pillow {
+.no-webp .pillow {
+  [aria-label="Page dot 1"], [aria-label="Page dot 2"], [aria-label="Page dot 3"], [aria-label="Page dot 4"], [aria-label="Page dot 5"], [aria-label="Page dot 6"] {
+      background-position: center !important;
+      background-size: cover !important;
+  }
+}
+
+.no-webp .pillow {
   [aria-label="Page dot 1"] {
     background-image: url(/dist/images/photo1_preview.jpg) !important; }
 
@@ -226,4 +239,23 @@
 
   [aria-label="Page dot 6"] {
     background-image: url(/dist/images/photo6_preview.jpg) !important; }
+}
+.webp .pillow {
+  [aria-label="Page dot 1"] {
+    background-image: url(/dist/images/photo1_preview.webp) !important; }
+
+  [aria-label="Page dot 2"] {
+    background-image: url(/dist/images/photo2_preview.webp) !important; }
+
+  [aria-label="Page dot 3"] {
+    background-image: url(/dist/images/photo3_preview.webp) !important; }
+
+  [aria-label="Page dot 4"] {
+    background-image: url(/dist/images/photo4_preview.webp) !important; }
+
+  [aria-label="Page dot 5"] {
+    background-image: url(/dist/images/photo5_preview.webp) !important; }
+
+  [aria-label="Page dot 6"] {
+    background-image: url(/dist/images/photo6_preview.webp) !important; }
 }
