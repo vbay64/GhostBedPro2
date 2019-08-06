@@ -52,12 +52,15 @@ Css from the page
 .webp .dot_3 {
   background-image: url(/dist/images/5.webp); }
 
-.no-webp .dot_4 {
-  background-image: url(/dist/images/3.jpg); }
+.no-webp .page-id-21109 .dot_4 {
+  background-image: url(/dist/images/3.jpg);
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  transform: scale(0.7); }
 
-.webp .dot_4 {
-  background-image: url(/dist/images/3.webp); }
-.page-id-21109 .dot_4 {
+.webp .page-id-21109 .dot_4 {
+  background-image: url(/dist/images/3.webp);
   background-size: contain !important;
   background-repeat: no-repeat !important;
   background-position: center !important;
