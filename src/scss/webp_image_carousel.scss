@@ -1,7 +1,7 @@
 // webp image carousel css file
 //Ghostbed The GhostBed Page
 /*===== carousel code from inline ======*/
-.no-web .page-id-307 {
+.no-webp .page-id-307 {
 
     [aria-label="Page dot 1"],
     [aria-label="Page dot 2"],
@@ -38,7 +38,7 @@
 
 }
 
-.web .page-id-307 {
+.webp .page-id-307 {
 
     [aria-label="Page dot 1"],
     [aria-label="Page dot 2"],
@@ -286,6 +286,15 @@
 
 //Ghostbed Adjustable Page
 /*===== carousel code from inline ======*/
+.page-id-28997{
+  .flickity-page-dots{
+    left: 20%;
+  }
+  .flickity-page-dots .dot{
+    float: left;
+  }
+}
+
 .webp .page-id-28997 {
 
     [aria-label="Page dot 1"],
