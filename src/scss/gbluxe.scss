@@ -58,7 +58,7 @@ Css from the page
 .webp .dot_4 {
   background-image: url(/dist/images/3.webp); }
 
-.dot_1, .dot_2, .dot_3, .dot_4 {
+.dot_1, .dot_2, .dot_3 {
   background-size: cover !important;
   background-position: 54% 53%;
   background-repeat: no-repeat;
@@ -66,8 +66,8 @@ Css from the page
 
 .dot_4 {
   background-size: contain !important;
-  background-repeat: no-repeat;
-  background-position: center;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
   transform: scale(0.7); }
 
 .yotpo.bottomLine {
@@ -3110,6 +3110,7 @@ p.faq-answer {
     margin: 154px auto;
     height: 538px; }
   .estimate-delivery {
+    text-align: center;
     font-size: 13px !important; }
   .soft-support-section .row,
   .super-fast-section .row {
