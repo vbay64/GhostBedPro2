@@ -6,39 +6,7 @@
 // Custom Media Query Variables
 
 
-/*===== carousel code from inline ======*/
-.no-webp .vid_img {
-  background-image: url(/dist/images/main-flex-image.jpg); }
 
-.webp .vid_img {
-  background-image: url(/dist/images/main-flex-image.webp); }
-
-.no-webp .dot_1 {
-  background-image: url(/dist/images/hero-image-Flex-B.jpg); }
-
-.webp .dot_1 {
-  background-image: url(/dist/images/hero-image-Flex-B.webp); }
-
-.no-webp .dot_2 {
-  background-image: url(/dist/images/hero-image-Flex-C.jpg); }
-
-.webp .dot_2 {
-  background-image: url(/dist/images/hero-image-Flex-C.webp); }
-
-.no-webp .dot_3 {
-  background-image: url(/dist/images/hero-image-Flex-A.jpg); }
-
-.webp .dot_3 {
-  background-image: url(/dist/images/hero-image-Flex-A.webp); }
-
-.no-webp .dot_4 {
-  background-image: url(/dist/images/flex_adjustable.jpg); }
-
-.webp .dot_4 {
-  background-image: url(/dist/images/flex_adjustable.webp); }
-
-.dot_4 {
-  transform: scale(1); }
 
 .custom-cart-frame {
   margin: 80px auto 0; }
@@ -303,35 +271,7 @@ span.gbl_cs_caption {
     top: -12px;
     width: 180px; } }
 
-.no-webp [aria-label="Page dot 1"] {
-  background-image: url(/dist/images/main-flex-image.jpg) !important; }
 
-.webp [aria-label="Page dot 1"] {
-  background-image: url(/dist/images/main-flex-image.webp) !important; }
-
-.no-webp [aria-label="Page dot 2"] {
-  background-image: url(/dist/images/hero-image-Flex-B.jpg) !important; }
-
-.webp [aria-label="Page dot 2"] {
-  background-image: url(/dist/images/hero-image-Flex-B.webp) !important; }
-
-.no-webp [aria-label="Page dot 3"] {
-  background-image: url(/dist/images/hero-image-Flex-C.jpg) !important; }
-
-.webp [aria-label="Page dot 3"] {
-  background-image: url(/dist/images/hero-image-Flex-C.webp) !important; }
-
-.no-webp [aria-label="Page dot 4"] {
-  background-image: url(/dist/images/hero-image-Flex-A.jpg) !important; }
-
-.webp [aria-label="Page dot 4"] {
-  background-image: url(/dist/images/hero-image-Flex-A.webp) !important; }
-
-.no-webp [aria-label="Page dot 5"] {
-  background-image: url(/dist/images/flex_adjustable.jpg) !important; }
-
-.webp [aria-label="Page dot 5"] {
-  background-image: url(/dist/images/flex_adjustable.webp) !important; }
 
 .popup {
   background: rgba(23, 23, 23, 0.62);
