@@ -27,48 +27,7 @@ Css from the page
     width: 100% !important;
     margin: auto;
 }
-/*===== carousel code from inline ======*/
-.no-webp .vid_img {
-  background-image: url(/dist/images/Background.jpg); }
 
-.webp .vid_img {
-  background-image: url(/dist/images/Background.webp); }
-
-.no-webp .dot_1 {
-  background-image: url(/dist/images/2-2.jpg); }
-
-.webp .dot_1 {
-  background-image: url(/dist/images/2-2.webp); }
-
-.no-webp .dot_2 {
-  background-image: url(/dist/images/4-4.jpg); }
-
-.webp .dot_2 {
-  background-image: url(/dist/images/4-4.webp); }
-
-.no-webp .dot_3 {
-  background-image: url(/dist/images/5.jpg); }
-
-.webp .dot_3 {
-  background-image: url(/dist/images/5.webp); }
-
-.no-webp .dot_4 {
-  background-image: url(/dist/images/3.jpg); }
-
-.webp .dot_4 {
-  background-image: url(/dist/images/3.webp); }
-
-.dot_1, .dot_2, .dot_3, .dot_4 {
-  background-size: cover !important;
-  background-position: 54% 53%;
-  background-repeat: no-repeat;
-  background-position: center; }
-
-.dot_4 {
-  background-size: contain !important;
-  background-repeat: no-repeat;
-  background-position: center;
-  transform: scale(0.7); }
 
 .yotpo.bottomLine {
   padding-bottom: 10px;
@@ -3110,6 +3069,7 @@ p.faq-answer {
     margin: 154px auto;
     height: 538px; }
   .estimate-delivery {
+    text-align: center;
     font-size: 13px !important; }
   .soft-support-section .row,
   .super-fast-section .row {
@@ -3582,35 +3542,7 @@ input[type=number] {
 .flickity-page-dots {
   bottom: 17px !important; }
 
-.no-webp [aria-label="Page dot 1"] {
-  background-image: url(/dist/images/Background.jpg) !important; }
 
-.webp [aria-label="Page dot 1"] {
-  background-image: url(/dist/images/Background.webp) !important; }
-
-.no-webp [aria-label="Page dot 2"] {
-  background-image: url(/dist/images/2-2.jpg) !important; }
-
-.webp [aria-label="Page dot 2"] {
-  background-image: url(/dist/images/2-2.webp) !important; }
-
-.no-webp [aria-label="Page dot 3"] {
-  background-image: url(/dist/images/4-4.jpg) !important; }
-
-.webp [aria-label="Page dot 3"] {
-  background-image: url(/dist/images/4-4.webp) !important; }
-
-.no-webp [aria-label="Page dot 4"] {
-  background-image: url(/dist/images/5.jpg) !important; }
-
-.webp [aria-label="Page dot 4"] {
-  background-image: url(/dist/images/5.webp) !important; }
-
-.no-webp [aria-label="Page dot 5"] {
-  background-image: url(/dist/images/3.jpg) !important; }
-
-.webp [aria-label="Page dot 5"] {
-  background-image: url(/dist/images/3.webp) !important; }
 
 input[data-name="email"] {
   width: 300px !important; }
