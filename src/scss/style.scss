@@ -2016,6 +2016,8 @@ margin: 0 auto !important;
         #exampleModalCenter .guided-title {
             color: #4c4c4c;
             font-size: 1.8em !important;
+            position: relative;
+            left: 25px;
         }
 
         #exampleModalCenter .guided-color {
@@ -2025,7 +2027,7 @@ margin: 0 auto !important;
 
         #exampleModalCenter h2.sub-heading {
             position: absolute;
-5            left: 16px;
+            left: 16px;
             font-weight: 300;
             font-size: 14px !important;
             line-height: 16px
@@ -2036,7 +2038,9 @@ margin: 0 auto !important;
             border-color: #6ec1c7;
             color: #fff !important;
         }
-
+        tr.table-header-color {
+            background: #36d1dc !important;
+        }
         .table>thead>tr>th,
         .table>tbody>tr>th,
         .table>tfoot>tr>th,
@@ -2045,10 +2049,16 @@ margin: 0 auto !important;
         .table>tfoot>tr>td {
             border-color: #6ec1c7;
         }
-
+        table#mattress-chart thead th {
+            font-size: 17px;
+        }
         #exampleModalCenter span.hide-rst {
             margin-left: -2px;
         }
+        span.hide-rst {
+          text-transform: lowercase !important;
+
+      }
         /* Media Queries */
 
         @media (min-width: 768px) {
@@ -2065,6 +2075,8 @@ margin: 0 auto !important;
         @media (max-width: 500px) {
           span.hide-rst {
             display: none;
+            text-transform: lowercase !important;
+
         }
 
         }
@@ -2106,8 +2118,4 @@ span.tbl-sd {
 }
 .modal-content{
   top:72px;
-}
-#exampleModalCenter .guided-title {
-    position: relative;
-    left: 25px;
 }
