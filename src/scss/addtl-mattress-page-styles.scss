@@ -285,7 +285,16 @@
   position: relative;
   left: 25px;
 }
+tr.table-header-color {
+    background: #36d1dc !important;
+}
+span.hide-rst {
+  text-transform: lowercase !important;
 
+}
+#exampleModalCenter th.go-left {
+    font-size: inherit !important;
+}
 #exampleModalCenter .guided-color {
   font-size: 1em;
   color: #36d1dc; }
@@ -295,7 +304,7 @@
   top: 55px;
   left: 16px;
   font-weight: 300;
-  font-size: 15px !important;
+  font-size: 14px !important;
   line-height: 16px; }
 
 .table-header-color {
@@ -331,6 +340,10 @@
     font-size: 13px;
     font-weight: 400; } }
     @media (max-width: 500px) {
+      #exampleModalCenter .guided-title {
+    font-size: 1.25em !important;
+    left: 55px;
+}
       span.hide-rst {
         display: none;
         text-transform: lowercase !important;
@@ -349,6 +362,9 @@
     float: none; } }
 
 @media (max-width: 320px) {
+  #exampleModalCenter .guided-title {
+    left: 25px;
+}
   #exampleModalCenter .modal-guide-button {
     float: none; } }
 
