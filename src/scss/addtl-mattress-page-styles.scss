@@ -379,11 +379,11 @@
   line-height: 1.2; }
 
 .slick-prev:before, .slick-next:before, .slick-prev:after, .slick-next:after {
-  font-size: 50px;
   line-height: 1;
   z-index: 9999999;
+  font-size: 40px !important;
   opacity: .75;
-  color: #000000a6; }
+  color: #818181 !important;}
 
 .slick-arrow:hover {
   background: none !important; }
