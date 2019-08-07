@@ -397,3 +397,115 @@
         background-image: url(/dist/images/photo6.webp) !important;
     }
 }
+//Ghostbed Foundation Page
+/*===== carousel code from inline ======*/
+
+.webp .page-id-42902{
+  .dot_1, .dot_2, .dot_3, .dot_4, .dot_5{
+    background-size: cover;
+    background-position: 54% 53%;
+    background-repeat:no-repeat;
+  }
+
+  .dot_1 {
+      background-image: url(/dist/images/GhostBed_Foundation_Room.webp);
+  }
+
+  .dot_2 {
+      background-image: url(/dist/images/Foundation_Image1.webp);
+  }
+
+  .dot_3 {
+      background-image: url(/dist/images/Foundation_Image2.webp);
+  }
+
+  .dot_4 {
+      background-image: url(/dist/images/Foundation_Image3.webp);
+  }
+  .dot_5 {
+      background-image: url(/dist/images/foundation-page-img.webp);
+  }
+  [aria-label="Page dot 1"],
+  [aria-label="Page dot 2"],
+  [aria-label="Page dot 3"],
+  [aria-label="Page dot 4"],
+  [aria-label="Page dot 5"],
+  [aria-label="Page dot 6"] {
+      background-position: center !important;
+      background-size: cover !important;
+  }
+
+  [aria-label="Page dot 1"] {
+      background-image: url(/dist/images/GhostBed_Foundation_Room.webp) !important;
+  }
+
+  [aria-label="Page dot 2"] {
+      background-image: url(/dist/images/Foundation_Image1.webp) !important;
+  }
+
+  [aria-label="Page dot 3"] {
+      background-image: url(/dist/images/Foundation_Image2.webp) !important;
+  }
+
+  [aria-label="Page dot 4"] {
+      background-image: url(/dist/images/Foundation_Image3.webp) !important;
+  }
+
+  [aria-label="Page dot 5"] {
+      background-image: url(/dist/images/foundation-page-img.webp) !important;
+  }
+}
+.no-webp .page-id-42902{
+  .dot_1, .dot_2, .dot_3, .dot_4, .dot_5{
+    background-size: cover;
+    background-position: 54% 53%;
+    background-repeat:no-repeat;
+  }
+
+  .dot_1 {
+      background-image: url(/dist/images/GhostBed_Foundation_Room.png);
+  }
+
+  .dot_2 {
+      background-image: url(/dist/images/Foundation_Image1.jpg);
+  }
+
+  .dot_3 {
+      background-image: url(/dist/images/Foundation_Image2.jpg);
+  }
+
+  .dot_4 {
+      background-image: url(/dist/images/Foundation_Image3.jpg);
+  }
+  .dot_5 {
+      background-image: url(/dist/images/foundation-page-img.png);
+  }
+  [aria-label="Page dot 1"],
+  [aria-label="Page dot 2"],
+  [aria-label="Page dot 3"],
+  [aria-label="Page dot 4"],
+  [aria-label="Page dot 5"] {
+      background-position: center !important;
+      background-size: cover !important;
+  }
+
+  [aria-label="Page dot 1"] {
+      background-image: url(/dist/images/GhostBed_Foundation_Room.png) !important;
+  }
+
+  [aria-label="Page dot 2"] {
+      background-image: url(/dist/images/Foundation_Image1.jpg) !important;
+  }
+
+  [aria-label="Page dot 3"] {
+      background-image: url(/dist/images/Foundation_Image2.jpg) !important;
+  }
+
+  [aria-label="Page dot 4"] {
+      background-image: url(/dist/images/Foundation_Image3.jpg) !important;
+  }
+
+  [aria-label="Page dot 5"] {
+      background-image: url(/dist/images/foundation-page-img.png) !important;
+  }
+}
