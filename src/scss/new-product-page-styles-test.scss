@@ -1659,22 +1659,23 @@ body {
       margin: 0 !important;
   }
 
-.custom-dropdown select {
-  background-color: transparent;
-  color: #5a5a5a;
-  font-size: 18px;
-  padding: 0.5em;
-  width: 100%;
-  display: block;
-  font-color: black;
-  letter-spacing: 0.03em;
-  padding-right: -0.5em;
-  border: none !important;
-  margin: 0;
-  border-radius: 3px;
-  text-indent: 0.01px;
-  text-overflow: '';
-  -webkit-appearance: button; }
+  .custom-dropdown select {
+      background-color: transparent;
+      color: #5a5a5a;
+      font-size: 18px;
+      padding: 0.5em;
+      width: 100%;
+      display: block;
+      font-color: black;
+      letter-spacing: 0.03em;
+      padding-right: -0.5em;
+      border: none !important;
+      margin: 0;
+      border-radius: 3px;
+      text-indent: 0.01px;
+      text-overflow: '';
+      -webkit-appearance: button;
+  }
 
 .custom-dropdown::before,
 .custom-dropdown::after {
