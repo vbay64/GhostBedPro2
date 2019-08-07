@@ -8,20 +8,24 @@
 
 /* == Global Css == */
 .bright_cyan {
-  color: #2bd2de !important; }
-
+  color: $gb-cyan !important;
+font-weight: inherit !important;}
 .luxe_option_color {
-  color: #007dc1; }
-
+  color: $gb-blue; }
+  span.custom-dropdown-b {
+      margin-bottom: 10px !important;
+  }
 .flex_option_color {
-  color: #57920e; }
+  color: $gb-green; }
 
 .buy_subtitle {
   font-weight: bold;
   color: #f51100 !important;
   margin-top: 20px !important;
 font-size: 14px !important;}
-
+.custom-dropdown-b select{
+height: 40 !important;
+}
 span,
 strong {
   font-size: inherit; }
@@ -51,7 +55,7 @@ strong {
 #bundle_the_ghostbed_comfort p,
 #bundle_the_luxe p,
 #bundle_the_head-to-toe p {
-  font-size: 18px; }
+  font-size: 18px; font-weight: 300;}
 
 #bundle_bab p,
 #bundle_icons p,
@@ -185,7 +189,7 @@ a.video_1 img {
   padding: 37px 0px; }
 
 #bundle_bab h2 {
-  font-size: 4.5em;
+  font-size: 4.2em;
   line-height: 1;
 text-align:center;}
 
@@ -205,8 +209,8 @@ span.pay-text {
 #dprice_4,
 .affirm-line-two,
 .affirm-ala-price {
-  font-size: 31px !important;
-  font-weight: 900 !important;
+  font-size: 30px!important;
+font-weight: 500 !important;
   display: inline;
   margin-bottom: 0;
   letter-spacing: 0.02em;
@@ -267,7 +271,7 @@ span.pay-text {
 
 /* == GhostBed Bundles Header Css == */
 #bundle_hero_header {
-  background: url(https://www.ghostbed.com/wp-content/uploads/2018/10/BundlesHero_w_overlay.jpg);
+  background: url(/dist/images/BundlesHero_w_overlay.jpg);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -347,7 +351,8 @@ div#bundle_icons img {
 /* == GhostBed The Luxe Bundles Css End == */
 /* == GhostBed bundel Testimonial Global Css == */
 #bundle_testimonial {
-  background: linear-gradient(#2bd2de, #0089d7);
+  background: linear-gradient($gb-cyan
+, #0089d7);
   padding: 50px 0; }
 
 #bundle_testimonial .row {
