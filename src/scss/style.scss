@@ -400,7 +400,7 @@ article, aside, details, figcaption, figure, footer, header, main, nav, section 
     left: 0;
 }
 h2.content-category {
-    color: #000;
+    color: $gb-black;
     font-weight: 700;
     font-size: 24px !important;
     margin: 30px 0px;
@@ -729,7 +729,7 @@ body {
 
 .laborblue .text_ {display:inline-flex;}
 .header-top-inner.light-mode {
-    background-color: #4d9fe0 !important;
+    background-color: $gb-blue !important;
 }
 
 .header-top.hide-on-tablet {display:block !important;}
@@ -1733,6 +1733,7 @@ a.anchor {
 }
 .marc_prodvideo_image p{
   color:#fff !important;
+  font-weight:400 !important;
 }
 /*Marc PVWT end*/
 
@@ -1813,7 +1814,7 @@ text-align: left;
 
 #id-me .main h3, #sudemt_id_me .main h3, #govermment_id_me .main h3, #responder_id_me .main h3 {
     margin: 35px auto 0;
-    color: #000;
+    color: $gb-black;
     text-align: center;
     font-size: 37px;
     padding: 0 20px;
@@ -1879,7 +1880,7 @@ ul.warranty_points li {
     line-height: 1;
     margin-bottom: 0;
     font-weight: 600;
-    color: #000;
+    color: $gb-black;
         margin-top: 50px;
 }
 .ghostbed_w_products {
@@ -1917,7 +1918,7 @@ background-image:linear-gradient(rgba(0, 0, 0, .5), rgba(2, 2, 2, .5), rgba(0, 0
 }
 // Return & register page
 .page-id-43035 .wpcf7-form p, .page-id-42276 .wpcf7-form p {
-    color: #000 !important;
+    color: $gb-black !important;
 }
 span.wpcf7-list-item {
     float: left;
