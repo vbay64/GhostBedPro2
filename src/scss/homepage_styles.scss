@@ -154,12 +154,12 @@
 
 .buttonTest:hover {
   cursor: pointer;
-  color: #000; }
+  color: $gb-black; }
 
 .buttonTest:hover:after {
   left: -10%;
   width: 120%;
-  color: #000; }
+  color: $gb-black; }
 
 .hoverProd {
   position: relative;

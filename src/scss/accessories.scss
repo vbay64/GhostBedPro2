@@ -408,7 +408,7 @@ label {
   filter: invert(100%); }
 
 .custom-radios input[type="radio"]#blackshirt + label span {
-  background-color: #000; }
+  background-color: $gb-black; }
 
 .custom-radios input[type="radio"]:checked + label span img {
   opacity: 1; }

@@ -63,14 +63,14 @@ a.gb_main_bc_info_btn:hover {
   text-align: left; }
 
 #gb_main_header_contact h1 {
-  color: #000;
+  color: $gb-black;
   font-size: 5em;
   line-height: 1;
   font-weight: 500;
   margin-bottom: 0; }
 
 #gb_main_header_contact hr {
-  background-color: #000;
+  background-color: $gb-black;
   border: 0;
   height: 1px;
   margin-top: 5px;
@@ -175,7 +175,7 @@ input.contact-send[type="submit"]:hover {
   text-align: left; }
 
 .faq-question {
-  color: #000; }
+  color: $gb-black; }
 
 .gbl_fq_end {
   font-size: 1.4em;

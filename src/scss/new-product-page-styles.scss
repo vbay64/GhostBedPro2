@@ -350,7 +350,7 @@ form {
   text-align: left; }
 
 #unmatched-text2 h3 {
-  color: #000;
+  color: $gb-black;
   line-height: 72px;
   font-size: 70px;
   font-weight: 100; }
@@ -439,7 +439,7 @@ form {
   font-size: 18px;
   font-weight: 400;
   letter-spacing: 0.1em;
-  color: #000;
+  color: $gb-black;
   transition: color .2s ease-out; }
 
 .outer:hover {
@@ -483,7 +483,7 @@ form {
 .tech-specs-tabs h2 {
   font-size: 16px !important;
   letter-spacing: 0.065em;
-  color: #000; }
+  color: $gb-black; }
 
 .item1 {
   text-align: left; }
@@ -515,7 +515,7 @@ p.faq-answer {
   font-size: 16px;
   letter-spacing: 0.065em;
   margin-bottom: 0;
-  color: #000000; }
+  color: $gb-black000; }
 
 .section-padding {
   background-color: #f9f9f9;
@@ -1127,7 +1127,7 @@ label {
   margin: 0 auto; }
 
 #firmness-points {
-  color: #000000;
+  color: $gb-black000;
   text-align: left;
   list-style: none !important;
   display: inline-block;
@@ -1155,7 +1155,7 @@ label {
   right: 0; }
 
 .made-section {
-  color: #000;
+  color: $gb-black;
   height: auto !important; }
 
 .made-section h3 {
@@ -1876,7 +1876,7 @@ form {
   text-align: left; }
 
 #unmatched-text2 h3 {
-  color: #000;
+  color: $gb-black;
   line-height: 72px;
   font-size: 70px;
   font-weight: 100; }
@@ -1963,7 +1963,7 @@ form {
   font-size: 18px;
   font-weight: 400;
   letter-spacing: 0.1em;
-  color: #000;
+  color: $gb-black;
   transition: color .2s ease-out; }
 
 .outer:hover {
@@ -2007,7 +2007,7 @@ form {
 .tech-specs-tabs h2 {
   font-size: 16px !important;
   letter-spacing: 0.065em;
-  color: #000; }
+  color: $gb-black; }
 
 .item1 {
   text-align: left; }
@@ -2039,7 +2039,7 @@ p.faq-answer {
   font-size: 16px;
   letter-spacing: 0.065em;
   margin-bottom: 0;
-  color: #000000; }
+  color: $gb-black000; }
 
 .section-padding {
   background-color: #f9f9f9;
@@ -2453,7 +2453,7 @@ p.faq-answer {
   #customer-serv {
     font-weight: 100;
     padding-bottom: 19px;
-    color: #000;
+    color: $gb-black;
     line-height: 34px !important;
     font-size: 24px !important; }
   .custom-cart-chat {
@@ -2712,7 +2712,7 @@ p.faq-answer {
   #customer-serv {
     font-weight: 100;
     padding-bottom: 19px;
-    color: #000;
+    color: $gb-black;
     line-height: 34px !important;
     font-size: 24px !important; }
   .custom-cart-chat {

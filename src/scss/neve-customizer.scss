@@ -27,10 +27,10 @@ div.scroll-to-top {
   color: #ffffff; }
 
 .has-black-background-color {
-  background-color: #000000; }
+  background-color: $gb-black000; }
 
 .has-black-color {
-  color: #000000; }
+  color: $gb-black000; }
 
 .has-neve-button-color-background-color {
   background-color: #0366d6; }
@@ -78,7 +78,7 @@ div.scroll-to-top {
   color: $gb-green; }
 
 .builder-item--primary-menu > .nv-nav-wrap > .nav-menu-primary > ul.primary-menu-ul li.current-menu-item a, .builder-item--primary-menu > .nv-nav-wrap > .nav-menu-primary > ul.primary-menu-ul li.current-menu-item a .caret-wrap .caret {
-  color: #000000; }
+  color: $gb-black000; }
 
 .nav-menu-secondary:not(.style-full-height) #secondary-menu li:hover > a {
   color: $gb-green; }
