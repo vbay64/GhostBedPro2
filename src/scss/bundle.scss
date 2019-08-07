@@ -30,9 +30,14 @@ span,
 strong {
   font-size: inherit; }
 
+.page-id-21111{
+  strong {
+    font-size: medium !important;
+  font-weight: bold !important; }
+}
 .row.max-w h2 {
   font-size: 3.5em !important;
-    line-height: 1!important;
+    line-height: 1!im;
     font-weight: 500 !important; }
 
 .button {
@@ -187,7 +192,8 @@ a.video_1 img {
   cursor: pointer; }
 
 #bundle_bab .col-md-6 {
-  padding: 37px 0px; }
+  padding: 37px 0px;
+ }
 
 #bundle_bab h2 {
   font-size: 4.2em;
@@ -210,8 +216,8 @@ span.pay-text {
 #dprice_4,
 .affirm-line-two,
 .affirm-ala-price {
-  font-size: 30px!important;
-font-weight: 500 !important;
+  font-size: 30px !important;
+  font-weight: 500 !important;
   display: inline;
   margin-bottom: 0;
   letter-spacing: 0.02em;
