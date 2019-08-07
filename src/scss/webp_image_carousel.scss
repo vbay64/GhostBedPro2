@@ -11,7 +11,12 @@
         background-position: center !important;
         background-size: cover !important;
     }
+    [aria-label="Page dot 6"]{
+      background-size: cover !important;
+      background-position: center !important;
+      background-repeat: no-repeat!important;
 
+    }
     [aria-label="Page dot 1"] {
         background-image: url(/dist/images/GhostBed9.jpg) !important;
     }
@@ -48,7 +53,12 @@
         background-position: center !important;
         background-size: cover !important;
     }
+    [aria-label="Page dot 6"]{
+      background-size: cover !important;
+      background-position: center !important;
+      background-repeat: no-repeat!important;
 
+    }
     [aria-label="Page dot 1"] {
         background-image: url(/dist/images/GhostBed9.webp) !important;
     }
