@@ -239,7 +239,7 @@ get_header();
 		.cap-tion-mc{
 			padding:10px 0;
 			font-size: 20px;
-			color:#fff;
+			color:#fff !important;
 
 		}
 		@media (max-width: 991px){
