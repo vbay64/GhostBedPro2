@@ -1874,32 +1874,6 @@ label {
   margin: .5em;
   display: inline-block; }
 
-/* Custom dropdown */
-.custom-dropdown {
-  position: relative;
-  display: inline-block;
-  vertical-align: middle;
-  border: 1px solid #dadada;
-  width: 100%;
-  margin: 0 !important; }
-
-.custom-dropdown select {
-  background-color: transparent;
-  color: #5a5a5a;
-  font-size: 18px;
-  padding: 0.5em;
-  width: 100%;
-  display: block;
-  font-color: black;
-  letter-spacing: 0.03em;
-  padding-right: -0.5em;
-  border: none !important;
-  margin: 0;
-  border-radius: 3px;
-  text-indent: 0.01px;
-  text-overflow: '';
-  -webkit-appearance: button; }
-
 .custom-dropdown::before,
 .custom-dropdown::after {
   content: "";
@@ -3713,10 +3687,10 @@ input[data-name="email"] {
   padding: 15px 10px 10px 50px;
   margin: 0px auto;
   height: auto;
-  font-size: 15px;
+  font-size: 14px;
   vertical-align: middle;
   z-index: 9;
-  color: #000000;
+  color: $gb-black;
   cursor: pointer;
   -webkit-transition: all 0.25s linear; }
 

@@ -1651,30 +1651,31 @@ body {
   display: inline-block; }
 
   .custom-dropdown {
-      position: relative;
-      display: inline-block;
-      vertical-align: middle;
-      border: 1px solid #dadada;
-      width: 100%;
-      margin: 0 !important;
+    position: relative;
+    display: inline-block;
+    vertical-align: middle;
+    border: 1px solid #dadada;
+    width: 100%;
+    margin: 0 !important;
   }
 
-.custom-dropdown select {
-  background-color: transparent;
-  color: #5a5a5a;
-  font-size: 18px;
-  padding: 0.5em;
-  width: 100%;
-  display: block;
-  font-color: black;
-  letter-spacing: 0.03em;
-  padding-right: -0.5em;
-  border: none !important;
-  margin: 0;
-  border-radius: 3px;
-  text-indent: 0.01px;
-  text-overflow: '';
-  -webkit-appearance: button; }
+  .custom-dropdown select {
+      background-color: transparent;
+      color: #5a5a5a;
+      font-size: 18px;
+      padding: 0.5em;
+      width: 100%;
+      display: block;
+      font-color: black;
+      letter-spacing: 0.03em;
+      padding-right: -0.5em;
+      border: none !important;
+      margin: 0;
+      border-radius: 3px;
+      text-indent: 0.01px;
+      text-overflow: '';
+      -webkit-appearance: button;
+  }
 
 .custom-dropdown::before,
 .custom-dropdown::after {
@@ -3512,21 +3513,6 @@ body {
 #button-holder li input[type=checkbox] {
   position: absolute;
   visibility: hidden; }
-
-#button-holder li label {
-  display: inline-block;
-  position: relative;
-  font-weight: 400;
-  font-size: 1.35em;
-  padding: 15px 10px 10px 50px;
-  margin: 0px auto;
-  height: auto;
-  font-size: 15px;
-  vertical-align: middle;
-  z-index: 9;
-  color: #000000;
-  cursor: pointer;
-  -webkit-transition: all 0.25s linear; }
 
 #button-holder li label a {
   font-size: inherit;
