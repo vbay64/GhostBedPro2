@@ -2418,6 +2418,14 @@ p.faq-answer {
   background: #ffffff !important; }
 
 @media (max-width: 991px) {
+  .page-id-21109{
+    #gbl_price_size .row{
+      display: flex !important;
+    }
+    #gbl_coolest {
+      height: auto !important;
+  }
+  }
   #sale-sign {
     font-size: 16px !important;
     padding: 10px 5px !important; }
@@ -5142,7 +5150,7 @@ div#gbl_reviews {
   /*gbl report Section Css end*/
   /*gbl stay cool Section Css */
   .gbl_sc_hide {
-    display: none; }
+    display: none !important; }
   .gbl_sc_show {
     display: block; }
   #gbl_staycool img {
