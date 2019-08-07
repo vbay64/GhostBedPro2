@@ -33,7 +33,7 @@ do_action( 'woocommerce_before_cart' ); ?>
 </div>
 <!--end for above-->
 
-<div class="row" style="max-width: 1200px !important;margin: 0 auto;   margin-top: 20px;">
+<div class="row" style="max-width: 1200px !important;margin: 0 auto; margin-top: 20px; margin-bottom: 60px !important;">
 <form class="woocommerce-cart-form col" action="<?php echo esc_url( wc_get_cart_url() ); ?>" method="post">
 	<?php do_action( 'woocommerce_before_cart_table' ); ?>
 
