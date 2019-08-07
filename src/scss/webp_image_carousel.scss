@@ -457,8 +457,8 @@
 }
 .no-webp .page-id-42902{
   .dot_1, .dot_2, .dot_3, .dot_4, .dot_5{
-    background-size: cover;
-    background-position: 54% 53%;
+    background-size: contain !important;
+    background-position: center !important;
     background-repeat:no-repeat;
   }
 
