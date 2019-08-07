@@ -3513,21 +3513,6 @@ body {
   position: absolute;
   visibility: hidden; }
 
-#button-holder li label {
-  display: inline-block;
-  position: relative;
-  font-weight: 400;
-  font-size: 1.35em;
-  padding: 15px 10px 10px 50px;
-  margin: 0px auto;
-  height: auto;
-  font-size: 15px;
-  vertical-align: middle;
-  z-index: 9;
-  color: #000000;
-  cursor: pointer;
-  -webkit-transition: all 0.25s linear; }
-
 #button-holder li label a {
   font-size: inherit;
   font-weight: 400;

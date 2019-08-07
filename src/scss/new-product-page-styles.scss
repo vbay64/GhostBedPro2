@@ -3414,21 +3414,6 @@ body {
   position: absolute;
   visibility: hidden; }
 
-#button-holder li label {
-  display: inline-block;
-  position: relative;
-  font-weight: 100;
-  font-size: 1.35em;
-  padding: 15px 10px 10px 50px;
-  margin: 0px auto;
-  height: auto;
-  font-size: 16px;
-  vertical-align: middle;
-  z-index: 9;
-  color: #000000;
-  cursor: pointer;
-  -webkit-transition: all 0.25s linear; }
-
 #button-holder li label a {
   /* text-decoration: underline !important; */
   /* line-height: 10px; */

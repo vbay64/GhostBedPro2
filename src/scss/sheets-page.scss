@@ -167,13 +167,6 @@
       padding-top: 30px;
       line-height: 1.2;
     }
-    .slick-prev:before, .slick-next:before, .slick-prev:after, .slick-next:after {
-      font-size: 50px;
-      line-height: 1;
-      z-index: 9999999;
-      opacity: .75;
-      color: #000000a6;
-    }
     .slick-arrow:hover {
       background:none !important;
     }
@@ -313,22 +306,6 @@
     #button-holder li input[type=radio]{
       position: absolute;
       visibility: hidden;
-    }
-
-    #button-holder li label{
-      display: block;
-      position: relative;
-      font-weight: 400;
-      font-size: 1.35em;
-      padding: 25px 25px 25px 73px;
-      margin: 10px auto;
-      height: auto;
-      font-size: 16px;
-      text-transform: uppercase;
-      vertical-align: middle;
-      z-index: 9;
-      cursor: pointer;
-      -webkit-transition: all 0.25s linear;
     }
 
     #button-holder li:hover label{

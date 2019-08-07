@@ -162,18 +162,6 @@ h1 {
   position: absolute;
   visibility: hidden; }
 
-#button-holder li label {
-  display: inline-block;
-  position: relative;
-  font-weight: 300;
-  font-size: 17px;
-  padding: 0;
-  height: auto;
-  padding-left: 30px;
-  z-index: 9;
-  cursor: pointer;
-  -webkit-transition: all 0.25s linear; }
-
 #button-holder li:hover label {
   color: #1d75bb; }
 
