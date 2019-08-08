@@ -94,6 +94,8 @@
       margin: 0 auto;
       margin-bottom: 30px;
       padding: 0;
+      max-width: 900px;
+      width: 100%;
   }
 
 .banner {
@@ -102,7 +104,8 @@
 
 .banner p:first-of-type {
   padding-bottom: 15px;
-  margin-bottom: 0 !important; }
+  margin-bottom: 0 !important;
+  font-weight:29px;}
 
 .banner span {color:#ffffff;}
 
