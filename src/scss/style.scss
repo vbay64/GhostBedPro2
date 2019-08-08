@@ -55,6 +55,13 @@ ul, ol {
     text-align: center;
     cursor: pointer;
 }
+#sheets-row #button-holder {
+    position: relative;
+    right: 0px;
+    overflow: visible;
+    width: auto;
+    text-align: right !important;
+}
 .press-previous li {
     padding-bottom: 5px;
 }
