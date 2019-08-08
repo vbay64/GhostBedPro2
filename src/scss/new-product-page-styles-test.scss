@@ -2259,7 +2259,6 @@ p.faq-answer {
     top: 1px !important; }
   #proud-text {
     position: relative;
-    top: 0 !important;
     width: auto !important;
     display: block !important;
     text-align: center !important;
@@ -3040,15 +3039,8 @@ option {
   color: #77BC2C;
   font-weight: 600; }
 
-#cr-text, #proud-text {
+#cr-text {
   width: 54%;
-  display: inline-block;
-  text-align: left; }
-
-#proud-text {
-  position: relative;
-  top: 55px;
-  width: 50%;
   display: inline-block;
   text-align: left; }
 

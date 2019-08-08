@@ -2931,19 +2931,10 @@ option {
   color: #77BC2C;
   font-weight: 600; }
 
-#cr-text, #proud-text {
+#cr-text {
   width: 54%;
   display: inline-block;
   text-align: left; }
-
-  #proud-text {
-      position: relative;
-      width: 100%;
-      max-width: 600px;
-      display: inline-block;
-      vertical-align: middle;
-      text-align: left;
-  }
 
 .consumer-reports-section img, .proudly-made-section img {
   width: 46%;
