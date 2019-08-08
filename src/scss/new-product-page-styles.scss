@@ -522,13 +522,6 @@ p.faq-answer {
   padding: 78px 0;
   text-align: center; }
 
-.section-padding p {
-  color: black;
-  font-size: 19px;
-  font-weight: 100;
-  margin: 0 auto;
-  width: 650px; }
-
 .item1 h2 {
   font-size: 16px;
   letter-spacing: 0.06em;
@@ -1125,18 +1118,6 @@ label {
 #scale1 {
   display: block;
   margin: 0 auto; }
-
-#firmness-points {
-  color: $gb-black;
-  text-align: left;
-  list-style: none !important;
-  display: inline-block;
-  margin-top: 45px;
-  font-weight: 100;
-  width: auto; }
-
-.firmness-point {
-  font-size: 25px; }
 
 .firmness-point svg {
   color: #8BC34A;
@@ -2045,13 +2026,6 @@ p.faq-answer {
   background-color: #f9f9f9;
   padding: 78px 0; }
 
-.section-padding p {
-  color: black;
-  font-size: 19px;
-  font-weight: 100;
-  margin: 0 auto;
-  width: 650px; }
-
 .item1 h2 {
   font-size: 16px;
   letter-spacing: 0.06em;
@@ -2210,8 +2184,6 @@ p.faq-answer {
     width: auto !important;
     display: block !important;
     padding-bottom: 30px !important; }
-  .proudly-made-section h2 {
-    font-size: 40px; }
   #outer-frame {
     height: auto !important; }
   #outer-frame h2 {
@@ -2959,24 +2931,10 @@ option {
   color: #77BC2C;
   font-weight: 600; }
 
-#cr-text, #proud-text {
+#cr-text {
   width: 54%;
   display: inline-block;
   text-align: left; }
-
-  #proud-text {
-      position: relative;
-      width: 100%;
-      max-width: 600px;
-      display: inline-block;
-      vertical-align: middle;
-      text-align: left;
-  }
-
-#proud-text p {
-  font-size: 26px;
-  font-weight: 100;
-  margin-bottom: 10px; }
 
 .consumer-reports-section img, .proudly-made-section img {
   width: 46%;
@@ -3099,14 +3057,6 @@ option {
   background-color: $gb-green;
   margin: 0 auto;
   padding: 0% 16%; }
-
-.proudly-made-section h2 {
-  font-size: 53px;
-  color: #ffffff;
-  letter-spacing: 0.02em;
-  font-weight: 400;
-  line-height: 50px;
-  margin-bottom: 15px; }
 
 .small-price {
   font-weight: 400;
@@ -3742,7 +3692,7 @@ input[type=checkbox]:checked ~ label {
   text-align: left; }
 
 .section-title b {
-  color: #2bd2de;
+  color: $gb-subtitle-blue;
   font-weight: 600; }
 
 .soft-support-section, .super-fast-section {

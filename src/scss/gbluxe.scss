@@ -128,7 +128,7 @@ span#discount {
   display: none !important; }
 
 .bright_cyan {
-  color: #2bd2de !important;
+  color: $gb-subtitle-blue !important;
   font-weight: inherit; }
 
 .strong_blue {
@@ -696,12 +696,14 @@ p.faq-answer {
   padding: 78px 0;
   text-align: center; }
 
-.section-padding p {
-  color: black;
-  font-size: 19px;
-  font-weight: 100;
-  margin: 0 auto;
-  width: 650px; }
+  .section-padding p {
+      color: $gb-black;
+      font-size: 19px;
+      font-weight: 300;
+      margin: 0 auto;
+      max-width: 650px;
+      width: 100%;
+  }
 
 .item1 h2 {
   font-size: 16px;
@@ -1347,17 +1349,13 @@ label {
   display: block;
   margin: 0 auto; }
 
-#firmness-points {
-  color: $gb-black;
-  text-align: left;
-  list-style: none !important;
-  display: inline-block;
-  margin-top: 45px;
-  font-weight: 100;
-  width: auto; }
-
-.firmness-point {
-  font-size: 25px; }
+  #firmness-points {
+      list-style: none none;
+      display: inline-block;
+      margin-top: 45px;
+      text-align: left;
+      width: auto;
+  }
 
 .firmness-point svg {
   color: #8BC34A;
@@ -2268,13 +2266,6 @@ p.faq-answer {
   background-color: #f9f9f9;
   padding: 78px 0; }
 
-.section-padding p {
-  color: black;
-  font-size: 19px;
-  font-weight: 100;
-  margin: 0 auto;
-  width: 650px; }
-
 .item1 h2 {
   font-size: 16px;
   letter-spacing: 0.06em;
@@ -2475,7 +2466,7 @@ p.faq-answer {
     display: block !important;
     padding-bottom: 30px !important; }
   .proudly-made-section h2 {
-    font-size: 40px; }
+    font-size: 35px; }
   #outer-frame {
     height: auto !important; }
   #outer-frame h2 {
@@ -2507,7 +2498,7 @@ p.faq-answer {
   #desktop-graphic {
     display: none !important; }
   .section-title {
-    font-size: 27px !important;
+    font-size: 25px !important;
     line-height: 53px;
     padding: 30px 18px 70px 18px;
     line-height: 45px; }
@@ -3245,23 +3236,27 @@ option {
   color: #77BC2C;
   font-weight: 600; }
 
-#cr-text,
-#proud-text {
+#cr-text{
   width: 54%;
   display: inline-block;
   text-align: left; }
 
-#proud-text {
-  position: relative;
-  top: 80px;
-  width: 50%;
-  display: inline-block;
-  text-align: left; }
+  #proud-text {
+      width: 50%;
+      position: relative;
+      width: 100%;
+      max-width: 600px;
+      display: -webkit-box;
+      /* vertical-align: middle; */
+      display: inline-block;
+      text-align: left;
+  }
 
 #proud-text p {
   font-size: 26px;
   font-weight: 100;
-  margin-bottom: 10px; }
+  margin-bottom: 10px;
+  color:#ffffff;}
 
 .consumer-reports-section img,
 
@@ -3399,12 +3394,15 @@ option {
     top: inherit;
 }
 .proudly-made-section h2 {
-  font-size: 53px;
-  color: #ffffff;
-  letter-spacing: 0.02em;
-  font-weight: 400;
-  line-height: 50px;
-  margin-bottom: 15px; }
+    line-height: 1.2;
+    font-size: 43px;
+    color: #fff;
+    letter-spacing: .02em;
+    font-weight: 400;
+    line-height: 50px;
+    margin-bottom: 15px;
+    text-align: left;
+}
 
 .small-price {
   font-weight: 400;
@@ -4081,8 +4079,8 @@ input[type=checkbox]:checked ~ label {
   text-align: left; }
 
 .section-title {
-  font-size: 33px;
-  color: #565656;
+  font-size: 32px;
+  color: $gb-black;
   letter-spacing: 0.01em;
   padding: 30px 0 70px 0;
   margin: 0 auto;
@@ -4096,7 +4094,7 @@ input[type=checkbox]:checked ~ label {
   }
 
 .section-title b {
-  color: #2bd2de;
+  color: $gb-subtitle-blue;
   font-weight: 600; }
 
 .soft-support-section,

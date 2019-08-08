@@ -6,7 +6,7 @@
   	margin-bottom:15px;
   }
   h2 b {
-      color: #2bd2de;
+      color: $gb-subtitle-blue;
   	font-weight:900;
   }
   #mobile {display:none;}
@@ -126,7 +126,7 @@
   	margin: 66px auto;
   }
   .main-body > div:first-of-type .row {
-  	background-color: #2bd2de;
+  	background-color: $gb-subtitle-blue;
   	padding:20px 10px;
   	margin:0 auto;
   }
