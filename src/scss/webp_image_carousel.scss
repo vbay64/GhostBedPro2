@@ -530,11 +530,50 @@
 //Ghostsheet set Page
 /*===== webp Images for Carousel ======*/
 
-.page-id-40754 {}
+.page-id-21109 {}
 
-.webp .page-id-40754 {}
+.webp .page-id-21109 {
+  [aria-label="Page dot 1"],
+  [aria-label="Page dot 2"],
+  [aria-label="Page dot 3"],
+  [aria-label="Page dot 4"],
+  [aria-label="Page dot 5"],
+  [aria-label="Page dot 6"],
+  [aria-label="Page dot 7"] {
+    background-position: center !important;
+    background-size: cover !important;
+  }
 
-.no-webp .page-id-40754 {
+  [aria-label="Page dot 1"] {
+    background-image: url("/dist/images/white-sheets-4-2.webp") !important;
+  }
+
+  [aria-label="Page dot 2"] {
+    background-image: url("/dist/images/white-sheets-6.webp") !important;
+  }
+
+  [aria-label="Page dot 3"] {
+    background-image: url("/dist/images/white-sheets-new-2.webp") !important;
+  }
+
+  [aria-label="Page dot 4"] {
+    background-image: url("/dist/images/sheets-9-1.webp") !important;
+  }
+
+  [aria-label="Page dot 5"] {
+    background-image: url("/dist/images/main-packaging-sheets.webp") !important;
+  }
+
+  [aria-label="Page dot 6"] {
+    background-image: url("/dist/images/white-fitted-band.webp") !important;
+  }
+
+  [aria-label="Page dot 7"] {
+    background-image: url("/dist/images/white-sheets-room.webp") !important;
+  }
+}
+
+.no-webp .page-id-21109 {
   [aria-label="Page dot 1"],
   [aria-label="Page dot 2"],
   [aria-label="Page dot 3"],
