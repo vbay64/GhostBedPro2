@@ -15,7 +15,7 @@ h2 {
 
 h2 b {
   font-weight: 600;
-  color: #2bd2de; }
+  color: $gb-subtitle-blue; }
 
 hr {
   max-width: 1400px; }
@@ -127,7 +127,7 @@ hr {
 
 .why-101 > p:last-of-type a {
   font-weight: 400;
-  color: #2bd2de;
+  color: $gb-subtitle-blue;
   text-decoration: underline; }
 
 .get-ghostbed {
@@ -150,7 +150,7 @@ hr {
   text-align: left; }
 
 .get-ghostbed .col-md-4 a, #_101-nights .row a {
-  color: #2bd2de;
+  color: $gb-subtitle-blue;
   font-weight: bold; }
 
 .get-ghostbed .col-md-4 {
@@ -170,7 +170,7 @@ hr {
   margin-bottom: 45px; }
 
 .get-ghostbed .col-md-4 p:first-of-type b {
-  color: #2bd2de; }
+  color: $gb-subtitle-blue; }
 
 .get-ghostbed > a {
   display: inline-block;
@@ -248,7 +248,7 @@ hr {
   line-height: 1; }
 
 .still-covered a {
-  color: #2bd2de;
+  color: $gb-subtitle-blue;
   text-decoration: underline; }
 
 .still-covered p {
@@ -307,7 +307,7 @@ hr {
   margin-top: 4px; }
 
 .shop-now p:last-of-type a {
-  color: #2bd2de !important;
+  color: $gb-subtitle-blue !important;
   text-decoration: underline !important;
   display: inline-block;
   margin: 0 auto; }

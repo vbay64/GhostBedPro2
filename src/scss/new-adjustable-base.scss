@@ -373,7 +373,7 @@ input[type=checkbox]:checked ~ .check::before {
   cursor: pointer; }
 
 #info-wrap .col-md-4 p.selected {
-  border-bottom: 8px solid #2bd2de;
+  border-bottom: 8px solid $gb-subtitle-blue;
   -webkit-transition: all 0.5s ease;
   -moz-transition: all 0.5s ease;
   -o-transition: all 0.5s ease;

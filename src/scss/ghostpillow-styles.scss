@@ -133,7 +133,7 @@
   border-radius: 50%;
   padding: 0;
   height: 40px;
-  background-color: #2bd2de;
+  background-color: $gb-subtitle-blue;
   width: 40px; }
 
 #decrease {
@@ -359,16 +359,6 @@
   line-height:1 ;
   margin-bottom: 25px;
   font-weight: 100; }
-
-.section-title {
-  font-size: 43px;
-  color: #565656;
-  letter-spacing: -0.02em;
-  padding: 30px 0 70px 0;
-  margin: 0 auto;
-  font-weight: 400;
-  padding-bottom: 26px;
-  text-align: center; }
 
 .panel {
   text-align: left;
