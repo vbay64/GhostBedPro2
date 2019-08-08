@@ -2964,12 +2964,14 @@ option {
   display: inline-block;
   text-align: left; }
 
-#proud-text {
-  position: relative;
-  top: 80px;
-  width: 50%;
-  display: inline-block;
-  text-align: left; }
+  #proud-text {
+      position: relative;
+      width: 100%;
+      max-width: 600px;
+      display: inline-block;
+      vertical-align: middle;
+      text-align: left;
+  }
 
 #proud-text p {
   font-size: 26px;
@@ -3018,11 +3020,6 @@ option {
   text-align: center;
   margin-bottom: 82px; }
 
-.risk-free-section p {
-  color: $gb-black !important;
-  font-size: 27px;
-  line-height: 32px; }
-
 .risk-free-section ul {
   text-align: left; }
 
@@ -3057,7 +3054,7 @@ option {
   margin-left: 10px; }
 
 .pay-text {
-  margin-bottom: 18px;
+  margin-bottom: 0;
   font-weight: 900;
   letter-spacing: 0.04em;
   display: inline-block;
@@ -3102,9 +3099,6 @@ option {
   background-color: $gb-green;
   margin: 0 auto;
   padding: 0% 16%; }
-
-.proudly-made-section img {
-  padding: 117px; }
 
 .proudly-made-section h2 {
   font-size: 53px;
@@ -3163,13 +3157,6 @@ body {
   color: #ffffff;
   margin-bottom: 19px;
   letter-spacing: 0.04em; }
-
-.certipur-section li {
-  font-size: 20px;
-  color: #ffffff;
-  font-weight: 100;
-  display: block;
-  padding-bottom: 5px; }
 
 .certipur-section li svg {
   margin-right: 10px; }
@@ -3753,16 +3740,6 @@ input[type=checkbox]:checked ~ label {
   line-height: 19px;
   padding-left: 18px;
   text-align: left; }
-
-.section-title {
-  font-size: 43px;
-  color: #565656;
-  letter-spacing: 0.01em;
-  padding: 30px 0 70px 0;
-  margin: 0 auto;
-  font-weight: 400;
-  padding-bottom: 26px;
-  text-align: center; }
 
 .section-title b {
   color: #2bd2de;

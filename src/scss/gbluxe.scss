@@ -2496,7 +2496,7 @@ p.faq-answer {
   #desktop-graphic {
     display: none !important; }
   .section-title {
-    font-size: 30px !important;
+    font-size: 27px !important;
     line-height: 53px;
     padding: 30px 18px 70px 18px;
     line-height: 45px; }
@@ -3253,17 +3253,6 @@ option {
   margin-bottom: 10px; }
 
 .consumer-reports-section img,
-.proudly-made-section img {
-  width: 29%;
-  position: relative;
-  top: -180px;
-  padding-right: 41px;
-  height: auto;
-  display: inline-block; }
-
-.proudly-made-section img {
-  top: 0;
-  padding: 63px 115px; }
 
 .consumer-reports-section a {
   background-color: #77BC2C;
@@ -3301,8 +3290,8 @@ option {
 
 .risk-free-section p {
   color: $gb-black !important;
-  font-size: 27px;
-  line-height: 32px; }
+  line-height: 1.2;
+  font-size: 30px; }
 
 .risk-free-section ul {
   text-align: left; }
@@ -3393,9 +3382,11 @@ option {
   padding: 0% 16%; }
 
 .proudly-made-section img {
-  padding: 117px;
-  width: 36%; }
-
+    max-width: 300px;
+    width: 100%;
+    display: inline-block;
+    top: inherit;
+}
 .proudly-made-section h2 {
   font-size: 53px;
   color: #ffffff;
@@ -3461,7 +3452,7 @@ body {
   letter-spacing: 0.04em; }
 
 .certipur-section li {
-  font-size: 18px;
+  font-size: 17px;
   color: #ffffff;
   font-weight: 100;
   display: block;
@@ -4076,11 +4067,10 @@ input[type=checkbox]:checked ~ label {
   color: $gb-black;
   vertical-align: bottom;
   line-height: 19px;
-  padding-left: 18px;
   text-align: left; }
 
 .section-title {
-  font-size: 43px;
+  font-size: 33px;
   color: #565656;
   letter-spacing: 0.01em;
   padding: 30px 0 70px 0;
@@ -4089,6 +4079,10 @@ input[type=checkbox]:checked ~ label {
   padding-bottom: 26px;
   text-align: center;
   padding-top: 60px; }
+
+  .certipur-section .far {
+        padding-right: 8px;
+  }
 
 .section-title b {
   color: #2bd2de;

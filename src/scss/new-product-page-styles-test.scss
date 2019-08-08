@@ -3093,12 +3093,6 @@ option {
   height: auto;
   display: inline-block; }
 
-.proudly-made-section img {
-  width: 220px !important;
-  padding: 0 0 25px !important;
-  top: -30px;
-  left: -50px; }
-
 .consumer-reports-section a {
   background-color: #77BC2C;
   padding: 8px 20px;
@@ -3129,11 +3123,6 @@ option {
   text-align: center;
   padding-top: 15px;
   margin-bottom: 82px; }
-
-.risk-free-section p {
-  color: $gb-black !important;
-  font-size: 27px;
-  line-height: 32px; }
 
 .risk-free-section ul {
   text-align: left; }
@@ -3168,15 +3157,6 @@ option {
   vertical-align: text-top;
   margin-left: 10px; }
 
-.pay-text {
-  margin-bottom: 16px;
-  font-weight: 900;
-  letter-spacing: 0.04em;
-  display: inline-block;
-  font-size: 20px;
-  text-align: center;
-  color: #4c4c4c; }
-
 .customer-service-section p {
   color: $gb-black;
   font-weight: 400;
@@ -3195,21 +3175,23 @@ option {
   position: relative;
   padding-top: 0; }
 
-#one {
-  top: -29px;
-  left: -60px; }
+#classic{
+    #one {
+    top: -66px;
+    left: -60px; }
 
-#two {
-  top: -23px;
-  right: -71px; }
+  #two {
+    top: -23px;
+    right: -71px; }
 
-#three {
-  bottom: -20px;
-  left: -127px; }
+  #three {
+    bottom: -32px;
+    left: -127px; }
 
-#four {
-  right: -185px;
-  bottom: 33px; }
+  #four {
+    right: -185px;
+    bottom: 20px; }
+  }
 
 .proudly-made-section {
   background-color: $gb-green;
@@ -3222,7 +3204,8 @@ option {
   color: #ffffff;
   font-weight: 400;
   line-height: 1.2;
-  margin-bottom: 15px; }
+  margin-bottom: 15px;
+  text-align:left; }
 
 .small-price {
   font-weight: 400;
@@ -3273,13 +3256,6 @@ body {
   color: #ffffff;
   margin-bottom: 19px;
   letter-spacing: 0.04em; }
-
-.certipur-section li {
-  font-size: 18px;
-  color: #ffffff;
-  font-weight: 100;
-  display: block;
-  padding-bottom: 5px; }
 
 .certipur-section li svg {
   margin-right: 10px; }
@@ -3903,24 +3879,6 @@ input[type=checkbox]:checked ~ label {
 .prices-section .info p:first-of-type {
   font-weight: 900;
   letter-spacing: 0.04em; }
-
-.prices-section .info {
-  display: inline-block;
-  color: $gb-black;
-  vertical-align: bottom;
-  line-height: 19px;
-  padding-left: 18px;
-  text-align: left; }
-
-.section-title {
-  font-size: 43px;
-  color: #565656;
-  letter-spacing: -0.02em;
-  padding: 30px 0 70px 0;
-  margin: 0 auto;
-  font-weight: 400;
-  padding-bottom: 26px;
-  text-align: center; }
 
 .section-title b {
   color: #2bd2de;
