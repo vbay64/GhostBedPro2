@@ -3974,7 +3974,7 @@ input[type=checkbox]:checked ~ label {
   /* vertical-align: top; */
   /* display: inline; */
   text-align: center;
-  font-weight:300;}
+  font-weight:300 !important;}
 
 .cc-greybar2 {
   background: linear-gradient(to right, #3e9bdf, #34d1dc);
