@@ -1,521 +1,740 @@
-// webp image carousel css file
+// webp image css file
 //Ghostbed The GhostBed Page
-/*===== carousel code from inline ======*/
+/*===== webp Images for Carousel ======*/
+
 .no-webp .page-id-307 {
+  [aria-label="Page dot 1"],
+  [aria-label="Page dot 2"],
+  [aria-label="Page dot 3"],
+  [aria-label="Page dot 4"],
+  [aria-label="Page dot 5"] {
+    background-position: center !important;
+    background-size: cover !important;
+  }
 
-    [aria-label="Page dot 1"],
-    [aria-label="Page dot 2"],
-    [aria-label="Page dot 3"],
-    [aria-label="Page dot 4"],
-    [aria-label="Page dot 5"] {
-        background-position: center !important;
-        background-size: cover !important;
-    }
-    [aria-label="Page dot 6"]{
-      background-size: cover !important;
-      background-position: center !important;
-      background-repeat: no-repeat!important;
+  [aria-label="Page dot 6"] {
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat!important;
+  }
 
-    }
-    [aria-label="Page dot 1"] {
-        background-image: url(/dist/images/GhostBed9.jpg) !important;
-    }
+  [aria-label="Page dot 1"] {
+    background-image: url("/dist/images/GhostBed9.jpg") !important;
+  }
 
-    [aria-label="Page dot 2"] {
-        background-image: url(/dist/images/ghostbed_solo.png) !important;
-    }
+  [aria-label="Page dot 2"] {
+    background-image: url("/dist/images/ghostbed_solo.png") !important;
+  }
 
-    [aria-label="Page dot 3"] {
-        background-image: url(/dist/images/gb_fullsize.png) !important;
-    }
+  [aria-label="Page dot 3"] {
+    background-image: url("/dist/images/gb_fullsize.png") !important;
+  }
 
-    [aria-label="Page dot 4"] {
-        background-image: url(/dist/images/gb_corner.jpg) !important;
-    }
+  [aria-label="Page dot 4"] {
+    background-image: url("/dist/images/gb_corner.jpg") !important;
+  }
 
-    [aria-label="Page dot 5"] {
-        background-image: url(/dist/images/couple_w_mattress.jpg) !important;
-    }
+  [aria-label="Page dot 5"] {
+    background-image: url("/dist/images/couple_w_mattress.jpg") !important;
+  }
 
-    [aria-label="Page dot 6"] {
-        background-image: url(/dist/images/classic-diagram-nolines.jpg) !important;
-    }
-
+  [aria-label="Page dot 6"] {
+    background-image: url("/dist/images/classic-diagram-nolines.jpg") !important;
+  }
 }
 
 .webp .page-id-307 {
-
-    [aria-label="Page dot 1"],
-    [aria-label="Page dot 2"],
-    [aria-label="Page dot 3"],
-    [aria-label="Page dot 4"],
-    [aria-label="Page dot 5"] {
-        background-position: center !important;
-        background-size: cover !important;
-    }
-    [aria-label="Page dot 6"]{
-      background-size: cover !important;
-      background-position: center !important;
-      background-repeat: no-repeat!important;
-
-    }
-    [aria-label="Page dot 1"] {
-        background-image: url(/dist/images/GhostBed9.webp) !important;
-    }
-
-    [aria-label="Page dot 2"] {
-        background-image: url(/dist/images/ghostbed_solo.webp) !important;
-    }
-
-    [aria-label="Page dot 3"] {
-        background-image: url(/dist/images/gb_fullsize.webp) !important;
-    }
-
-    [aria-label="Page dot 4"] {
-        background-image: url(/dist/images/gb_corner.webp) !important;
-    }
-
-    [aria-label="Page dot 5"] {
-        background-image: url(/dist/images/couple_w_mattress.webp) !important;
-    }
-
-    [aria-label="Page dot 6"] {
-        background-image: url(/dist/images/classic-diagram-nolines.webp) !important;
-    }
-
-}
-
-//Ghostbed Luxed Page
-/*===== carousel code from inline ======*/
-.no-webp .page-id-21109 {
-    .vid_img {
-        background-image: url(/dist/images/Background.jpg);
-    }
-
-    .dot_1 {
-        background-image: url(/dist/images/2-2.jpg);
-    }
-
-    .dot_2 {
-        background-image: url(/dist/images/4-4.jpg);
-    }
-
-    .dot_3 {
-        background-image: url(/dist/images/5.jpg);
-    }
-
-    .dot_4 {
-        background-image: url(/dist/images/3.jpg);
-        background-size: contain !important;
-        background-repeat: no-repeat !important;
-        background-position: center !important;
-        transform: scale(0.7);
-    }
-
-    [aria-label="Page dot 1"] {
-        background-image: url(/dist/images/Background.jpg) !important;
-    }
-
-    [aria-label="Page dot 2"] {
-        background-image: url(/dist/images/2-2.jpg) !important;
-    }
-
-    [aria-label="Page dot 3"] {
-        background-image: url(/dist/images/4-4.jpg) !important;
-    }
-
-    [aria-label="Page dot 4"] {
-        background-image: url(/dist/images/5.jpg) !important;
-    }
-
-    [aria-label="Page dot 5"] {
-        background-image: url(/dist/images/3.jpg) !important;
-    }
-}
-
-.webp .page-id-21109 {
-    .vid_img {
-        background-image: url(/dist/images/Background.webp);
-    }
-
-    .dot_1 {
-        background-image: url(/dist/images/2-2.webp);
-    }
-
-    .dot_2 {
-        background-image: url(/dist/images/4-4.webp);
-    }
-
-    .dot_3 {
-        background-image: url(/dist/images/5.webp);
-    }
-
-    .dot_4 {
-        background-image: url(/dist/images/3.webp);
-        background-size: contain !important;
-        background-repeat: no-repeat !important;
-        background-position: center !important;
-        transform: scale(0.7);
-    }
-
-    [aria-label="Page dot 1"] {
-        background-image: url(/dist/images/Background.webp) !important;
-    }
-
-    [aria-label="Page dot 2"] {
-        background-image: url(/dist/images/2-2.webp) !important;
-    }
-
-    [aria-label="Page dot 3"] {
-        background-image: url(/dist/images/4-4.webp) !important;
-    }
-
-    [aria-label="Page dot 4"] {
-        background-image: url(/dist/images/5.webp) !important;
-    }
-
-    [aria-label="Page dot 5"] {
-        background-image: url(/dist/images/3.webp) !important;
-    }
-}
-
-
-//Ghostbed Flex Page
-/*===== carousel code from inline ======*/
-.no-webp .page-id-21108 {
-.vid_img {
-    background-image: url(/dist/images/main-flex-image.jpg);
-}
-
-.dot_1 {
-    background-image: url(/dist/images/hero-image-Flex-B.jpg);
-}
-
-.dot_2 {
-    background-image: url(/dist/images/hero-image-Flex-C.jpg);
-}
-
-.dot_3 {
-    background-image: url(/dist/images/hero-image-Flex-A.jpg);
-}
-
-.dot_4 {
-    background-image: url(/dist/images/flex_adjustable.jpg);
-}
-
-.dot_4 {
-    transform: scale(1);
-}
-
-[aria-label="Page dot 1"],
-[aria-label="Page dot 2"],
-[aria-label="Page dot 3"],
-[aria-label="Page dot 4"],
-[aria-label="Page dot 5"],
-[aria-label="Page dot 6"] {
+  [aria-label="Page dot 1"],
+  [aria-label="Page dot 2"],
+  [aria-label="Page dot 3"],
+  [aria-label="Page dot 4"],
+  [aria-label="Page dot 5"] {
     background-position: center !important;
     background-size: cover !important;
-}
-
-[aria-label="Page dot 1"] {
-    background-image: url(/dist/images/main-flex-image.jpg) !important;
-}
-
-[aria-label="Page dot 2"] {
-    background-image: url(/dist/images/hero-image-Flex-B.jpg) !important;
-}
-
-[aria-label="Page dot 3"] {
-    background-image: url(/dist/images/hero-image-Flex-C.jpg) !important;
-}
-
-[aria-label="Page dot 4"] {
-    background-image: url(/dist/images/hero-image-Flex-A.jpg) !important;
-}
-
-[aria-label="Page dot 5"] {
-    background-image: url(/dist/images/flex_adjustable.jpg) !important;
-}
-}
-
-.webp .page-id-21108 {
-    .vid_img {
-        background-image: url(/dist/images/main-flex-image.webp);
-    }
-
-    .dot_1 {
-        background-image: url(/dist/images/hero-image-Flex-B.webp);
-    }
-
-    .dot_2 {
-        background-image: url(/dist/images/hero-image-Flex-C.webp);
-    }
-
-    .dot_3 {
-        background-image: url(/dist/images/hero-image-Flex-A.webp);
-    }
-
-    .dot_4 {
-        background-image: url(/dist/images/flex_adjustable.webp);
-    }
-
-    .dot_4 {
-        transform: scale(1);
-    }
-
-    [aria-label="Page dot 1"],
-    [aria-label="Page dot 2"],
-    [aria-label="Page dot 3"],
-    [aria-label="Page dot 4"],
-    [aria-label="Page dot 5"],
-    [aria-label="Page dot 6"] {
-        background-position: center !important;
-        background-size: cover !important;
-    }
-
-    [aria-label="Page dot 1"] {
-        background-image: url(/dist/images/main-flex-image.webp) !important;
-    }
-
-    [aria-label="Page dot 2"] {
-        background-image: url(/dist/images/hero-image-Flex-B.webp) !important;
-    }
-
-    [aria-label="Page dot 3"] {
-        background-image: url(/dist/images/hero-image-Flex-C.webp) !important;
-    }
-
-    [aria-label="Page dot 4"] {
-        background-image: url(/dist/images/hero-image-Flex-A.webp) !important;
-    }
-
-    [aria-label="Page dot 5"] {
-        background-image: url(/dist/images/flex_adjustable.webp) !important;
-    }
-}
-
-//Ghostbed Adjustable Page
-/*===== carousel code from inline ======*/
-.page-id-28997{
-  .flickity-page-dots{
-    left: 20%;
   }
-  .flickity-page-dots .dot{
-    float: left;
+
+  [aria-label="Page dot 6"] {
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat!important;
+  }
+
+  [aria-label="Page dot 1"] {
+    background-image: url("/dist/images/GhostBed9.webp") !important;
+  }
+
+  [aria-label="Page dot 2"] {
+    background-image: url("/dist/images/ghostbed_solo.webp") !important;
+  }
+
+  [aria-label="Page dot 3"] {
+    background-image: url("/dist/images/gb_fullsize.webp") !important;
+  }
+
+  [aria-label="Page dot 4"] {
+    background-image: url("/dist/images/gb_corner.webp") !important;
+  }
+
+  [aria-label="Page dot 5"] {
+    background-image: url("/dist/images/couple_w_mattress.webp") !important;
+  }
+
+  [aria-label="Page dot 6"] {
+    background-image: url("/dist/images/classic-diagram-nolines.webp") !important;
   }
 }
+//Ghostbed Luxed Page
+/*===== webp Images for Carousel ======*/
 
-.webp .page-id-28997 {
-
-    [aria-label="Page dot 1"],
-    [aria-label="Page dot 2"],
-    [aria-label="Page dot 3"],
-    [aria-label="Page dot 4"],
-    [aria-label="Page dot 5"],
-    [aria-label="Page dot 6"] {
-        background-position: center !important;
-        background-size: cover !important;
-    }
-}
-
-.no-webp .page-id-28997 {
-
-    [aria-label="Page dot 1"],
-    [aria-label="Page dot 2"],
-    [aria-label="Page dot 3"],
-    [aria-label="Page dot 4"],
-    [aria-label="Page dot 5"],
-    [aria-label="Page dot 6"] {
-        background-position: center !important;
-        background-size: cover !important;
-    }
-}
-
-//Ghostbed Ghostpillow Page
-/*===== carousel code from inline ======*/
-
-.no-webp .pillow {
-
-    [aria-label="Page dot 1"],
-    [aria-label="Page dot 2"],
-    [aria-label="Page dot 3"],
-    [aria-label="Page dot 4"],
-    [aria-label="Page dot 5"],
-    [aria-label="Page dot 6"] {
-        background-position: center !important;
-        background-size: cover !important;
-    }
-
-    [aria-label="Page dot 1"] {
-        background-image: url(/dist/images/photo1.jpg) !important;
-    }
-
-    [aria-label="Page dot 2"] {
-        background-image: url(/dist/images/photo2.jpg) !important;
-    }
-
-    [aria-label="Page dot 3"] {
-        background-image: url(/dist/images/photo3.jpg) !important;
-    }
-
-    [aria-label="Page dot 4"] {
-        background-image: url(/dist/images/photo4.jpg) !important;
-    }
-
-    [aria-label="Page dot 5"] {
-        background-image: url(/dist/images/photo5.jpg) !important;
-    }
-
-    [aria-label="Page dot 6"] {
-        background-image: url(/dist/images/photo6.jpg) !important;
-    }
-}
-
-.webp .pillow {
-
-    [aria-label="Page dot 1"],
-    [aria-label="Page dot 2"],
-    [aria-label="Page dot 3"],
-    [aria-label="Page dot 4"],
-    [aria-label="Page dot 5"],
-    [aria-label="Page dot 6"] {
-        background-position: center !important;
-        background-size: cover !important;
-    }
-
-    [aria-label="Page dot 1"] {
-        background-image: url(/dist/images/photo1.webp) !important;
-    }
-
-    [aria-label="Page dot 2"] {
-        background-image: url(/dist/images/photo2.webp) !important;
-    }
-
-    [aria-label="Page dot 3"] {
-        background-image: url(/dist/images/photo3.webp) !important;
-    }
-
-    [aria-label="Page dot 4"] {
-        background-image: url(/dist/images/photo4.webp) !important;
-    }
-
-    [aria-label="Page dot 5"] {
-        background-image: url(/dist/images/photo5.webp) !important;
-    }
-
-    [aria-label="Page dot 6"] {
-        background-image: url(/dist/images/photo6.webp) !important;
-    }
-}
-//Ghostbed Foundation Page
-/*===== carousel code from inline ======*/
-
-.webp .page-id-42902{
-  .dot_1, .dot_2, .dot_3, .dot_4, .dot_5{
-    background-size: cover;
-    background-position: 54% 53%;
-    background-repeat:no-repeat;
+.no-webp .page-id-21109 {
+  .vid_img {
+    background-image: url("/dist/images/Background.jpg");
   }
 
   .dot_1 {
-      background-image: url(/dist/images/GhostBed_Foundation_Room.webp);
+    background-image: url("/dist/images/2-2.jpg");
   }
 
   .dot_2 {
-      background-image: url(/dist/images/Foundation_Image1.webp);
+    background-image: url("/dist/images/4-4.jpg");
   }
 
   .dot_3 {
-      background-image: url(/dist/images/Foundation_Image2.webp);
+    background-image: url("/dist/images/5.jpg");
   }
 
   .dot_4 {
-      background-image: url(/dist/images/Foundation_Image3.webp);
+    background-image: url("/dist/images/3.jpg");
+    background-size: contain !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    transform: scale(0.7);
   }
-  .dot_5 {
-      background-image: url(/dist/images/foundation-page-img.webp);
+
+  [aria-label="Page dot 1"] {
+    background-image: url("/dist/images/Background.jpg") !important;
   }
+
+  [aria-label="Page dot 2"] {
+    background-image: url("/dist/images/2-2.jpg") !important;
+  }
+
+  [aria-label="Page dot 3"] {
+    background-image: url("/dist/images/4-4.jpg") !important;
+  }
+
+  [aria-label="Page dot 4"] {
+    background-image: url("/dist/images/5.jpg") !important;
+  }
+
+  [aria-label="Page dot 5"] {
+    background-image: url("/dist/images/3.jpg") !important;
+  }
+}
+
+.webp .page-id-21109 {
+  .vid_img {
+    background-image: url("/dist/images/Background.webp");
+  }
+
+  .dot_1 {
+    background-image: url("/dist/images/2-2.webp");
+  }
+
+  .dot_2 {
+    background-image: url("/dist/images/4-4.webp");
+  }
+
+  .dot_3 {
+    background-image: url("/dist/images/5.webp");
+  }
+
+  .dot_4 {
+    background-image: url("/dist/images/3.webp");
+    background-size: contain !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    transform: scale(0.7);
+  }
+
+  [aria-label="Page dot 1"] {
+    background-image: url("/dist/images/Background.webp") !important;
+  }
+
+  [aria-label="Page dot 2"] {
+    background-image: url("/dist/images/2-2.webp") !important;
+  }
+
+  [aria-label="Page dot 3"] {
+    background-image: url("/dist/images/4-4.webp") !important;
+  }
+
+  [aria-label="Page dot 4"] {
+    background-image: url("/dist/images/5.webp") !important;
+  }
+
+  [aria-label="Page dot 5"] {
+    background-image: url("/dist/images/3.webp") !important;
+  }
+}
+//Ghostbed Flex Page
+/*===== webp Images for Carousel ======*/
+
+.no-webp .page-id-21108 {
+  .vid_img {
+    background-image: url("/dist/images/main-flex-image.jpg");
+  }
+
+  .dot_1 {
+    background-image: url("/dist/images/hero-image-Flex-B.jpg");
+  }
+
+  .dot_2 {
+    background-image: url("/dist/images/hero-image-Flex-C.jpg");
+  }
+
+  .dot_3 {
+    background-image: url("/dist/images/hero-image-Flex-A.jpg");
+  }
+
+  .dot_4 {
+    background-image: url("/dist/images/flex_adjustable.jpg");
+  }
+
+  .dot_4 {
+    transform: scale(1);
+  }
+
   [aria-label="Page dot 1"],
   [aria-label="Page dot 2"],
   [aria-label="Page dot 3"],
   [aria-label="Page dot 4"],
   [aria-label="Page dot 5"],
   [aria-label="Page dot 6"] {
-      background-position: center !important;
-      background-size: cover !important;
+    background-position: center !important;
+    background-size: cover !important;
   }
 
   [aria-label="Page dot 1"] {
-      background-image: url(/dist/images/GhostBed_Foundation_Room.webp) !important;
+    background-image: url("/dist/images/main-flex-image.jpg") !important;
   }
 
   [aria-label="Page dot 2"] {
-      background-image: url(/dist/images/Foundation_Image1.webp) !important;
+    background-image: url("/dist/images/hero-image-Flex-B.jpg") !important;
   }
 
   [aria-label="Page dot 3"] {
-      background-image: url(/dist/images/Foundation_Image2.webp) !important;
+    background-image: url("/dist/images/hero-image-Flex-C.jpg") !important;
   }
 
   [aria-label="Page dot 4"] {
-      background-image: url(/dist/images/Foundation_Image3.webp) !important;
+    background-image: url("/dist/images/hero-image-Flex-A.jpg") !important;
   }
 
   [aria-label="Page dot 5"] {
-      background-image: url(/dist/images/foundation-page-img.webp) !important;
+    background-image: url("/dist/images/flex_adjustable.jpg") !important;
   }
 }
-.no-webp .page-id-42902{
-  .dot_1, .dot_2, .dot_3, .dot_4, .dot_5{
-    background-size: contain !important;
-    background-position: center !important;
-    background-repeat:no-repeat;
+
+.webp .page-id-21108 {
+  .vid_img {
+    background-image: url("/dist/images/main-flex-image.webp");
   }
 
   .dot_1 {
-      background-image: url(/dist/images/GhostBed_Foundation_Room.png);
+    background-image: url("/dist/images/hero-image-Flex-B.webp");
   }
 
   .dot_2 {
-      background-image: url(/dist/images/Foundation_Image1.jpg);
+    background-image: url("/dist/images/hero-image-Flex-C.webp");
   }
 
   .dot_3 {
-      background-image: url(/dist/images/Foundation_Image2.jpg);
+    background-image: url("/dist/images/hero-image-Flex-A.webp");
   }
 
   .dot_4 {
-      background-image: url(/dist/images/Foundation_Image3.jpg);
+    background-image: url("/dist/images/flex_adjustable.webp");
   }
+
+  .dot_4 {
+    transform: scale(1);
+  }
+
+  [aria-label="Page dot 1"],
+  [aria-label="Page dot 2"],
+  [aria-label="Page dot 3"],
+  [aria-label="Page dot 4"],
+  [aria-label="Page dot 5"],
+  [aria-label="Page dot 6"] {
+    background-position: center !important;
+    background-size: cover !important;
+  }
+
+  [aria-label="Page dot 1"] {
+    background-image: url("/dist/images/main-flex-image.webp") !important;
+  }
+
+  [aria-label="Page dot 2"] {
+    background-image: url("/dist/images/hero-image-Flex-B.webp") !important;
+  }
+
+  [aria-label="Page dot 3"] {
+    background-image: url("/dist/images/hero-image-Flex-C.webp") !important;
+  }
+
+  [aria-label="Page dot 4"] {
+    background-image: url("/dist/images/hero-image-Flex-A.webp") !important;
+  }
+
+  [aria-label="Page dot 5"] {
+    background-image: url("/dist/images/flex_adjustable.webp") !important;
+  }
+}
+//Ghostbed Compare our mattress Page
+
+.page-id-41302 {}
+//Ghostbed Adjustable Page
+/*===== webp Images for Carousel ======*/
+
+.page-id-28997 {
+  .flickity-page-dots {
+    left: 20%;
+  }
+
+  .flickity-page-dots .dot {
+    float: left;
+  }
+}
+
+.webp .page-id-28997 {
+  [aria-label="Page dot 1"],
+  [aria-label="Page dot 2"],
+  [aria-label="Page dot 3"],
+  [aria-label="Page dot 4"],
+  [aria-label="Page dot 5"],
+  [aria-label="Page dot 6"] {
+    background-position: center !important;
+    background-size: cover !important;
+  }
+}
+
+.no-webp .page-id-28997 {
+  [aria-label="Page dot 1"],
+  [aria-label="Page dot 2"],
+  [aria-label="Page dot 3"],
+  [aria-label="Page dot 4"],
+  [aria-label="Page dot 5"],
+  [aria-label="Page dot 6"] {
+    background-position: center !important;
+    background-size: cover !important;
+  }
+}
+//Ghostbed Foundation Page
+/*===== webp Images for Carousel ======*/
+.webp .page-id-42902 {
+  .dot_1,
+  .dot_2,
+  .dot_3,
+  .dot_4,
   .dot_5 {
-      background-image: url(/dist/images/foundation-page-img.png);
+    background-size: cover;
+    background-position: 54% 53%;
+    background-repeat: no-repeat;
   }
+
+  .dot_1 {
+    background-image: url("/dist/images/GhostBed_Foundation_Room.webp");
+  }
+
+  .dot_2 {
+    background-image: url("/dist/images/Foundation_Image1.webp");
+  }
+
+  .dot_3 {
+    background-image: url("/dist/images/Foundation_Image2.webp");
+  }
+
+  .dot_4 {
+    background-image: url("/dist/images/Foundation_Image3.webp");
+  }
+
+  .dot_5 {
+    background-image: url("/dist/images/foundation-page-img.webp");
+  }
+
+  [aria-label="Page dot 1"],
+  [aria-label="Page dot 2"],
+  [aria-label="Page dot 3"],
+  [aria-label="Page dot 4"],
+  [aria-label="Page dot 5"],
+  [aria-label="Page dot 6"] {
+    background-position: center !important;
+    background-size: cover !important;
+  }
+
+  [aria-label="Page dot 1"] {
+    background-image: url("/dist/images/GhostBed_Foundation_Room.webp") !important;
+  }
+
+  [aria-label="Page dot 2"] {
+    background-image: url("/dist/images/Foundation_Image1.webp") !important;
+  }
+
+  [aria-label="Page dot 3"] {
+    background-image: url("/dist/images/Foundation_Image2.webp") !important;
+  }
+
+  [aria-label="Page dot 4"] {
+    background-image: url("/dist/images/Foundation_Image3.webp") !important;
+  }
+
+  [aria-label="Page dot 5"] {
+    background-image: url("/dist/images/foundation-page-img.webp") !important;
+  }
+}
+
+.no-webp .page-id-42902 {
+  .dot_1,
+  .dot_2,
+  .dot_3,
+  .dot_4,
+  .dot_5 {
+    background-size: contain !important;
+    background-position: center !important;
+    background-repeat: no-repeat;
+  }
+
+  .dot_1 {
+    background-image: url("/dist/images/GhostBed_Foundation_Room.png");
+  }
+
+  .dot_2 {
+    background-image: url("/dist/images/Foundation_Image1.jpg");
+  }
+
+  .dot_3 {
+    background-image: url("/dist/images/Foundation_Image2.jpg");
+  }
+
+  .dot_4 {
+    background-image: url("/dist/images/Foundation_Image3.jpg");
+  }
+
+  .dot_5 {
+    background-image: url("/dist/images/foundation-page-img.png");
+  }
+
   [aria-label="Page dot 1"],
   [aria-label="Page dot 2"],
   [aria-label="Page dot 3"],
   [aria-label="Page dot 4"],
   [aria-label="Page dot 5"] {
-      background-position: center !important;
-      background-size: cover !important;
+    background-position: center !important;
+    background-size: cover !important;
   }
 
   [aria-label="Page dot 1"] {
-      background-image: url(/dist/images/GhostBed_Foundation_Room.png) !important;
+    background-image: url("/dist/images/GhostBed_Foundation_Room.png") !important;
   }
 
   [aria-label="Page dot 2"] {
-      background-image: url(/dist/images/Foundation_Image1.jpg) !important;
+    background-image: url("/dist/images/Foundation_Image1.jpg") !important;
   }
 
   [aria-label="Page dot 3"] {
-      background-image: url(/dist/images/Foundation_Image2.jpg) !important;
+    background-image: url("/dist/images/Foundation_Image2.jpg") !important;
   }
 
   [aria-label="Page dot 4"] {
-      background-image: url(/dist/images/Foundation_Image3.jpg) !important;
+    background-image: url("/dist/images/Foundation_Image3.jpg") !important;
   }
 
   [aria-label="Page dot 5"] {
-      background-image: url(/dist/images/foundation-page-img.png) !important;
+    background-image: url("/dist/images/foundation-page-img.png") !important;
+  }
+}
+//Ghostbed Ghostpillow Page
+/*===== webp Images for Carousel ======*/
+.no-webp .pillow {
+  [aria-label="Page dot 1"],
+  [aria-label="Page dot 2"],
+  [aria-label="Page dot 3"],
+  [aria-label="Page dot 4"],
+  [aria-label="Page dot 5"],
+  [aria-label="Page dot 6"] {
+    background-position: center !important;
+    background-size: cover !important;
+  }
+
+  [aria-label="Page dot 1"] {
+    background-image: url("/dist/images/photo1.jpg") !important;
+  }
+
+  [aria-label="Page dot 2"] {
+    background-image: url("/dist/images/photo2.jpg") !important;
+  }
+
+  [aria-label="Page dot 3"] {
+    background-image: url("/dist/images/photo3.jpg") !important;
+  }
+
+  [aria-label="Page dot 4"] {
+    background-image: url("/dist/images/photo4.jpg") !important;
+  }
+
+  [aria-label="Page dot 5"] {
+    background-image: url("/dist/images/photo5.jpg") !important;
+  }
+
+  [aria-label="Page dot 6"] {
+    background-image: url("/dist/images/photo6.jpg") !important;
+  }
+}
+
+.webp .pillow {
+  [aria-label="Page dot 1"],
+  [aria-label="Page dot 2"],
+  [aria-label="Page dot 3"],
+  [aria-label="Page dot 4"],
+  [aria-label="Page dot 5"],
+  [aria-label="Page dot 6"] {
+    background-position: center !important;
+    background-size: cover !important;
+  }
+
+  [aria-label="Page dot 1"] {
+    background-image: url("/dist/images/photo1.webp") !important;
+  }
+
+  [aria-label="Page dot 2"] {
+    background-image: url("/dist/images/photo2.webp") !important;
+  }
+
+  [aria-label="Page dot 3"] {
+    background-image: url("/dist/images/photo3.webp") !important;
+  }
+
+  [aria-label="Page dot 4"] {
+    background-image: url("/dist/images/photo4.webp") !important;
+  }
+
+  [aria-label="Page dot 5"] {
+    background-image: url("/dist/images/photo5.webp") !important;
+  }
+
+  [aria-label="Page dot 6"] {
+    background-image: url("/dist/images/photo6.webp") !important;
+  }
+}
+//Ghostsheet set Page
+/*===== webp Images for Carousel ======*/
+
+.page-id-21109 {}
+
+.webp .page-id-21109 {
+  [aria-label="Page dot 1"],
+  [aria-label="Page dot 2"],
+  [aria-label="Page dot 3"],
+  [aria-label="Page dot 4"],
+  [aria-label="Page dot 5"],
+  [aria-label="Page dot 6"],
+  [aria-label="Page dot 7"] {
+    background-position: center !important;
+    background-size: cover !important;
+  }
+
+  [aria-label="Page dot 1"] {
+    background-image: url("/dist/images/white-sheets-4-2.webp") !important;
+  }
+
+  [aria-label="Page dot 2"] {
+    background-image: url("/dist/images/white-sheets-6.webp") !important;
+  }
+
+  [aria-label="Page dot 3"] {
+    background-image: url("/dist/images/white-sheets-new-2.webp") !important;
+  }
+
+  [aria-label="Page dot 4"] {
+    background-image: url("/dist/images/sheets-9-1.webp") !important;
+  }
+
+  [aria-label="Page dot 5"] {
+    background-image: url("/dist/images/main-packaging-sheets.webp") !important;
+  }
+
+  [aria-label="Page dot 6"] {
+    background-image: url("/dist/images/white-fitted-band.webp") !important;
+  }
+
+  [aria-label="Page dot 7"] {
+    background-image: url("/dist/images/white-sheets-room.webp") !important;
+  }
+}
+
+.no-webp .page-id-21109 {
+  [aria-label="Page dot 1"],
+  [aria-label="Page dot 2"],
+  [aria-label="Page dot 3"],
+  [aria-label="Page dot 4"],
+  [aria-label="Page dot 5"],
+  [aria-label="Page dot 6"],
+  [aria-label="Page dot 7"] {
+    background-position: center !important;
+    background-size: cover !important;
+  }
+
+  [aria-label="Page dot 1"] {
+    background-image: url("/dist/images/white-sheets-4-2.jpg") !important;
+  }
+
+  [aria-label="Page dot 2"] {
+    background-image: url("/dist/images/white-sheets-6.jpg") !important;
+  }
+
+  [aria-label="Page dot 3"] {
+    background-image: url("/dist/images/white-sheets-new-2.jpg") !important;
+  }
+
+  [aria-label="Page dot 4"] {
+    background-image: url("/dist/images/sheets-9-1.jpg") !important;
+  }
+
+  [aria-label="Page dot 5"] {
+    background-image: url("/dist/images/main-packaging-sheets.jpg") !important;
+  }
+
+  [aria-label="Page dot 6"] {
+    background-image: url("/dist/images/white-fitted-band.jpg") !important;
+  }
+
+  [aria-label="Page dot 7"] {
+    background-image: url("/dist/images/white-sheets-room.jpg") !important;
+  }
+}
+
+//Ghostprotector Page
+/*===== webp Images for Carousel ======*/
+.page-id-42143{}
+.no-webp .page-id-42143 {
+  .dot_1,
+  .dot_2,
+  .dot_3,
+  .dot_4,
+  .dot_5 {
+    background-size: contain !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+  }
+
+  .dot_1 {
+    background-image: url("/dist/images/GhostBed_Mattress_Cover_1.jpg");
+  }
+
+  .dot_2 {
+    background-image: url("/dist/images/GhostBed_Mattress_Cover_2.jpg");
+  }
+
+  .dot_3 {
+    background-image: url("/dist/images/GhostBed_Mattress_Cover_3.jpg");
+  }
+
+  .dot_4 {
+    background-image: url("/dist/images/GhostBed_Mattress_Cover_4.jpg");
+  }
+
+  .dot_5 {
+    background-image: url("/dist/images/GhostBed_Mattress_Cover_5.jpg");
+  }
+
+  [aria-label="Page dot 1"],
+  [aria-label="Page dot 2"],
+  [aria-label="Page dot 3"],
+  [aria-label="Page dot 4"],
+  [aria-label="Page dot 5"]{
+    background-position: center !important;
+    background-size: cover !important;
+  }
+
+  [aria-label="Page dot 1"] {
+    background-image: url("/dist/images/GhostBed_Mattress_Cover_1.jpg") !important;
+  }
+
+  [aria-label="Page dot 2"] {
+    background-image: url("/dist/images/GhostBed_Mattress_Cover_2.jpg") !important;
+  }
+
+  [aria-label="Page dot 3"] {
+    background-image: url("/dist/images/GhostBed_Mattress_Cover_3.jpg") !important;
+  }
+
+  [aria-label="Page dot 4"] {
+    background-image: url("/dist/images/GhostBed_Mattress_Cover_4.jpg") !important;
+  }
+
+  [aria-label="Page dot 5"] {
+    background-image: url("/dist/images/GhostBed_Mattress_Cover_5.jpg") !important;
+  }
+
+}
+.webp .page-id-42143 {
+  .dot_1,
+  .dot_2,
+  .dot_3,
+  .dot_4,
+  .dot_5 {
+    background-size: contain !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+  }
+
+  .dot_1 {
+    background-image: url("/dist/images/GhostBed_Mattress_Cover_1.webp") !important;
+  }
+
+  .dot_2 {
+    background-image: url("/dist/images/GhostBed_Mattress_Cover_2.webp") !important;
+  }
+
+  .dot_3 {
+    background-image: url("/dist/images/GhostBed_Mattress_Cover_3.webp") !important;
+  }
+
+  .dot_4 {
+    background-image: url("/dist/images/GhostBed_Mattress_Cover_4.webp") !important;
+  }
+
+  .dot_5 {
+    background-image: url("/dist/images/GhostBed_Mattress_Cover_5.webp") !important;
+  }
+
+  [aria-label="Page dot 1"],
+  [aria-label="Page dot 2"],
+  [aria-label="Page dot 3"],
+  [aria-label="Page dot 4"],
+  [aria-label="Page dot 5"]{
+    background-position: center !important;
+    background-size: cover !important;
+  }
+
+  [aria-label="Page dot 1"] {
+    background-image: url("/dist/images/GhostBed_Mattress_Cover_1.webp") !important;
+  }
+
+  [aria-label="Page dot 2"] {
+    background-image: url("/dist/images/GhostBed_Mattress_Cover_2.webp") !important;
+  }
+
+  [aria-label="Page dot 3"] {
+    background-image: url("/dist/images/GhostBed_Mattress_Cover_3.webp") !important;
+  }
+
+  [aria-label="Page dot 4"] {
+    background-image: url("/dist/images/GhostBed_Mattress_Cover_4.webp") !important;
+  }
+
+  [aria-label="Page dot 5"] {
+    background-image: url("/dist/images/GhostBed_Mattress_Cover_5.webp") !important;
   }
 }
