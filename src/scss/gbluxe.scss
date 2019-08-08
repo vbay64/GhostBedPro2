@@ -9,10 +9,9 @@
 /*===========
 Css from the page
      ===========*/
-.custom-cart-frame {
-  margin-top: 80px; }
-  /*===== Conflict fix for all css merge ======*/
-  .page-id-21109 .max-w div:nth-of-type(2) p:last-of-type {
+
+.page-id-21109{
+  .max-w div:nth-of-type(2) p:last-of-type {
     position: unset;
     color: $gb-black;
     top: initial;
@@ -20,9 +19,21 @@ Css from the page
     text-align: initial;
     font-weight: inherit;
 }
-.page-id-21109 #gbl_coolest {
+#gbl_coolest {
   background: none !important;
 }
+
+#gbl_faqs, .faq-section{
+  background: #fff !important;
+}
+.gbl_c_title{
+  max-width: 100% !important;
+}
+}
+.custom-cart-frame {
+  margin-top: 80px; }
+  /*===== Conflict fix for all css merge ======*/
+
   .select-bed-wrap {
     width: 100% !important;
     margin: auto;
@@ -4600,7 +4611,7 @@ h2.gbl_c_b_title span {
 .gbl_sc_numb {
   float: left;
   margin-top: -5px;
-  text-indent: -50px;
+  text-indent: 10px;
   font-size: 20px; }
 
 .gbl_sc_title {
@@ -4622,7 +4633,7 @@ h2.gbl_c_b_title span {
   font-size: 16px !important;
   line-height: 1.25 !important;
   text-align: left;
-  margin-left: 40px; }
+  margin-left: 60px; }
 
 .gbl_sc_show {
   display: none; }
