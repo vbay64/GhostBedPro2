@@ -20,11 +20,7 @@ get_header();
 		</script>
 		    <div class="test-container">
 		        <div class="title-holder">
-<<<<<<< HEAD
 		            <h1>Amazing Price, Quality & Cooling Comfort<br><b>Shop <b style="font-weight: 400; font-size:inherit;">Summer Deals</b> Now!</b></h1><br>
-=======
-		            <h1>Amazing Price, Quality & Cooling Comfort<br><b>Shop <b style="font-weight: 400; font-size:inherit;">4th of July Deals</b> Now!</b></h1><br>
->>>>>>> 5a5506e06d5bee61810e6a378cd7105565b9359a
 		            <p>Award Winning Mattress with<br>25,000+ Positive Reviews</p><br>
 
 		            <div style="display: block;">
