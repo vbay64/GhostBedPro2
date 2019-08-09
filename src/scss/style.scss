@@ -699,7 +699,9 @@ body {
 #msg2 i, #msg2 p {
   display:inline;
   color: #fff;
-  font-size: 15px;
+  font-size: 18px;
+  letter-spacing: 0.02em;
+  font-weight: 100;
 }
 .laborblue {
     align-items: center;
@@ -711,7 +713,9 @@ body {
     line-height: 16px;
     display: flex;
     height: 30px;
-    cursor: pointer !important;}
+    cursor: pointer !important;
+  }
+.nav-hyphen-text { font-size: 10px; color: #76bd1d; font-weight: 700; line-height:1; }
 
 /*TOP PROMO BAR STYLES*/
 #chnge_h {height:38px;}
