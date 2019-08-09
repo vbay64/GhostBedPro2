@@ -599,7 +599,9 @@ background-position: 28% 0 !important;
   .title-holder:before {
       display: none;
   }
-
+#rated-one img{
+  height: auto !important;
+}
   .buttonTest a {
       font-weight: 400;
       font-size: 18px;
@@ -616,7 +618,8 @@ background-position: 28% 0 !important;
     right: 0;
     left: 0 !important;
     margin: 0 auto;
-    color: white;
+    top:0 !important;
+    color: #fff !important;
     width: auto !important;
     bottom: 0 !important;
     background: #84848482 !important;

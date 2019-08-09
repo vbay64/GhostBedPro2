@@ -240,6 +240,7 @@ get_header();
 			padding:10px 0;
 			font-size: 20px;
 			color:#fff !important;
+			    font-weight: 200!important;
 
 		}
 		@media (max-width: 991px){
