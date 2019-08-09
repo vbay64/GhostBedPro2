@@ -159,11 +159,15 @@ hr {
   letter-spacing: 0.01em; }
 
 .col-md-4 p:first-of-type {
-  font-weight: 700;
+  font-weight: 400;
   color: $gb-title-p;
   font-size: 16px;
   padding: 12px 0;
+  margin: 0 auto;
   margin-bottom: 0;
+  magin: 0 auto;
+  max-width: 400px;
+  width: 100%;
 }
 
 .get-ghostbed .container {
