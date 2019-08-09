@@ -61,7 +61,7 @@ get_header();
 
 		        <div class="row">
 
-		            <div class="col-md-4 the_ghostbed_bg">
+		            <div class="col-md-4 col-sm-12 the_ghostbed_bg">
 		                <div>
 		                    <h3>Discover The GhostBed</h3>
 		                    <p>Our Original Latex + Gel Memory Foam Mattress</p>
@@ -69,7 +69,7 @@ get_header();
 		                <a class="cta-btn" href="/mattress/the-ghostbed/">SHOP THE GHOSTBED</a>
 		            </div>
 
-		            <div class="col-md-4 luxe_bg">
+		            <div class="col-md-4 col-sm-12 luxe_bg">
 		                <div>
 		                    <h3>Discover GhostBed Luxe</h3>
 		                    <p>The Coolest Bed in the World<b style="font-weight: 400;">&#x2122;&#xfe0f;</b></p>
@@ -77,7 +77,7 @@ get_header();
 		                <a class="cta-btn" href="/mattress/ghostbed-luxe/">SHOP GHOSTBED LUXE</a>
 		            </div>
 
-		            <div class="col-md-4 flex_bg">
+		            <div class="col-md-4 col-sm-12 flex_bg">
 		                <div>
 		                    <h3>Discover GhostBed Flex</h3>
 		                    <p>Enjoy Springy Support & Cooling Comfort</p>
@@ -128,7 +128,7 @@ get_header();
 		        <h3>With all the great features and wonderful service,<br>it is no wonder why GhostBed rates #1</h3>
 
 		        <div style="padding-top: 50px; margin-bottom:0;" class="row">
-		            <div class="col-md-4">
+		            <div class="col-md-4 col-sm-12">
 		                <picture>
 		                    <source srcset="/dist/images/cal-logo.webp" type="image/webp">
 		                    <source srcset="/dist/images/cal-logo.png" type="image/png">
@@ -139,7 +139,7 @@ get_header();
 		                    trial, you can get your money back.</p>
 		            </div>
 
-		            <div class="col-md-4 ">
+		            <div class="col-md-4 col-sm-12">
 		                <picture>
 		                    <source srcset="/dist/images/box-logo.webp" type="image/webp">
 		                    <source srcset="/dist/images/box-logo.png" type="image/png">
@@ -154,7 +154,7 @@ get_header();
 		                    Returning a mattress? That’s free, too.</p>
 		            </div>
 
-		            <div class="col-md-4">
+		            <div class="col-md-4 col-sm-12">
 		                <picture>
 		                    <source srcset="/dist/images/25years.webp" type="image/webp">
 		                    <source srcset="/dist/images/bundle.png" type="image/png">
@@ -240,6 +240,7 @@ get_header();
 			padding:10px 0;
 			font-size: 20px;
 			color:#fff !important;
+			    font-weight: 200!important;
 
 		}
 		@media (max-width: 991px){
@@ -255,7 +256,7 @@ get_header();
 		        <div class="row">
 
 		            <!-- goodbed -->
-		            <div class="col-md-4">
+		            <div class="col-md-4 col-sm-12">
 		                <div class="box">
 		                    <a data-fancybox="gallery" class="reviewpreview"
 		                        href="https://www.youtube.com/embed/sK-bEK_hk64">
@@ -278,7 +279,7 @@ get_header();
 		            </div>
 
 		            <!-- sleepopalis -->
-		            <div class="col-md-4">
+		            <div class="col-md-4 col-sm-12">
 		                <div class="box">
 		                    <a data-fancybox="gallery" class="reviewpreview1"
 		                        href="https://www.youtube.com/embed/05bL2zC7Dzs">
@@ -302,7 +303,7 @@ get_header();
 		            </div>
 
 		            <!-- rizknows -->
-		            <div class="col-md-4">
+		            <div class="col-md-4 col-sm-12">
 		                <div class="box">
 		                    <a data-fancybox="gallery" class="reviewpreview2"
 		                        href="https://www.youtube.com/embed/QRxLtZZUelw">
@@ -533,7 +534,7 @@ get_header();
 		    <div class="section" id="customer-service">
 
 		        <div class="row">
-		            <div class="col-md-6">
+		            <div class="col-md-6 col-sm-12">
 		                <figure>
 		                    <picture>
 		                        <source srcset="/dist/images/gb_team_update.webp" type="image/webp">
@@ -544,7 +545,7 @@ get_header();
 		                    </figcaption>
 		                </figure>
 		            </div>
-		            <div class="col-md-6">
+		            <div class="col-md-6 col-sm-12">
 		                <h2>Our customer service is so good, <b>it’s haunting</b></h2>
 		                <p>We’ve helped more than 500,000 customers find the perfect mattress and get the best night's sleep.
 		                    <br><br>
