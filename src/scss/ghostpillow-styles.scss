@@ -4,6 +4,20 @@
 
 
 // Custom Media Query Variables
+.page-id-21113 {
+  .article{
+    border: none !important;
+  }
+  .hidex {
+      background: #fff !important;
+  }
+  article table td, article table th {
+    border-bottom: 2px solid #f0f0f0 !important;
+}
+.faq-section{
+  margin-bottom: 0 !important;
+}
+}
 
 
 .pay-text {
@@ -508,7 +522,7 @@ article2 li.active button, article li.active button {
 article2 table, article table {
   border-collapse: collapse;
   table-layout: fixed;
-  width: 100%; }
+  width: auto !important%; }
 
 article2 th, article th {
   background: #F5F5F5;
@@ -682,6 +696,9 @@ article2 {
     height: 37% !important; } }
 
 @media (max-width: 640px) {
+  .page-id-21113 article th {
+    display: none !important;
+}
   #order-now .col-md-4 p {
     font-size: 15px;
     line-height: 1.4; }
@@ -696,7 +713,8 @@ article2 {
     text-align: left;
     margin-bottom: 44px; }
   .btm-video {
-    height: 300px; } }
+    height: 300px; }
+   }
 
 @media (max-width: 497px) {
   .fancybox-slide--iframe .fancybox-content {
