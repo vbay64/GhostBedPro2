@@ -473,7 +473,7 @@ p.faq-answer {
 .custom-cart-pleft {
   display: inline-block; }
 
-article2 article, article article {
+article article, article article {
   width: 100%;
   max-width: 1000px;
   height: auto;
@@ -483,7 +483,7 @@ article2 article, article article {
   margin: 60px auto;
   outline: 0; }
 
-article2 ul, article article ul {
+article ul, article article ul {
   display: flex;
   top: 0px;
   margin: 0 auto;
@@ -492,16 +492,16 @@ article2 ul, article article ul {
   width: auto;
   max-width: 100%; }
 
-article2 li, article article li {
+article li, article article li {
   list-style: none;
   max-width: 100%;
   flex: 1;
   width: auto; }
 
-article2 li:last-child, article article li:last-child {
+article li:last-child, article article li:last-child {
   border-right: 1px solid #DDD; }
 
-article2 button, article button {
+article button, article button {
   width: 100%;
   border: 1px solid #DDD;
   border-right: 0;
@@ -516,60 +516,60 @@ article2 button, article button {
   height: 85px;
   color: #999; }
 
-article2 li.active button, article li.active button {
+article li.active button, article li.active button {
   background: #F5F5F5;
   color: $gb-black; }
 
-article2 table, article table {
+article table, article table {
   border-collapse: collapse;
   table-layout: fixed;
   width: auto !important; }
 
-article2 th, article th {
+article th, article th {
   background: #F5F5F5;
   display: none; }
 
-article2 td, article2 th, article td, article th {
+article td, article th, article td, article th {
   height: 53px;
   vertical-align: middle; }
 
-article2 td, article2 th, article td, article th {
+article td, article th, article td, article th {
   border: 2px solid #DDD;
   padding: 2px;
   empty-cells: show; }
 
-article2 td, article2 th, article td, article th {
+article td, article th, article td, article th {
   text-align: left; }
 
-article2 td + td, article2 th + th {
+article td + td, article th + th {
   text-align: center;
   display: none; }
 
-article2 td.default, article td.default {
+article td.default, article td.default {
   display: table-cell; }
 
-article2 .bg-purple, article .bg-purple {
+article .bg-purple, article .bg-purple {
   border-top: 10px solid #31c863; }
 
-article2 .bg-blue, article .bg-blue {
+article .bg-blue, article .bg-blue {
   border-top: 10px solid #cccccc; }
 
-article2 tr td:first-child, article tr td:first-child {
+article tr td:first-child, article tr td:first-child {
   background: #f6f6f6;
   padding-left: 17px;
   font-weight: bold; }
 
-article2 {
+article {
   border-top: 1px solid #dcdcdc; }
 
 @media (min-width: 991px) {
-  article2 td + td, article2 th + th {
+  article td + td, article th + th {
     width: auto; }
-  article2 td, article2 th {
+  article td, article th {
     display: table-cell !important; }
-  article2 td, article2 th {
+  article td, article th {
     width: 330px; }
-  article2 article ul {
+  article article ul {
     display: none; } }
 
 @media (max-width: 991px) {
