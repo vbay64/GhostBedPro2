@@ -50,7 +50,7 @@
 .top-header {
   color: white;
   text-align: center;
-  background-image: url(https://ghostbed.com/wp-content/uploads/2017/11/bg_pic.png);
+  background-image: url(/dist/images/bg_pic.png);
   height: 276px;
   width: auto;
   background-repeat: no-repeat;
@@ -170,20 +170,20 @@
 
 .wht-shirt {
   display: none;
-  background: url(http://www.ghostbed.com/images/product/GhostBed-TShirt-White-web.png) !important;
+  background: url(/dist/images/GhostBed-TShirt-White-web.png) !important;
   background-size: 73% !important;
   background-repeat: no-repeat !important;
   background-position: 50% -27px !important; }
 
 .blk-shirt {
-  background: url(http://www.ghostbed.com/images/product/GhostBed-TShirt-Black-web.jpg) !important;
+  background: url(/dist/images/GhostBed-TShirt-Black-web.jpg) !important;
   background-size: 73% !important;
   background-repeat: no-repeat !important;
   background-position: 50% -27px !important; }
 
 #side-pic {
   background-color: #ffffff;
-  background: url(https://www.ghostbed.com/wp-content/uploads/2018/05/GhostBed_White_T-Shirt_Tee_Front.png);
+  background: url(/dist/images/GhostBed_White_T-Shirt_Tee_Front.png);
   background-size: 73%;
   background-repeat: no-repeat;
   background-position: 50% -27px; }
@@ -212,7 +212,7 @@
   padding-bottom: 25px; }
 
 .top-first-section {
-  background-image: url("https://ghostbed.com/wp-content/uploads/2018/04/ghostbed-room-banner-new.png");
+  background-image: url("/dist/images/ghostbed-room-banner-new.png");
   background-size: cover;
   height: 515px;
   width: 100%;
