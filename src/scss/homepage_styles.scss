@@ -397,12 +397,29 @@ $background_color_4: #ffffff;
 		bottom: 25px;
 	}
 }
+
 .title {
 	font-weight: 100;
 	padding: 37px;
 	padding-bottom: 23px;
 	font-size: 49px;
 	color: $color_7;
+}
+
+.buttonTest a {
+  text-decoration: none !important;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+  display: block;
+  font-size: 21px;
+  font-weight: 400;
+  letter-spacing: 0.03em !important;
+  color: white;
+  margin-bottom: 0;
+  padding: 12px 30px;
+  transition: 0.7s;
 }
 .product-title {
 	font-size: 20px;
