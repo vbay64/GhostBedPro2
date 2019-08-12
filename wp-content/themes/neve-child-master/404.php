@@ -14,11 +14,11 @@ get_header(); ?>
     <div class="container">
         <div class="row row-modify">
             <div class="col-md-12 align-items-center">
-                <h1 class="title">Gh<img class="fade" src="/wp-content/uploads/2018/09/gb-logo.png">stbed BOO! BOO!</h1>
+                <h1 class="title_404">Gh<img class="fade" src="/dist/images/gb-logo.png">stbed BOO! BOO!</h1>
                 <p class="message">We're embarrassed.. sorry, the page you're looking for is unavailable.</p>
                 <p class="sub-message">Please visit our homepage.</p>
-                <a href="https://www.ghostbed.com/" class="btn btn-primary btn-lg" role="button" aria-pressed="true">Back to Home</a><br/><br/>
-                
+                <a href="/" class="btn btn-primary btn-lg" role="button" aria-pressed="true">Back to Home</a><br/><br/>
+
             </div>
         </div>
     </div>
@@ -28,9 +28,7 @@ get_header(); ?>
 
 <style>
     /* Global CSS */
-    .error404 {
-        padding: 18% 0 12% 0;
-    }
+
 
     @keyframes fadeInOut {
         0% {
@@ -66,7 +64,7 @@ get_header(); ?>
 
     }
 
-    .title {
+    .title_404 {
         text-transform: uppercase;
         font-size: 4.1em;
         line-height: 1;
