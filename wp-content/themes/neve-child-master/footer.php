@@ -194,6 +194,9 @@ do_action( 'neve_before_primary_end' );
                                 <a href="/finance/affirm/" title="GhostBed Affirm Financing">Affirm Financing</a>
                             </li>
                             <li>
+                                <a href="/ghostbed-product-setup/" title="Product Setup Guide">Product Setup Guide</a>
+                            </li>
+                            <li>
                                 <a href="/shipping-and-returns/" title="Shipping & Returns">Shipping & Returns</a>
                             </li>
                             <li>
