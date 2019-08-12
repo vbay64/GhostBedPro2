@@ -1,6 +1,7 @@
 @import 'variables.scss';
 @import 'fonts.scss';
 
+.nv-single-page-wrap {padding:0;}
 #sheets {
   .pricing {padding-bottom:10px;}
   .show-mobile-sect {display:none;}
@@ -587,6 +588,7 @@ max-width:100% !important;
 }
 }
 @media (max-width:991px) {
+  #button-holder li label {padding: 20px 10px 16px 73px!important;}
 .show-mobile-sect {display:block;}
 .hide-mobile-sect {display:none;}
 .border-highlight {    box-shadow: inset 0 -8px 13px -4px #dedede !important;}
