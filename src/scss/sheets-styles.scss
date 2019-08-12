@@ -1,6 +1,7 @@
 @import 'variables.scss';
 @import 'fonts.scss';
 
+.nv-single-page-wrap {padding:0;}
 #sheets {
   .pricing {padding-bottom:10px;}
   .show-mobile-sect {display:none;}
@@ -47,9 +48,19 @@
   margin-left: 0;
   margin-bottom: 1px;
   }
+  #dprice, .affirm-ala-price, .affirm-line-two {
+    font-weight:inherit !important;
+    display:inline !important;
+    font-size:inherit !important;
+    /* letter-spacing: .02em; */
+    /* color: #1d75bb; */
+    /* margin-left: 0!important; */
+}
+  .affirm-line-three {display:inherit !important;}
   #button-holder li label {
         padding: 20px 10px 10px 70px;
   }
+  a.button {padding: 0 !important;}
   #button-holder li .check {top:7px;}
   .custom-dropdown {width:auto;}
   .mdi-sec-content {
@@ -577,6 +588,7 @@ max-width:100% !important;
 }
 }
 @media (max-width:991px) {
+  #button-holder li label {padding: 20px 10px 16px 73px!important;}
 .show-mobile-sect {display:block;}
 .hide-mobile-sect {display:none;}
 .border-highlight {    box-shadow: inset 0 -8px 13px -4px #dedede !important;}
