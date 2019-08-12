@@ -47,9 +47,19 @@
   margin-left: 0;
   margin-bottom: 1px;
   }
+  #dprice, .affirm-ala-price, .affirm-line-two {
+    font-weight:inherit !important;
+    display:inline !important;
+    font-size:inherit !important;
+    /* letter-spacing: .02em; */
+    /* color: #1d75bb; */
+    /* margin-left: 0!important; */
+}
+  .affirm-line-three {display:inherit !important;}
   #button-holder li label {
         padding: 20px 10px 10px 70px;
   }
+  a.button {padding: 0 !important;}
   #button-holder li .check {top:7px;}
   .custom-dropdown {width:auto;}
   .mdi-sec-content {
