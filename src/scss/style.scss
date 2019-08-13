@@ -1068,7 +1068,7 @@ a.anchor {
       display: inline-block !important;
       width: 100%;
       background-color: #f7f8fa;
-      background-image: url(https://2wzy7w43us223kywo2jtmttl-wpengine.netdna-ssl.com/images/bg-ghostspice.jpg);
+      background-image: url(/dist/images/bg-ghostspice.jpg);
       background-size: cover;
   }
 }
@@ -1612,4 +1612,34 @@ margin: 0 auto !important;
 // sale-sign
 #sale-sign{
   background: $gb-blue !important;
+}
+//the ghosbed pages
+.page-id-307{
+  #call-out{
+    width: 160px !important;
+  }
+  .section-title {
+    font-size: 40px !important;
+    font-weight: 600 !important;
+}
+.slick-prev {
+    left: -42px;
+}
+#social-reviews .item {
+    height: auto !important;
+    border: 2px solid #80808045;
+    border-radius: 16px;
+    margin: 14px !important;
+    box-shadow: 0px 0px 19px -1px rgba(35, 35, 35, 0.2);
+    max-width: 300px !important;
+}
+#gbp_c {
+    width: 1200px!important;
+}
+.soft-support-section .col-md-4 p, .super-fast-section .col-md-4 p{
+  padding:0 !important;
+}
+.deep-sleep .section-title {
+    padding: 0 !important;
+}
 }
