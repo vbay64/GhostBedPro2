@@ -643,8 +643,9 @@ background-position: 28% 0 !important;
 
 .faq-category {
   text-align: left;
-  margin-top: 60px; 
+  margin-top: 60px;
 }
+select {height:auto !important;}
 
 @media (max-width: 497px) {
   .fancybox-slide--iframe .fancybox-content {

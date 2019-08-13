@@ -14,12 +14,12 @@ get_header();
 <style>
 .container-fluid {
   max-width: 1170px;
-  margin-top: 8%;
+  margin-top: 2%;
 }
 .nv-page-title-wrap.nv-big-title .nv-page-title {display:block !important;}
   @media (max-width:660px)
   {
-    .container-fluid{margin-top:22%;}
+    .container-fluid{margin-top:0;}
   }
 </style>
 
