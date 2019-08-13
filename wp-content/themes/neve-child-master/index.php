@@ -223,7 +223,7 @@ get_header();
 		#marc-journey .mc-j-title {
 		    text-align: left !important;
 			font-weight: 300;
-			font-size: 48px;
+			font-size: 40px;
 		    line-height: 1;
 		    padding: 0;
 			margin-bottom: 10px;
@@ -275,6 +275,7 @@ get_header();
 		                        <p>GhostBed made it their goal to provide a quality mattress at a reasonable cost, and I think
 		                            they did a good job in succeeding in that goal.</p>
 		                    </div>
+												<div class="critic-stars"><img src="https://www.ghostbed.com/images/critic-stars.jpg" class="critic-star-image"></div>
 		                </div>
 		            </div>
 
@@ -299,6 +300,7 @@ get_header();
 		                            softens up during sleep, the... GhostBed is able to meet the needs of a large number of
 		                            sleepers.</p>
 		                    </div>
+												<div class="critic-stars"><img src="https://www.ghostbed.com/images/critic-stars.jpg" class="critic-star-image"></div>
 		                </div>
 		            </div>
 
@@ -322,6 +324,7 @@ get_header();
 		                        <p>Bottom line, if you are a hot sleeper the GhostBed Luxe is one of the best options
 		                            available. </p>
 		                    </div>
+												<div class="critic-stars"><img src="https://www.ghostbed.com/images/critic-stars.jpg" class="critic-star-image"></div>
 		                </div>
 		            </div>
 
