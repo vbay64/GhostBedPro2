@@ -239,7 +239,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 		display: block;
 		font-size: 15px !important;
 	}
-	.woocommerce-page .woocommerce .quantity input.input-text {width:50px !important; margin:0 40px;}
+	.woocommerce-page .woocommerce .quantity input.input-text {width:50px !important; margin:0 40px; position: initial;}
 	span.woocommerce-Price-amount.amount {
 		text-align: right;
 		float: right;
