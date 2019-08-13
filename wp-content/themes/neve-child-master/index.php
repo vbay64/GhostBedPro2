@@ -73,7 +73,7 @@ get_header();
 		            <div class="col-md-4 col-sm-12 luxe_bg">
 		                <div>
 		                    <h3>Discover GhostBed Luxe</h3>
-		                    <p>The Coolest Bed in the World<b style="font-weight: 400;">&#x2122;&#xfe0f;</b></p>
+		                    <p>The Coolest Bed in the World<b style="font-weight: 400; color:#606060;">&#x2122;&#xfe0f;</b></p>
 		                </div>
 		                <a class="cta-btn" href="/mattress/ghostbed-luxe/">SHOP GHOSTBED LUXE</a>
 		            </div>
@@ -87,7 +87,7 @@ get_header();
 		                <picture>
 		                    <source srcset="/dist/images/badge-mattress-advisor_1a.webp" type="image/webp">
 		                    <source srcset="/dist/images/badge-mattress-advisor_1a.png" type="image/png">
-		                    <img id="call-out" alt="Brand New GhostBed Flex Mattress"
+		                    <img id="call-out-homepage" alt="Brand New GhostBed Flex Mattress"
 		                        src="/dist/images/badge-mattress-advisor_1a.png">
 		                </picture>
 		            </div>
