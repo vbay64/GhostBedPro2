@@ -1,9 +1,12 @@
 @import 'variables.scss';
 @import 'fonts.scss';
 /*Global Page*/
-.quantity {
-  display: block !important;
+.page-id-13, .page-id-14{
+  .quantity {
+    display: block !important;
+  }
 }
+
 /*Cart Page*/
 .page-id-13 {
   //Page specific Change
