@@ -367,6 +367,7 @@ checkout page csss
 
 .woocommerce form .form-row input.input-text{
   padding: 12px;
+  font-size: 16px;
 }
 .woocommerce-checkout .select2-container--default .select2-selection--single {
     height: 44px;
@@ -379,6 +380,9 @@ input#ship-to-different-address-checkbox {
 }
 tr.cart-discount th {
     color: red;
+}
+ul.wc_payment_methods.payment_methods.methods li label {
+    font-size: 15px;
 }
 }
 .woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table tr {
