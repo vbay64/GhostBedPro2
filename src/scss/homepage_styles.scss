@@ -1117,6 +1117,10 @@ a.cta-btn {
 	}
 }
 #social-reviews {
+  .container {max-width: 1200px !important;}
+  .slick-prev {
+        left: -55px;
+  }
 	.item {
 		height: auto !important;
 		border: 2px solid #80808045;
