@@ -286,7 +286,7 @@
   left: 25px;
 }
 tr.table-header-color {
-    background: #36d1dc !important;
+    background: $gb-subtitle-blue !important;
 }
 span.hide-rst {
   text-transform: lowercase !important;
@@ -297,7 +297,7 @@ span.hide-rst {
 }
 #exampleModalCenter .guided-color {
   font-size: 1em;
-  color: #36d1dc; }
+  color: $gb-subtitle-blue; }
 
 #exampleModalCenter h2.sub-heading {
   position: absolute;
@@ -308,7 +308,7 @@ span.hide-rst {
   line-height: 16px; }
 
 .table-header-color {
-  background: #36d1dc;
+  background: $gb-subtitle-blue;
   border-color: #6ec1c7;
   color: #fff !important; }
 

@@ -52,7 +52,7 @@
 }
 
 .guided-color {
-    color: #36d1dc;
+    color: $gb-subtitle-blue;
     font-weight: 700;
     font-size: 72px;
     line-height: 78px;
@@ -81,8 +81,8 @@
 
 
 .table-header-color {
-    background: #36d1dc;
-    border-color: #36d1dc;
+    background: $gb-subtitle-blue;
+    border-color: $gb-subtitle-blue;
     color: #fff !important;
 }
 
@@ -92,7 +92,7 @@
 .table>thead>tr>td,
 .table>tbody>tr>td,
 .table>tfoot>tr>td {
-    border-top: 1px solid #36d1dc;
+    border-top: 1px solid $gb-subtitle-blue;
 }
 
 .size-chart {
@@ -144,7 +144,7 @@ a.btn-order {
   padding: 10px 0;
 min-width: 300px;
 border-radius: 5px;
-background: #36d1dc;
+background: $gb-subtitle-blue;
 color: #fff;
 font-weight: 700;
 font-size: 18px;
@@ -173,7 +173,7 @@ a.btn-order:hover {
 }
 
 .btn-try {
-    background: #36d1dc!important;
+    background: $gb-subtitle-blue!important;
     color: #FFF !important;
     text-align: center!important;
     padding: 10px 10px!important;

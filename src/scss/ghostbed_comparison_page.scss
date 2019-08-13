@@ -35,17 +35,17 @@
   font-size: inherit !important; }
 
 .text-lt-blue {
-  color: #36D1DC;
+  color: $gb-subtitle-blue;
   font-size: inherit;
   display:inline !important;}
 
 .text-lt-blue-s {
-  color: #36D1DC;
+  color: $gb-subtitle-blue;
   font-weight: 100;
   font-size: inherit !important; }
 
 .text-lt-blue-r {
-  color: #36D1DC;
+  color: $gb-subtitle-blue;
   font-weight: 500;
   font-size: inherit !important; }
 
@@ -142,7 +142,7 @@ a.btn-order:hover {
   margin-top: 10px; }
 
 .product-link a {
-  color: #36D1DC; }
+  color: $gb-subtitle-blue; }
 
 .freesheets {
   margin-bottom: 5px;
@@ -154,11 +154,13 @@ a.btn-order:hover {
 /* 1 - end*/
 /* 2 - Compared all 3 Ghostbed Mattresses*/
 #masthead h1 {
-  font-size: 4em; }
+  font-size: 45px; }
 
 #masthead h2 {
   font-size: 2.5em;
-  margin-bottom: 50px; }
+  margin-bottom: 50px;
+  display:block;
+  color:$gb-subtitle-blue;}
 
 .gb-ca3gm {
   background: #f8f4f1;
@@ -232,7 +234,7 @@ a.btn-order:hover {
 
 ol {
   list-style: none;
-  color: #36D1DC;
+  color: $gb-subtitle-blue;
   text-align: left;
   margin: 0;
   padding: 0; }
@@ -515,7 +517,7 @@ h2.gbl_r_title {
 /********** ul list styles **********/
 ul.list-b {
   list-style: none;
-  color: #36D1DC;
+  color: $gb-subtitle-blue;
   text-align: left;
   margin: 0;
   padding: 0;
@@ -722,7 +724,7 @@ strike {
 /**********ul list styles **********/
 ul.list-c {
   list-style: none;
-  color: #36D1DC;
+  color: $gb-subtitle-blue;
   text-align: left;
   margin: 0;
   padding: 0;
