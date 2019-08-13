@@ -29,11 +29,14 @@ h6 {
   color: $text-black ;
   font-weight:400;
 }
+.slick-slide {height:auto !important;}
 .hide_md {    color: #ffffff;
     font-weight: 100;}
 .wrapper {
     margin-top: 102px !important;
 }
+
+a {text-decoration:none !important;}
 
 .page .nv-page-title-wrap{
   margin-top:0 !important;

@@ -16,7 +16,7 @@ get_header();
 		    $(function () {
 		        $('[data-toggle="tooltip"]').tooltip()
 
-		    }) 
+		    })
 		</script>
 		<script src="/dist/js/homepage_scripts.js"></script>
 		    <div class="test-container">
@@ -726,7 +726,6 @@ get_header();
 		                                    <div class="col"><a href="#1">
 		                                            <div>
 		                                                    <span class="reviewheader3" ></span>
-		                                                    >
 		                                                <picture>
 		                                                    <source srcset="/dist/images/stars.webp"
 		                                                        type="image/webp">
