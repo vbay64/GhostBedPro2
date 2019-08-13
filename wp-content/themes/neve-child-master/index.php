@@ -16,7 +16,7 @@ get_header();
 		    $(function () {
 		        $('[data-toggle="tooltip"]').tooltip()
 
-		    })
+		    }) 
 		</script>
 		<script src="/dist/js/homepage_scripts.js"></script>
 		    <div class="test-container">
