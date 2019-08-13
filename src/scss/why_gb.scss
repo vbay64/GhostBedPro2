@@ -503,7 +503,7 @@ section {
   color: $gb-green; }
 
 .text-lt-blue {
-  color: #36D1DC; }
+  color: $gb-subtitle-blue; }
 
 .text-lg {
   font-size: 4vw; }
@@ -630,7 +630,7 @@ a.btn-order {
   padding: 12px 0;
   min-width: 330px;
   border-radius: 25px;
-  background: #36D1DC;
+  background: $gb-subtitle-blue;
   color: #fff;
   font-weight: 700;
   font-size: 20px;
@@ -643,7 +643,7 @@ a.btn-order:hover {
   margin-top: 10px; }
 
 .product-link a {
-  color: #36D1DC; }
+  color: $gb-subtitle-blue; }
 
 /**********diagram comparision**********/
 @media (min-width: 1366px) {
@@ -746,7 +746,7 @@ section.in-common p {
 /**********Section You Should Choose - list styles**********/
 ol {
   list-style: none;
-  color: #36D1DC;
+  color: $gb-subtitle-blue;
   text-align: left;
   margin: 0;
   padding: 0; }
@@ -813,7 +813,7 @@ section.still-undecided h2 {
 /********** ul list styles **********/
 ul.list-b {
   list-style: none !important;
-  color: #36D1DC;
+  color: $gb-subtitle-blue;
   text-align: left;
   margin: 0;
   padding: 0;
@@ -1004,7 +1004,7 @@ strike {
 /**********ul list styles **********/
 ul.list-c {
   list-style: none;
-  color: #36D1DC;
+  color: $gb-subtitle-blue;
   text-align: left;
   margin: 0;
   padding: 0;
