@@ -992,6 +992,20 @@ a.cta-btn {
 		font-weight: 900;
 	}
 }
+.critic-stars {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    width: 100%;
+    img {
+      width: auto;
+      display: block;
+      min-width: 130px;
+      margin: 0 auto;
+    }
+}
 #customer-service {
 	margin: 0 auto;
 	width: 100%;
@@ -1103,6 +1117,10 @@ a.cta-btn {
 	}
 }
 #social-reviews {
+  .container {max-width: 1200px !important;}
+  .slick-prev {
+        left: -55px;
+  }
 	.item {
 		height: auto !important;
 		border: 2px solid #80808045;
