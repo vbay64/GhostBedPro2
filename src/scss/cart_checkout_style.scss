@@ -385,7 +385,7 @@ ul.wc_payment_methods.payment_methods.methods li label {
     font-size: 15px;
 }
 }
-.woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table tr {
+.woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table td, .woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table th, .woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table tr {
     border-bottom: 1px solid #f0f0f0 !important;
 }
 @media (max-width:768px) {
