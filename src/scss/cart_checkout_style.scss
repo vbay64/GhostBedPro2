@@ -364,9 +364,7 @@ checkout page csss
   .woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table {
     table-layout: fixed;
 }
-.woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table tr {
-    border-bottom: 1px solid #f0f0f0 !important;
-}
+
 .woocommerce form .form-row input.input-text{
   padding: 12px;
 }
@@ -379,6 +377,12 @@ span#select2-billing_state-container {
 input#ship-to-different-address-checkbox {
     display: block;
 }
+tr.cart-discount th {
+    color: red;
+}
+}
+.woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table tr {
+    border-bottom: 1px solid #f0f0f0 !important;
 }
 @media (max-width:768px) {
   .page-id-14 .nv-content-wrap.entry-content {
