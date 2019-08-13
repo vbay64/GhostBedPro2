@@ -214,11 +214,12 @@ a.btn-order:hover {
 /* 2 - end*/
 /* 3 - Which GhostBed is Right for You?*/
 #which_gb_is_r4u h2 {
-  font-size: 4em;
+  font-size: 45px;
   font-weight: 200; }
 
 #which_gb_is_r4u h3 {
-  font-size: 2.5em; }
+  font-size: 30px;
+  margin-bottom: 70px; }
 
 #which_gb_is_r4u h4 {
   font-size: 2.1em;
@@ -254,23 +255,19 @@ li p {
 
 span.ol-lg {
   position: absolute;
-  line-height: 32px;
-  font-size: inherit; }
+  line-height: inherit;
+  font-size: 25px;
+  top: 10px;
+  left: -24px; }
 
 /* 3 - Which GhostBed is Right for You? - Media Queries*/
 @media (max-width: 1440px) {
-  #which_gb_is_r4u h2 {
-    font-size: 4em;
-    font-weight: 200; }
   #which_gb_is_r4u .img-responsive {
     width: 300px;
     margin: 25px 0;
     display: inline-block; } }
 
 @media (max-width: 1024px) {
-  #which_gb_is_r4u h2 {
-    font-size: 3em;
-    font-weight: 200; }
   #which_gb_is_r4u h3 {
     font-size: 2em; }
   #which_gb_is_r4u .img-responsive {
@@ -279,9 +276,6 @@ span.ol-lg {
     display: inline-block; } }
 
 @media (max-width: 768px) {
-  #which_gb_is_r4u h2 {
-    font-size: 3em;
-    font-weight: 200; }
   #which_gb_is_r4u h3 {
     font-size: 2em; }
   #which_gb_is_r4u .img-responsive {
@@ -359,9 +353,9 @@ span.ol-lg {
   text-align: center; }
 
 #in-common h2 {
-  font-size: 52px;
+  font-size: 45px;
   font-weight: 500;
-  margin-bottom: 50px; }
+  margin-bottom: 60px; }
 
 #in-common span {
   font-size: inherit; }
