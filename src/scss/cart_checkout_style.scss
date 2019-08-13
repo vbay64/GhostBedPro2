@@ -344,7 +344,12 @@
     }
   }
 }
-/*checkout page csss*/
+/*
+======================
+======       ========
+checkout page csss
+=====       ========
+====================*/
 
 .page-id-14 {
   td.product-name {
@@ -356,6 +361,24 @@
     left: 0;
     top: 0;
   }
+  .woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table {
+    table-layout: fixed;
+}
+.woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table tr {
+    border-bottom: 1px solid #f0f0f0 !important;
+}
+.woocommerce form .form-row input.input-text{
+  padding: 12px;
+}
+.woocommerce-checkout .select2-container--default .select2-selection--single {
+    height: 44px;
+}
+span#select2-billing_state-container {
+    padding: 8px;
+}
+input#ship-to-different-address-checkbox {
+    display: block;
+}
 }
 @media (max-width:768px) {
   .page-id-14 .nv-content-wrap.entry-content {
