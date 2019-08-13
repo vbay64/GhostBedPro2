@@ -374,12 +374,7 @@ get_header();
 
 		                        <div>
 		                            <span class="socialpic1"></span>
-		                            <picture>
-		                                <source srcset="/dist/images/instagram-icon.webp" type="image/webp">
-		                                <source srcset="/dist/images/instagram-icon.png"
-		                                    type="image/png">
 		                                <img src="/dist/images/instagram-icon.png">
-		                            </picture>
 		                            <p>Yes Boy.
 		                                I Love You So Much.
 		                                <b>#daddy #dadsofinstagram #baby #babiesofinstagram #picoftheday</b></p>
@@ -402,12 +397,7 @@ get_header();
 
 		                        <div>
 		                            <span class="socialpic2"></span>
-		                            <picture>
-		                                <source srcset="/dist/images/instagram-icon.webp" type="image/webp">
-		                                <source srcset="/dist/images/instagram-icon.png"
-		                                    type="image/png">
 		                                <img src="/dist/images/instagram-icon.png">
-		                            </picture>
 		                            <p>If you have bad insomnia like me, you will definitely love this product! It’s literally
 		                                the softest pillow I’ve ever laid on. And I went to sleep maybe 5 min after laying on
 		                                it.</p>
@@ -429,12 +419,7 @@ get_header();
 
 		                        <div>
 		                            <span class="socialpic3"></span>
-		                            <picture>
-		                                <source srcset="/dist/images/instagram-icon.webp" type="image/webp">
-		                                <source srcset="/dist/images/instagram-icon.png"
-		                                    type="image/png">
 		                                <img src="/dist/images/instagram-icon.png">
-		                            </picture>
 		                            <p>We got the GhostBed mattress and adjustable base and couldn’t love it more</p>
 		                            <div>
 		                                <picture>
@@ -454,12 +439,7 @@ get_header();
 
 		                        <div>
 		                                <span class="socialpic4"></span>
-		                            <picture>
-		                                <source srcset="/dist/images/instagram-icon.webp" type="image/webp">
-		                                <source srcset="/dist/images/instagram-icon.png"
-		                                    type="image/png">
 		                                <img src="/dist/images/instagram-icon.png">
-		                            </picture>
 		                            <p>Someone is loving her new bed! &#x2764;&#xfe0f;<b>#ghostbed</b></p>
 		                            <div>
 		                                <picture>
@@ -479,12 +459,7 @@ get_header();
 
 		                        <div>
 		                                <span class="socialpic5"></span>
-		                            <picture>
-		                                <source srcset="/dist/images/instagram-icon.webp" type="image/webp">
-		                                <source srcset="/dist/images/instagram-icon.png"
-		                                    type="image/png">
 		                                <img src="/dist/images/instagram-icon.png">
-		                            </picture>
 		                            <p>Speaking of naps our new <b>#ghostbed</b> is on fleek. Highly recommended @ghostbed
 		                                thanks for the good z"s <b>#bernesepuppy #bernerlife</b></p>
 		                            <div>
@@ -505,12 +480,7 @@ get_header();
 
 		                        <div>
 		                            <span class="socialpic6"></span>
-		                            <picture>
-		                                <source srcset="/dist/images/instagram-icon.webp" type="image/webp">
-		                                <source srcset="/dist/images/instagram-icon.png"
-		                                    type="image/png">
 		                                <img src="/dist/images/instagram-icon.png">
-		                            </picture>
 		                            <p>When you find one of the most comfortable beds and don't want to move!! <b>#Tourlife
 		                                    #roadie #Slay #ghostbed</b></p>
 		                            <div>
