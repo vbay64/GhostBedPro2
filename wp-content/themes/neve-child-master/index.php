@@ -18,6 +18,7 @@ get_header();
 
 		    })
 		</script>
+		<script src="/dist/js/homepage_scripts.js"></script>
 		    <div class="test-container">
 		        <div class="title-holder">
 		            <h1>Amazing Price, Quality & Cooling Comfort<br><b>Shop <b style="font-weight: 400; font-size:inherit;">Summer Deals</b> Now!</b></h1><br>
