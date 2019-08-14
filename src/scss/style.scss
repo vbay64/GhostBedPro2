@@ -29,14 +29,11 @@ h6 {
   color: $text-black ;
   font-weight:400;
 }
-.slick-slide {height:100% !important;}
 .hide_md {    color: #ffffff;
     font-weight: 100;}
 .wrapper {
     margin-top: 108px !important;
 }
-
-a {text-decoration:none !important;}
 
 .page .nv-page-title-wrap{
   margin-top:0 !important;
@@ -829,14 +826,6 @@ li#menu-item-42880 {// why GhostBed
   background-image: url(/dist/images/mini-adj5.webp) !important;
 }
 
-#call-out-homepage {
-  width: 115px;
-  right: 10px;
-  position: absolute;
-  top: -6px;
-  margin: 0;
-}
-
 #call-out {
   position: absolute !important;
   top: 24px !important;
@@ -851,6 +840,9 @@ li#menu-item-42880 {// why GhostBed
 @media (max-width: 600px){
   .section h2 {
     font-size: 33px !important;
+  }
+  .item, .carousel-inner3 {
+    height: 320px !important;
   }
   #call-out {
     top: 37px !important;
@@ -1633,6 +1625,14 @@ margin: 0 auto !important;
 .slick-prev {
     left: -42px;
 }
+#social-reviews .item {
+    height: auto !important;
+    border: 2px solid #80808045;
+    border-radius: 16px;
+    margin: 14px !important;
+    box-shadow: 0px 0px 19px -1px rgba(35, 35, 35, 0.2);
+    max-width: 300px !important;
+}
 #gbp_c {
     width: 1200px!important;
 }
@@ -1641,5 +1641,16 @@ margin: 0 auto !important;
 }
 .deep-sleep .section-title {
     padding: 0 !important;
+}
+.proudly-made-section img {
+    max-width: 450px;
+    width: 100%;
+    display: inline-block;
+    top: inherit;
+    top: 0 !important;
+    padding: 63px 115px;
+}
+#proud-text {
+    top: 100px;
 }
 }
