@@ -37,7 +37,8 @@ var totalPrice ;
 var mainId = 63191 ;
 var basePrice = 85;
 
-function generateLinks(obj) {
+$('#pillow-amount').on('change click', function(){
+
     var dprice = document.getElementById('dprice');
     //get value from input number field
     var qty = $("#pillow-input").val();
@@ -54,7 +55,7 @@ function generateLinks(obj) {
     //change the shop link dynamically
     var linksContainer = document.getElementById('linksContainer');
     linksContainer.innerHTML = '<a class="cta-btn" rel="nofollow" style="display: block !important;" id="main_add_to_cart_pillow" href="/checkout/?fill_cart='+qty+'x'+mainId+'" style="text-decoration: none !important;">Add to Cart</a>';
-}
+});
 
 function setAffirm( d_ ) {
     $(".affirm-as-low-as").attr("data-amount", d_);
