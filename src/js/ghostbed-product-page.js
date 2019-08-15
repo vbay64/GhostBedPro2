@@ -273,7 +273,8 @@ $(document).ready(function(){
 
 		function calculateTotal (){
 		  totalPrice = mattressPrice + (pillowPrice * pillowAmount) + foundationPrice + (sheetsPrice * sheetsAmount) + (protectorPrice * protectorAmount) + (adjustablePrice * adjustableAmount);
-		  discountedPrice = totalPrice - discount ;
+      if (m.bedType == 4){discount = 0;}
+      discountedPrice = totalPrice - discount ;
 		}
 
     function setAccessories_mini(sizeIndex){

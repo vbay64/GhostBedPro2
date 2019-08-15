@@ -13,8 +13,6 @@ if ( ! function_exists( 'neve_child_load_css' ) ):
 	 */
 
 
-
-
 function _themename_assets() {
 	wp_enqueue_style( 'neve-child-master', get_template_directory_uri() . '/style.css', array(), NEVE_VERSION );
 	wp_enqueue_style( 'neve-child-master', '/wp-content/themes/neve-child-master/style.css', array(), NEVE_VERSION );
@@ -292,6 +290,41 @@ function get_coupon_value ( $id ){
 			$coupon = new WC_Coupon( 'JULY4GBFSPLIT' );
 			return $coupon->get_amount();
 
+			//twin MATRIX
+		case "266":
+			$coupon = new WC_Coupon( 'JULY4GBFSAVE' );
+			return $coupon->get_amount();
+
+			//twin xl MATRIX
+		case "267":
+			$coupon = new WC_Coupon( 'JULY4GBFSAVE' );
+			return $coupon->get_amount();
+
+			//full MATRIX
+		case "268":
+			$coupon = new WC_Coupon( 'JULY4GBFSAVE' );
+			return $coupon->get_amount();
+
+			//queen MATRIX
+		case "269":
+			$coupon = new WC_Coupon( 'JULY4GBFSALE' );
+			return $coupon->get_amount();
+
+			//king MATRIX
+		case "270":
+			$coupon = new WC_Coupon( 'JULY4GBFSALE' );
+			return $coupon->get_amount();
+
+			//california king MATRIX
+		case "271":
+			$coupon = new WC_Coupon( 'JULY4GBFSALE' );
+			return $coupon->get_amount();
+
+			//split king MATRIX
+		case "2x267":
+			$coupon = new WC_Coupon( 'JULY4GBFSPLIT' );
+			return $coupon->get_amount();
+
 		default:
 			return 0 ;
 	}
@@ -383,6 +416,35 @@ function get_coupon_code ( $id ){
 			//split king FLEX
 		case "2x222":
 			return 'JULY4GBFSPLIT';
+
+			//twin MATRIX
+		case "266":
+			return 'JULY4GBFSAVE';
+
+			//twin xl MATRIX
+		case "267":
+			return 'JULY4GBFSAVE';
+
+			//full MATRIX
+		case "268":
+			return 'JULY4GBFSAVE';
+
+			//queen MATRIX
+		case "269":
+			return 'JULY4GBFSALE';
+
+			//king MATRIX
+		case "270":
+			return 'JULY4GBFSALE';
+
+			//california king MATRIX
+		case "271":
+			return 'JULY4GBFSALE';
+
+			//split king MATRIX
+		case "2x267":
+			return 'JULY4GBFSPLIT';
+
 
 		default:
 			return 0 ;
