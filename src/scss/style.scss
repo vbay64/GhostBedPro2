@@ -50,6 +50,15 @@ ul {
   justify-content: flex-end !important;
 }
 
+#call-out-homepage {
+  max-width: 120px !important;
+position: absolute !important;
+right: 10px !important;
+top: -5px !important;
+padding: 0 !important;
+margin: 0 !important;
+}
+
 .fa,
 .far,
 .fas {
@@ -803,11 +812,13 @@ select {
 #theCarousel a:hover,
 .slick-list {
   cursor: grab;
+  text-decoration: none !important;
 }
 
 #theCarousel a:active,
 .slick-list:active {
   cursor: grabbing;
+  text-decoration:none !important;
 }
 
 .neve-main {

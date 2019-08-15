@@ -353,7 +353,8 @@
   position: relative; }
 
 .slick-list, #theCarousel a, #theCarousel a:hover {
-  cursor: grab; }
+  cursor: grab;
+text-decoration:none !important; }
 
 .btm-video > div {
   position: absolute;

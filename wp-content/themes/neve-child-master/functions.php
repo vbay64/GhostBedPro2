@@ -477,6 +477,8 @@ function get_free_item_type ( $code ){
 			return json_encode('GhostPillow(s)');
 		case  "Protector":
 			return json_encode('Protector(s)');
+		case  "Fauxpillow":
+			return json_encode('Faux-Down Pillow(s)');
 		case  "Sheet Set":
 			return json_encode('Ghost Sheet Set(s)');
 		case  null:
@@ -489,7 +491,7 @@ function get_free_item_type ( $code ){
 
 function get_sale_name (){
 	//edit this every time we change the sale, this gets passed to the master file when updating the promo title line on the product pages
-	return json_encode('4th of July Sale!');
+	return json_encode('Labor Day Sale!');
 }
 
 //get the numerical amount of the free products that are offered with the given coupon
