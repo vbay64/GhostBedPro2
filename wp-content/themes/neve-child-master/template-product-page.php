@@ -32,6 +32,14 @@ Template Name: GB Product
 		$flex_kng = wc_get_product( 225 ); //king
 		$flex_ckg = wc_get_product( 226 ); //cal king
 
+		//the matrix
+		$mtrx_twn = wc_get_product( 266 ); //twin
+		$mtrx_txl = wc_get_product( 267 ); //twin xl
+		$mtrx_fll = wc_get_product( 268 ); //full
+		$mtrx_qnn = wc_get_product( 269 ); //queen
+		$mtrx_kng = wc_get_product( 270 ); //king
+		$mtrx_ckg = wc_get_product( 271 ); //cal king
+
 		//coupons
 		$main_coupon1 = get_coupon_code('90');
 		$main_coupon2 = get_coupon_code('83');
@@ -56,6 +64,14 @@ Template Name: GB Product
 		$flex_coupon5 = get_coupon_code('225');
 		$flex_coupon6 = get_coupon_code('226');
 		$flex_coupon7 = get_coupon_code('2x222');
+
+		$mtrx_coupon1 = get_coupon_code( '266' );
+		$mtrx_coupon2 = get_coupon_code( '267' );
+		$mtrx_coupon3 = get_coupon_code( '268' );
+		$mtrx_coupon4 = get_coupon_code( '269' );
+		$mtrx_coupon5 = get_coupon_code( '270' );
+		$mtrx_coupon6 = get_coupon_code( '271' );
+		$mtrx_coupon7 = get_coupon_code( '2x267' );
 
 		//coupon values
 		$main_coupon_value1 = get_coupon_value('90');
@@ -82,6 +98,14 @@ Template Name: GB Product
 		$flex_coupon_value6 = get_coupon_value('226');
 		$flex_coupon_value7 = get_coupon_value('2x222');
 
+		$mtrx_coupon_value1 = get_coupon_value( '266' );
+		$mtrx_coupon_value2 = get_coupon_value( '267' );
+		$mtrx_coupon_value3 = get_coupon_value( '268' );
+		$mtrx_coupon_value4 = get_coupon_value( '269' );
+		$mtrx_coupon_value5 = get_coupon_value( '270' );
+		$mtrx_coupon_value6 = get_coupon_value( '271' );
+		$mtrx_coupon_value7 = get_coupon_value( '2x267' );
+
 		//coupon free item amount
 		$main_coupon_free_item_amount_1 = get_coupon_free_item_amount((string)$main_coupon1);
 		$main_coupon_free_item_amount_2 = get_coupon_free_item_amount((string)$main_coupon2);
@@ -106,6 +130,14 @@ Template Name: GB Product
 		$flex_coupon_free_item_amount_5 = get_coupon_free_item_amount((string)$flex_coupon5);
 		$flex_coupon_free_item_amount_6 = get_coupon_free_item_amount((string)$flex_coupon6);
 		$flex_coupon_free_item_amount_7 = get_coupon_free_item_amount((string)$flex_coupon7);
+
+		$mtrx_coupon_free_item_amount_1 = get_coupon_free_item_amount((string)$mtrx_coupon1);
+		$mtrx_coupon_free_item_amount_2 = get_coupon_free_item_amount((string)$mtrx_coupon2);
+		$mtrx_coupon_free_item_amount_3 = get_coupon_free_item_amount((string)$mtrx_coupon3);
+		$mtrx_coupon_free_item_amount_4 = get_coupon_free_item_amount((string)$mtrx_coupon4);
+		$mtrx_coupon_free_item_amount_5 = get_coupon_free_item_amount((string)$mtrx_coupon5);
+		$mtrx_coupon_free_item_amount_6 = get_coupon_free_item_amount((string)$mtrx_coupon6);
+		$mtrx_coupon_free_item_amount_7 = get_coupon_free_item_amount((string)$mtrx_coupon7);
 
 
 		//coupon free item amount VALUE
@@ -132,6 +164,15 @@ Template Name: GB Product
 		$flex_coupon_free_item_amount_value5 = get_coupon_free_item_amount_value((string)$flex_coupon5);
 		$flex_coupon_free_item_amount_value6 = get_coupon_free_item_amount_value((string)$flex_coupon6);
 		$flex_coupon_free_item_amount_value7 = get_coupon_free_item_amount_value((string)$flex_coupon7);
+
+		$mtrx_coupon_free_item_amount_value1 = get_coupon_free_item_amount_value((string)$mtrx_coupon1);
+		$mtrx_coupon_free_item_amount_value2 = get_coupon_free_item_amount_value((string)$mtrx_coupon2);
+		$mtrx_coupon_free_item_amount_value3 = get_coupon_free_item_amount_value((string)$mtrx_coupon3);
+		$mtrx_coupon_free_item_amount_value4 = get_coupon_free_item_amount_value((string)$mtrx_coupon4);
+		$mtrx_coupon_free_item_amount_value5 = get_coupon_free_item_amount_value((string)$mtrx_coupon5);
+		$mtrx_coupon_free_item_amount_value6 = get_coupon_free_item_amount_value((string)$mtrx_coupon6);
+		$mtrx_coupon_free_item_amount_value7 = get_coupon_free_item_amount_value((string)$mtrx_coupon7);
+
 
 $container_class = apply_filters( 'neve_container_class_filter', 'container', 'blog-archive' );
 ?>
@@ -249,6 +290,14 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 						this.king = Number('<?php echo $flex_kng->get_regular_price(); ?>');
 						this.cking = Number('<?php echo $flex_ckg->get_regular_price(); ?>');
 					}
+					else if (this.bedType == 4) { //the matrix
+						this.twin = Number('<?php echo $mtrx_twn->get_regular_price(); ?>');
+						this.twinxl = Number('<?php echo $mtrx_txl->get_regular_price(); ?>');
+						this.full = Number('<?php echo $mtrx_fll->get_regular_price(); ?>');
+						this.queen = Number('<?php echo $mtrx_qnn->get_regular_price(); ?>');
+						this.king = Number('<?php echo $mtrx_kng->get_regular_price(); ?>');
+						this.cking = Number('<?php echo $mtrx_ckg->get_regular_price(); ?>');
+					}
 				}
 				//Spring Sale! $100 Off + 2 Free Pillow ($270 Value)
 				getPromoMessage (sizeCategory, value, free_item_amount, free_item_amount_value){
@@ -285,6 +334,17 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 						: sizeCategory == 6 ? <?php echo get_free_item_type($flex_coupon6); ?>
 						: sizeCategory == 7 ? <?php echo get_free_item_type($flex_coupon7); ?>
 						: <?php echo get_free_item_type($flex_coupon4); ?> ;
+					}
+					else if (this.bedType == 4) //ghostbed matrix
+					{
+						freeItem = sizeCategory == 1 ? <?php echo get_free_item_type($mtrx_coupon1); ?>
+							: sizeCategory == 2 ? <?php echo get_free_item_type($mtrx_coupon2); ?>
+							: sizeCategory == 3 ? <?php echo get_free_item_type($mtrx_coupon3); ?>
+							: sizeCategory == 4 ? <?php echo get_free_item_type($mtrx_coupon4); ?>
+							: sizeCategory == 5 ? <?php echo get_free_item_type($mtrx_coupon5); ?>
+							: sizeCategory == 6 ? <?php echo get_free_item_type($mtrx_coupon6); ?>
+							: sizeCategory == 7 ? <?php echo get_free_item_type($mtrx_coupon7); ?>
+							: <?php echo get_free_item_type($mtrx_coupon4); ?> ;
 					}
 					return "<b>"+<?php echo get_sale_name();?> + "</b><br>$" + value + " Off + "+ free_item_amount +" Free " + freeItem + " ($" + (value + free_item_amount_value) + " Value)" ;
 				}
@@ -403,31 +463,40 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 						if (this.bedType == 1){return Number('<?php echo $main_twn->get_id(); ?>');}
 						else if (this.bedType == 2){return Number('<?php echo $luxe_twn->get_id(); ?>');}
 						else if (this.bedType == 3){return Number('<?php echo $flex_twn->get_id(); ?>');}
+						else if (this.bedType == 4){return Number('<?php echo $mtrx_twn->get_id(); ?>');}
 					}
 					else if (sizeCategory == 2){
 						if (this.bedType == 1){return Number('<?php echo $main_txl->get_id(); ?>');}
 						else if (this.bedType == 2){return Number('<?php echo $luxe_txl->get_id(); ?>');}
 						else if (this.bedType == 3){return Number('<?php echo $flex_txl->get_id(); ?>');}
+						else if (this.bedType == 4){return Number('<?php echo $mtrx_txl->get_id(); ?>');}
 					}
 					else if (sizeCategory == 3){
 						if (this.bedType == 1){return Number('<?php echo $main_fll->get_id(); ?>');}
 						else if (this.bedType == 2){return Number('<?php echo $luxe_fll->get_id(); ?>');}
 						else if (this.bedType == 3){return Number('<?php echo $flex_fll->get_id(); ?>');}
+						else if (this.bedType == 4){return Number('<?php echo $mtrx_fll->get_id(); ?>');}
+
 					}
 					else if (sizeCategory == 4){
 						if (this.bedType == 1){return Number('<?php echo $main_qnn->get_id(); ?>');}
 						else if (this.bedType == 2){return Number('<?php echo $luxe_qnn->get_id(); ?>');}
 						else if (this.bedType == 3){return Number('<?php echo $flex_qnn->get_id(); ?>');}
+						else if (this.bedType == 4){return Number('<?php echo $mtrx_qnn->get_id(); ?>');}
+
 					}
 					else if (sizeCategory == 5){
 						if (this.bedType == 1){return Number('<?php echo $main_kng->get_id(); ?>');}
 						else if (this.bedType == 2){return Number('<?php echo $luxe_kng->get_id(); ?>');}
 						else if (this.bedType == 3){return Number('<?php echo $flex_kng->get_id(); ?>');}
+						else if (this.bedType == 4){return Number('<?php echo $mtrx_kng->get_id(); ?>');}
+
 					}
 					else if (sizeCategory == 6){
 						if (this.bedType == 1){return Number('<?php echo $main_ckg->get_id(); ?>');}
 						else if (this.bedType == 2){return Number('<?php echo $luxe_ckg->get_id(); ?>');}
 						else if (this.bedType == 3){return Number('<?php echo $flex_ckg->get_id(); ?>');}
+						else if (this.bedType == 4){return Number('<?php echo $mtrx_ckg->get_id(); ?>');}
 					}
 				}
 				getCouponCode(sizeCategory){
@@ -435,37 +504,44 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 						if (this.bedType == 1){return '<?php echo $main_coupon1; ?>';}
 						else if (this.bedType == 2){return '<?php echo $luxe_coupon1; ?>';}
 						else if (this.bedType == 3){return '<?php echo $flex_coupon1; ?>';}
+						else if (this.bedType == 4){return '<?php echo $mtrx_coupon1; ?>';}
 					}
 					else if (sizeCategory == 2){
 						if (this.bedType == 1){return '<?php echo $main_coupon2; ?>';}
 						else if (this.bedType == 2){return '<?php echo $luxe_coupon2; ?>';}
 						else if (this.bedType == 3){return '<?php echo $flex_coupon2; ?>';}
+						else if (this.bedType == 4){return '<?php echo $mtrx_coupon2; ?>';}
 					}
 					else if (sizeCategory == 3){
 						if (this.bedType == 1){return '<?php echo $main_coupon3; ?>';}
 						else if (this.bedType == 2){return '<?php echo $luxe_coupon3; ?>';}
 						else if (this.bedType == 3){return '<?php echo $flex_coupon3; ?>';}
+						else if (this.bedType == 4){return '<?php echo $mtrx_coupon3; ?>';}
 					}
 					else if (sizeCategory == 4){
 						if (this.bedType == 1){return '<?php echo $main_coupon4; ?>';}
 						else if (this.bedType == 2){return '<?php echo $luxe_coupon4; ?>';}
 						else if (this.bedType == 3){return '<?php echo $flex_coupon4; ?>';}
+						else if (this.bedType == 4){return '<?php echo $mtrx_coupon4; ?>';}
 					}
 					else if (sizeCategory == 5){
 						if (this.bedType == 1){return '<?php echo $main_coupon5; ?>';}
 						else if (this.bedType == 2){return '<?php echo $luxe_coupon5; ?>';}
 						else if (this.bedType == 3){return '<?php echo $flex_coupon5; ?>';}
+						else if (this.bedType == 4){return '<?php echo $mtrx_coupon5; ?>';}
 					}
 					else if (sizeCategory == 6){
 						if (this.bedType == 1){return '<?php echo $main_coupon6; ?>';}
 						else if (this.bedType == 2){return '<?php echo $luxe_coupon6; ?>';}
 						else if (this.bedType == 3){return '<?php echo $flex_coupon6; ?>';}
+						else if (this.bedType == 4){return '<?php echo $mtrx_coupon6; ?>';}
 					}
 					//split king size (2 Twin XLs)
 					else if (sizeCategory == 7){
 						if (this.bedType == 1){return '<?php echo $main_coupon7; ?>';}
 						else if (this.bedType == 2){return '<?php echo $luxe_coupon7; ?>';}
 						else if (this.bedType == 3){return '<?php echo $flex_coupon7; ?>';}
+						else if (this.bedType == 4){return '<?php echo $mtrx_coupon7; ?>';}
 					}
 				}
 				getCouponDiscount(sizeCategory){
@@ -473,37 +549,44 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 						if (this.bedType == 1){return Number('<?php echo $main_coupon_value1; ?>');}
 						else if (this.bedType == 2){return Number('<?php echo $luxe_coupon_value1; ?>');}
 						else if (this.bedType == 3){return Number('<?php echo $flex_coupon_value1; ?>');}
+						else if (this.bedType == 4){return Number('<?php echo $mtrx_coupon_value1; ?>');}
 					}
 					else if (sizeCategory == 2){
 						if (this.bedType == 1){return Number('<?php echo $main_coupon_value2; ?>');}
 						else if (this.bedType == 2){return Number('<?php echo $luxe_coupon_value2; ?>');}
 						else if (this.bedType == 3){return Number('<?php echo $flex_coupon_value2; ?>');}
+						else if (this.bedType == 4){return Number('<?php echo $mtrx_coupon_value2; ?>');}
 					}
 					else if (sizeCategory == 3){
 						if (this.bedType == 1){return Number('<?php echo $main_coupon_value3; ?>');}
 						else if (this.bedType == 2){return Number('<?php echo $luxe_coupon_value3; ?>');}
 						else if (this.bedType == 3){return Number('<?php echo $flex_coupon_value3; ?>');}
+						else if (this.bedType == 4){return Number('<?php echo $mtrx_coupon_value3; ?>');}
 					}
 					else if (sizeCategory == 4){
 						if (this.bedType == 1){return Number('<?php echo $main_coupon_value4; ?>');}
 						else if (this.bedType == 2){return Number('<?php echo $luxe_coupon_value4; ?>');}
 						else if (this.bedType == 3){return Number('<?php echo $flex_coupon_value4; ?>');}
+						else if (this.bedType == 4){return Number('<?php echo $mtrx_coupon_value4; ?>');}
 					}
 					else if (sizeCategory == 5){
 						if (this.bedType == 1){return Number('<?php echo $main_coupon_value5; ?>');}
 						else if (this.bedType == 2){return Number('<?php echo $luxe_coupon_value5; ?>');}
 						else if (this.bedType == 3){return Number('<?php echo $flex_coupon_value5; ?>');}
+						else if (this.bedType == 4){return Number('<?php echo $mtrx_coupon_value5; ?>');}
 					}
 					else if (sizeCategory == 6){
 						if (this.bedType == 1){return Number('<?php echo $main_coupon_value6; ?>');}
 						else if (this.bedType == 2){return Number('<?php echo $luxe_coupon_value6; ?>');}
 						else if (this.bedType == 3){return Number('<?php echo $flex_coupon_value6; ?>');}
+						else if (this.bedType == 4){return Number('<?php echo $mtrx_coupon_value6; ?>');}
 					}
 					//split king size (2 Twin XLs)
 					else if (sizeCategory == 7){
 						if (this.bedType == 1){return 2*Number('<?php echo $main_coupon_value2; ?>');}
 						else if (this.bedType == 2){return 2*Number('<?php echo $luxe_coupon_value2; ?>');}
 						else if (this.bedType == 3){return 2*Number('<?php echo $flex_coupon_value2; ?>');}
+						else if (this.bedType == 4){return 2*Number('<?php echo $mtrx_coupon_value2; ?>');}
 					}
 				}
 				//these are unused but leave them for now, its good to have just in case we flesh out this functionality some more in the future
@@ -512,37 +595,44 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 						if (this.bedType == 1){return Number('<?php echo $main_coupon_free_item_amount_1; ?>');}
 						else if (this.bedType == 2){return Number('<?php echo $luxe_coupon_free_item_amount_1; ?>');}
 						else if (this.bedType == 3){return Number('<?php echo $flex_coupon_free_item_amount_1; ?>');}
+						else if (this.bedType == 4){return Number('<?php echo $mtrx_coupon_free_item_amount_1; ?>');}
 					}
 					else if (sizeCategory == 2){
 						if (this.bedType == 1){return Number('<?php echo $main_coupon_free_item_amount_2; ?>');}
 						else if (this.bedType == 2){return Number('<?php echo $luxe_coupon_free_item_amount_2; ?>');}
 						else if (this.bedType == 3){return Number('<?php echo $flex_coupon_free_item_amount_2; ?>');}
+						else if (this.bedType == 4){return Number('<?php echo $mtrx_coupon_free_item_amount_2; ?>');}
 					}
 					else if (sizeCategory == 3){
 						if (this.bedType == 1){return Number('<?php echo $main_coupon_free_item_amount_3; ?>');}
 						else if (this.bedType == 2){return Number('<?php echo $luxe_coupon_free_item_amount_3; ?>');}
 						else if (this.bedType == 3){return Number('<?php echo $flex_coupon_free_item_amount_3; ?>');}
+						else if (this.bedType == 4){return Number('<?php echo $mtrx_coupon_free_item_amount_3; ?>');}
 					}
 					else if (sizeCategory == 4){
 						if (this.bedType == 1){return Number('<?php echo $main_coupon_free_item_amount_4; ?>');}
 						else if (this.bedType == 2){return Number('<?php echo $luxe_coupon_free_item_amount_4; ?>');}
 						else if (this.bedType == 3){return Number('<?php echo $flex_coupon_free_item_amount_4; ?>');}
+						else if (this.bedType == 4){return Number('<?php echo $mtrx_coupon_free_item_amount_4; ?>');}
 					}
 					else if (sizeCategory == 5){
 						if (this.bedType == 1){return Number('<?php echo $main_coupon_free_item_amount_5; ?>');}
 						else if (this.bedType == 2){return Number('<?php echo $luxe_coupon_free_item_amount_5; ?>');}
 						else if (this.bedType == 3){return Number('<?php echo $flex_coupon_free_item_amount_5; ?>');}
+						else if (this.bedType == 4){return Number('<?php echo $mtrx_coupon_free_item_amount_5; ?>');}
 					}
 					else if (sizeCategory == 6){
 						if (this.bedType == 1){return Number('<?php echo $main_coupon_free_item_amount_6; ?>');}
 						else if (this.bedType == 2){return Number('<?php echo $luxe_coupon_free_item_amount_6; ?>');}
 						else if (this.bedType == 3){return Number('<?php echo $flex_coupon_free_item_amount_6; ?>');}
+						else if (this.bedType == 4){return Number('<?php echo $mtrx_coupon_free_item_amount_6; ?>');}
 					}
 					//split king size (2 Twin XLs)
 					else if (sizeCategory == 7){
 						if (this.bedType == 1){return Number('<?php echo $main_coupon_free_item_amount_7; ?>');}
 						else if (this.bedType == 2){return Number('<?php echo $luxe_coupon_free_item_amount_7; ?>');}
 						else if (this.bedType == 3){return Number('<?php echo $flex_coupon_free_item_amount_7; ?>');}
+						else if (this.bedType == 4){return Number('<?php echo $mtrx_coupon_free_item_amount_7; ?>');}
 					}
 				}
 				getCouponFreeItemAmountValue(sizeCategory){
@@ -550,37 +640,44 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 						if (this.bedType == 1){return Number('<?php echo $main_coupon_free_item_amount_value1; ?>');}
 						else if (this.bedType == 2){return Number('<?php echo $luxe_coupon_free_item_amount_value1; ?>');}
 						else if (this.bedType == 3){return Number('<?php echo $flex_coupon_free_item_amount_value1; ?>');}
+						else if (this.bedType == 4){return Number('<?php echo $mtrx_coupon_free_item_amount_value1; ?>');}
 					}
 					else if (sizeCategory == 2){
 						if (this.bedType == 1){return Number('<?php echo $main_coupon_free_item_amount_value2; ?>');}
 						else if (this.bedType == 2){return Number('<?php echo $luxe_coupon_free_item_amount_value2; ?>');}
 						else if (this.bedType == 3){return Number('<?php echo $flex_coupon_free_item_amount_value2; ?>');}
+						else if (this.bedType == 4){return Number('<?php echo $mtrx_coupon_free_item_amount_value2; ?>');}
 					}
 					else if (sizeCategory == 3){
 						if (this.bedType == 1){return Number('<?php echo $main_coupon_free_item_amount_value3; ?>');}
 						else if (this.bedType == 2){return Number('<?php echo $luxe_coupon_free_item_amount_value3; ?>');}
 						else if (this.bedType == 3){return Number('<?php echo $flex_coupon_free_item_amount_value3; ?>');}
+						else if (this.bedType == 4){return Number('<?php echo $mtrx_coupon_free_item_amount_value3; ?>');}
 					}
 					else if (sizeCategory == 4){
 						if (this.bedType == 1){return Number('<?php echo $main_coupon_free_item_amount_value4; ?>');}
 						else if (this.bedType == 2){return Number('<?php echo $luxe_coupon_free_item_amount_value4; ?>');}
 						else if (this.bedType == 3){return Number('<?php echo $flex_coupon_free_item_amount_value4; ?>');}
+						else if (this.bedType == 4){return Number('<?php echo $mtrx_coupon_free_item_amount_value4; ?>');}
 					}
 					else if (sizeCategory == 5){
 						if (this.bedType == 1){return Number('<?php echo $main_coupon_free_item_amount_value5; ?>');}
 						else if (this.bedType == 2){return Number('<?php echo $luxe_coupon_free_item_amount_value5; ?>');}
 						else if (this.bedType == 3){return Number('<?php echo $flex_coupon_free_item_amount_value5; ?>');}
+						else if (this.bedType == 4){return Number('<?php echo $mtrx_coupon_free_item_amount_value5; ?>');}
 					}
 					else if (sizeCategory == 6){
 						if (this.bedType == 1){return Number('<?php echo $main_coupon_free_item_amount_value6; ?>');}
 						else if (this.bedType == 2){return Number('<?php echo $luxe_coupon_free_item_amount_value6; ?>');}
 						else if (this.bedType == 3){return Number('<?php echo $flex_coupon_free_item_amount_value6; ?>');}
+						else if (this.bedType == 4){return Number('<?php echo $mtrx_coupon_free_item_amount_value6; ?>');}
 					}
 					//split king size (2 Twin XLs)
 					else if (sizeCategory == 7){
 						if (this.bedType == 1){return Number('<?php echo $main_coupon_free_item_amount_value7; ?>');}
 						else if (this.bedType == 2){return Number('<?php echo $luxe_coupon_free_item_amount_value7; ?>');}
 						else if (this.bedType == 3){return Number('<?php echo $flex_coupon_free_item_amount_value7; ?>');}
+						else if (this.bedType == 4){return Number('<?php echo $mtrx_coupon_free_item_amount_value7; ?>');}
 					}
 				}
 				getNSize(sizeCategory){
