@@ -20,7 +20,7 @@ $('.custom-cart-crv').click(function() {
           $("#success-message").css('visibility','visible').hide().show("slide", { direction: "left" }, 1500);
           //reloads the div from the page back into the div, then removes the parent, which is the old div
           $("#1pillow").prop("checked", true);
-          
+
            $("#main_add_to_cart").load(window.location.href + " #main_add_to_cart", function() {
                 $(this).children(':first').unwrap();
             });
@@ -37,7 +37,7 @@ var totalPrice ;
 var mainId = 56401 ;
 var basePrice = 85;
 
-function generateLinks(obj) {
+$("#pillow-amount").on("change click", function(){
     var dprice = document.getElementById('dprice');
     //get value from input number field
     var qty = $("#pillow-input").val();
@@ -54,13 +54,13 @@ function generateLinks(obj) {
     //change the shop link dynamically
     var linksContainer = document.getElementById('linksContainer');
     linksContainer.innerHTML = '<a class="cta-btn" rel="nofollow" style="display: block !important;" id="main_add_to_cart_pillow" href="/checkout/?fill_cart='+qty+'x'+mainId+'" style="text-decoration: none !important;">Add to Cart</a>';
-}
+});
 
 function setAffirm( d_ ) {
-    $(".affirm-as-low-as").attr("data-amount", d_);    
-    $('.affirm-as-low-as').data('amount', d_);  
+    $(".affirm-as-low-as").attr("data-amount", d_);
+    $('.affirm-as-low-as').data('amount', d_);
     //update ui
-    affirm.ui.refresh();       
+    affirm.ui.refresh();
 }
 
 //changing quantity buttons
@@ -94,30 +94,30 @@ $(document).ready(function(){
 
   // Initialize the media query
     var mediaQuery = window.matchMedia('(min-width: 640px)');
-    
+
     // Add a listen event
     mediaQuery.addListener(doSomething);
-    
+
     // Function to do something with the media query
     function doSomething(mediaQuery)
-    {    
+    {
       if (mediaQuery.matches)
       {
         $('.sep').attr('colspan',5);
-      } 
-      else 
+      }
+      else
       {
         $('.sep').attr('colspan',2);
       }
     }
-   
+
     // On load
     doSomething(mediaQuery);
 
 
 
-    
-    $('[data-toggle="tooltip"]').tooltip();   
+
+    $('[data-toggle="tooltip"]').tooltip();
 
     $('#options').each(function() {
         var spinner = jQuery(this),
