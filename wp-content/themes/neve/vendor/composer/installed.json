@@ -1,17 +1,17 @@
 [
     {
         "name": "codeinwp/themeisle-sdk",
-        "version": "3.0.8",
-        "version_normalized": "3.0.8.0",
+        "version": "3.1.1",
+        "version_normalized": "3.1.1.0",
         "source": {
             "type": "git",
             "url": "https://github.com/Codeinwp/themeisle-sdk.git",
-            "reference": "0f2e90ba354f710d5105c531003330756c43aade"
+            "reference": "e3242627f3e77561e4f109f99399a1db9e231cf6"
         },
         "dist": {
             "type": "zip",
-            "url": "https://api.github.com/repos/Codeinwp/themeisle-sdk/zipball/0f2e90ba354f710d5105c531003330756c43aade",
-            "reference": "0f2e90ba354f710d5105c531003330756c43aade",
+            "url": "https://api.github.com/repos/Codeinwp/themeisle-sdk/zipball/e3242627f3e77561e4f109f99399a1db9e231cf6",
+            "reference": "e3242627f3e77561e4f109f99399a1db9e231cf6",
             "shasum": ""
         },
         "require-dev": {
@@ -19,7 +19,7 @@
             "squizlabs/php_codesniffer": "^3.1",
             "wp-coding-standards/wpcs": "^1.0.0"
         },
-        "time": "2019-05-28T08:56:53+00:00",
+        "time": "2019-08-08T09:58:25+00:00",
         "type": "library",
         "installation-source": "dist",
         "notification-url": "https://packagist.org/downloads/",
@@ -46,15 +46,15 @@
         "source": {
             "type": "git",
             "url": "https://github.com/Codeinwp/ti-about-page.git",
-            "reference": "6dd3fed0d23099b11017517a41cc957c87c128f3"
+            "reference": "29909e4b38e5b44ff2548a1efb2fa01570700690"
         },
         "dist": {
             "type": "zip",
-            "url": "https://api.github.com/repos/Codeinwp/ti-about-page/zipball/6dd3fed0d23099b11017517a41cc957c87c128f3",
-            "reference": "6dd3fed0d23099b11017517a41cc957c87c128f3",
+            "url": "https://api.github.com/repos/Codeinwp/ti-about-page/zipball/29909e4b38e5b44ff2548a1efb2fa01570700690",
+            "reference": "29909e4b38e5b44ff2548a1efb2fa01570700690",
             "shasum": ""
         },
-        "time": "2019-06-05T12:47:53+00:00",
+        "time": "2019-07-15T12:43:23+00:00",
         "type": "library",
         "installation-source": "source",
         "autoload": {
@@ -78,17 +78,17 @@
     },
     {
         "name": "codeinwp/ti-onboarding",
-        "version": "1.4.2",
-        "version_normalized": "1.4.2.0",
+        "version": "1.6.3",
+        "version_normalized": "1.6.3.0",
         "source": {
             "type": "git",
             "url": "https://github.com/Codeinwp/ti-onboarding.git",
-            "reference": "66459cce2d8922717c0fcd8a4244fbfd7fc5bb83"
+            "reference": "d5e1b1e078b7a32b3519ac132773cc02563ee516"
         },
         "dist": {
             "type": "zip",
-            "url": "https://api.github.com/repos/Codeinwp/ti-onboarding/zipball/66459cce2d8922717c0fcd8a4244fbfd7fc5bb83",
-            "reference": "66459cce2d8922717c0fcd8a4244fbfd7fc5bb83",
+            "url": "https://api.github.com/repos/Codeinwp/ti-onboarding/zipball/d5e1b1e078b7a32b3519ac132773cc02563ee516",
+            "reference": "d5e1b1e078b7a32b3519ac132773cc02563ee516",
             "shasum": ""
         },
         "require-dev": {
@@ -96,7 +96,7 @@
             "squizlabs/php_codesniffer": "^3.1",
             "wp-coding-standards/wpcs": "^1.0.0"
         },
-        "time": "2019-06-05T12:18:00+00:00",
+        "time": "2019-08-02T14:43:44+00:00",
         "type": "library",
         "installation-source": "dist",
         "autoload": {

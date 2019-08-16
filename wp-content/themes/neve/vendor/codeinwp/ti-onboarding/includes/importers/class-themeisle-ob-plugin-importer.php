@@ -72,9 +72,25 @@ class Themeisle_OB_Plugin_Importer {
 			);
 		}
 
+		$this->run_plugins_install( $plugins );
+
+		return new WP_REST_Response(
+			array(
+				'success' => true,
+				'log'     => $this->log,
+			)
+		);
+	}
+
+	/**
+	 * Install and activate plugins.
+	 *
+	 * @param array $plugins_array plugins formated slug => true.
+	 */
+	public function run_plugins_install( $plugins_array ) {
 		$active_plugins = get_option( 'active_plugins' );
 
-		foreach ( $plugins as $plugin_slug => $nicename ) {
+		foreach ( $plugins_array as $plugin_slug => $true ) {
 			if ( in_array( $plugin_slug, $active_plugins ) ) {
 				continue;
 			}
@@ -84,18 +100,21 @@ class Themeisle_OB_Plugin_Importer {
 			$this->activate_single_plugin( $plugin_slug );
 		}
 
+		$this->remove_possible_redirects();
 		$this->logger->log( 'Installed and activated plugins.', 'success' );
 
 		do_action( 'themeisle_ob_after_plugins_install' );
 
 		update_option( 'themeisle_ob_plugins_installed', 'yes' );
+	}
 
-		return new WP_REST_Response(
-			array(
-				'success' => true,
-				'log'     => $this->log,
-			)
-		);
+	/**
+	 * Remove admin redirects.
+	 */
+	private function remove_possible_redirects() {
+		delete_transient( '_wc_activation_redirect' );
+		delete_transient( 'wpforms_activation_redirect' );
+		update_option( 'themeisle_blocks_settings_redirect', false );
 	}
 
 	/**

@@ -2,7 +2,7 @@
 **Contributors:** [themeisle](https://profiles.wordpress.org/themeisle)  
 **Tags:** blog, custom-logo, e-commerce, rtl-language-support, post-formats, grid-layout, one-column, two-columns, custom-background, custom-colors, custom-header, custom-menu, featured-image-header, featured-images, flexible-header, full-width-template, sticky-post, theme-options, threaded-comments, translation-ready, accessibility-ready, wide-blocks, block-styles, footer-widgets, portfolio, left-sidebar, right-sidebar  
 **Requires at least:** 4.0  
-**Tested up to:** 5.0  
+**Tested up to:** 5.2.2  
 **Stable tag:** 1.0.23  
 **Requires PHP:** 5.4.0  
 **License:** GPLv2 or later  
@@ -18,6 +18,73 @@ Neve WordPress theme, Copyright 2018 Themeisle
 Neve is distributed under the terms of the GNU GPLv2 or later
 
 ## Changelog ##
+### 2.4.0 - 2019-08-14  ###
+
+* Fix issue with standard fonts not loading
+* Fix compatibility with Async loading of javascript files
+* Fix issue with page title on pages built with Elementor
+* Adds individual line-height option
+* Adds breadcrumbs compatibility with Yoast, Seopress, Rankmath and NavXT
+* Performance improvements to the codebase, optimize CSS/JS file loading
+* Adds 5 more starter sites
+
+
+
+### 2.3.22 - 2019-08-02  ###
+
+* Speed updates for the Starter Sites Library
+
+ 
+### 2.3.21 - 2019-07-30  ###
+
+* [Feat] Color options for each header and footer rows
+* [Feat] New Starter Sites in the library: Architecture, Fitness, Vacation Rental, and Music Band
+* [Fix] Posts overlapping when the Masonry layout was enabled on a slow Internet connection
+* [Fix] Importing options from any child theme of Zelle
+* [Fix] Updated the Google Fonts Library
+* [Fix] Improved layout of the My Account page
+* [Fix] Updated components default width in the Header builder to better accommodate each one
+* [Fix] Issue with multiple Shipping methods not aligning properly on the Cart page
+* [Fix] Sale tag that was cut off in the Exclusive Product section
+* [Fix] Redone the spacing control option
+* [Fix] Removed Neve's custom integration with Gutenberg by default
+* [Fix] Vertically align widgets in the footer area
+* [Fix] Slightly larger default height for buttons and inputs for a better layout
+* [Perf] Moved customizer CSS code to inline code for better speed results
+
+
+### 2.3.20 - 2019-07-15  ###
+
+* Updated composer
+* Fixed z-index issue with the About page
+
+
+### 2.3.19 - 2019-07-15  ###
+
+* Release
+
+
+### 2.3.18 - 2019-07-15  ###
+
+* Multiple speed optimizations: minified scripts, improved enqueued scripts logic, proper size for the gravatar images
+* Removed author gravatar image by default and created a new option for it
+* Updates for current Starter Sites library
+* New Brizy Starter Sites library
+
+
+### 2.3.17 - 2019-07-08  ###
+
+* Fixed theme check warning
+
+
+### 2.3.16 - 2019-07-08  ###
+
+* Fixed divider layout in the custom Mega Menu integration
+* Fixed onboarding popup for child themes
+* Fixed lists styling in the comments area
+* Fixed warnings from order control
+
+
 ### 2.3.15 - 2019-06-28  ###
 
 * Fixed primary menu on mobile devices not closing for anchor links
@@ -386,59 +453,110 @@ Neve is distributed under the terms of the GNU GPLv2 or later
 ## Resources ##
 * Neve Icons based on Font Awesome Icons licensed under CC BY 4.0 License (https://creativecommons.org/licenses/by/4.0/).
 
-Images used in the screenshot and in the demos:
 All  images are licensed under CC0.
 
-* Neve Main: testimonial-1.jpg, CC0, https://mystock.themeisle.com/photo/girl-in-the-forest/
-* Neve Main: team-4-1.jpg, CC0, https://mystock.themeisle.com/photo/girl/
-* Neve Main: team-3-1.jpg, CC0, https://mystock.themeisle.com/photo/thinking-time/
-* Neve Main: team-2-1.jpg, CC0, https://mystock.themeisle.com/photo/winter-hat/
-* Neve Main: team-1.jpg, CC0, https://mystock.themeisle.com/photo/sun-hat/
-* Neve Main: 3-3.jpg (also used in screenshot), CC0, https://pixabay.com/en/metro-subway-train-station-1209556/
-* Neve Main: blog3.jpg, CC0, https://mystock.themeisle.com/photo/river-bridge/
-* Neve Main: 11.jpg, CC0, https://mystock.themeisle.com/photo/yoga-2/
-* Neve Main: 9.jpg, CC0, https://mystock.themeisle.com/photo/alley-3/
-* Neve Main: 8.jpg, CC0, https://mystock.themeisle.com/photo/new-york-city-scape/
-* Neve Main: 6.jpg, CC0, https://mystock.themeisle.com/photo/devices/
-* Neve Main: 5.jpg, CC0, https://mystock.themeisle.com/photo/high-seats/
-* Neve Main: 4.jpg, CC0, https://mystock.themeisle.com/photo/ipad/
-* Neve Main: 1.jpg (also used in screenshot), CC0, https://mystock.themeisle.com/photo/path/
-* Neve Main: work-4.jpg, CC0 https://mystock.themeisle.com/photo/stockholm-street/
-* Neve Main: video-bg.jpg, CC0, https://mystock.themeisle.com/photo/cloudy-sunset/
-* Neve Main: winter-forest.jpg, CC0, https://mystock.themeisle.com/photo/winter-forest/
-* Neve Main: neve-onboarding-placeholder (used as placeholder), CC0, https://mystock.themeisle.com/photo/wood/
-* Neve Vet Center ( screenshot ): CC0 https://mystock.themeisle.com/photo/street-dog-sitting-on-a-beach/
-* Neve Vet Center ( screenshot ): CC0 https://mystock.themeisle.com/photo/dog-4/
-* Neve Energy: neve-energy-bg-title.jpg (also used in screenshot), CC0, https://mystock.themeisle.com/photo/citylights/
-* Neve Energy: neve-energy-testimony.jpg, CC0, https://mystock.themeisle.com/photo/train-station/
-* Neve Energy: neve-energy-sustainability.jpg, CC0, https://mystock.themeisle.com/photo/windmill/
-* Neve Lawyers: men-employees-suit-work-greeting-1979261.jpg (also used in screenshot), CC0, https://pixabay.com/en/men-employees-suit-work-greeting-1979261/
-* Neve Lawyers: lady-justice-2388500.jpg, CC0, https://pixabay.com/en/lady-justice-legal-law-justice-2388500/
-* Neve Lawyers: business-woman-2697954.jpg, CC0, https://pixabay.com/en/business-woman-professional-suit-2697954/
-* Neve Lawyers: business-woman-2756210.jpg, CC0, https://pixabay.com/en/business-woman-woman-secretary-2756210/
-* Neve Lawyers: women-2748752.jpg, CC0, https://pixabay.com/en/women-business-attractive-dynamic-2748752/
-* Neve Lawyers: justice-2060093.jpg, CC0, https://pixabay.com/en/justice-statue-lady-justice-2060093/
-* Neve Lawyers: writer-1421099.jpg, CC0, https://pixabay.com/en/writer-typewriter-author-blogging-1421099/
-* Neve Lawyers: library-869061.jpg, CC0, https://pixabay.com/en/library-books-education-literature-869061/
-* Neve Lawyers: chicago-1870010.jpg, CC0, https://pixabay.com/en/chicago-city-night-usa-1870010/
-* Neve Lawyers: office-2820890.jpg, CC0, https://pixabay.com/en/office-attorney-reading-read-laws-2820890/
-* Neve Lawyers: men-2608581.jpg, CC0, https://pixabay.com/en/men-women-people-group-walk-busy-2608581/
-* Neve Lawyers: police-850055.jpg, CC0, https://pixabay.com/en/police-crime-scene-blue-light-850054/
-* Neve Charity: children-63175, CC0, https://pixabay.com/en/children-afghanistan-afghani-girl-63175/
-* Neve Gutenberg: street-at-night, CC0, https://mystock.themeisle.com/photo/street-at-night/
-* Neve Scholar: neve-scholar-big-title (used only in screenshot), https://www.pexels.com/photo/men-s-wearing-black-suit-jacket-and-pants-937481/
-* Neve Scholar: neve-scholar-placeholder (used as placeholder), CC0, https://mystock.themeisle.com/photo/arid-earth/
-* Neve Freelancer: neve-freelancere-hero-image (also used in screenshot), CC0, https://mystock.themeisle.com/photo/photographer-3/
-* Neve Freelancer: neve-freelancer-testimonial, CC0, https://mystock.themeisle.com/photo/girl/
-* Neve Freelancer: neve-freelancer-testimonial-bg, CC0, https://mystock.themeisle.com/photo/code-in-wp/
-* Neve Freelancer: neve-freelancer-faq, CC0, https://mystock.themeisle.com/photo/programming-laptop-2/
-* Neve Freelancer: neve-freelancer-about1, CC0, https://mystock.themeisle.com/photo/path-to-the-village/
-* Neve Shop (screenshot): https://stocksnap.io/photo/SS2GVMJTWH
-* Neve Shop (screenshot): https://stocksnap.io/photo/KQECHSBAOC
-* Neve Shop (screenshot): https://stocksnap.io/photo/1CXI0CSPE5
-* Neve Shop (screenshot): https://stocksnap.io/photo/JBCWCLO4JI
-* Neve Shop (screenshot): https://stocksnap.io/photo/AEENLCARXY
-* Neve Restaurant ( screenshot ): CC0 https://stocksnap.io/photo/3IRQDGCL7J
-* Neve Restaurant ( screenshot ): CC0 https://stocksnap.io/photo/ZPMWWMHBDE
-* Neve Restaurant ( screenshot ): CC0 https://stocksnap.io/photo/2HEQC6X2DF
-* Neve Doctors ( screenshot ): CC0 https://stocksnap.io/photo/GSBJXWRSDV
+Screenshot resources:
+
+* http://mystock.themeisle.com/photo/statue-2/
+* https://mystock.themeisle.com/photo/path/
+
+Starter Sites screenshots resources:
+
+- Original
+* http://mystock.themeisle.com/photo/statue-2/
+* https://mystock.themeisle.com/photo/path/
+
+- Restaurant
+* https://stocksnap.io/photo/3IRQDGCL7J
+* https://stocksnap.io/photo/ZPMWWMHBDE
+* https://stocksnap.io/photo/2HEQC6X2DF
+
+- Charity
+* https://stocksnap.io/photo/AEENLCARXY
+
+- Vet Center
+* https://mystock.themeisle.com/photo/street-dog-sitting-on-a-beach/
+* https://mystock.themeisle.com/photo/dog-4/
+
+- Doctors
+* https://stocksnap.io/photo/GSBJXWRSDV
+
+- Energy Panels
+* https://mystock.themeisle.com/photo/citylights/
+
+- Lawyers
+* https://stocksnap.io/photo/GVUWVKUHZE
+
+- Freelancer
+* https://mystock.themeisle.com/photo/photographer-3/
+
+- Shop
+* https://stocksnap.io/photo/SS2GVMJTWH
+* https://stocksnap.io/photo/KQECHSBAOC
+* https://stocksnap.io/photo/1CXI0CSPE5
+* https://stocksnap.io/photo/JBCWCLO4JI
+* https://stocksnap.io/photo/AEENLCARXY
+
+- Travel Agency
+* https://mystock.themeisle.com/photo/amsterdam/
+
+- Coffee Shop
+* https://stocksnap.io/photo/HOHJK6B7TD
+* https://stocksnap.io/photo/DTKOOFPC06
+
+- Constructions
+* https://stocksnap.io/photo/T78VYSKHFS
+* https://stocksnap.io/photo/ZWTCO4R3G6
+* https://stocksnap.io/photo/6EAB6C3900
+* https://stocksnap.io/photo/BZ4FJO6KZE
+
+- Showcase
+* http://mystock.themeisle.com/photo/thinking-time/
+* http://mystock.themeisle.com/photo/photographer-2/
+
+- Business Consulting
+* https://mystock.themeisle.com/photo/new-york-cityscape/
+
+- Architecture
+* http://mystock.themeisle.com/photo/wind/
+* http://mystock.themeisle.com/photo/architectural-ceiling/
+* http://mystock.themeisle.com/photo/glass-building/
+* http://mystock.themeisle.com/photo/city-view/
+* http://mystock.themeisle.com/photo/trump-tower/
+* http://mystock.themeisle.com/photo/white-building/
+
+- Fashion
+* https://stocksnap.io/photo/K00RNBNJGC
+* https://stocksnap.io/photo/TFK0XBHMRE
+* https://stocksnap.io/photo/BRDLQ22VO4
+* https://stocksnap.io/photo/HZBJUNAK7H
+* https://stocksnap.io/photo/Y7WNWJC6NA
+
+- Fitness
+* https://stocksnap.io/photo/M5791YB6J9
+* https://stocksnap.io/photo/SRWV8BAHE6
+
+- Vacation Rental
+* http://mystock.themeisle.com/photo/pool/
+
+- Music Band
+* https://stocksnap.io/photo/G22LER7CJQ
+* https://stocksnap.io/photo/E9E65D3D04
+* https://stocksnap.io/photo/V2TT0P34KE
+* https://stocksnap.io/photo/BG80NXTTHY
+* https://stocksnap.io/photo/NV1FLKIE9U
+* https://stocksnap.io/photo/IUFVZUDPO5
+
+- Wedding
+* https://stocksnap.io/photo/3RI84R6CYH
+* https://stocksnap.io/photo/GEVAEIZQH1
+* https://stocksnap.io/photo/UXZ782X55D
+
+- TheMotion
+* http://mystock.themeisle.com/photo/code-in-wp/
+* http://mystock.themeisle.com/photo/empty-beach-2/
+* http://mystock.themeisle.com/photo/traffic-sign/
+* http://mystock.themeisle.com/photo/android/
+
+
+
