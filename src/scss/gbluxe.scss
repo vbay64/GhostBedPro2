@@ -3640,7 +3640,7 @@ p.faq-answer {
     text-align: center !important;
     /* padding-top: 16px !important; */
     margin: 0 auto;
-    padding: 0;
+    padding: 0 15px;
     width: auto !important;
   }
 
@@ -6551,10 +6551,6 @@ div#gbl_reviews {
 
   .quantity-button.quantity-up {
     right: -69px;
-  }
-
-  h2 {
-    font-size: 8.5vw !important;
   }
 
   #gbl_return ul {
