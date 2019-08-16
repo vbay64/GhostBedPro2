@@ -5921,6 +5921,8 @@ p.gbl_1rate_caption {
 
 .gbl_1rate_img_top {
   margin-bottom: 20px;
+  max-width: 800px;
+  width: 100%;
 }
 
 .gbl_1rate_img {
@@ -6142,6 +6144,7 @@ div#gbl_return {
 #gbl_return p {
   font-size: 1.8em;
   line-height: 1 !important;
+  margin-bottom:70px;
 }
 
 #gbl_return h3 {
