@@ -3395,17 +3395,6 @@ body {
   margin-bottom: 0 !important;
   display: block; }
 
-#button-holder li span {
-  font-size: 16px;
-  font-weight: 900;
-  position: absolute;
-  text-align: left;
-  letter-spacing: 0.04em;
-  right: 2%;
-  color: #656565;
-  display: block;
-  top: 16px; }
-
 #button-holder li input[type=checkbox] {
   position: absolute;
   visibility: hidden; }
@@ -3414,20 +3403,6 @@ body {
   font-size: inherit;
   font-weight: 400;
   border-bottom: 1px solid rgba(12, 127, 215, 0.71); }
-
-#button-holder li .check::before {
-  display: block;
-  position: absolute;
-  /* content: "\f00c"; */
-  /* font-family: FontAwesome; */
-  border-radius: 2px;
-  height: 16px;
-  width: 15px;
-  top: 2px;
-  left: 2px;
-  margin: auto;
-  transition: background 0.25s linear;
-  -webkit-transition: background 0.25s linear; }
 
 input[type=checkbox]:checked ~ .check {
   background: #1d75bb; }
