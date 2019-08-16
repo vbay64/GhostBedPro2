@@ -766,6 +766,39 @@ html {
     background: #84848482 !important;
   }
 
+  .product-h1-title {
+  font-size: 30px;
+  line-height: 1.2;
+  letter-spacing: -0.02em !important;
+  margin-bottom: 0px !important;
+  color: #2d2926 !important;
+  }
+  #dprice, .affirm-ala-price, .affirm-line-two {
+    font-weight: 600!important;
+    display: inline;
+    margin-bottom: 0;
+    letter-spacing: -0.02em;
+    color: #1d75bb;
+    margin-left: 0!important;
+    font-size: 28px;
+}
+.product-sale-sign {
+    background: #4d9fe0;
+    text-align: center;
+    padding: 10px 5px;
+    display: block;
+    line-height: 1.4;
+    color: #fff;
+    margin-bottom: 20px;
+    font-size: 18px;
+    width: 100%;
+    border-radius: 5px;
+    letter-spacing: 0.02em;
+}
+
+
+
+
   .title-holder h1,
   .title-holder h1 b {
     line-height: 36px !important;
