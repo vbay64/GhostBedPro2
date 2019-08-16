@@ -3597,20 +3597,6 @@ input[type=checkbox]:checked ~ label {
 #mobile {
   display: none; }
 
-#sale-sign {
-  background: $gb-blue;
-  text-align: center;
-  padding: 10px 10px;
-  display: block;
-  margin-top: 11px;
-  color: #ffffff;
-  margin-bottom: 20px;
-  font-size: 18px;
-  width: 100%;
-  border-radius: 8px;
-  /* font-weight: 600; */
-  letter-spacing: .04em; }
-
 @media (max-width: 650px) {
   #call-out {
     top: 40px;

@@ -66,8 +66,8 @@ color: #2d2926 !important;
   margin-left: 0!important;
   font-size: 28px;
 }
-.product-sale-sign {
-  background: #4d9fe0;
+#sale-sign {
+  background: $gb-blue;
   text-align: center;
   padding: 10px 5px;
   display: block;
@@ -1970,12 +1970,6 @@ span.wpcf7-list-item-label {
     width: 100%;
   }
 }
-// sale-sign
-
-#sale-sign {
-  background: $gb-blue !important;
-}
-//the ghosbed pages
 
 .page-id-307 {
   #call-out {
