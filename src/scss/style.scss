@@ -687,6 +687,10 @@ h2 {
   font-size: 1.5rem;
 }
 
+#second-block, #second-block + .col-md-6 {
+  width:50% !important;
+}
+
 .is-menu-sidebar:before,
 .is-mobile-form-panel:before {
   z-index: 945;
@@ -753,6 +757,8 @@ html {
     width: 100%;
     display: block !important;
   }
+
+  .carousel-cell {height:400px;}
 
   .col-xs-4 {
     width: 33.33333% !important;
