@@ -50,6 +50,49 @@ ul {
   justify-content: flex-end !important;
 }
 
+.product-h1-title {
+font-size: 30px;
+line-height: 1.2;
+letter-spacing: -0.02em !important;
+margin-bottom: 0px !important;
+color: #2d2926 !important;
+}
+#dprice, .affirm-ala-price, .affirm-line-two {
+  font-weight: 600!important;
+  display: inline;
+  margin-bottom: 0;
+  letter-spacing: -0.02em;
+  color: #1d75bb;
+  margin-left: 0!important;
+  font-size: 28px;
+}
+.product-sale-sign {
+  background: #4d9fe0;
+  text-align: center;
+  padding: 10px 5px;
+  display: block;
+  line-height: 1.4;
+  color: #fff;
+  margin-bottom: 20px;
+  font-size: 18px;
+  width: 100%;
+  border-radius: 5px;
+  letter-spacing: 0.02em;
+}
+#button-holder li span {
+  text-align: left;
+  letter-spacing: .02em;
+  right: 2%;
+  display: block;
+  top: 16px;
+  font-size: 14px;
+  font-weight: 600;
+  position: absolute;
+  right: 10px;
+  color: #656565;
+  top: 15px;
+}
+
 #call-out-homepage {
   max-width: 120px!important;
   position: absolute!important;
@@ -765,49 +808,6 @@ html {
     bottom: 0 !important;
     background: #84848482 !important;
   }
-
-  .product-h1-title {
-  font-size: 30px;
-  line-height: 1.2;
-  letter-spacing: -0.02em !important;
-  margin-bottom: 0px !important;
-  color: #2d2926 !important;
-  }
-  #dprice, .affirm-ala-price, .affirm-line-two {
-    font-weight: 600!important;
-    display: inline;
-    margin-bottom: 0;
-    letter-spacing: -0.02em;
-    color: #1d75bb;
-    margin-left: 0!important;
-    font-size: 28px;
-}
-.product-sale-sign {
-    background: #4d9fe0;
-    text-align: center;
-    padding: 10px 5px;
-    display: block;
-    line-height: 1.4;
-    color: #fff;
-    margin-bottom: 20px;
-    font-size: 18px;
-    width: 100%;
-    border-radius: 5px;
-    letter-spacing: 0.02em;
-}
-#button-holder li span {
-    text-align: left;
-    letter-spacing: .02em;
-    right: 2%;
-    display: block;
-    top: 16px;
-    font-size: 14px;
-    font-weight: 600;
-    position: absolute;
-    right: 10px;
-    color: #656565;
-    top: 15px;
-}
   .title-holder h1,
   .title-holder h1 b {
     line-height: 36px !important;
