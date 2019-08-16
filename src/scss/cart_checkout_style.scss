@@ -359,7 +359,10 @@ checkout page csss
   td.product-name {
     text-align: left !important;
   }
-
+  p#kl_newsletter_checkbox_field {
+      float: left;
+      margin-left: 23px;
+  }
   .woocommerce-page .woocommerce .quantity input.input-text {
     position: relative;
     left: 0;
