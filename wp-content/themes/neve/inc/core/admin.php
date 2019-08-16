@@ -230,7 +230,7 @@ class Admin {
 		}
 		$config = apply_filters( 'ti_about_config', $config_array );
 
-		if ( class_exists( '\Ti_About_Page' ) ) {
+		if ( class_exists( '\Ti_About_Page', false ) ) {
 			$about_page = new \Ti_About_Page();
 			$about_page->init( $config );
 		}
@@ -330,12 +330,12 @@ class Admin {
 									$output .= $this->get_feature_title_and_description( $feature );
 									$output .= '</td>';
 								}
-								if ( ! empty( $feature['is_in_lite'] ) && ( $feature['is_in_lite'] == 'true' ) ) {
+								if ( ! empty( $feature['is_in_lite'] ) && ( $feature['is_in_lite'] == 'true' ) ) { // phpcs:ignore WordPress.PHP.StrictComparisons.LooseComparison
 									$output .= '<td class="only-lite"><span class="dashicons-before dashicons-yes"></span></td>';
 								} else {
 									$output .= '<td class="only-pro"><span class="dashicons-before dashicons-no-alt"></span></td>';
 								}
-								if ( ! empty( $feature['is_in_pro'] ) && ( $feature['is_in_pro'] == 'true' ) ) {
+								if ( ! empty( $feature['is_in_pro'] ) && ( $feature['is_in_pro'] == 'true' ) ) {  // phpcs:ignore WordPress.PHP.StrictComparisons.LooseComparison
 									$output .= '<td class="only-lite"><span class="dashicons-before dashicons-yes"></span></td>';
 								} else {
 									$output .= '<td class="only-pro"><span class="dashicons-before dashicons-no-alt"></span></td>';
@@ -483,7 +483,9 @@ class Admin {
 	public function welcome_notice_content() {
 		$theme_args = wp_get_theme();
 		$name       = apply_filters( 'ti_wl_theme_name', $theme_args->__get( 'Name' ) );
+		$template   = $theme_args->get( 'Template' );
 		$slug       = $theme_args->__get( 'stylesheet' );
+		$theme_page = ! empty( $template ) ? $template . '-welcome' : $slug . '-welcome';
 
 		$notice_template = '
 			<div class="nv-notice-wrapper">
@@ -510,7 +512,7 @@ class Admin {
 		$ob_btn = sprintf(
 			/* translators: 1 - onboarding url, 2 - button text */
 			'<a href="%1$s" class="button button-primary button-hero install-now" >%2$s</a>',
-			esc_url( admin_url( 'themes.php?page=' . $slug . '-welcome&onboarding=yes#sites_library' ) ),
+			esc_url( admin_url( 'themes.php?page=' . $theme_page . '&onboarding=yes#sites_library' ) ),
 			sprintf( apply_filters( 'ti_onboarding_neve_start_site_cta', esc_html__( 'Try one of our ready to use Starter Sites', 'neve' ) ) )
 		);
 		$ob_return_dashboard = sprintf(
@@ -521,7 +523,7 @@ class Admin {
 		$options_page_btn = sprintf(
 			/* translators: 1 - options page url, 2 - button text */
 			'<a href="%1$s" class="options-page-btn">%2$s</a>',
-			esc_url( admin_url( 'themes.php?page=' . $slug . '-welcome' ) ),
+			esc_url( admin_url( 'themes.php?page=' . $theme_page ) ),
 			esc_html__( 'or go to the theme settings', 'neve' )
 		);
 
@@ -634,20 +636,20 @@ class Admin {
 		}
 		';
 		echo sprintf(
-			$notice_template,
-			$notice_header,
-			$notice_picture,
-			$notice_sites_list,
-			$notice_documentation,
-			$style
-		);// WPCS: XSS OK.
+			$notice_template, // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+			$notice_header, // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+			$notice_picture, // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+			$notice_sites_list, // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+			$notice_documentation, // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+			$style // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+		);
 	}
 
 	/**
 	 * Load site import module.
 	 */
 	public function load_site_import() {
-		if ( class_exists( '\Themeisle_Onboarding' ) ) {
+		if ( class_exists( '\Themeisle_Onboarding', false ) ) {
 			\Themeisle_Onboarding::instance();
 		}
 	}

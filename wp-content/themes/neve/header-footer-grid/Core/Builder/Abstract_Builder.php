@@ -128,6 +128,32 @@ abstract class Abstract_Builder implements Builder {
 	];
 
 	/**
+	 * Default colors for rows.
+	 *
+	 * Holds the default values for row colors.
+	 *
+	 * @since   1.0.0
+	 * @access  protected
+	 * @var array
+	 */
+	protected $default_colors = array(
+		'header'      => array(
+			'top'     => '#f0f0f0',
+			'main'    => '#ffffff',
+			'bottom'  => '#ffffff',
+			'sidebar' => '#ffffff',
+		),
+		'footer'      => array(
+			'top'    => '#ffffff',
+			'bottom' => '#ffffff',
+		),
+		'page_header' => array(
+			'top'    => '#ffffff',
+			'bottom' => '#ffffff',
+		),
+	);
+
+	/**
 	 * A list of builder components.
 	 *
 	 * @since   1.0.0
@@ -303,6 +329,28 @@ abstract class Abstract_Builder implements Builder {
 				]
 			);
 		}
+
+		$default_color = '#ffffff';
+		if ( isset( $this->default_colors[ $this->get_id() ][ $row_id ] ) && ! empty( $this->default_colors[ $this->get_id() ][ $row_id ] ) ) {
+			$default_color = $this->default_colors[ $this->get_id() ][ $row_id ];
+		}
+		SettingsManager::get_instance()->add(
+			[
+				'id'                => 'color',
+				'group'             => $row_setting_id,
+				'tab'               => SettingsManager::TAB_STYLE,
+				'section'           => $row_setting_id,
+				'label'             => __( 'Row color', 'neve' ),
+				'type'              => 'WP_Customize_Color_Control',
+				'options'           => [
+					'priority' => 100,
+				],
+				'transport'         => 'post' . $row_setting_id,
+				'sanitize_callback' => 'neve_sanitize_colors',
+				'default'           => $default_color,
+			]
+		);
+
 		do_action( 'hfg_add_settings_to_rows', SettingsManager::get_instance(), $row_setting_id, $row_id, $this->get_id() );
 
 		SettingsManager::get_instance()->add(
@@ -550,7 +598,7 @@ abstract class Abstract_Builder implements Builder {
 		self::$current_builder = $this->get_id();
 		if ( is_customize_preview() ) {
 			$style = $this->css_array_to_css( $this->add_style() );
-			echo '<style type="text/css">' . $style . '</style>';// WPCS: XSS OK.
+			echo '<style type="text/css">' . $style . '</style>';// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 		}
 		foreach ( $layout as $device_name => $device ) {
 			if ( empty( $device ) ) {
@@ -633,6 +681,27 @@ abstract class Abstract_Builder implements Builder {
 			);
 		}
 
+		if ( $row_index === 'sidebar' ) {
+			$selector = '.header-menu-sidebar.dark-mode .header-menu-sidebar-bg:before, .header-menu-sidebar.light-mode .header-menu-sidebar-bg:before';
+		}
+		$default_color = '#ffffff';
+		if ( isset( $this->default_colors[ $this->get_id() ][ $row_index ] ) && ! empty( $this->default_colors[ $this->get_id() ][ $row_index ] ) ) {
+			$default_color = $this->default_colors[ $this->get_id() ][ $row_index ];
+		}
+		$color = get_theme_mod( $this->control_id . '_' . $row_index . '_color', $default_color );
+
+		if ( $color !== $default_color ) {
+			$css_array[ $selector ]                 = array(
+				'background-color' => $color,
+			);
+			$css_array[ $selector . '.dark-mode' ]  = array(
+				'background-color' => $color,
+			);
+			$css_array[ $selector . '.light-mode' ] = array(
+				'background-color' => $color,
+			);
+		}
+
 		$css_array = apply_filters( 'neve_row_style', $css_array, $this->control_id, $this->get_id(), $row_index, $selector );
 
 		return $css_array;
@@ -675,7 +744,7 @@ abstract class Abstract_Builder implements Builder {
 		usort(
 			$data,
 			function ( $item1, $item2 ) {
-				if ( $item1['x'] == $item2['x'] ) {
+				if ( $item1['x'] === $item2['x'] ) {
 					return 0;
 				}
 
@@ -754,7 +823,7 @@ abstract class Abstract_Builder implements Builder {
 	 */
 	public function register_component( $component_to_add ) {
 
-		if ( ! class_exists( $component_to_add ) || ! in_array( 'HFG\Core\Interfaces\Component', class_implements( $component_to_add ) ) ) {
+		if ( ! class_exists( $component_to_add ) || ! in_array( 'HFG\Core\Interfaces\Component', class_implements( $component_to_add ), true ) ) {
 			return false;
 		}
 

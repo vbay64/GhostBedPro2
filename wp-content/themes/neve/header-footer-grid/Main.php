@@ -24,7 +24,10 @@ use HFG\Traits\Core;
  */
 class Main {
 	use Core;
-
+	/**
+	 * Template relative directory.
+	 */
+	const TEMPLATES_DIRECTORY = 'header-footer-grid/templates/';
 	/**
 	 * Define version constant used for assets.
 	 */
@@ -46,6 +49,18 @@ class Main {
 	 */
 	private $settings;
 	/**
+	 * Cache is active filter result.
+	 *
+	 * @var bool Is active?
+	 */
+	private static $is_active = true;
+	/**
+	 * Teamplates locations.
+	 *
+	 * @var array Header templates locations.
+	 */
+	private static $templates_location = [];
+	/**
 	 * Holds a reference to Customizer class
 	 *
 	 * @since   1.0.0
@@ -63,14 +78,25 @@ class Main {
 	 * @access  public
 	 */
 	public static function get_instance() {
-		if ( ! apply_filters( 'hfg_active', true ) ) {
-			return null;
-		}
-		if ( null === self::$_instance ) {
+
+		if ( null === self::$_instance && self::$is_active ) {
+			if ( ! apply_filters( 'hfg_active', true ) ) {
+				self::$is_active = false;
+
+				return null;
+			}
 			self::$_instance = new self();
 			self::$_instance->init();
 			self::$_instance->settings   = new Manager();
 			self::$_instance->customizer = new Customizer();
+			$default_directories         = [
+				get_template_directory() . '/' . self::TEMPLATES_DIRECTORY,
+			];
+			if ( is_child_theme() ) {
+				$default_directories[] = get_stylesheet_directory() . '/' . self::TEMPLATES_DIRECTORY;
+			}
+			self::$templates_location = apply_filters( 'hfg_template_locations', $default_directories );
+
 		}
 
 		return self::$_instance;
@@ -83,7 +109,7 @@ class Main {
 	 * @access  public
 	 */
 	public function init() {
-		add_action( 'wp_enqueue_scripts', array( $this, 'enqueue_scripts' ) );
+		// add_action( 'wp_enqueue_scripts', array( $this, 'enqueue_scripts' ) );
 		add_filter( 'neve_style_output_neve-generated-style', array( $this, 'append_css_style' ) );
 		add_action( 'admin_enqueue_scripts', array( $this, 'admin_utils_scripts' ) );
 	}
@@ -100,10 +126,15 @@ class Main {
 		$footer_bottom = ( isset( $layout_data['desktop']['bottom'] ) ) ? $layout_data['desktop']['bottom'] : array();
 
 		$footer_rows        = array_merge( wp_list_pluck( $footer_top, 'id' ), wp_list_pluck( $footer_bottom, 'id' ) );
-		$sidebars_to_search = array( 'footer-one-widgets', 'footer-two-widgets', 'footer-three-widgets', 'footer-four-widgets' );
+		$sidebars_to_search = array(
+			'footer-one-widgets',
+			'footer-two-widgets',
+			'footer-three-widgets',
+			'footer-four-widgets',
+		);
 		$hide               = '';
 		foreach ( $sidebars_to_search as $id ) {
-			if ( ! in_array( $id, $footer_rows ) ) {
+			if ( ! in_array( $id, $footer_rows, true ) ) {
 				$hide .= '$("#' . $id . '").parent().hide();';
 			}
 		}
@@ -124,13 +155,6 @@ class Main {
 	 * @param string $name Template variation.
 	 */
 	public function load( $slug, $name = '' ) {
-		$template_locations = apply_filters(
-			'hfg_template_locations',
-			array(
-				get_stylesheet_directory() . '/' . $this->get_templates_location(),
-				get_template_directory() . '/' . $this->get_templates_location(),
-			)
-		);
 
 		$templates = array();
 		$name      = (string) $name;
@@ -140,9 +164,15 @@ class Main {
 		$templates[] = "{$slug}.php";
 
 		$located = '';
-		foreach ( $template_locations as $location ) {
+
+		if ( count( self::$templates_location ) === 1 && count( $templates ) === 1 ) {
+			load_template( self::$templates_location[0] . $templates[0], false );
+			return;
+		}
+
+		foreach ( self::$templates_location as $location ) {
 			foreach ( $templates as $template ) {
-				if ( file_exists( $location . $template ) ) {
+				if ( is_file( $location . $template ) ) {
 					$located = $location . $template;
 					break;
 				}
@@ -158,34 +188,27 @@ class Main {
 	}
 
 	/**
-	 * Get templates path location.
-	 *
-	 * @return string Templates path.
-	 */
-	public function get_templates_location() {
-		return 'header-footer-grid/templates/';
-	}
-
-	/**
 	 * Enqueue required files for the module.
 	 *
 	 * @since   1.0.0
 	 * @access  public
 	 */
 	public function enqueue_scripts() {
-		$suffix = $this->get_assets_suffix();
-		wp_register_style( 'hfg-style', esc_url( Config::get_url() ) . '/assets/css/style.min.css', array(), self::VERSION );
-		wp_style_add_data( 'hfg-style', 'rtl', 'replace' );
-		wp_style_add_data( 'hfg-style', 'suffix', '.min' );
-		wp_enqueue_style( 'hfg-style' );
+		if ( ! $this->should_enqueue_assets() ) {
+			return;
+		}
 
-		wp_enqueue_script(
-			'hfg-theme-functions',
-			esc_url( Config::get_url() ) . '/assets/js/theme' . $suffix . '.js',
-			array(),
-			self::VERSION,
-			true
-		);
+		// wp_register_style( 'hfg-style', esc_url( Config::get_url() ) . '/assets/css/style.min.css', array(), self::VERSION );
+		// wp_style_add_data( 'hfg-style', 'rtl', 'replace' );
+		// wp_style_add_data( 'hfg-style', 'suffix', '.min' );
+		// wp_enqueue_style( 'hfg-style' );
+		// wp_enqueue_script(
+		// 'hfg-theme-functions',
+		// esc_url( Config::get_url() ) . '/assets/js/theme.min.js',
+		// array(),
+		// self::VERSION,
+		// true
+		// );
 	}
 
 	/**
@@ -265,6 +288,31 @@ class Main {
 	 */
 	public function __wakeup() {
 		_doing_it_wrong( __FUNCTION__, '', '1.0.0' );
+	}
+
+
+	/**
+	 * Check if assets should be enqueued.
+	 *
+	 * @return bool
+	 */
+	private function should_enqueue_assets() {
+		$disabled_templates = array( 'elementor_canvas' );
+		$current_template   = get_page_template_slug();
+
+		if ( in_array( $current_template, $disabled_templates, true ) ) {
+			return false;
+		}
+		if ( is_singular() ) {
+			$id     = get_the_ID();
+			$header = get_post_meta( $id, 'neve_meta_disable_header', true );
+			$footer = get_post_meta( $id, 'neve_meta_disable_footer', true );
+			if ( $header === 'on' && $footer === 'on' ) {
+				return false;
+			}
+		}
+
+		return true;
 	}
 }
 
