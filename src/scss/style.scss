@@ -1444,6 +1444,9 @@ a.anchor {
     max-width: 100% !important;
     width: auto !important;
 }
+.wrapper{
+  margin-top:65px !important;
+}
 }
 .blog-timeline .th-timeline-line {
   height: 385%;
@@ -1577,7 +1580,10 @@ a.anchor {
   }
 }
 @media (max-width: 768px) {
-  .blog-timeline .left-column {
+  .gstime-full-bg{
+    height: 500px;
+  }
+  .blog-timeline .left-column, .blog-timeline .right-column {
     float: none!important;
     clear: none!important;
     width: 100%;
@@ -1614,6 +1620,16 @@ a.anchor {
     line-height: 30px;
     color: $gb-green;
   }
+}
+@media (max-width: 500px) {
+  .gstime-full-bg{
+    height: 500px;
+  }
+  .story-corner {
+    width: 100%;
+    margin-bottom: 0px;
+    background: rgba(0, 0, 0, 0.5);
+}
 }
 /*101-night-sleep-trial*/
 
