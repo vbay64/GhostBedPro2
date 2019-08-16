@@ -192,7 +192,7 @@ $(document).ready(function(){
         //adding the sheets
         if($('#addsheets').is(':checked')){
 
-          $('#addsheets ul').display("block");
+          $('#addsheets ul').css("display", "block");
           //if white sheets
           if($('#white').is(':checked')){
             sheetsID = m.getAccessoryID(2, sizeIndex);
@@ -269,7 +269,7 @@ $(document).ready(function(){
 
 		  if($('#addfoundation').is(':checked') == false) {foundationPrice = 0 ;foundationAmount = -1 ; foundationID = "";}
 		  if($('#addprotector').is(':checked') == false) {protectorPrice = 0 ;protectorAmount = -1 ;protectorID="";}
-		  if($('#addsheets').is(':checked') == false) {sheetsPrice = 0 ;sheetsAmount = -1 ;sheetsID = ""; $('#addsheets ul').display("none");}
+		  if($('#addsheets').is(':checked') == false) {sheetsPrice = 0 ;sheetsAmount = -1 ;sheetsID = ""; $('#addsheets ul').css("display", "none");}
 		  if($('#addadjustable').is(':checked') == false) {adjustablePrice = 0 ;adjustableAmount = -1 ;adjustableID ="";}
 		}
 
