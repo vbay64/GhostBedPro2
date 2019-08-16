@@ -99,6 +99,12 @@ abstract class Abstract_Module implements Module_Interface {
 	 */
 	public $theme_min_version = '2.3.10';
 	/**
+	 * Module settings form.
+	 *
+	 * @var array
+	 */
+	public $settings_form = array();
+	/**
 	 * Default state for the module.
 	 *
 	 * @since   1.0.0
@@ -114,6 +120,7 @@ abstract class Abstract_Module implements Module_Interface {
 		$this->define_module_properties();
 		$this->set_active_status();
 		add_filter( NEVE_PRO_NAMESPACE . '_default_settings', array( $this, 'append_to_settings_schema' ) );
+		add_filter( NEVE_PRO_NAMESPACE . '_dashboard_settings', array( $this, 'add_module_options' ) );
 		$this->settings = new Settings();
 	}
 
@@ -154,6 +161,29 @@ abstract class Abstract_Module implements Module_Interface {
 		}
 
 		return false;
+	}
+
+	/**
+	 * Add module options.
+	 *
+	 * @param array $settings Module settings.
+	 *
+	 * @return mixed
+	 */
+	public function add_module_options( $settings ) {
+		if ( empty( $this->settings_form ) ) {
+			return $settings;
+		}
+
+		$module_options = array();
+		foreach ( $this->settings_form as $field_name => $field_settings ) {
+			$field_value                   = get_option( $field_name, '' );
+			$module_options[ $field_name ] = $field_value;
+		}
+
+		$settings['modules_options'][ $this->slug ] = $module_options;
+
+		return $settings;
 	}
 
 	/**
@@ -200,6 +230,7 @@ abstract class Abstract_Module implements Module_Interface {
 				'description'       => $this->description,
 				'order'             => $this->order,
 				'availabilityLevel' => $this->min_req_license,
+				'settingsForm'      => $this->settings_form,
 			),
 		);
 

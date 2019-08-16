@@ -23,7 +23,6 @@ class Blog_Pro extends Base_Inline {
 	 * @return void
 	 */
 	public function init() {
-
 		$this->author_avatar_size();
 	}
 
@@ -31,7 +30,6 @@ class Blog_Pro extends Base_Inline {
 	 * Set avatar width and height based on the customizer option
 	 */
 	private function author_avatar_size() {
-
 		$avatar_size = get_theme_mod( 'neve_author_avatar_size' );
 		$avatar_size = json_decode( $avatar_size, true );
 
@@ -47,7 +45,18 @@ class Blog_Pro extends Base_Inline {
 				'suffix'   => 'px',
 			),
 		);
-
 		$this->add_responsive_style( $settings, '.nv-meta-list .meta.author .photo' );
+
+		add_filter(
+			'neve_gravatar_args',
+			function ( $args_array ) use ( $avatar_size ) {
+				if ( ! isset( $args_array['size'] ) ) {
+					return $args_array;
+				}
+				$args_array['size'] = $avatar_size['desktop'];
+
+				return $args_array;
+			}
+		);
 	}
 }

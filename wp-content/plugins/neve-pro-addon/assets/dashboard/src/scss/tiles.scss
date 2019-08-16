@@ -44,10 +44,56 @@
   justify-content: space-between;
   align-items: center;
   flex-grow: 1;
+  flex-wrap: wrap;
 
   p {
     font-weight: 100;
     padding-right: 10px;
+  }
+
+  .settings{
+    border: 1px solid #ccc;
+    padding: 10px;
+    width: 100%;
+    label{
+      width: 100%;
+      display: block;
+      font-weight: 400;
+    }
+    input[type="text"]{
+      padding: 7px;
+      margin: 15px 0;
+      background-color: #F8F8F8;
+      border-radius:5px;
+      width: 100%;
+    }
+    button{
+      margin-top: 10px;
+      float:right;
+      margin-left: 10px;
+    }
+
+    .module-refresh{
+      border: none;
+      background: transparent;
+      box-shadow: none;
+      padding: 0;
+      i{
+        line-height: 28px;
+      }
+    }
+
+    .module-info{
+      clear: both;
+      margin-top: 50px;
+      padding: 10px;
+      font-size: 12px;
+      background: #0085ba;
+      color: #fff;
+      a{
+        color: #a7e3ff;
+      }
+    }
   }
 }
 

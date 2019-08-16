@@ -5,10 +5,40 @@ import VueResource from 'vue-resource'
 
 Vue.use(VueResource)
 
+const saveModuleSettings = function ({commit, state}, component) {
+  state.loading = true
+  commit('clearToast')
+
+  let moduleSlug = component.moduleSlug
+  let moduleFields = component.fields
+
+  Vue.http({
+    url: neveProData.apiRoot + '/save_module_settings',
+    method: 'POST',
+    headers: {'X-WP-Nonce': neveProData.nonce},
+    body: moduleFields,
+    responseType: 'json',
+    emulateJSON: true,
+    params: {
+      'module_id': moduleSlug
+    }
+  }).then(function (response) {
+    state.loading = false
+    let messageType = 'error-toast'
+    if (response.body.success === true) {
+      messageType = 'success'
+    }
+    state.options.modules_options[moduleSlug] = Object.assign({}, moduleFields)
+    state.toast = {
+      'message': response.body.message,
+      'type': messageType
+    }
+  })
+}
+
 const saveOptions = function ({commit, state}, component) {
   state.loading = true
   commit('clearToast')
-  component.toggleLoading()
   Vue.http({
     url: neveProData.apiRoot + '/save_options',
     method: 'POST',
@@ -16,7 +46,7 @@ const saveOptions = function ({commit, state}, component) {
     params: {
       'req': 'Save Options'
     },
-    body: state.options,
+    body: state.options.modules_status,
     responseType: 'json',
     emulateJSON: true
   }).then(function (response) {
@@ -50,5 +80,6 @@ const saveOptions = function ({commit, state}, component) {
 }
 
 export default {
-  saveOptions
+  saveOptions,
+  saveModuleSettings
 }

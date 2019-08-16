@@ -8,3 +8,11 @@
 @import "components/checkout";
 @import "components/wish-list";
 @import "components/media-queries";
+
+//RTL
+/* rtl:begin:ignore */
+.tns-outer {
+  direction: ltr;
+}
+
+/* rtl:end:ignore */

@@ -57,10 +57,10 @@ class Module extends Abstract_Module {
 	 * Run Blog Pro Module
 	 */
 	public function run_module() {
+		add_filter( 'kses_allowed_protocols', array( $this, 'custom_allowed_protocols' ), 1000 );
 		add_action( 'wp_enqueue_scripts', array( $this, 'enqueue_style' ) );
 		add_action( 'wp_enqueue_scripts', array( $this, 'meta_custom_separator' ) );
 		add_filter( 'neve_read_more_args', array( $this, 'get_read_more_args' ) );
-		add_filter( 'neve_display_author_avatar', array( $this, 'should_display_author_avatar' ) );
 		add_action( 'neve_layout_single_post_author_biography', array( $this, 'author_biography_render' ) );
 		add_action( 'neve_do_related_posts', array( $this, 'related_posts_render' ) );
 		add_action( 'pre_get_posts', array( $this, 'order_posts' ), 1 );
@@ -91,7 +91,7 @@ class Module extends Abstract_Module {
 	 * Enqueue module styles
 	 */
 	public function enqueue_style() {
-		wp_enqueue_style( 'neve-blog-pro', NEVE_PRO_INCLUDES_URL . 'modules/blog_pro/assets/style.min.css', array(), apply_filters( 'neve_version_filter', NEVE_VERSION ) );
+		$this->rtl_enqueue_style( 'neve-blog-pro', NEVE_PRO_INCLUDES_URL . 'modules/blog_pro/assets/style.min.css', array(), NEVE_PRO_VERSION );
 	}
 
 	/**
@@ -121,20 +121,6 @@ class Module extends Abstract_Module {
 		);
 
 		return $args;
-	}
-
-	/**
-	 * Show/hide author avatar based on customizer option
-	 */
-	public function should_display_author_avatar( $input ) {
-
-		$show_avatar = get_theme_mod( 'neve_author_avatar', true );
-
-		if ( $show_avatar === true ) {
-			return $input;
-		}
-
-		return false;
 	}
 
 	/**
@@ -312,12 +298,12 @@ class Module extends Abstract_Module {
 	public function render_sharing_icons() {
 		$post_categories = strip_tags( get_the_category_list( ',' ) );
 		$post_title      = get_the_title();
-		$post_link       = get_the_permalink();
+		$post_link       = urlencode( get_the_permalink() );
 		$email_title     = str_replace( '&', '%26', $post_title );
 		$icon_size       = 15;
 
 		$link_map = array(
-			'facebook' => array(
+			'facebook'  => array(
 				'link' => add_query_arg(
 					array(
 						'u' => $post_link,
@@ -327,7 +313,7 @@ class Module extends Abstract_Module {
 				'icon' => Icons::get_instance()->get_single_icon( 'facebook', $icon_size ),
 
 			),
-			'twitter'  => array(
+			'twitter'   => array(
 				'link' => add_query_arg(
 					array(
 						'url'      => $post_link,
@@ -338,7 +324,7 @@ class Module extends Abstract_Module {
 				),
 				'icon' => Icons::get_instance()->get_single_icon( 'twitter', $icon_size ),
 			),
-			'email'    => array(
+			'email'     => array(
 				'link'   => add_query_arg(
 					array(
 						'subject' => wp_strip_all_tags( $email_title ),
@@ -349,31 +335,66 @@ class Module extends Abstract_Module {
 				'icon'   => Icons::get_instance()->get_single_icon( 'envelope', $icon_size ),
 				'target' => '0',
 			),
+			'pinterest' => array(
+				'link' => 'https://pinterest.com/pin/create/bookmarklet/?media=' . get_the_post_thumbnail_url() . '&url=' . $post_link . '&description=' . $post_title,
+				'icon' => Icons::get_instance()->get_single_icon( 'pinterest', $icon_size ),
+			),
+			'linkedin'  => array(
+				'link' => 'https://www.linkedin.com/shareArticle?mini=true&url=' . $post_link . '&title=' . urlencode( $post_title ) . '&source=' . urlencode( get_bloginfo( 'name' ) ),
+				'icon' => Icons::get_instance()->get_single_icon( 'linkedin', $icon_size ),
+			),
+			'tumblr'    => array(
+				'link' => 'http://www.tumblr.com/share/link?url=' . $post_link . '&title=' . $post_title,
+				'icon' => Icons::get_instance()->get_single_icon( 'tumblr', $icon_size ),
+			),
+			'reddit'    => array(
+				'link' => 'https://reddit.com/submit?url=' . $post_link . '&title=' . $post_title,
+				'icon' => Icons::get_instance()->get_single_icon( 'reddit', $icon_size ),
+			),
+			'whatsapp'  => array(
+				'link'   => 'https://wa.me/?text=' . $post_link,
+				'icon'   => Icons::get_instance()->get_single_icon( 'whatsapp', $icon_size ),
+				'target' => '0',
+			),
+			'sms'       => array(
+				'link'   => 'sms://?&body=' . $post_title . ' - ' . $post_link,
+				'icon'   => Icons::get_instance()->get_single_icon( 'comments', $icon_size ),
+				'target' => '0',
+			),
+			'vk'        => array(
+				'link' => 'http://vk.com/share.php?url=' . urlencode( $post_link ),
+				'icon' => Icons::get_instance()->get_single_icon( 'vk', $icon_size ),
+			),
 		);
 
 		$default_value = apply_filters(
 			'neve_sharing_icons_default_value',
 			array(
-				[
-					'social_network' => 'facebook',
-					'title'          => 'Facebook',
-					'visibility'     => 'yes',
-				],
-				[
-					'social_network' => 'twitter',
-					'title'          => 'Twitter',
-					'visibility'     => 'yes',
-				],
-				[
-					'social_network' => 'email',
-					'title'          => 'Email',
-					'visibility'     => 'yes',
-				],
+				array(
+					'social_network'  => 'facebook',
+					'title'           => 'Facebook',
+					'visibility'      => 'yes',
+					'display_desktop' => true,
+					'display_mobile'  => true,
+				),
+				array(
+					'social_network'  => 'twitter',
+					'title'           => 'Twitter',
+					'visibility'      => 'yes',
+					'display_desktop' => true,
+					'display_mobile'  => true,
+				),
+				array(
+					'social_network'  => 'email',
+					'title'           => 'Email',
+					'visibility'      => 'yes',
+					'display_desktop' => true,
+					'display_mobile'  => true,
+				),
 			)
 		);
 		$sharing_icons = get_theme_mod( 'neve_sharing_icons', json_encode( $default_value ) );
 		$sharing_icons = json_decode( $sharing_icons, true );
-
 		if ( empty( $sharing_icons ) ) {
 			return;
 		}
@@ -391,9 +412,18 @@ class Module extends Abstract_Module {
 
 			$link_map_item = $link_map[ $values['social_network'] ];
 			$is_blank      = ! ( isset( $link_map_item['target'] ) && $link_map_item['target'] === 0 );
+			$hide_mobile   = isset( $values['display_mobile'] ) && $values['display_mobile'] === false;
+			$hide_desktop  = isset( $values['display_desktop'] ) && $values['display_desktop'] === false;
+			$classes       = '';
+			if ( $hide_mobile ) {
+				$classes .= ' hide-mobile ';
+			}
+			if ( $hide_desktop ) {
+				$classes .= ' hide-desktop ';
+			}
 
-			echo '<li class="nv-social-icon social-' . esc_attr( $values['social_network'] ) . '">';
-			echo '<a ' . ( $is_blank ? 'target="_blank"' : '' ) . ' href="' . esc_url( $link_map_item['link'] ) . '">';
+			echo '<li class="nv-social-icon social-' . esc_attr( $values['social_network'] ) . esc_attr( $classes ) . '">';
+			echo '<a ' . ( $is_blank ? 'target="_blank"' : '' ) . ' title="' . esc_attr( $values['title'] ) . '" href="' . esc_url( $link_map_item['link'] ) . '" class="' . esc_attr( $values['social_network'] ) . '">';
 			echo $link_map_item['icon'];
 			echo '</a>';
 			echo '</li>';
@@ -500,7 +530,7 @@ class Module extends Abstract_Module {
 		$post_id    = get_the_ID();
 		$word_count = get_post_meta( $post_id, 'nb_of_words', true );
 		if ( empty( $word_count ) && $word_count !== 0 ) {
-			return;
+			return '';
 		}
 		$words_per_minute = apply_filters( 'neve_words_per_minute', 200 );
 		$reading_time     = ceil( $word_count / $words_per_minute );
@@ -566,8 +596,10 @@ class Module extends Abstract_Module {
 					} );
 		</script>
 		<?php
-		echo '<button id="toggle-comment-area" class="button button-primary">' . esc_html( $text_show ) . '</button>';
-		echo '<div id="comment-area-wrapper" class="nv-comments-hidden">';
+		$wrap_class  = isset( $_GET['replytocom'] ) ? '' : 'nv-comments-hidden';
+		$button_text = isset( $_GET['replytocom'] ) ? $text_hide : $text_show;
+		echo '<button id="toggle-comment-area" class="button button-primary">' . esc_html( $button_text ) . '</button>';
+		echo '<div id="comment-area-wrapper" class="' . esc_attr( $wrap_class ) . '">';
 	}
 
 	/**
@@ -585,4 +617,17 @@ class Module extends Abstract_Module {
 		echo '</div>';
 	}
 
+	/**
+	 * Add extra protocols to list of allowed protocols.
+	 *
+	 * @param array $protocols List of protocols from core.
+	 *
+	 * @return array Updated list including extra protocols added.
+	 */
+	public function custom_allowed_protocols( $protocols ) {
+		$protocols[] = 'whatsapp';
+		$protocols[] = 'sms';
+
+		return $protocols;
+	}
 }

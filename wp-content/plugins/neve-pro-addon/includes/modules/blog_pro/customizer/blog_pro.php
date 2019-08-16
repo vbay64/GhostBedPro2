@@ -10,6 +10,7 @@ namespace Neve_Pro\Modules\Blog_Pro\Customizer;
 
 use Neve\Customizer\Base_Customizer;
 use Neve\Customizer\Types\Control;
+use Neve_Pro\Traits\Core;
 
 /**
  * Class Blog_Pro
@@ -17,6 +18,36 @@ use Neve\Customizer\Types\Control;
  * @package Neve_Pro\Modules\Blog_Pro\Customizer
  */
 class Blog_Pro extends Base_Customizer {
+	use Core;
+
+	/**
+	 * Social icons defaults.
+	 *
+	 * @var array
+	 */
+	private $social_icons_default = array(
+		array(
+			'social_network'  => 'facebook',
+			'title'           => 'Facebook',
+			'visibility'      => 'yes',
+			'display_desktop' => true,
+			'display_mobile'  => true,
+		),
+		array(
+			'social_network'  => 'twitter',
+			'title'           => 'Twitter',
+			'visibility'      => 'yes',
+			'display_desktop' => true,
+			'display_mobile'  => true,
+		),
+		array(
+			'social_network'  => 'email',
+			'title'           => 'Email',
+			'visibility'      => 'yes',
+			'display_desktop' => true,
+			'display_mobile'  => true,
+		),
+	);
 
 	/**
 	 * Base initialization
@@ -186,50 +217,6 @@ class Blog_Pro extends Base_Customizer {
 	 * Author avatar options
 	 */
 	public function author_avatar() {
-		/*
-		 * Heading for Author avatar
-		 */
-		$this->add_control(
-			new Control(
-				'neve_author_avatar_options',
-				array(
-					'sanitize_callback' => 'sanitize_text_field',
-				),
-				array(
-					'label'            => esc_html__( 'Author Avatar', 'neve' ),
-					'section'          => 'neve_blog_archive_layout',
-					'priority'         => 70,
-					'class'            => 'advanced-sidebar-accordion',
-					'accordion'        => false,
-					'controls_to_wrap' => 2,
-				),
-				'Neve\Customizer\Controls\Heading'
-			)
-		);
-
-		/*
-		 * Show/Hide author avatar
-		 */
-		$this->add_control(
-			new Control(
-				'neve_author_avatar',
-				array(
-					'sanitize_callback' => 'neve_sanitize_checkbox',
-					'default'           => true,
-				),
-				array(
-					'label'    => esc_html__( 'Show Author Avatar', 'neve' ),
-					'section'  => 'neve_blog_archive_layout',
-					'type'     => 'checkbox',
-					'priority' => 75,
-				),
-				'Neve\Customizer\Controls\Checkbox'
-			)
-		);
-
-		/*
-		 * Author avatar size
-		 */
 		$this->add_control(
 			new Control(
 				'neve_author_avatar_size',
@@ -268,7 +255,6 @@ class Blog_Pro extends Base_Customizer {
 				'Neve\Customizer\Controls\Responsive_Number'
 			)
 		);
-
 	}
 
 	/**
@@ -422,26 +408,7 @@ class Blog_Pro extends Base_Customizer {
 			)
 		);
 
-		$default_value = apply_filters(
-			'neve_sharing_icons_default_value',
-			array(
-				[
-					'social_network' => 'facebook',
-					'title'          => 'Facebook',
-					'visibility'     => 'yes',
-				],
-				[
-					'social_network' => 'twitter',
-					'title'          => 'Twitter',
-					'visibility'     => 'yes',
-				],
-				[
-					'social_network' => 'email',
-					'title'          => 'Email',
-					'visibility'     => 'yes',
-				],
-			)
-		);
+		$default_value = apply_filters( 'neve_sharing_icons_default_value', $this->social_icons_default );
 		$this->add_control(
 			new Control(
 				'neve_sharing_icons',
@@ -454,18 +421,33 @@ class Blog_Pro extends Base_Customizer {
 					'section'         => 'neve_single_post_layout',
 					'type'            => 'neve-repeater',
 					'fields'          => array(
-						'title'          => array(
+						'title'           => array(
 							'type'  => 'text',
-							'label' => 'Title',
+							'label' => esc_html__( 'Title', 'neve' ),
 						),
-						'social_network' => array(
+						'social_network'  => array(
 							'type'    => 'select',
 							'label'   => __( 'Social Network', 'neve' ),
 							'choices' => array(
-								'facebook' => 'Facebook',
-								'twitter'  => 'Twitter',
-								'email'    => 'Email',
+								'facebook'  => 'Facebook',
+								'twitter'   => 'Twitter',
+								'email'     => 'Email',
+								'pinterest' => 'Pinterest',
+								'linkedin'  => 'LinkedIn',
+								'tumblr'    => 'Tumblr',
+								'reddit'    => 'Reddit',
+								'whatsapp'  => 'WhatsApp',
+								'sms'       => 'SMS',
+								'vk'        => 'VKontakte',
 							),
+						),
+						'display_desktop' => array(
+							'type'  => 'checkbox',
+							'label' => esc_html__( 'Show on Desktop', 'neve' ),
+						),
+						'display_mobile'  => array(
+							'type'  => 'checkbox',
+							'label' => esc_html__( 'Show on Mobile', 'neve' ),
 						),
 					),
 					'priority'        => 50,
@@ -661,43 +643,16 @@ class Blog_Pro extends Base_Customizer {
 	 * @return string
 	 */
 	public function sanitize_sharing_icons_repeater( $value ) {
-		$default_value = apply_filters(
-			'neve_sharing_icons_default_value',
-			array(
-				[
-					'social_network' => 'facebook',
-					'title'          => 'Facebook',
-					'visibility'     => 'yes',
-				],
-				[
-					'social_network' => 'twitter',
-					'title'          => 'Twitter',
-					'visibility'     => 'yes',
-				],
-				[
-					'social_network' => 'email',
-					'title'          => 'Email',
-					'visibility'     => 'yes',
-				],
-			)
-		);
+		$default_value = apply_filters( 'neve_sharing_icons_default_value', $this->social_icons_default );
+		$fields        = [
+			'title',
+			'social_network',
+			'visibility',
+		];
+		$valid         = $this->sanitize_repeater_json( $value, $fields );
 
-		$allowed = array(
-			'facebook',
-			'twitter',
-			'email',
-		);
-
-		if ( empty( $value ) ) {
-			return $default_value;
-		}
-
-		$decoded = json_decode( $value, true );
-
-		foreach ( $decoded as $val ) {
-			if ( ! in_array( $val['social_network'], $allowed ) ) {
-				return $default_value;
-			}
+		if ( $valid === false ) {
+			return json_encode( $default_value );
 		}
 
 		return $value;

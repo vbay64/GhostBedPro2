@@ -1,5 +1,9 @@
 .toast-wrap {
   padding: 20px 0 0;
+  position: fixed;
+  z-index: 99999999;
+  right: 10px;
+  top: 100px;
 }
 
 .toast {

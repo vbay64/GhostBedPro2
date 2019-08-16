@@ -229,4 +229,12 @@
   margin: 0;
 }
 
+.nv--checkbox-field {
+  display: flex;
+  align-items: center;
+}
+.nv--checkbox-field input {
+  margin-left: auto;
+}
+
 /*# sourceMappingURL=customizer-controls.css.map */

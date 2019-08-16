@@ -2,6 +2,7 @@
 }
 
 @media (min-width: #{$tablet}) {
+  @include wishlist--tablet();
 }
 
 @media (min-width: #{$laptop}) {

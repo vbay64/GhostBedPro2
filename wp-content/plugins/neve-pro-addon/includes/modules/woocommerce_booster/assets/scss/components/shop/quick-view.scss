@@ -64,6 +64,15 @@
     }
   }
 
+  .request-notice{
+    padding: 10px;
+    margin: 10px;
+    height: auto;
+    border-left: 3px solid #dc3232;
+    display: block;
+    box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.1);
+  }
+
   //</editor-fold>
 
   .nv-modal-inner-content {
@@ -114,7 +123,7 @@
         transform: translateY(-50%);
         width: 100%;
 
-        span {
+        a {
           padding: 5px;
           display: flex;
           align-items: center;
@@ -199,3 +208,4 @@ div.product .qv-actions {
     }
   }
 }
+

@@ -26,6 +26,14 @@
   a {
     opacity: 0;
     transition: .2s ease;
+    &:focus {
+      opacity: 1;
+      z-index: 3;
+      a {
+        opacity: 1;
+        z-index: 3;
+      }
+    }
   }
 
   a.button {

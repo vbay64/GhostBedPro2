@@ -13,6 +13,7 @@ namespace Neve_Pro\Customizer;
 
 use Neve\Core\Factory;
 use Neve_Pro\Core\Settings;
+use Neve_Pro\Traits\Core;
 
 /**
  * Class Loader
@@ -21,6 +22,8 @@ use Neve_Pro\Core\Settings;
  * @package Neve Pro Addon
  */
 class Loader {
+	use Core;
+
 	/**
 	 * Customizer modules.
 	 *
@@ -81,7 +84,8 @@ class Loader {
 	 */
 	public function enqueue_customizer_controls() {
 		wp_enqueue_script( 'neve-pro-controls', NEVE_PRO_INCLUDES_URL . 'customizer/controls/js/bundle.js', array(), NEVE_PRO_VERSION );
-		wp_enqueue_style( 'neve-pro-controls', NEVE_PRO_INCLUDES_URL . 'customizer/controls/css/customizer-controls.css', array(), NEVE_PRO_VERSION );
+
+		$this->rtl_enqueue_style( 'neve-pro-controls', NEVE_PRO_INCLUDES_URL . 'customizer/controls/css/customizer-controls.min.css', array(), NEVE_PRO_VERSION );
 	}
 
 	/**

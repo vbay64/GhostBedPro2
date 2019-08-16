@@ -2,11 +2,11 @@
 /**
  * Plugin Name:       Neve Pro Addon
  * Description:       This plugin is an add-on to Neve WordPress theme which offers exclusive premium features, specially designed for Neve, to enhance your overall WordPress experience.
- * Version:           0.0.25
+ * Version:           1.0.3
  * Author:            ThemeIsle
  * Author URI:        https://themeisle.com
- * License:           GPL-2.0+
- * License URI:       http://www.gnu.org/licenses/gpl-2.0.txt
+ * License:           GPLv3
+ * License URI:       https://www.gnu.org/licenses/gpl-3.0.en.html
  * Text Domain:       neve
  * Domain Path:       /languages
  * WordPress Available:  no
@@ -81,7 +81,8 @@ function neve_pro_disable_wrong_theme_notice() {
 }
 
 define( 'NEVE_PRO_NAME', 'Neve Pro Addon' );
-define( 'NEVE_PRO_VERSION', '0.0.25' );
+define( 'NEVE_PRO_REST_NAMESPACE', 'neve_pro/v1' );
+define( 'NEVE_PRO_VERSION', '1.0.3' );
 define( 'NEVE_PRO_NAMESPACE', 'neve_pro' );
 
 define( 'NEVE_PRO_URL', plugin_dir_url( __FILE__ ) );

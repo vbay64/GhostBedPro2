@@ -8,6 +8,7 @@
 namespace Neve_Pro\Modules\Woocommerce_Booster\Rest;
 
 use Neve_Pro\Modules\Woocommerce_Booster\Views\Quick_View;
+use Neve_Pro\Modules\Woocommerce_Booster\Views\Shop_Product;
 use Neve_Pro\Modules\Woocommerce_Booster\Views\Single_Product;
 use Neve_Pro\Modules\Woocommerce_Booster\Views\Wish_List;
 
@@ -17,6 +18,34 @@ use Neve_Pro\Modules\Woocommerce_Booster\Views\Wish_List;
  * @package Neve_Pro\Modules\Woocommerce_Booster\Rest
  */
 class Server {
+
+	/**
+	 * Wish list meta key.
+	 *
+	 * @var string
+	 */
+	private $wishlist_meta_key = 'wish_list_products';
+
+	/**
+	 * Wish list class instance.
+	 *
+	 * @var Wish_List
+	 */
+	private $wish_list_instance;
+
+	/**
+	 *  Quick View class instance.
+	 *
+	 * @var Quick_View
+	 */
+	private $quick_view_instance;
+
+	/**
+	 *  Shop Product class instance.
+	 *
+	 * @var Shop_Product
+	 */
+	private $shop_product_instance;
 
 	/**
 	 * Server constructor.
@@ -29,14 +58,13 @@ class Server {
 				session_start();
 			}
 		}
-	}
 
-	/**
-	 * Wish list meta key.
-	 *
-	 * @var string
-	 */
-	private $wishlist_meta_key = 'wish_list_products';
+		$this->wish_list_instance = new Wish_List();
+
+		$this->quick_view_instance = new Quick_View();
+
+		$this->shop_product_instance = new Shop_Product();
+	}
 
 	/**
 	 * Initialize the rest functionality.
@@ -49,44 +77,156 @@ class Server {
 	 * Register endpoints.
 	 */
 	public function register_endpoints() {
+		/**
+		 * Shop infinite scroll endpoint.
+		 */
 		register_rest_route(
-			'products/v1',
-			'/page/(?P<page_number>\d+)/',
+			NEVE_PRO_REST_NAMESPACE,
+			'/products/page/(?P<page_number>\d+)/',
 			array(
 				'methods'  => \WP_REST_Server::CREATABLE,
 				'callback' => array( $this, 'get_items' ),
+				'args'     => array(
+					'query'       => array(
+						'type'              => 'string',
+						'sanitize_callback' => 'sanitize_text_field',
+						'validate_callback' => array( $this, 'validate_infinite_scroll_query' ),
+					),
+					'page_number' => array(
+						'validate_callback' => 'is_numeric',
+					),
+				),
 			)
 		);
 
 		/**
-		 * Quick View endpoint
+		 * Quick View endpoint.
 		 */
 		register_rest_route(
-			'products/v1',
-			'/post/(?P<product_id>\d+)/',
+			NEVE_PRO_REST_NAMESPACE,
+			'/products/post/(?P<product_id>\d+)/',
 			array(
 				'methods'  => \WP_REST_Server::READABLE,
 				'callback' => array( $this, 'get_product' ),
 				'args'     => array(
 					'product_id' => array(
-						'validate_callback' => 'absint',
+						'validate_callback' => 'is_numeric',
 					),
 				),
 			)
 		);
 
+		/**
+		 * Wish List endpoint.
+		 */
 		register_rest_route(
-			'neve_pro/v1',
-			'/wishlist/',
+			NEVE_PRO_REST_NAMESPACE,
+			'/wishlist/(?P<product_id>\d+)/',
 			array(
-				'methods'  => \WP_REST_Server::CREATABLE,
+				'methods'  => \WP_REST_Server::READABLE,
 				'callback' => array( $this, 'toggle_wishlist_product' ),
 				'args'     => array(
 					'product_id' => array(
-						'validate_callback' => 'absint',
+						'validate_callback' => 'is_numeric',
 					),
 				),
 			)
+		);
+	}
+
+	/**
+	 * Check if query is a valid JSON.
+	 *
+	 * @param string $query Query in JSON format.
+	 *
+	 * @return bool
+	 */
+	public function validate_infinite_scroll_query( $query ) {
+		json_decode( $query );
+
+		return ( json_last_error() === 0 );
+	}
+
+	/**
+	 * Infinite scroll REST Api callback.
+	 *
+	 * @param \WP_Rest_Request $request Rest request.
+	 *
+	 * @return string.
+	 */
+	public function get_items( \WP_Rest_Request $request ) {
+
+		if ( empty( $request['page_number'] ) ) {
+			return new \WP_REST_Response(
+				array(
+					'code'    => 'error',
+					'message' => esc_html__( 'Product infinite scroll error: Page number is missing.', 'neve' ),
+				),
+				400
+			);
+		}
+
+		$markup     = '';
+		$query_args = $request->get_json_params();
+		if ( ! array_key_exists( 'query', $query_args ) ) {
+			return new \WP_REST_Response(
+				array(
+					'code'    => 'error',
+					'message' => esc_html__( 'Product infinite scroll error: Query args are missing.', 'neve' ),
+				),
+				400
+			);
+		}
+		$args = json_decode( $query_args['query'], true );
+		if ( empty( $args ) ) {
+			return new \WP_REST_Response(
+				array(
+					'code'    => 'error',
+					'message' => esc_html__( 'Invalid query args.', 'neve' ),
+				),
+				400
+			);
+		}
+		$rows              = get_theme_mod( 'woocommerce_catalog_rows' );
+		$cols              = get_theme_mod( 'woocommerce_catalog_columns' );
+		$default           = ( $rows * $cols ) > 0 ? $rows * $cols : 12;
+		$products_per_page = get_theme_mod( 'neve_products_per_page', $default );
+
+		$args['posts_per_page'] = $products_per_page;
+		$args['post_type']      = 'product';
+		$args['paged']          = $request['page_number'];
+		$args                   = array_merge( $args, wc()->query->get_catalog_ordering_args() );
+
+		$this->wish_list_instance->run();
+		$this->quick_view_instance->run();
+		$this->shop_product_instance->product_image_style();
+
+		$query = new \WP_Query( $args );
+
+		if ( $query->have_posts() ) {
+			ob_start();
+			while ( $query->have_posts() ) {
+				$query->the_post();
+				wc_get_template_part( 'content', 'product' );
+			}
+			wp_reset_postdata();
+			$markup = ob_get_contents();
+			ob_end_clean();
+		}
+
+		if ( $markup === '' ) {
+			return new \WP_REST_Response(
+				null,
+				204
+			);
+		}
+
+		return new \WP_REST_Response(
+			array(
+				'code'   => 'success',
+				'markup' => $markup,
+			),
+			200
 		);
 	}
 
@@ -101,10 +241,11 @@ class Server {
 		if ( empty( $request['product_id'] ) ) {
 			return new \WP_REST_Response(
 				array(
-					'status'  => 'error',
-					'message' => '<p>' . __( 'You need to specify the product id.', 'neve' ) . '</p>',
-					'markup'  => '<p>' . __( 'Something went wrong while displaying the product.' ) . '</p>',
-				)
+					'code'    => 'error',
+					'message' => __( 'Quick View modal error: Product id is missing.', 'neve' ),
+					'markup'  => '<p class="request-notice">' . __( 'Something went wrong while displaying the product.' ) . '</p>',
+				),
+				200
 			);
 		}
 
@@ -142,126 +283,21 @@ class Server {
 
 			return new \WP_REST_Response(
 				array(
-					'status' => 'success',
+					'code'   => 'success',
 					'markup' => neve_kses_svg( $markup ),
-				)
+				),
+				200
 			);
 		}
 
 		return new \WP_REST_Response(
 			array(
-				'status' => 'error',
-				'markup' => '<p>' . __( 'Something went wrong while displaying the product.' ) . '</p>',
-			)
+				'code'    => 'error',
+				'message' => __( 'Quick View modal error: Product id is missing.', 'neve' ),
+				'markup'  => '<p class="request-notice">' . __( 'Something went wrong while displaying the product.' ) . '</p>',
+			),
+			400
 		);
-	}
-
-	/**
-	 * Toggle the wishlist status of a product.
-	 *
-	 * @param \WP_REST_Request $request the rest request.
-	 *
-	 * @return \WP_REST_Response
-	 */
-	public function toggle_wishlist_product( \WP_REST_Request $request ) {
-		$request_body = $request->get_json_params();
-		if ( ! isset( $request_body['product_id'] ) ) {
-			return new \WP_REST_Response(
-				array(
-					'status'  => 'error',
-					'message' => __(
-						'No Product ID',
-						'neve'
-					),
-				)
-			);
-		}
-		$product = $request_body['product_id'];
-
-		if ( ! is_user_logged_in() ) {
-			if ( ! isset( $_SESSION['nv-wishlist'] ) ) {
-				$_SESSION['nv-wishlist'] = array();
-			}
-
-			if ( array_key_exists( $product, $_SESSION['nv-wishlist'] ) ) {
-				unset( $_SESSION['nv-wishlist'][ $product ] );
-			} else {
-				$_SESSION['nv-wishlist'][ $product ] = true;
-			}
-
-			return new \WP_REST_Response(
-				array(
-					'status'  => 'success',
-					'message' => esc_html__( 'Product Toggled', 'neve' ),
-				)
-			);
-		}
-
-		$user_id       = get_current_user_id();
-		$current_value = json_decode( get_user_meta( $user_id, $this->wishlist_meta_key, true ), true );
-
-		if ( isset( $current_value[ $product ] ) ) {
-			unset( $current_value[ $product ] );
-		} else {
-			$current_value[ $product ] = true;
-		}
-
-		update_user_meta( $user_id, $this->wishlist_meta_key, json_encode( $current_value ) );
-
-		return new \WP_REST_Response(
-			array(
-				'status'  => 'success',
-				'message' => esc_html__( 'Product Toggled', 'neve' ),
-			)
-		);
-	}
-
-	/**
-	 * Infinite scroll REST Api callback.
-	 *
-	 * @param \WP_Rest_Request $request Rest request.
-	 *
-	 * @return string.
-	 */
-	public function get_items( \WP_Rest_Request $request ) {
-
-		if ( empty( $request['page_number'] ) ) {
-			return new \WP_Error( 'rest_no_products_page_number', __( 'You need to specify the page number', 'neve' ) );
-		}
-
-		$output            = '';
-		$query_args        = $request->get_body();
-		$args              = json_decode( $query_args, true );
-		$rows              = get_theme_mod( 'woocommerce_catalog_rows' );
-		$cols              = get_theme_mod( 'woocommerce_catalog_columns' );
-		$default           = ( $rows * $cols ) > 0 ? $rows * $cols : 12;
-		$products_per_page = get_theme_mod( 'neve_products_per_page', $default );
-
-		$args['posts_per_page'] = $products_per_page;
-		$args['post_type']      = 'product';
-		$args['paged']          = $request['page_number'];
-		$args                   = array_merge( $args, wc()->query->get_catalog_ordering_args() );
-
-		$wish_list = new Wish_List();
-		$wish_list->run();
-
-		$quick_view = new Quick_View();
-		$quick_view->run();
-
-		$query = new \WP_Query( $args );
-
-		if ( $query->have_posts() ) {
-			ob_start();
-			while ( $query->have_posts() ) {
-				$query->the_post();
-				wc_get_template_part( 'content', 'product' );
-			}
-			wp_reset_postdata();
-			$output = ob_get_contents();
-			ob_end_clean();
-		}
-
-		return $output;
 	}
 
 	/**
@@ -327,9 +363,90 @@ class Server {
 		}
 		echo '</div>';
 
-		echo '<div class="nv-slider-controls">';
-		echo '<span class="prev"><svg width="25px" height="30px" viewBox="0 0 50 80"><polyline fill="none" stroke="#333" stroke-width="7" points="25,76 10,38 25,0"/></svg></span>';
-		echo '<span class="next"><svg width="25px" height="30px" viewBox="0 0 50 80"><polyline fill="none" stroke="#333" stroke-width="7" points="25,0 40,38 25,75"/></svg></span>';
-		echo '</div>';
+		echo neve_kses_svg( $this->get_gallery_arrows() ); // WPCS: XSS OK.
+	}
+
+	/**
+	 * Get the gallery arrows markup.
+	 *
+	 * @return string
+	 */
+	private function get_gallery_arrows() {
+		$arrow_map = array(
+			'left'  => '<svg width="25px" height="30px" viewBox="0 0 50 80"><polyline fill="none" stroke="#333" stroke-width="7" points="25,76 10,38 25,0"/></svg>',
+			'right' => '<svg width="25px" height="30px" viewBox="0 0 50 80"><polyline fill="none" stroke="#333" stroke-width="7" points="25,0 40,38 25,75"/></svg>',
+		);
+		$markup    = '';
+
+		$markup .= '<div class="nv-slider-controls">';
+		$markup .= '<a href="#" aria-label="' . __( 'Previous image', 'neve' ) . '" class="prev">';
+		$markup .= $arrow_map['left'];
+		$markup .= '</a>';
+		$markup .= '<a href="#" aria-label="' . __( 'Next image', 'neve' ) . '" class="next">';
+		$markup .= $arrow_map['right'];
+		$markup .= '</a>';
+		$markup .= '</div>';
+
+		return $markup;
+	}
+
+	/**
+	 * Toggle the wishlist status of a product.
+	 *
+	 * @param \WP_REST_Request $request the rest request.
+	 *
+	 * @return \WP_REST_Response
+	 */
+	public function toggle_wishlist_product( \WP_REST_Request $request ) {
+
+		if ( empty( $request['product_id'] ) ) {
+			return new \WP_REST_Response(
+				array(
+					'code'    => 'error',
+					'message' => __( 'Wish List error: Product id is missing.', 'neve' ),
+				),
+				400
+			);
+		}
+
+		$product = intval( $request['product_id'] );
+
+		if ( ! is_user_logged_in() ) {
+			if ( ! isset( $_SESSION['nv-wishlist'] ) ) {
+				$_SESSION['nv-wishlist'] = array();
+			}
+
+			if ( array_key_exists( $product, $_SESSION['nv-wishlist'] ) ) {
+				unset( $_SESSION['nv-wishlist'][ $product ] );
+			} else {
+				$_SESSION['nv-wishlist'][ $product ] = true;
+			}
+
+			return new \WP_REST_Response(
+				array(
+					'code'    => 'success',
+					'message' => esc_html__( 'Product Toggled', 'neve' ),
+				),
+				200
+			);
+		}
+
+		$user_id       = get_current_user_id();
+		$current_value = json_decode( get_user_meta( $user_id, $this->wishlist_meta_key, true ), true );
+
+		if ( isset( $current_value[ $product ] ) ) {
+			unset( $current_value[ $product ] );
+		} else {
+			$current_value[ $product ] = true;
+		}
+
+		update_user_meta( $user_id, $this->wishlist_meta_key, json_encode( $current_value ) );
+
+		return new \WP_REST_Response(
+			array(
+				'code'    => 'success',
+				'message' => esc_html__( 'Product Toggled', 'neve' ),
+			)
+		);
 	}
 }

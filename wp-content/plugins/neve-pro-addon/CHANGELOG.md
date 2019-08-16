@@ -1,3 +1,61 @@
+#### [Version 1.0.3](https://github.com/Codeinwp/neve-pro-addon/compare/v1.0.2...v1.0.3) (2019-07-30)
+
+* **Bug Fixes**
+
+   * Otter font awesome not loading in custom layouts ([5c362a8](https://github.com/Codeinwp/neve-pro-addon/commit/5c362a8))
+   * Otter font awesome not loading in custom layouts ([b3b77bd](https://github.com/Codeinwp/neve-pro-addon/commit/b3b77bd))
+   * transparent nav with dropdown sidebar ([9069dc7](https://github.com/Codeinwp/neve-pro-addon/commit/9069dc7))
+
+* **Features**
+
+   * New starter sites ([58fbfb1](https://github.com/Codeinwp/neve-pro-addon/commit/58fbfb1))
+
+#### [Version 1.0.2](https://github.com/Codeinwp/neve-pro-addon/compare/v1.0.1...v1.0.2) (2019-07-15)
+
+* **Bug Fixes**
+
+   * header overriding admin menu dropdowns [closes [#176](https://github.com/Codeinwp/neve-pro-addon/issues/176)] ([e4805a3](https://github.com/Codeinwp/neve-pro-addon/commit/e4805a3))
+
+* **Performance Improvements**
+
+   * move author avatar toggle control to theme [Codeinwp/neve[#630](https://github.com/Codeinwp/neve-pro-addon/issues/630)] ([9da4e10](https://github.com/Codeinwp/neve-pro-addon/commit/9da4e10))
+   * move author avatar toggle control to theme [Codeinwp/neve[#630](https://github.com/Codeinwp/neve-pro-addon/issues/630)] ([76b6915](https://github.com/Codeinwp/neve-pro-addon/commit/76b6915))
+
+#### [Version 1.0.1](https://github.com/Codeinwp/neve-pro-addon/compare/v1.0.0...v1.0.1) (2019-07-04)
+
+* **Bug Fixes**
+
+   * image effect not working on infinite scroll ([dcdf54a](https://github.com/Codeinwp/neve-pro-addon/commit/dcdf54a))
+   * image effect not working on infinite scroll ([4268c46](https://github.com/Codeinwp/neve-pro-addon/commit/4268c46))
+   * overflow for product image card with zoom effect ([b9fd8a3](https://github.com/Codeinwp/neve-pro-addon/commit/b9fd8a3))
+
+### [Version 1.0.0](https://github.com/Codeinwp/neve-pro-addon/compare/v0.0.26...v1.0.0) (2019-07-04)
+
+* #### Bug Fixes
+
+   * [#174](https://github.com/Codeinwp/neve-pro-addon/issues/174) - widgets not working in custom layouts hooks ([5e69f08](https://github.com/Codeinwp/neve-pro-addon/commit/5e69f08))
+
+#### [Version 0.0.26](https://github.com/Codeinwp/neve-pro-addon/compare/v0.0.25...v0.0.26) (2019-07-04)
+
+* **Bug Fixes**
+
+   * Accessibility fixes [[#55](https://github.com/Codeinwp/neve-pro-addon/issues/55)] ([8dc3aaa](https://github.com/Codeinwp/neve-pro-addon/commit/8dc3aaa))
+   * add more share icons + ability to show on desktop/mobile ([a4b1cf6](https://github.com/Codeinwp/neve-pro-addon/commit/a4b1cf6))
+   * add more share icons + ability to show on desktop/mobile ([f42bb4f](https://github.com/Codeinwp/neve-pro-addon/commit/f42bb4f))
+   * added missing pot file ([27514b2](https://github.com/Codeinwp/neve-pro-addon/commit/27514b2))
+   * Adds RTL CSS files and proper enqueues for them [[#55](https://github.com/Codeinwp/neve-pro-addon/issues/55)] ([5e94acb](https://github.com/Codeinwp/neve-pro-addon/commit/5e94acb))
+   * author bio image size and alignment [[#185](https://github.com/Codeinwp/neve-pro-addon/issues/185)] ([64b01de](https://github.com/Codeinwp/neve-pro-addon/commit/64b01de))
+   * comments hidden on reply ([3cbc5e1](https://github.com/Codeinwp/neve-pro-addon/commit/3cbc5e1))
+   * drop-downs inside only on scroll rows [[#206](https://github.com/Codeinwp/neve-pro-addon/issues/206)] ([9cb71d6](https://github.com/Codeinwp/neve-pro-addon/commit/9cb71d6))
+   * lifterLms plugin install link ([97766ba](https://github.com/Codeinwp/neve-pro-addon/commit/97766ba))
+   * product sale tag text for locales [[#208](https://github.com/Codeinwp/neve-pro-addon/issues/208)] ([968fa30](https://github.com/Codeinwp/neve-pro-addon/commit/968fa30))
+   * quick view slider optimole compatibility ([4072d2a](https://github.com/Codeinwp/neve-pro-addon/commit/4072d2a))
+   * wish list responsive style [[#587](https://github.com/Codeinwp/neve-pro-addon/issues/587)] ([f8b31a3](https://github.com/Codeinwp/neve-pro-addon/commit/f8b31a3))
+
+* **Features**
+
+   * Add typekit module ([67b1567](https://github.com/Codeinwp/neve-pro-addon/commit/67b1567))
+
 #### [Version 0.0.25](https://github.com/Codeinwp/neve-pro-addon/compare/v0.0.24...v0.0.25) (2019-06-13)
 
 * **Bug Fixes**

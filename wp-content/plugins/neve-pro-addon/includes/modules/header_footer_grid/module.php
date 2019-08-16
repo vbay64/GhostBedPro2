@@ -13,7 +13,6 @@ namespace Neve_Pro\Modules\Header_Footer_Grid;
 
 use Neve_Pro\Core\Abstract_Module;
 use Neve_Pro\Modules\Header_Footer_Grid\Customizer\Custom_Panel;
-use Neve_Pro\Modules\Header_Footer_Grid\Customizer\Row_colors;
 use Neve_Pro\Modules\Header_Footer_Grid\Customizer\Sticky_Header;
 use Neve_Pro\Modules\Header_Footer_Grid\Customizer\Transparent_Header;
 use WP_Customize_Manager;
@@ -72,9 +71,6 @@ class Module extends Abstract_Module {
 
 		$sticky_header = new Sticky_Header();
 		add_filter( 'hfg_header_row_classes', array( $sticky_header, 'header_row_classes' ), 10, 2 );
-
-		$row_colors = new Row_colors();
-		add_filter( 'neve_row_style', array( $row_colors, 'filter_row_styles' ), 10, 5 );
 
 		$transparent_header = new Transparent_Header();
 		add_filter( 'hfg_header_wrapper_class', array( $transparent_header, 'add_class_to_header_wrapper' ) );
@@ -153,8 +149,8 @@ class Module extends Abstract_Module {
 	 * Enqueue scripts and styles.
 	 */
 	public function enqueue() {
-		wp_enqueue_style( $this->slug, NEVE_PRO_INCLUDES_URL . 'modules/header_footer_grid/assets/style.min.css', array(), NEVE_PRO_VERSION );
 		wp_enqueue_script( $this->slug, NEVE_PRO_INCLUDES_URL . 'modules/header_footer_grid/assets/js/front-end.js', array(), NEVE_PRO_VERSION );
+		$this->rtl_enqueue_style( $this->slug, NEVE_PRO_INCLUDES_URL . 'modules/header_footer_grid/assets/style.min.css', array(), NEVE_PRO_VERSION );
 	}
 
 	/**
@@ -182,7 +178,6 @@ class Module extends Abstract_Module {
 	public function add_customizer_modules( $modules ) {
 		array_push( $modules, 'Modules\Header_Footer_Grid\Customizer\Transparent_Header' );
 		array_push( $modules, 'Modules\Header_Footer_Grid\Customizer\Sticky_Header' );
-		array_push( $modules, 'Modules\Header_Footer_Grid\Customizer\Row_Colors' );
 
 		return $modules;
 	}

@@ -30,10 +30,6 @@ class Shop_Product extends Abstract_Shop_Product {
 		 */
 		remove_action( 'woocommerce_before_shop_loop_item', 'woocommerce_template_loop_product_link_open', 10 );
 		remove_action( 'woocommerce_after_shop_loop_item', 'woocommerce_template_loop_product_link_close', 5 );
-		add_action( 'woocommerce_shop_loop_item_title', 'woocommerce_template_loop_product_link_open', 5 );
-		add_action( 'woocommerce_shop_loop_item_title', 'woocommerce_template_loop_product_link_close', 15 );
-		add_action( 'woocommerce_before_shop_loop_item_title', 'woocommerce_template_loop_product_link_open', 9 );
-		add_action( 'woocommerce_before_shop_loop_item_title', 'woocommerce_template_loop_product_link_close', 11 );
 
 		/**
 		 * Wrap product image in a div.
@@ -43,6 +39,8 @@ class Shop_Product extends Abstract_Shop_Product {
 		add_action( 'woocommerce_before_shop_loop_item_title', 'woocommerce_show_product_loop_sale_flash', 7 );
 		add_action( 'woocommerce_before_shop_loop_item_title', array( $this, 'product_image_wrap' ), 8 );
 		add_action( 'woocommerce_before_shop_loop_item_title', 'woocommerce_template_loop_product_thumbnail', 10 );
+		// Close .img-wrap
+		add_action( 'woocommerce_before_shop_loop_item_title', array( $this, 'wrapper_close_div' ), 11 );
 		add_action( 'woocommerce_before_shop_loop_item_title', array( $this, 'wrapper_close_div' ), 14 );
 		add_action( 'woocommerce_before_shop_loop_item_title', array( $this, 'wrapper_close_div' ), 14 );
 
@@ -82,6 +80,7 @@ class Shop_Product extends Abstract_Shop_Product {
 	public function product_image_wrap() {
 		$product_classes = apply_filters( 'neve_wrapper_class', '' );
 		echo '<div class="nv-product-image ' . esc_attr( $product_classes ) . '">';
+		echo '<div class="img-wrap">';
 	}
 
 	/**
@@ -112,7 +111,9 @@ class Shop_Product extends Abstract_Shop_Product {
 		$classes .= ( $quick_view !== 'none' ? ' nv-quick-view-' . $quick_view : '' );
 		$classes .= ( $button_display !== 'none' ? ' nv-add-to-cart-' . $button_display : '' );
 		echo '<div class="nv-image-buttons ' . esc_attr( $classes ) . '">';
-		echo '<a href="' . esc_url( get_permalink() ) . '" class="nv-product-overlay-link" tabindex="0"></a>';
+		echo '<a href="' . esc_url( get_permalink() ) . '" class="nv-product-overlay-link" tabindex="0" aria-label="' . esc_html( get_the_title() ) . ' ' . __( 'Product page', 'neve' ) . '">';
+		echo '<span class="screen-reader-text">' . esc_html( get_the_title() ) . '</span>';
+		echo '</a>';
 		do_action( 'neve_image_buttons' );
 		echo '</div>';
 	}
@@ -279,7 +280,7 @@ class Shop_Product extends Abstract_Shop_Product {
 				function ( $value ) {
 					$text = get_theme_mod( 'neve_sale_tag_text' );
 
-					return str_replace( esc_html__( 'Sale!', 'neve' ), $text, $value );
+					return '<span class="onsale">' . esc_html( $text ) . '</span>';
 				}
 			);
 		}
