@@ -37,14 +37,14 @@ do_action( 'neve_before_primary_end' );
         </div>
         <div class="col-md-6 col-sm-12 col-12">
             <div class="row">
-                <div class="col-lg-7 col-md-12 col-sm-12 col-12">
+                <div class="col-lg-7 col-md-7 col-sm-12 col-12">
                     <span class="gb-f-j" style="display: block;">Join our email list for updates and promotions!</span>
 
                 </div>
-                <div class="col-lg-5 col-md-12 col-sm-12 col-12 ">
+                <div class="col-lg-5 col-md-5 col-sm-12 col-12 ">
                   <div class="klaviyo-form-HEqkjT"></div>
 
-                  
+
                 </div>
             </div>
         </div>
