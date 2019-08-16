@@ -795,10 +795,19 @@ html {
     border-radius: 5px;
     letter-spacing: 0.02em;
 }
-
-
-
-
+#button-holder li span {
+    text-align: left;
+    letter-spacing: .02em;
+    right: 2%;
+    display: block;
+    top: 16px;
+    font-size: 14px;
+    font-weight: 600;
+    position: absolute;
+    right: 10px;
+    color: #656565;
+    top: 15px;
+}
   .title-holder h1,
   .title-holder h1 b {
     line-height: 36px !important;
