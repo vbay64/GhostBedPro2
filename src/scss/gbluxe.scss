@@ -4782,10 +4782,6 @@ input[type=checkbox]:checked ~ .check {
   border: none;
 }
 
-input[type=checkbox]:checked ~ .check::before {
-  background: #fff;
-}
-
 input[type=checkbox]:checked ~ label {
   color: $gb-green;
 }
@@ -5650,22 +5646,6 @@ input[type=radio]:checked ~ .check::before {
 input[type=checkbox]:checked ~ .check {
   background: #1d75bb;
 }
-
-input[type=checkbox]:checked ~ .check::before {
-  border-radius: 1px;
-  display: block;
-  -webkit-mask: url("https://www.ghostbed.com/dist/images/check-alt.svg");
-  mask: url("https://www.ghostbed.com/dist/images/check-alt.svg");
-  -webkit-mask-size: cover;
-  mask-size: cover;
-  font-weight: 100;
-  padding: 10px;
-  background-color: white;
-  padding: 12px;
-  font-size: 16px;
-  font-family: $font-awesome-fam;
-}
-/*gbl LuxeBed Base on valeries Css Section Css end*/
 
 p#affirm-as-low-as {
   margin-bottom: 0;

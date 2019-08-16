@@ -3283,9 +3283,6 @@ body {
 input[type=checkbox]:checked ~ .check {
   border: none !important; }
 
-input[type=checkbox]:checked ~ .check::before {
-  background: #8BC34A; }
-
 input[type=checkbox]:checked ~ label {
   color: $gb-green; }
 
