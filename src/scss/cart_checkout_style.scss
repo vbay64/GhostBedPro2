@@ -355,6 +355,7 @@ checkout page csss
 ====================*/
 
 .page-id-14 {
+  .bundled_table_item .bundled_table_item_indent .remove, .bundled_table_item .bundled_table_item_indent .quantity{display: none!important;}
   td.product-name {
     text-align: left !important;
   }

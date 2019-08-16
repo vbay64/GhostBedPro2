@@ -1439,7 +1439,12 @@ a.anchor {
   color: $gb-green !important;
 }
 /*The ghoststory*/
-
+.page-id-42177{
+  article img {
+    max-width: 100% !important;
+    width: auto !important;
+}
+}
 .blog-timeline .th-timeline-line {
   height: 385%;
   top: auto !important;
