@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInit4bcb47d7ae2044972dd4f21a2c858164
+class ComposerStaticInit7593020a1e364dad8553734a05ad0b01
 {
     public static $files = array (
         'f8d67938f2acd4847c9f112049168b79' => __DIR__ . '/..' . '/codeinwp/ti-white-label/load.php',

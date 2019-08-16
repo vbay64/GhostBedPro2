@@ -55,7 +55,7 @@ class Dashboard {
 	public function __construct() {
 		$this->plugin_name   = apply_filters( 'ti_wl_plugin_name', NEVE_PRO_NAME );
 		$this->script_handle = NEVE_PRO_NAMESPACE . '-dashboard-app';
-		$this->rest_endpoint = NEVE_PRO_NAMESPACE . '/v1';
+		$this->rest_endpoint = NEVE_PRO_REST_NAMESPACE;
 		$this->rest_server   = new Rest_Server( $this->rest_endpoint );
 	}
 
@@ -65,7 +65,7 @@ class Dashboard {
 	public function init() {
 		add_action( 'admin_enqueue_scripts', array( $this, 'enqueue' ) );
 		add_filter( 'ti_about_config_filter', array( $this, 'add_neve_pro_addons_tab' ), 20 );
-		add_filter( 'ti_wl_agency_url', array( $this, 'update_contact_support_pro_link' ) );
+		add_filter( 'neve_contact_support_filter', array( $this, 'update_contact_support_pro_link' ) );
 	}
 
 	/**
@@ -180,7 +180,7 @@ class Dashboard {
 	private function get_options() {
 		$settings = new Settings();
 
-		return $settings->get_all();
+		return apply_filters( NEVE_PRO_NAMESPACE . '_dashboard_settings', $settings->get_all() );
 	}
 
 	/**

@@ -15,7 +15,7 @@
 
   .nv-product-image {
     &.zoom {
-      .woocommerce-loop-product__link {
+      .img-wrap {
         display: block;
         overflow: hidden;
       }
@@ -229,7 +229,12 @@
     &.nv-same-image-height {
       position: relative;
       max-width: 100%;
-
+      .img-wrap {
+        overflow: hidden;
+        display: block;
+        position: relative;
+        height: 100%;
+      }
       img {
         position: absolute;
         right: 0;
@@ -241,6 +246,12 @@
         object-fit: cover;
       }
     }
+  }
+}
+
+.nv-product-image {
+  img {
+    display: block;
   }
 }
 

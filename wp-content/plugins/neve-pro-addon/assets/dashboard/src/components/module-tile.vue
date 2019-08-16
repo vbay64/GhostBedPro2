@@ -21,6 +21,9 @@
 			<div class="info">
 				<p>{{moduleData.description}}</p>
 			</div>
+			<div v-if="moduleHaveSettings && !disabled && !moduleData.required_actions" class="settings">
+				<module-settings :module-data="moduleData.settingsForm" :module-slug="moduleSlug"></module-settings>
+			</div>
 		</div>
 		<footer class="tile__footer" v-if=" moduleData.links || moduleData.documentation  || moduleData.required_actions">
 			<p v-if="moduleData.required_actions && isModuleAvailable " class="required-actions" v-html="moduleData.required_actions" ></p>
@@ -37,6 +40,9 @@
 <script>
   /* global neveProData */
   /* jshint esversion: 6 */
+
+  import ModuleSettings from './module-settings.vue'
+
   export default {
     name: 'module-tile',
     data () {
@@ -61,15 +67,15 @@
       },
       isModuleAvailable () {
         return neveProData.license >= this.moduleData.availabilityLevel
+      },
+      moduleHaveSettings () {
+        return this.moduleData.settingsForm.length !== 0
       }
     },
     methods: {
       handleToggle ($event) {
         this.$store.commit('toggleModule', this.moduleSlug)
         this.$store.dispatch('saveOptions', this)
-      },
-      toggleLoading () {
-        this.$store.state.currentModuleChanging = this.moduleSlug
       },
       resetModule () {
         this.$store.commit('toggleModule', this.moduleSlug)
@@ -86,6 +92,9 @@
         required: true,
         default: null
       }
+    },
+    components: {
+      ModuleSettings
     }
   }
 </script>

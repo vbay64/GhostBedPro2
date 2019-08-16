@@ -42,8 +42,7 @@ do_action( 'neve_before_primary_end' );
 
                 </div>
                 <div class="col-lg-5 col-md-12 col-sm-12 col-12 ">
-                  <div class="klaviyo-form-HEqkjT"></div>
-                  <!--  <form id="email_signup" class="klaviyo_styling klaviyo_gdpr_embed_LIST_ID"
+                  <form id="email_signup" class="klaviyo_styling klaviyo_gdpr_embed_LIST_ID"
                         action="//manage.kmail-lists.com/subscriptions/subscribe" data-ajax-submit="//manage.kmail-
 						lists.com/ajax/subscriptions/subscribe" method="GET" target="_blank" novalidate="novalidate">
                         <input type="hidden" name="g" value="HrKRGA">
@@ -62,7 +61,7 @@ do_action( 'neve_before_primary_end' );
                         </div>
                         <div class="klaviyo_form_actions">
                         </div>
-                    </form>-->
+                    </form>
                 </div>
             </div>
         </div>

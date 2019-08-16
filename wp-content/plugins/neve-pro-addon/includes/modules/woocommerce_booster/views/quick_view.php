@@ -33,7 +33,7 @@ class Quick_View extends Abstract_Shop_Product {
 		}
 		add_filter( 'neve_wrapper_class', array( $this, 'add_to_cart_button_class' ) );
 		add_action( 'neve_image_buttons', array( $this, 'quick_view_button' ), 13 );
-		add_action( 'neve_before_footer_hook', array( $this, 'render_modal' ), 100 );
+		add_action( 'wp_footer', array( $this, 'render_modal' ), 100 );
 	}
 
 	/**
@@ -58,7 +58,7 @@ class Quick_View extends Abstract_Shop_Product {
 		global $product;
 		$quick_view_text = apply_filters( 'neve_quick_view_button_text', esc_html__( 'Quick view', 'neve' ) );
 		$quick_view      = get_theme_mod( 'neve_quick_view', 'none' );
-		echo '<a href="#quick-view-modal" class="nv-quick-view-product ' . esc_attr( $quick_view ) . '" data-pid="' . esc_attr( $product->get_id() ) . '">' . esc_html( $quick_view_text ) . '</a>';
+		echo '<a href="#" class="nv-quick-view-product ' . esc_attr( $quick_view ) . '" data-pid="' . esc_attr( $product->get_id() ) . '">' . esc_html( $quick_view_text ) . '</a>';
 	}
 
 	/**
@@ -68,10 +68,10 @@ class Quick_View extends Abstract_Shop_Product {
 		if ( ! is_woocommerce() && ! is_cart() ) {
 			return;
 		}
-		echo '<div id="quick-view-modal" class="nv-modal">';
+		echo '<div id="quick-view-modal" class="nv-modal" aria-modal="true">';
 		echo '<div class="nv-modal-overlay jsOverlay"></div>';
 		echo '<div class="nv-modal-container is-loading">';
-		echo '<button class="nv-modal-close jsModalClose">&#10005;</button>';
+		echo '<button class="nv-modal-close jsModalClose" aria-label="' . esc_html__( 'Close Quick View', 'neve' ) . '">&#10005;</button>';
 		echo '<div class="nv-modal-inner-content"></div>';
 		echo '<div class="nv-loader-wrap"><span class="nv-loader"></span></div>';
 		echo '</div>';

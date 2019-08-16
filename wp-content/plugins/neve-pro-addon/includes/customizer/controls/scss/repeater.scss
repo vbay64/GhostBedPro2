@@ -216,6 +216,7 @@
       position: relative;
       border-bottom: 1px solid #ccc;
       box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
       svg {
         position: absolute;
         left: 10px;
@@ -223,6 +224,7 @@
         top: 10px;
         fill: #ccc;
       }
+
       input {
         padding-left: 25px;
         width: 100%;
@@ -282,6 +284,15 @@
       border: 0;
       margin: 0;
     }
+  }
+}
+
+.nv--checkbox-field {
+  display: flex;
+  align-items: center;
+
+  input {
+    margin-left: auto;
   }
 }
 

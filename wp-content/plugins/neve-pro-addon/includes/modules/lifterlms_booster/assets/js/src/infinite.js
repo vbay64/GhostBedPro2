@@ -1,5 +1,6 @@
 /* global neveLifterBooster */
 import inView from "in-view";
+import axios from 'axios';
 
 let page = 2;
 
@@ -28,17 +29,9 @@ function get_more_courses() {
  * Request for more products.
  */
 function request_more_courses() {
-    let request = new XMLHttpRequest();
-    let listing = document.querySelector('.llms-course-list');
-    if (listing === null) {
-        listing = document.querySelector('.llms-membership-list');
-        if (listing === null) {
-            return;
-        }
-    }
-    let elem = document.querySelector('.load-more-courses');
+
     let requestUrl = neveLifterBooster.infiniteCoursesEndpoint + page + '/';
-    let query      = neveLifterBooster.infiniteScrollQuery;
+    let elem = document.querySelector('.load-more-courses');
     if (elem === null) {
         elem = document.querySelector('.load-more-memberships');
         if (elem === null) {
@@ -46,7 +39,6 @@ function request_more_courses() {
         }
         requestUrl = neveLifterBooster.infiniteMembershipsEndpoint + page + '/';
     }
-
     if (typeof wp.customize !== 'undefined') {
         requestUrl += '?customize_changeset_uuid=' + wp.customize.settings.changeset.uuid + '&customize_autosaved=on';
     }
@@ -54,29 +46,39 @@ function request_more_courses() {
         requestUrl += '&customize_preview_nonce=' + _wpCustomizeSettings.nonce.preview;
     }
 
-    request.open('POST', requestUrl, true);
-    request.setRequestHeader('X-WP-Nonce', neveLifterBooster.nonce);
-    request.setRequestHeader('Content-Type', 'application/json/x-www-form-urlencoded; charset=UTF-8');
+    let config = {
+        headers: {
+            'X-WP-Nonce': neveLifterBooster.nonce,
+            'Content-Type': 'application/json; charset=UTF-8',
+        }
+    };
+    let data = JSON.stringify( { query: neveLifterBooster.infiniteScrollQuery } );
+    let listing = document.querySelector('.llms-course-list');
+    if (listing === null) {
+        listing = document.querySelector('.llms-membership-list');
+        if (listing === null) {
+            return;
+        }
+    }
 
-    request.onload = function () {
-        let response = JSON.parse(this.response);
-        if (this.status >= 200 && this.status < 400) {
-            if (response === '') {
-                elem.parentNode.removeChild(elem);
-                return;
-            }
-            listing.innerHTML += response;
+    axios.post( requestUrl, data, config ).then( response => {
+        let data = response.data;
+
+        if( response.status === 204 ){
+            elem.parentNode.removeChild( elem );
+        }
+        if( response.status === 200 ){
+            listing.innerHTML += data.markup;
             page++;
             if (inView.is(elem)) {
                 request_more_courses();
             }
-        } else {
-            console.log(response);
         }
-    };
-    request.onerror = function () {
-    };
-    request.send(query);
+    }).catch( ( error ) => {
+        let response = error.response.data;
+        console.error( response.message );
+        elem.parentNode.removeChild( elem );
+    });
 }
 
 export {

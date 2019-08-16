@@ -27,13 +27,14 @@ final class Settings {
 	 * @var array
 	 */
 	private $settings_schema = array(
-		'modules_status' => array(
+		'modules_status'  => array(
 			'white_label'         => 'disabled',
 			'scroll_to_top'       => 'disabled',
 			'woocommerce_booster' => 'enabled',
 			'blog_pro'            => 'disabled',
 			'custom_layouts'      => 'disabled',
 		),
+		'modules_options' => array(),
 	);
 
 	/**
@@ -79,15 +80,22 @@ final class Settings {
 			return $update;
 		}
 
-		$options = $this->options;
 		foreach ( $value as $option_key => $option_value ) {
-			$options[ $option_key ] = $option_value;
+			/**
+			 * Do disable actions at module disable.
+			 */
+			$old_value = $this->options['modules_status'][ $option_key ];
+			if ( $old_value !== $option_value && $option_value === 'disabled' ) {
+				do_action( $option_key . '_disable_actions' );
+			}
+
+			/**
+			 * Update module status.
+			 */
+			$this->options['modules_status'][ $option_key ] = $option_value;
 		}
 
-		$update = update_option( $this->options_key, json_encode( $options ), false );
-		if ( $update ) {
-			$this->options = $options;
-		}
+		$update = update_option( $this->options_key, json_encode( $this->options ), false );
 
 		return $update;
 	}

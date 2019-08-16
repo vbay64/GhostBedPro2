@@ -1,8 +1,11 @@
+import axios from 'axios';
+
 function initializeCustomEditor() {
 	let NeveCustomEditor = {
 		init: function () {
 			this.cache();
 			this.bindEvents();
+            this.saveContent();
 		},
 		isGutenberg: function () {
 			return document.getElementById( 'editor' ) !== null;
@@ -57,7 +60,6 @@ function initializeCustomEditor() {
 					wp.data.dispatch('core/editor').editPost({ title: 'Custom layout #' + $('#post_ID').val() });
 				}
 			}
-			self.saveContent();
 		},
 
 
@@ -72,7 +74,7 @@ function initializeCustomEditor() {
 					};
 					postRequest( data ).then(
 						function ( response ) {
-							let mode = response.neve_editor_mode;
+							let mode = response.data.neve_editor_mode;
 							if ( mode === '0' ) {
 								self.cache.$switchModeButton.classList.add( 'button-primary' );
 								self.cache.$switchModeButton.querySelectorAll( '.neve-switch-mode-on' )[ 0 ].classList.add( 'hidden' );
@@ -114,21 +116,21 @@ function initializeCustomEditor() {
 					postRequest( data );
 				} );
 			} else {
-				wp.data.subscribe(function () {
-					let isSavingPost = wp.data.select('core/editor').isSavingPost();
-					let isAutosavingPost = wp.data.select('core/editor').isAutosavingPost();
-					let isPublishingPost = wp.data.select('core/editor').isPublishingPost();
-					if ( ( isPublishingPost || isSavingPost ) && !isAutosavingPost) {
-						if( typeof  self.cache.$codemirror === 'undefined' ){
-							return;
-						}
-						let editorValue = self.cache.$codemirror.getValue();
-						let data = {
-							'neve_editor_content': editorValue
-						};
-						postRequest( data );
-					}
-				});
+                wp.data.subscribe(lodash.debounce(() => {
+                    let isSavingPost = wp.data.select('core/editor').isSavingPost();
+                    let isAutosavingPost = wp.data.select('core/editor').isAutosavingPost();
+                    let isPublishingPost = wp.data.select('core/editor').isPublishingPost();
+                    if ( ( isPublishingPost || isSavingPost ) && !isAutosavingPost) {
+                        if( typeof  self.cache.$codemirror === 'undefined' ){
+                            return;
+                        }
+                        let editorValue = self.cache.$codemirror.getValue();
+                        let data = {
+                            'neve_editor_content': editorValue
+                        };
+                        postRequest( data );
+                    }
+                }));
 			}
 		}
 	};
@@ -141,28 +143,23 @@ function postRequest( data ) {
 	return new Promise(
 		function ( resolve, reject ) {
 			let requestUrl = neveCustomLayouts.customEditorEndpoint;
-			let request = new XMLHttpRequest();
-			request.open( 'POST', requestUrl, true );
-			request.setRequestHeader( 'X-WP-Nonce', neveCustomLayouts.nonce );
-			request.setRequestHeader( 'Content-Type', 'application/json; charset=UTF-8' );
-			request.onload = function () {
-
-				let response = JSON.parse( this.response );
-				if ( this.status >= 200 && this.status < 300 ) {
-					resolve( response );
-				} else {
-					reject(
-						{
-							status: this.status,
-							statusText: response.statusText
-						}
-					);
+			let config = {
+				headers: {
+					'X-WP-Nonce': neveCustomLayouts.nonce,
+					'Content-Type': 'application/json; charset=UTF-8',
 				}
-
 			};
-			request.onerror = function () {
-			};
-			request.send( JSON.stringify( data ) );
+			axios.post( requestUrl, JSON.stringify( data ), config ).then(response => {
+				resolve( response );
+			}).catch( error => {
+				let response = error.response.data;
+				reject(
+					{
+						status: this.status,
+						statusText: response.statusText
+					}
+				);
+			});
 		}
 	);
 }

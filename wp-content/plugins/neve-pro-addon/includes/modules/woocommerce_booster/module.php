@@ -117,7 +117,7 @@ class Module extends Abstract_Module {
 	 */
 	public function enqueue_scripts() {
 
-		wp_enqueue_style( 'neve-pro-addon-woo-booster', NEVE_PRO_INCLUDES_URL . 'modules/woocommerce_booster/assets/style.min.css', array(), apply_filters( 'neve_version_filter', NEVE_VERSION ) );
+		$this->rtl_enqueue_style( 'neve-pro-addon-woo-booster', NEVE_PRO_INCLUDES_URL . 'modules/woocommerce_booster/assets/style.min.css', array(), NEVE_PRO_VERSION );
 
 		wp_register_script( 'neve-pro-addon-woo-booster', NEVE_PRO_INCLUDES_URL . 'modules/woocommerce_booster/assets/js/script.js', array(), NEVE_PRO_VERSION );
 
@@ -132,9 +132,9 @@ class Module extends Abstract_Module {
 				'recentlyViewedStatus'     => $this->get_theme_mod_status( 'neve_enable_related_viewed' ),
 				'labelsAsPlaceholders'     => $this->get_theme_mod_status( 'neve_checkout_labels_placeholders' ),
 				'galleryLayout'            => $this->get_gallery_layout(),
-				'infiniteProductsEndpoint' => rest_url( '/products/v1/page/' ),
-				'modalContentEndpoint'     => rest_url( '/products/v1/post/' ),
-				'wishListEndpoint'         => rest_url( '/neve_pro/v1/wishlist' ),
+				'infiniteProductsEndpoint' => rest_url( NEVE_PRO_REST_NAMESPACE . '/products/page/' ),
+				'modalContentEndpoint'     => rest_url( NEVE_PRO_REST_NAMESPACE . '/products/post/' ),
+				'wishListEndpoint'         => rest_url( NEVE_PRO_REST_NAMESPACE . '/wishlist/' ),
 				'infiniteScrollQuery'      => json_encode( $wp_query->query ),
 				'nonce'                    => wp_create_nonce( 'wp_rest' ),
 				'i18n'                     => apply_filters(

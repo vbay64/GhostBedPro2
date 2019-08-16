@@ -31,7 +31,7 @@ class Repeater extends \WP_Customize_Control {
 	 *
 	 * @var string
 	 */
-	public $type = 'repeater';
+	public $type = 'neve-repeater';
 
 	/**
 	 * Default value.
@@ -161,9 +161,9 @@ class Repeater extends \WP_Customize_Control {
 	 * @param string $item_index the item index.
 	 */
 	private function render_field( $args, $id, $item_index = '' ) {
-		$field_type = $args['type'] ?: 'text';
+		$field_type = isset( $args['type'] ) ? $args['type'] : 'text';
 		echo '<div class="nv-repeater--field">';
-		if ( isset( $args['label'] ) ) {
+		if ( isset( $args['label'] ) && $args['type'] !== 'checkbox' ) {
 			echo '<label>' . esc_html( $args['label'] ) . '</label>';
 		}
 		switch ( $field_type ) {
@@ -176,6 +176,9 @@ class Repeater extends \WP_Customize_Control {
 			case 'icon':
 				$this->render_icon_field( $args, $id, $item_index );
 				break;
+			case 'checkbox':
+				$this->render_checkbox_field( $args, $id, $item_index );
+				break;
 			case 'text':
 			default:
 				$this->render_text_field( $args, $id, $item_index );
@@ -187,8 +190,8 @@ class Repeater extends \WP_Customize_Control {
 	/**
 	 * Render text field.
 	 *
-	 * @param array  $args Arguments for text field.
-	 * @param string $id The id for the select.
+	 * @param array  $args       Arguments for text field.
+	 * @param string $id         The id for the select.
 	 * @param string $item_index The item index.
 	 */
 	private function render_text_field( $args, $id, $item_index = '' ) {
@@ -199,8 +202,8 @@ class Repeater extends \WP_Customize_Control {
 	/**
 	 * Render color field.
 	 *
-	 * @param array  $args Arguments for color field.
-	 * @param string $id The id for the select.
+	 * @param array  $args       Arguments for color field.
+	 * @param string $id         The id for the select.
 	 * @param string $item_index The item index.
 	 */
 	private function render_color_field( $args, $id, $item_index = '' ) {
@@ -216,8 +219,8 @@ class Repeater extends \WP_Customize_Control {
 	/**
 	 * Render icon field.
 	 *
-	 * @param array  $args Arguments for the icon field.
-	 * @param string $id The id for the select.
+	 * @param array  $args       Arguments for the icon field.
+	 * @param string $id         The id for the select.
 	 * @param string $item_index The item index.
 	 */
 	private function render_icon_field( $args, $id, $item_index = '' ) {
@@ -241,7 +244,8 @@ class Repeater extends \WP_Customize_Control {
 				foreach ( $icons as $id => $icon ) {
 					$class = $field_value === $id ? 'class="selected"' : '';
 					?>
-					<a href="#" title="<?php echo esc_attr( $id ); ?>" data-icon="<?php echo esc_attr( $id ); ?>" <?php echo wp_kses_post( $class ); ?>>
+					<a href="#" title="<?php echo esc_attr( $id ); ?>"
+							data-icon="<?php echo esc_attr( $id ); ?>" <?php echo wp_kses_post( $class ); ?>>
 						<?php echo neve_kses_svg( $icon ); // WPCS: XSS OK. ?>
 					</a>
 					<?php
@@ -258,8 +262,9 @@ class Repeater extends \WP_Customize_Control {
 	 *
 	 * @since   1.0.0
 	 * @access  private
-	 * @param array  $args Arguments for select.
-	 * @param string $id The id for the select.
+	 *
+	 * @param array  $args       Arguments for select.
+	 * @param string $id         The id for the select.
 	 * @param string $item_index The item index.
 	 */
 	private function render_select_field( $args, $id, $item_index = '' ) {
@@ -276,6 +281,28 @@ class Repeater extends \WP_Customize_Control {
 				}
 				?>
 			</select>
+		</div>
+		<?php
+	}
+
+	/**
+	 * Render the checkbox field.
+	 *
+	 * @since   1.0.0
+	 * @access  private
+	 *
+	 * @param array  $args       Arguments for checkbox.
+	 * @param string $id         The id for the checkbox.
+	 * @param string $item_index The item index.
+	 */
+	private function render_checkbox_field( $args, $id, $item_index = '' ) {
+		$field_value = isset( $this->value[ $item_index ][ $id ] ) ? $this->value[ $item_index ][ $id ] : true;
+		?>
+		<div class="nv--checkbox-field">
+			<label for="<?php echo esc_attr( $id ); ?>"><?php echo esc_html( $args['label'] ); ?></label>
+			<input type="checkbox" class="has-value"
+				<?php checked( $field_value ); ?> data-key="<?php echo esc_attr( $id ); ?>"
+					name="<?php echo esc_attr( $id ); ?>"/>
 		</div>
 		<?php
 	}

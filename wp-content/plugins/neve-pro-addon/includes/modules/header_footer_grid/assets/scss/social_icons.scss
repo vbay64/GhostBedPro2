@@ -4,6 +4,7 @@
   flex-direction: row;
   flex-wrap: wrap;
   li:not(:first-child) {
+    /*rtl:remove*/
       margin-left: 10px;
     }
   a {
@@ -19,4 +20,12 @@
     }
   }
 }
+
+/*rtl:begin:ignore*/
+body.rtl {
+  li:not(:last-child) {
+    margin-left: 10px;
+  }
+}
+/*rtl:end:ignore*/
 
