@@ -79,6 +79,7 @@ a#main_add_to_cart_1:hover {
   font-size: 18px;
   font-weight: 300;
   max-width: 100% !important;
+  color:#404040 !important;
 }
 
 #bundle_bab p,
@@ -414,6 +415,7 @@ div#bundle_icons img {
   font-family: $font-awesome-fam;
   color: $gb-green;
   margin-right: 10px;
+  font-weight: 600;
 }
 /* == GhostBed The Luxe Bundles Css End == */
 /* == GhostBed bundel Testimonial Global Css == */
@@ -467,6 +469,7 @@ div#bundle_icons img {
   font-family: $font-awesome-fam;
   color: $gb-green;
   margin-right: 10px;
+  font-weight: 600;
 }
 /* == GhostBed The Head-to-toe Bundles Css End == */
 /* == The GhostBed Comfort Bundles Css == */
@@ -487,7 +490,7 @@ div#bundle_icons img {
   font-family: $font-awesome-fam;
   color: $gb-green;
   margin-right: 10px;
-  font-weight: 900;
+  font-weight: 600;
 }
 /* == The GhostBed Comfort Bundles Css End == */
 /* == The GhostBed Bundles Css == */
@@ -506,7 +509,7 @@ div#bundle_icons img {
 #bundle_the_ghostbed li:before {
   content: "\f058";
   font-family: $font-awesome-fam;
-  font-weight: 900;
+  font-weight: 600;
   color: $gb-green;
   margin-right: 10px;
 }
