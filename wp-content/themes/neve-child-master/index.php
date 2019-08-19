@@ -177,10 +177,12 @@ get_header();
 			<div class="section" id="marc-journey">
 				<div class="row">
 					<div class="col-lg-7 col-md-12 offset-lg-5">
+						<div class="row">
 						<div class="col-12">
 							<h2 class="mc-j-title">Get to Know GhostBed's Founder, Marc Werner</h2>
 							<p class="mc-j-subtitle">"We just make a much better product than most of our competitors"</p>
 						</div>
+					</div>
 						<div class="row">
 						<div class="col-md-4 col-sm-4"><a data-fancybox="gallery" href="https://vimeo.com/339146291">
 							<picture>
