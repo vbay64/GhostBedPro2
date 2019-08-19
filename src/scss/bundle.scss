@@ -79,7 +79,7 @@ a#main_add_to_cart_1:hover {
   font-size: 18px;
   font-weight: 300;
   max-width: 100% !important;
-  color:#404040 !important;
+  color:#404040;
 }
 
 #bundle_bab p,
@@ -268,7 +268,7 @@ span.pay-text {
   display: inline;
   margin-bottom: 0;
   letter-spacing: 0.02em;
-  color: #1d75bb;
+  color: #1d75bb !important;
 }
 
 .custom-dropdown-b select {
