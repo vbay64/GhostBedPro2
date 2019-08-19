@@ -176,7 +176,7 @@ get_header();
 
 			<div class="section" id="marc-journey">
 				<div class="row">
-					<div class="col-lg-7 col-md-12 offset-lg-5">
+					<div class="col-lg-7 offset-lg-5">
 						<div class="row">
 						<div class="col-12">
 							<h2 class="mc-j-title">Get to Know GhostBed's Founder, Marc Werner</h2>
