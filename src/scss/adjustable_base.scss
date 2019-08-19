@@ -1,18 +1,16 @@
 @import 'variables.scss';
 
-.paged-id-28997 {
-  #leading p {
-    padding: 40px !important;
-  }
 
-  #out-of-bed .col-md-3 li {
-    color: #fff !important;
-  }
-
-  #how-to h2{
-    font-size: 54px !important;
-  }
+.page-id-28997 #out-of-bed .col-md-3 li {
+    color: #fff;
 }
+.page-id-28997 #how-to h2{
+  font-size: 54px !important;
+}
+.page-id-28997 #leading p {
+  padding: 40px !important;
+}
+
 /*Webp*/
 
 .webp .gb_adjustable_bed_page [aria-label="Page dot 1"] {
