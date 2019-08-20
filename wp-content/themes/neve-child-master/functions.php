@@ -790,3 +790,153 @@ Icon after order placements button added 7/25/2019 at 10:45am
 /* **********************************************************************************************
 End for above
 ************************************************************************************************/
+
+
+		add_action( 'woocommerce_order_status_pending_to_processing_notification', 'wc_cheque_payment_method_email_notification', 10, 1 );
+		add_action( 'woocommerce_order_status_failed_to_processing_notification', 'wc_cheque_payment_method_email_notification', 10, 1 );
+
+function wc_cheque_payment_method_email_notification( $order_id ) {
+    if ( ! $order_id ) return;
+
+    $order = wc_get_order( $order_id );
+
+$order->template_html  = 'emails/admin-new-order.php';
+		    $order->template_plain = 'emails/plain/admin-new-order.php';
+
+    $user_complete_name_and_email = $order->get_billing_first_name() . ' ' . $order->get_billing_last_name() . ' <' . $order->get_billing_email() . '>';
+    $to = $user_complete_name_and_email;
+
+    // ==> Complete here with the Shop name and email <==
+    $headers = 'From: GhostBed <customerservice@ghostbed.com>' . "\r\n";
+    $shipping_address = getShipping ($order) ;
+    $billing_address = getBilling ($order) ;
+
+global $woocommerce;
+$amount2 = preg_replace( "/[^0-9,.]/", "", $woocommerce->cart->total );
+
+//code from here on down is used to send email for billing shipping mismatch DONT TOUCH
+add_filter('wp_mail_content_type', function( $content_type ) {
+            return 'text/html';
+});
+    // Sending a custom email when both addresses match CHANGE LATER TESTING FOR NOW
+if ( get_post_meta($order->get_id(), '_payment_method', true) == 'authorize_net_aim' )
+{
+if ($shipping_address !== NULL && $billing_address !== NULL && $billing_address !== "")
+{
+    	if ( $shipping_address !== $billing_address )
+    	{
+        		$subject = 'Your GhostBed Order #'.$order_id. ': Proof of ID Required For Processing';
+        		$message = <<<HTML
+<html dir='ltr'>
+    <head>
+        <meta http-equiv='Content-Type' content='text/html; charset=UTF-8'> <title>GhostBed Order - Proof of ID Required For Processing</title>
+    </head>
+
+    <body leftmargin='0' marginwidth='0' topmargin='0' marginheight='0' offset='0'>
+        <div id='wrapper' dir='ltr' style='background-color: #ffffff; margin: 0; padding: 70px 0 70px 0; -webkit-text-size-adjust: none !important; width: 100%;'>
+            <table border='0' cellpadding='0' cellspacing='0' height='100%' width='100%'><tr>
+            <td align='center' valign='top'>
+                <div id='template_header_image'> </div>
+                <table border='0' cellpadding='0' cellspacing='0' width='600' id='template_container' style='box-shadow: 0 1px 4px rgba(0,0,0,0.1) !important; background-color: #ffffff; border: 1px solid #e5e5e5; border-radius: 3px !important;'>
+                <tr>
+                 <td align='center' valign='top'>
+                 <!-- Header -->
+                 <table border='0' cellpadding='0' cellspacing='0' width='600' id='template_header' style='background-color: #71bc41; border-radius: 3px 3px 0 0 !important; color: #ffffff; border-bottom: 0; font-weight: bold; line-height: 100%; vertical-align: middle; font-family: 'Helvetica Neue', Helvetica, Roboto, Arial, sans-serif;'>
+                 <tr>
+                 <td id='header_wrapper' style='padding: 16px 38px; display: block;'>
+                 <img style='width:25%;background:white;border:1px solid black;height:auto;float:left;  padding:7px;'src='https://www.ghostbed.com/images/GhostBed-Black-Logo.png'/>
+                 <br>
+                 <br>
+                 <br>
+                 <br>
+                 <h1 style='color: #ffffff; font-family: 'Helvetica Neue', Helvetica, Roboto, Arial, sans-serif; font-size: 25px; font-weight: 300; line-height: 150%; margin: 0; text-align: center; text-shadow: 0 1px 0 #8dc967; -webkit-font-smoothing: antialiased;'>
+
+                 Billing / Shipping Address Mismatch
+                 </h1>
+                 </td>
+                 </tr>
+                 </table> <!-- End Header -->
+                 </td>
+                 </tr>
+                 <tr>
+                 <td align='center' valign='top'>
+                 <!-- Body -->
+                 <table border='0' cellpadding='0' cellspacing='0' width='600' id='template_body'>
+                     <tr>
+                         <td valign='top' id='body_content' style='background-color: #ffffff;'> <!-- Content -->
+                             <table border='0' cellpadding='20' cellspacing='0' width='100%'>
+                                 <tr>
+                                     <td valign='top' style='padding: 48px;'>
+                                         <div id='body_content_inner' style='color: #737373; font-family: 'Helvetica Neue', Helvetica, Roboto, Arial, sans-serif; font-size: 14px; line-height: 150%; text-align: left;'>
+                                             <p style='margin: 0 0 16px;'>Hello, <br><br>
+
+                                                We apologize for this delay in processing your order. Internet fraud has been rising at an alarming rate and we are committed to doing what we can to protect our customers. Due to the shipping address on your order being different from the billing address for your credit card, we feel it necessary to request further proof of identity before shipping your order. <br> <br>
+
+                                                We need a picture of your Driver’s License or State ID, credit card used for this purchase and the customer service phone number from the back of the card. Please ensure the last 4 digits of the credit card are visible. Some will need to show the back of the card for this.  Please cover the rest of the card number with your ID.<br><br>
+
+                                                <strong>See Example:<br><br>
+
+                                                <img src="http://www.ghostbed.com/images/SampleProof.jpg" /><br><br>
+
+												<span style='background-color: #f00; color: #FFF; padding: 3px 6px;text-align:center;display:block;width:100%'>URGENT</span><br>
+                                                <span style='font-weight:600;color:red;'>Thank you for your purchase.  Your order is currently on hold and will not ship until we can validate your billing information.  We will hold your order up to 7-days and if your billing ID is not received and if we are unable to clear your order for shipping, your order will be canceled and your account refunded.</span><br><br>
+
+                                                Simply reply to this e-mail with your proof attached or <br>
+                                                Text to <b>954-371-2004</b> (please include your order#) or <br>
+                                                E-mail to <b>Customerservice@Ghostbed.com</b><br><br>
+
+                                                Thank you for your immediate attention to this issue.
+                                            </p>
+
+
+
+                                         </div>
+                                     </td>
+                                 </tr>
+                             </table>
+                         <!-- End Content -->
+                          </td>
+                      </tr>
+                  </table> <!-- End Body -->
+                  </td>
+                  </tr>
+                  <tr>
+                  <td align='center' valign='top'>
+
+                  <!-- Footer -->
+                  <table border='0' cellpadding='10' cellspacing='0' width='600' id='template_footer'><tr> <td valign='top' style='padding: 0; -webkit-border-radius: 6px;'> <table border='0' cellpadding='10' cellspacing='0' width='100%'><tr> <td colspan='2' valign='middle' id='credit' style='padding: 0 48px 48px 48px; -webkit-border-radius: 6px; border: 0; color: #aad78d; font-family: Arial; font-size: 12px; line-height: 125%; text-align: center;'> <p>© 2019 GhostBed<br> 7143 West Broward Blvd. Plantation, FL 33317<br> Tel: 855-855-4499</p> </td> </tr></table> </td> </tr></table> <!-- End Footer --> </td> </tr> </table>
+
+              </td>
+
+         </div>
+    </body>
+</html>
+HTML;
+			wp_mail($to, $subject, $message, $headers);
+			$order->add_order_note( "Fraud email has been sent to customer." );
+    	}
+
+}
+}
+
+}
+
+function getShipping ($order) {
+
+     return
+        $order->get_shipping_address_1() . ', ' .
+        $order->get_shipping_address_2() . ' ' .
+        $order->get_shipping_city()      . ', ' .
+        $order->get_shipping_state()     . ' ' .
+        $order->get_shipping_postcode();
+}
+
+function getBilling ($order) {
+
+   return
+        $order->get_billing_address_1() . ', ' .
+        $order->get_billing_address_2() . ' ' .
+        $order->get_billing_city()      . ', ' .
+        $order->get_billing_state()     . ' ' .
+        $order->get_billing_postcode();
+}

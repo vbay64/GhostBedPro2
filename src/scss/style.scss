@@ -778,6 +778,9 @@ html {
   font-weight: 400 !important;
 }
 @media (max-width: 991px) {
+
+  .buffer h3:first-of-type {font-size:23px !important;}
+  .buffer h3:nth-of-type(2) {font-size:20px !important;}
   .marc_prodvideo_subtext {font-size: 20px;}
 
   .marc_prodvideo_title {
