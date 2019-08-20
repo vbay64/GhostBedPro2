@@ -174,8 +174,8 @@ div#gbl_risk-free h3 {
 
 @media (max-width: 991px) {
   .spirited-edge .row .col-md-6:nth-of-type(2) img {
-    width: 450px;
-    max-width: 100% !important; }
+    width: 100%;
+    max-width: 360px; }
   #gbl_101-rate ul {
     margin: 0 auto;
     margin-top: 30px; }
@@ -216,6 +216,8 @@ div#gbl_risk-free h3 {
     margin: 0 auto;
     text-align: center; }
   .gbl_sc_title {
+    font-size: 30px !important;
+    padding-bottom: 15px !important;
     line-height: 1.4 !important; }
   #gbl_coolest {
     height: 600px; }
