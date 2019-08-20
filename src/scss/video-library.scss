@@ -221,6 +221,9 @@ div#gb_vl_main_header .gb_vl_video_discription p {
     font-size: 1em; } }
 
 @media (max-width: 768px) {
+  .page-id-42163 .hidden-m {
+    display: none!important;
+}
   .fancybox-content {
     position: relative;
     padding-bottom: 56.25% !important;
