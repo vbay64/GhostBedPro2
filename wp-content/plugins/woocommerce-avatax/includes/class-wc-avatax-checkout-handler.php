@@ -249,17 +249,35 @@ class WC_AvaTax_Checkout_Handler {
 					$cart->set_subtotal_tax( $cart->get_subtotal_tax() + (float) $line['tax'] );
 					$cart->set_cart_contents_tax( $cart->get_cart_contents_tax() + (float) $line['tax'] );
 					$cart->set_total_tax( $cart->get_total_tax() + (float) $line['tax'] );
+					if (WC()->session->get('chosen_payment_method') == 'zibby'){
+						//$cart->add_fee("plugin test name total taxes", 300, true, '');
+						$cart->set_total_tax( 0 );
+						$cart->set_cart_contents_tax( 0 );
+						$cart->set_subtotal_tax( 0 );
+					}
 				} else {
 					$cart->subtotal  = $subtotal;
 					$cart->tax_total += $line['tax'];
+					if (WC()->session->get('chosen_payment_method') == 'zibby'){
+						//$cart->add_fee("plugin test name total taxes", 300, true, '');
+						$cart->subtotal  = $subtotal;
+						$cart->tax_total = 0;
+					}
 				}
 			}
 		}
 
 		if ( Framework\SV_WC_Plugin_Compatibility::is_wc_version_gte( '3.2' ) ) {
 			$cart->set_cart_contents_taxes( $cart_taxes );
+			if (WC()->session->get('chosen_payment_method') == 'zibby'){
+				//$cart->add_fee("plugin test name total taxes", 300, true, '');
+				$cart->set_cart_contents_taxes( 0 );
+			}
 		} else {
 			$cart->taxes = $cart_taxes;
+			if (WC()->session->get('chosen_payment_method') == 'zibby'){
+				$cart->taxes = 0;
+			}
 		}
 	}
 
@@ -392,6 +410,10 @@ class WC_AvaTax_Checkout_Handler {
 		if ( Framework\SV_WC_Plugin_Compatibility::is_wc_version_gte( '3.2' ) ) {
 			$cart->set_shipping_taxes( $cart_shipping_taxes );
 			$cart->set_total_tax( $cart->get_total_tax() + $shipping_tax_total );
+			if (WC()->session->get('chosen_payment_method') == 'zibby'){
+				//$cart->add_fee("plugin test name total taxes", 300, true, '');
+				$cart->set_total_tax( 0 );
+			}
 		} else {
 			$cart->shipping_taxes = $cart_shipping_taxes;
 		}
@@ -400,6 +422,11 @@ class WC_AvaTax_Checkout_Handler {
 
 		$cart->total += array_sum( $shipping_taxes );
 		$cart->shipping_tax_total = array_sum( $cart_shipping_taxes );
+		if (WC()->session->get('chosen_payment_method') == 'zibby'){
+			//$cart->add_fee("plugin test name total taxes", 300, true, '');
+			$cart->set_total_tax( 0 );
+			$cart->shipping_tax_total = 0;
+		}
 	}
 
 
