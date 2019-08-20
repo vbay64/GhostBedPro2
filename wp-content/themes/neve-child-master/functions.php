@@ -940,3 +940,64 @@ function getBilling ($order) {
         $order->get_billing_state()     . ' ' .
         $order->get_billing_postcode();
 }
+
+
+/**
+		 * WooCommerce Extra Feature
+		 * --------------------------
+		 *
+		 * Add custom fee to cart automatically
+		 * Based on the state, apply the appropriate recycling state fee
+		 *
+		 *
+		 */
+		function woo_add_cart_fee($order_id) {
+			global $woocommerce;
+			// Add additional states in the future
+			//connecticut and virginia
+			//
+			//
+			//
+			//
+			//
+			//
+			$hasmat = FALSE ;
+			$qty = 0 ;
+			$chosen_payment_method = WC()->session->get('chosen_payment_method');
+			foreach( $woocommerce->cart->get_cart() as $cart_item )
+			{
+    			//$product_id = $cart_item['product_id'];
+				if($cart_item['product_id'] == 90 || $cart_item['product_id'] == 83 || $cart_item['product_id'] == 118 || $cart_item['product_id'] == 146 ||
+				   $cart_item['product_id'] == 132 || $cart_item['product_id'] == 104 || $cart_item['product_id'] == 168 || $cart_item['product_id'] == 170 ||
+				   $cart_item['product_id'] == 171 || $cart_item['product_id'] == 172 || $cart_item['product_id'] == 173 || $cart_item['product_id'] == 174 ||
+				   $cart_item['product_id'] == 220 || $cart_item['product_id'] == 222 || $cart_item['product_id'] == 223 || $cart_item['product_id'] == 224 ||
+				   $cart_item['product_id'] == 225 || $cart_item['product_id'] == 226 || $cart_item['product_id'] == 266 || $cart_item['product_id'] == 267 ||
+				   $cart_item['product_id'] == 268 || $cart_item['product_id'] == 269 || $cart_item['product_id'] == 270 || $cart_item['product_id'] == 271 ||
+				   $cart_item['product_id'] == 97 || $cart_item['product_id'] == 76 || $cart_item['product_id'] == 125 || $cart_item['product_id'] == 153 ||
+					 $cart_item['product_id'] == 139 || $cart_item['product_id'] == 111 || $cart_item['product_id'] == 175 || $cart_item['product_id'] == 177)
+				{
+					$hasmat = TRUE ;
+					$qty = $qty + $cart_item['quantity'];
+					//break;
+				}
+			}
+
+			$state = $woocommerce->customer->get_shipping_state();
+
+			$html = htmlspecialchars('?');
+
+			if ($hasmat == TRUE && $qty > 0 && $chosen_payment_method!='zibby')
+			{
+				if ($state == 'CA') {
+					$woocommerce->cart->add_fee( __($state . ' Recycle Fee', 'woocommerce'), ($qty)*10.50 );
+				}
+				else if ($state == 'CT') {
+					$woocommerce->cart->add_fee( __($state . ' Recycle Fee', 'woocommerce'), ($qty)*9.00 );
+				}
+				else if ($state == 'RI') {
+					$woocommerce->cart->add_fee( __($state . ' Recycle Fee', 'woocommerce'), ($qty)*16.00 );
+				}
+			}
+
+		}
+		add_action( 'woocommerce_cart_calculate_fees', 'woo_add_cart_fee' );
