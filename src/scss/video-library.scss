@@ -4,18 +4,43 @@
 
 
 // Custom Media Query Variables
-.page-id-42163 .wrapper {
-    margin-top: 0px !important;
-    min-height: auto !important;
+
+.page-id-42163{
+  .col-md-4 p:first-of-type, .max-w div:nth-of-type(2) p:last-of-type{
+    font-weight: 400;
+        font-size: 16px;
+  }
+  .wrapper {
+      margin-top: 0px !important;
+      min-height: auto !important;
+  }
+  .max-w div:nth-of-type(2) p:last-of-type {
+      position: unset !important;
+      left: 16px;
+      top: 59px;
+      font-weight: inherit;
+      margin-bottom: 0;
+      display: block;
+      text-align: left;
+      color: $gb-black !important;
+      margin:0;
+  }
+  .nav {
+    display: block !important;
+  }
+  .hidden-m {
+    display: block!important;
+}
+#adjustable_base, #foundation{
+  padding: 200px;
+}
 }
 .row {
     margin: 0 auto!important;
     -webkit-box-pack: start !important;
     justify-content: initial !important;
 }
-.nav {
-  display: block;
-}
+
 #gb_vl_review .dropdown-menu{
   background: none !important;
       border: none;
@@ -31,16 +56,6 @@
 }
 h2#dLabel {
     -webkit-appearance: none;
-}
-.page-id-42163 .max-w div:nth-of-type(2) p:last-of-type {
-    position: unset !important;
-    left: 16px;
-    top: 59px;
-    font-weight: inherit;
-    margin-bottom: 0;
-    display: block;
-    text-align: left;
-    color: $gb-black !important;
 }
 
 .btn {
@@ -160,11 +175,14 @@ div#gb_vl_main_header .gb_vl_video_discription p {
   cursor: pointer;
   display: none; }
 
-#gb_vl_review .dropdown-menu {
-  right: 12px;
-  width: 170px;
-  left: unset !important;
-right: 30px !important; }
+  #gb_vl_review .dropdown-menu {
+      right: 12px;
+      width: 180px;
+      left: unset!important;
+      right: 27px!important;
+      height: 305px;
+      top: 9px !important;
+  }
 
 #gb_vl_review .dropdown-menu .nav li {
   text-align: right; }
@@ -192,6 +210,9 @@ right: 30px !important; }
   border-radius: 1px 0px 0 0; }
 
 @media (min-width: 768px) {
+  .hidden-m {
+    display: none!important;
+}
   #gb_vl_filter .col-sm-3 {
     width: 25% !important; } }
 
