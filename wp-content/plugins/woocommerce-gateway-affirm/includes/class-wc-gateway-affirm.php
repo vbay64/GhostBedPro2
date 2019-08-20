@@ -909,6 +909,7 @@ class WC_Gateway_Affirm extends WC_Payment_Gateway {
 			'tax_amount'      => $total_tax,
 			'shipping_amount' => $total_shipping,
 			'total'           => $total,
+			'order_id'		  => $order_id,
 		);
 
 		$old_wc = version_compare( WC_VERSION, '3.0', '<' );
@@ -975,7 +976,7 @@ class WC_Gateway_Affirm extends WC_Payment_Gateway {
 			$display_name = $item['name'];
 			$sku = '';
 			$unit_price = 0;
-			$qty = array_key_exists( 'qty', $item ) ? intval( $item['qty'] ) : 1;
+			$qty = $item->get_quantity();
 			$item_image_url = wc_placeholder_img_src();
 			$item_url = '';
 			$leasable = false;
@@ -1140,6 +1141,11 @@ class WC_Gateway_Affirm extends WC_Payment_Gateway {
 	        $order->remove_item($product_id);
 	        $order->add_product($product , $item_quantity);
 	    }
+
+		foreach( $order->get_used_coupons() as $coupon_name ){
+        $order->remove_coupon($coupon_name);
+        $order->apply_coupon($coupon_name);
+		}
 
 	    //removes all fees from cart
 	    foreach ($order->get_items('fee') as $fee){
