@@ -1,4 +1,0 @@
-<?php
-// Pegasaas Accelerator
-
-?>
