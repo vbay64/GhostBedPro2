@@ -1,0 +1,4 @@
+2019-08-15 23:11:40 GMT+0000 (INFO): Updated redirects table STATUS column type to TINYINT.
+2019-08-15 23:11:40 GMT+0000 (INFO): Updating collation from latin1_swedish_ci to utf8mb4_unicode_520_ci
+2019-08-15 23:11:41 GMT+0000 (INFO): deleteOldRedirectsCron. Old captured URLs removed: 0, Old automatic redirects removed: 0, Old manual redirects removed: 0, Old log lines removed: 0, New log size: 0MB, Duplicate rows deleted: 0, Debug file size limited: false, Admin email notification option turned off., Permlink cache rows updated: 350, User initiated: false
+2019-08-16 13:15:19 GMT+0000 (INFO): deleteOldRedirectsCron. Old captured URLs removed: 0, Old automatic redirects removed: 0, Old manual redirects removed: 0, Old log lines removed: 0, New log size: 0.01MB, Duplicate rows deleted: 0, Debug file size limited: false, Admin email notification option turned off., Permlink cache rows updated: 0, User initiated: false
