@@ -201,11 +201,12 @@ div#gbl_risk-free h3 {
     margin: 40px auto;
     width: 100%; }
   #gbl_price_size .row {
-    float: none !important;
-    margin: 0px auto;
-    display: inline-block;
+    float: none!important;
+    margin: 0 auto !important;
+    /* display: block; */
     text-align: center;
-    width: auto; }
+    width: 100%;
+    text-align: center;}
   #gbl_staycool img {
     margin-bottom: 20px;
     width: 420px;
