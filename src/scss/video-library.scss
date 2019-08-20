@@ -176,13 +176,14 @@ div#gb_vl_main_header .gb_vl_video_discription p {
   display: none; }
 
   #gb_vl_review .dropdown-menu {
-      right: 12px;
-      width: 180px;
-      left: unset!important;
-      right: 27px!important;
-      height: 305px;
-      top: 9px !important;
-  }
+    right: 12px;
+    width: 177px;
+    left: unset!important;
+    right: 27px!important;
+    height: 295px;
+    top: 9px!important;
+    border: none !important;
+}
 
 #gb_vl_review .dropdown-menu .nav li {
   text-align: right; }
@@ -237,7 +238,7 @@ div#gb_vl_main_header .gb_vl_video_discription p {
     width: 100% !important;
     height: 100% !important; }
   .btn {
-    font-size: 15px; }
+    font-size: 12px; }
   h1.gb_vl_header_title {
     font-size: 3em;
     text-align: center; }
@@ -319,10 +320,13 @@ box-shadow: 0 6px 12px rgba(0, 0, 0, .175);
   .gb_vl_video_discription {
     margin-top: 10px; }
   .gb_vl_video_discription p {
-    font-size: 14px; } }
+    font-size: 14px; }
+    .btn {
+      font-size: 10px; }
+   }
 
 @media (max-width: 320px) {
   #gb_vl_main_header {
     padding: 70px 0; }
   .btn {
-    font-size: 8.5px; } }
+    font-size: 6.5px; } }
