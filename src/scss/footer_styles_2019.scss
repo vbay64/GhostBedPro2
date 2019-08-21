@@ -15,9 +15,8 @@
 }
 
 .gb_ffl {
-    font-size: 50px;
-    font-weight: 200;
-    letter-spacing: .05em;
+  font-size: 26px;
+  font-weight: 200;
 }
 
 .row.footer-bot {
@@ -44,7 +43,12 @@
 }
 
 .footer-top .col-md-6.col-sm-12.col-12:first-child {
-    border-right: solid 1px #9E9E9E;
+    border-right: 1px solid #9e9e9e;
+    justify-content: center;
+    align-items: baseline;
+    margin-top: auto;
+    margin-bottom: auto;
+    vertical-align: -webkit-baseline-middle;
 }
 
 .gb-f-j {
@@ -189,11 +193,11 @@
 }
 
 .gb-f-smedia {
-    display: inline-block !important;
-    padding: 10px 10px 0 0;
-    font-size: 50px;
-    font-weight: 100;
-    color: #fff;
+  display: inline-block!important;
+  padding: 10px 10px 0 0;
+  font-size: 40px;
+  font-weight: 100;
+  color: #fff;
 }
 
 #chat-section h3 {
@@ -462,7 +466,7 @@ input#k_id_email {
         font-size: 40px;
     }
     .gb_ffl {
-        font-size: 40px;
+        font-size: 30px;
     }
     .gb-f-j {
         font-size: 1.1em;
@@ -516,9 +520,6 @@ input#k_id_email {
 }
 
 @media (max-width: 991px) {
-    #gb-footer {
-        margin-top: 10px;
-    }
     #gb-footer .col-md-4.col-sm-12 {
         margin-bottom: 20px;
     }
@@ -617,9 +618,6 @@ input#k_id_email {
 }
 
 @media (max-width: 577px) {
-    #gb-footer {
-        margin-top: 20px;
-    }
     .adjst {
         margin-top: 0;
     }
