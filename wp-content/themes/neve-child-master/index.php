@@ -54,7 +54,7 @@ get_header();
 		            width: auto !important;
 		            filter: drop-shadow(0 0 25px #ffffff) brightness(97%) contrast(106%);
 		        }
-						#compare-mattresses .col-md-4:first-child, #compare-mattresses .col-md-4:nth-child(2) {border:none !important;}
+						/* #compare-mattresses .col-md-4:first-child, #compare-mattresses .col-md-4:nth-child(2) {border:none !important;} */
 		    </style>
 
 
