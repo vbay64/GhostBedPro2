@@ -47,20 +47,23 @@
   article {
     border: none !important;
   }
+
   #ult-comfort div:first-of-type {
     background-color: #f6f6f6;
-}
-#ult-comfort div:first-of-type ul {
+  }
+
+  #ult-comfort div:first-of-type ul {
     max-width: 900px;
     margin: 0 auto;
     text-align: left;
-}
-#ult-comfort div:first-of-type ul li {
+  }
+
+  #ult-comfort div:first-of-type ul li {
     display: inline-block;
     padding: 17px;
     text-align: right;
     font-size: 23px;
-}
+  }
 }
 
 #compare-mattresses .col-md-4:first-child,
