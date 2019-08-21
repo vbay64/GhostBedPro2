@@ -95,7 +95,7 @@ do_action( 'neve_before_primary_end' );
                                 <a href="/mattress/ghostbed-flex/" title="GhostBed Flex Mattress">GhostBed Flex</a>
                             </li>
                             <li>
-                                <a href="/mattress/ghostbed-3d-matrix/" title="GhostBed Flex Mattress">GhostBed 3d Matrix</a>
+                                <a href="/mattress/ghostbed-3d-matrix/" title="GhostBed Flex Mattress">GhostBed 3D Matrix</a>
                                 <span style="font-size: 12px;position: absolute;color: #76bd1d;font-weight: 700;line-height:1;">NEW</span>
                             </li>
                             <li>

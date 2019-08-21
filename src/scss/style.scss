@@ -1233,7 +1233,67 @@ li#menu-item-42880 {
   max-width: 1200px;
   text-align: left;
 }
-
+.edu-greenbord {
+    background-color: #f7f8fa;
+    text-align: center;
+    padding: 10px;
+}
+.education-border {
+    border-top: 3px solid #77bd1e;
+    background-color: #f7f8fa;
+    text-align: center;
+    padding: 10px;
+}
+.education-lscore {
+    display: inline-block;
+    width: 49%;
+    color: #77bd1e;
+    border-right: 1px solid #ccc;
+    vertical-align: middle;
+}
+.education-bigscore {
+    font-size: 40px !important;
+}
+.education-brand {
+    margin: 0 !important;
+    font-weight: 700 !important;
+    font-size: 20px;
+    text-align: center;
+}
+p.warranty-txt {
+    text-align: center;
+}
+h2.edu-score {
+    font-size: 36px;
+}
+.edu-pcat {
+    margin: 0;
+    font-weight: bold;
+    font-size: 20px;
+}
+.edu-greencut {
+    display: inline-block;
+    width: 49%;
+    color: #77bd1e;
+    border-right: 1px solid #ccc;
+    vertical-align: middle;
+}
+.edu-rcat {
+    display: inline-block;
+    width: 49%;
+    color: #77bd1e;
+    vertical-align: middle;
+}
+.education-rscore {
+    display: inline-block;
+    width: 49%;
+    color: #77bd1e;
+    vertical-align: middle;
+}
+.education-tscore {
+    text-align: center;
+    border: 1px solid #dddddd !important;
+}
 ul.educatelinks li {
   list-style: disc !important;
   line-height: 1em !important;
@@ -1247,7 +1307,7 @@ ul.educatelinks li {
 }
 
 .education-body {
-  padding: 30px 0;
+  padding: 0px 0;
 }
 
 .education_white_background:last-child {
