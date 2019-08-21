@@ -1,62 +1,120 @@
 @import 'variables.scss';
-@import 'fonts.scss';
-// Converted Variables
-
-
+@import 'fonts.scss'; // Converted Variables
 // Custom Media Query Variables
-.webp .page-id-34453 .test-container {
-    background: url(/dist/images/HERO.webp);
-}
-.no-webp .page-id-34453 .test-container {
-    background: url(/dist/images/HERO.jpg);
 
+.webp .page-id-34453 .test-container {
+  background: url("/dist/images/HERO.webp");
 }
-.page-id-34453 .title-holder {
+
+.no-webp .page-id-34453 .test-container {
+  background: url("/dist/images/HERO.jpg");
+}
+
+.page-id-34453 {
+  .title-holder {
     color: #fff;
-}
-.page-id-34453 .title-holder p {
+  }
+
+  .title-holder p {
     color: #fff;
+    font-weight: 300 !important;
+    font-size: 25px;
+  }
+
+  th.hidex {
+    background: #fff !important;
+  }
+
+  article .bg-blue,
+  article .bg-purple {
+    border-left: 2px solid #ccc !important;
+    border-right: 2px solid #ccc !important;
+  }
+
+  #gb_vs article,
+  #ult-comfort article {
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    position: relative;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 60px auto;
+    outline: 0;
+    border-top: none !important;
+  }
+
+  article {
+    border: none !important;
+  }
+  #ult-comfort div:first-of-type {
+    background-color: #f6f6f6;
 }
-#compare-mattresses .col-md-4:first-child, #compare-mattresses .col-md-4:nth-child(2) {
-  border-right: 1px solid #d6d6d6; }
+#ult-comfort div:first-of-type ul {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: left;
+}
+#ult-comfort div:first-of-type ul li {
+    display: inline-block;
+    padding: 17px;
+    text-align: right;
+    font-size: 23px;
+}
+}
+
+#compare-mattresses .col-md-4:first-child,
+#compare-mattresses .col-md-4:nth-child(2) {
+  border-right: 1px solid #d6d6d6;
+}
 
 #compare-mattresses .col-md-4 img {
   width: 364px;
   margin: 40px auto;
   text-align: center;
-  display: block; }
+  display: block;
+}
 
-#compare-mattresses.whygb .col-md-4 a {position:inherit !important;}
+#compare-mattresses.whygb .col-md-4 a {
+  position: inherit !important;
+}
 
 #bones-section .col-md-8 {
-  text-align: left; }
+  text-align: left;
+}
 
 #bones-section .col-md-8 h3:nth-of-type(2) {
   border-top: 1px solid #e2e2e2;
-  padding-top: 20px; }
+  padding-top: 20px;
+}
 
 #bones-section .col-md-4 img {
-  width: 350px; }
+  width: 350px;
+}
 
 #bones-section .row {
   max-width: 1250px;
-  margin: 0 auto; }
+  margin: 0 auto;
+}
 
 #bones-section p {
   padding: 20px 0;
   margin: 0;
   font-weight: 100;
-  font-size: 21px; }
+  font-size: 21px;
+}
 
 #compare-mattresses .col-md-4 {
   border: 15px solid #ffffff;
-  box-shadow: none; }
+  box-shadow: none;
+}
+
 #compare-mattresses ul {
   list-style-type: none;
-  margin: 0 auto;
-  margin-top: 16px;
+  margin: 16px auto 0;
   text-align: left;
-  max-width: 545px; }
+  max-width: 545px;
+}
 
 #compare-mattresses li b:first-child {
   position: absolute;
@@ -64,23 +122,29 @@
   font-size: 36px;
   left: -25px;
   top: 3px;
-  font-weight: 900; }
+  font-weight: 900;
+}
 
 #compare-mattresses li {
   position: relative;
-  margin-bottom: 25px; }
+  margin-bottom: 25px;
+}
 
 article {
-  border-top: 1px solid #dcdcdc; }
+  border-top: 1px solid #dcdcdc;
+}
 
 #industry-critics {
-  background: #f6f6f6; }
+  background: #f6f6f6;
+}
 
 #industry-critics .row {
-  position: relative; }
+  position: relative;
+}
 
 #rated-one {
-  background-color: #f6f6f6; }
+  background-color: #f6f6f6;
+}
 
 #rated-one > div {
   padding-top: 50px;
@@ -88,32 +152,38 @@ article {
   max-width: 75%;
   margin: 0 auto;
   padding-top: 50px;
-  margin-bottom: 40px; }
+  margin-bottom: 40px;
+}
 
 #rated-one img {
   width: auto;
-  height: 100px; }
+  height: 100px;
+}
 
 #awards .col-md-6:first-of-type img {
   width: 300px;
-  height: auto; }
+  height: auto;
+}
 
 #awards .col-md-6:nth-of-type(2) img {
   width: 380px;
-  height: auto; }
+  height: auto;
+}
 
 #awards .row {
   max-width: 1300px;
-  margin: 0 auto; }
+  margin: 0 auto;
+}
 
 #awards .col-md-6:nth-of-type(2) {
-  text-align: left; }
-
+  text-align: left;
+}
 /* DIRTY Responsive pricing table CSS */
 /*
 - make mobile switch sticky
 */
-article article, article article {
+article article,
+article article {
   width: 100%;
   max-width: 1000px;
   height: auto;
@@ -121,27 +191,35 @@ article article, article article {
   box-sizing: border-box;
   padding: 0;
   margin: 60px auto;
-  outline: 0; }
+  outline: 0;
+}
 
-article ul, article article ul {
+article article ul,
+article ul {
   display: flex;
-  top: 0px;
+  top: 0;
   margin: 0 auto;
   z-index: 10;
   padding-bottom: 14px;
   width: auto;
-  max-width: 100%; }
+  max-width: 100%;
+}
 
-article li, article article li {
+article article li,
+article li {
   list-style: none;
   max-width: 100%;
   flex: 1;
-  width: auto; }
+  width: auto;
+}
 
-article li:last-child, article article li:last-child {
-  border-right: 1px solid #DDD; }
+article article li:last-child,
+article li:last-child {
+  border-right: 1px solid #DDD;
+}
 
-article button, article button {
+article button,
+article button {
   width: 100%;
   border: 1px solid #DDD;
   border-right: 0;
@@ -154,150 +232,216 @@ article button, article button {
   white-space: nowrap;
   display: inline-block;
   height: 85px;
-  color: #999; }
+  color: #999;
+}
 
-article li.active button, article li.active button {
+article li.active button,
+article li.active button {
   background: #F5F5F5;
-  color: $gb-black; }
+  color: $gb-black;
+}
 
 article table {
   border-collapse: collapse;
   table-layout: fixed;
   width: 100%;
-  margin:0 auto; }
+  margin: 0 auto;
+}
 
-article th, article th {
+article th,
+article th {
   background: #F5F5F5;
-  display: none; }
+  display: none;
+}
 
-article td, article th, article td, article th {
+article td,
+article td,
+article th,
+article th {
   height: 53px;
-  vertical-align: middle; }
+  vertical-align: middle;
+}
 
-article td, article th, article td, article th {
+article td,
+article td,
+article th,
+article th {
   border: 2px solid #DDD;
   padding: 2px;
-  empty-cells: show;     text-align: center !important;}
+  empty-cells: show;
+  text-align: center !important;
+}
 
-article td, article th, article td, article th {
-  text-align: left; }
+article td,
+article td,
+article th,
+article th {
+  text-align: left;
+}
 
-article td + td, artcle th + th {
+artcle th + th,
+article td + td {
   text-align: center;
-  display: none; }
+  display: none;
+}
 
-article td.default, article td.default {
-  display: table-cell;}
+article td.default,
+article td.default {
+  display: table-cell;
+}
 
-article .bg-purple, article .bg-purple {
-  border-top: 10px solid #31c863; }
+article .bg-purple,
+article .bg-purple {
+  border-top: 10px solid #31c863;
+}
 
-article .bg-blue, article .bg-blue {
-  border-top: 10px solid #cccccc; }
+article .bg-blue,
+article .bg-blue {
+  border-top: 10px solid #cccccc;
+}
 
 .sep {
   background: #F5F5F5;
-  font-weight: bold; }
+  font-weight: bold;
+}
 
 .txt-l {
   font-size: 19px;
-  font-weight: bold; }
+  font-weight: bold;
+}
 
 .txt-x {
   font-size: 18px;
-  font-weight: bold; }
+  font-weight: bold;
+}
 
 .txt-top {
   position: relative;
-  top: 0px;
+  top: 0;
   left: -2px;
-  font-size: 22px; }
+  font-size: 22px;
+}
 
 .tick {
   font-size: 40px;
-  color: #31c863; }
+  color: #31c863;
+}
 
 .no-tick {
   font-size: 40px;
-  color: #d0011b; }
+  color: #d0011b;
+}
 
 .hidex {
   border: 0 !important;
-  background: none !important; }
-
+  background: none !important;
+}
 @media (min-width: 640px) {
-  article ul, article article ul {
-    display: none; }
-  article td, article th, article td, article th {
-    display: table-cell !important; }
-  article td, article th, article td, article th {
-    width: 330px; }
-  article td + td, article th + th, article td + td, article th + th {
-    width: auto; } }
+  article article ul,
+  article ul {
+    display: none;
+  }
 
-article tr td:first-child, article tr td:first-child {
+  article td,
+  article td,
+  article th,
+  article th {
+    display: table-cell !important;
+  }
+
+  article td,
+  article td,
+  article th,
+  article th {
+    width: 330px;
+  }
+
+  article td + td,
+  article td + td,
+  article th + th,
+  article th + th {
+    width: auto;
+  }
+}
+
+article tr td:first-child,
+article tr td:first-child {
   background: #f6f6f6;
   padding-left: 17px;
-  font-weight: bold; }
+  font-weight: bold;
+}
 
 #customer-service {
-  background-color: #ffffff; }
+  background-color: #ffffff;
+}
 
 #customer-service span {
   font-size: 18px;
   display: block;
   color: $gb-green;
-  font-weight: 900; }
+  font-weight: 900;
+}
 
 #customer-service .col-md-6:nth-of-type(2) p:first-child {
   font-size: 25px;
-  font-weight: 400; }
+  font-weight: 400;
+}
 
 .banner {
   background: linear-gradient(to top, #3d9bdf, #2adce8);
-  position: relative; }
+  position: relative;
+}
 
 .banner > div {
   text-align: left;
   max-width: 1000px;
   margin: 0 auto;
-  padding: 0 20px; }
+  padding: 0 20px;
+}
 
 article img {
   max-width: 788px;
-  width: 100%; }
+  width: 100%;
+}
 
 .section h3 b {
   color: #00dfec;
   font-size: 30px;
   line-height: 1.2;
   font-weight: 600;
-  margin: 0; }
+  margin: 0;
+}
 
 article h3 {
-  margin-bottom: 78px; }
+  margin-bottom: 78px;
+}
 
 article div:first-of-type {
-  background-color: #f6f6f6; }
+  background-color: #f6f6f6;
+}
 
 article div:first-of-type ul li {
   display: inline-block;
   padding: 8px;
   text-align: right;
-  font-size: 19px;}
+  font-size: 19px;
+}
 
 article div:first-of-type ul {
   max-width: 900px;
   margin: 0 auto;
-  text-align: left; }
+  text-align: left;
+}
 
 article .col-md-6:nth-of-type(2) {
-  border-radius: 5px; }
+  border-radius: 5px;
+}
 
 article .col-md-6:nth-of-type(2) ul {
   text-align: left;
   margin-left: 67px;
-  line-height: 0.43em; }
+  line-height: 0.43em;
+}
 
 article .col-md-6:nth-of-type(2) ul li {
   display: list-item;
@@ -307,7 +451,7 @@ article .col-md-6:nth-of-type(2) ul li {
   text-align: left;
   padding-left: 0;
   margin-left: 0;
-list-style: disc;
+  list-style: disc;
 }
 
 article .col-md-6:nth-of-type(2) > div {
@@ -317,7 +461,8 @@ article .col-md-6:nth-of-type(2) > div {
   padding-top: 30px;
   vertical-align: middle;
   height: auto;
-  width: 100%; }
+  width: 100%;
+}
 
 article .col-md-6:nth-of-type(2) > div p {
   text-align: left;
@@ -325,15 +470,17 @@ article .col-md-6:nth-of-type(2) > div p {
   font-size: 20px;
   font-weight: 600;
   letter-spacing: 0.02em;
-  color: #ffffff; }
+  color: #ffffff;
+}
 
 article .col-md-6:nth-of-type(2) > div ul {
-  line-height: 1; }
+  line-height: 1;
+}
 
 article .row {
-  margin: 0 auto;
-  margin-top: 55px;
-  max-width: 1400px; }
+  margin: 55px auto 0;
+  max-width: 1400px;
+}
 
 article .col-md-6:first-of-type li {
   display: inline-block;
@@ -341,10 +488,12 @@ article .col-md-6:first-of-type li {
   text-align: left;
   font-size: 16px;
   line-height: 1.2em;
-  padding-left: 0; }
+  padding-left: 0;
+}
 
 article .col-md-6:first-of-type {
-  text-align: left; }
+  text-align: left;
+}
 
 article .col-md-6:first-of-type li:before {
   font-family: $font-awesome-fam;
@@ -354,81 +503,95 @@ article .col-md-6:first-of-type li:before {
   padding-right: 10px;
   margin-left: -45px;
   position: relative;
-  content: "\f058"; }
+  content: "\f058";
+}
 
 #affirm {
   background: #f6f6f6;
   margin: 0 auto;
-  padding: 55px 15px; }
+  padding: 55px 15px;
+}
 
 #affirm a img {
   display: block;
   width: 300px;
-  margin: 0 auto;
-  margin-top: -37px; }
+  margin: -37px auto 0;
+}
 
 #affirm p {
   font-size: 27px;
   margin-top: -22px;
-  display: block; }
+  display: block;
+}
 
 #affirm ul {
   margin: 0 auto;
-  display: inline-block; }
+  display: inline-block;
+}
 
 #affirm li {
   text-align: left;
-  display: block; }
+  display: block;
+}
 
 #affirm li:first-of-type {
-  margin-bottom: 48px; }
+  margin-bottom: 48px;
+}
 
 #affirm li img {
   width: 111px;
-  margin-right: 25px; }
+  margin-right: 25px;
+}
 
 #affirm li span {
   max-width: 600px;
   display: inline-block;
   font-size: 20px;
   vertical-align: middle;
-  line-height: 1.4; }
+  line-height: 1.4;
+}
 
 #cs .row {
   max-width: 1500px;
-  margin: 0 auto; }
+  margin: 0 auto;
+}
 
 #cs .row p {
   text-align: left;
   font-weight: 400;
   margin-top: 10px;
   font-size: 16px;
-  line-height: 1.4; }
+  line-height: 1.4;
+}
 
 .freesheets {
   margin-bottom: 5px;
   padding-top: 8px;
   letter-spacing: 0.04em;
   font-weight: 600;
-  color: $gb-green; }
+  color: $gb-green;
+}
 
 .mobile-text {
-  display: none; }
+  display: none;
+}
 
 .mobile {
-  display: none; }
+  display: none;
+}
 
 #extra {
   position: absolute;
   width: 317px;
   right: -65px;
   top: 36px;
-  z-index: 9; }
+  z-index: 9;
+}
 
 .glyphicon {
   top: -5px !important;
-  right: 9px !important; }
-
+  right: 9px !important;
+}
 @media (max-width: 560px) {
   .mobile {
     position: relative;
@@ -437,10 +600,13 @@ article .col-md-6:first-of-type li:before {
     padding: 0 !important;
     max-width: fit-content !important;
     width: 120%;
-    margin: 0 auto; } }
+    margin: 0 auto;
+  }
+}
 
 .glyphicon-plus:before {
-  color: #2a8dc0; }
+  color: #2a8dc0;
+}
 
 p.faq-answer {
   word-spacing: 2.2px;
@@ -452,7 +618,8 @@ p.faq-answer {
   letter-spacing: 0.04em;
   color: #585858;
   padding-bottom: 10px;
-  border-radius: 10px; }
+  border-radius: 10px;
+}
 
 .faq-question {
   font-weight: 600 !important;
@@ -463,13 +630,16 @@ p.faq-answer {
   color: #5f5f5f;
   display: block;
   line-height: 45px;
-  letter-spacing: 0.065em; }
+  letter-spacing: 0.065em;
+}
 
 .faq-question {
-  color: #2d2d2d; }
+  color: #2d2d2d;
+}
 
 .woocommerce a.added_to_cart {
-  display: block !important; }
+  display: block !important;
+}
 
 .woocommerce a.button {
   background-color: #FF9800 !important;
@@ -478,151 +648,208 @@ p.faq-answer {
   letter-spacing: 0.04em !important;
   font-size: 20px !important;
   margin-top: 20px !important;
-  text-transform: capitalize; }
+  text-transform: capitalize;
+}
 
 .col-lg-12 {
-  text-align: center; }
-
+  text-align: center;
+}
 /********** Eric Mac, ericmac.com - GhostBed Mattress Comparison **********/
 section {
-  padding: 4em 0; }
-
+  padding: 4em 0;
+}
 /********** text colors and sizes**********/
 .text-gray {
-  color: #4c4c4c; }
+  color: #4c4c4c;
+}
 
 .text-lt-gray {
-  color: #b7b7b7; }
+  color: #b7b7b7;
+}
 
 .text-white {
-  color: #ffffff; }
+  color: #ffffff;
+}
 
 .text-green {
-  color: $gb-green; }
+  color: $gb-green;
+}
 
 .text-lt-blue {
-  color: $gb-subtitle-blue; }
+  color: $gb-subtitle-blue;
+}
 
 .text-lg {
-  font-size: 4vw; }
+  font-size: 4vw;
+}
 
 .text-md {
-  font-size: 2vw; }
+  font-size: 2vw;
+}
 
 .text-sm {
-  font-size: 1vw; }
+  font-size: 1vw;
+}
 
-h1, h2, h3, h4 {
-  line-height: 1; }
-
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1;
+}
 /**********masthead**********/
 section.masthead h1 {
   font-weight: 400;
   line-height: 1;
-  color: #4c4c4c; }
+  color: #4c4c4c;
+}
 
 section.masthead h5 {
   font-weight: 100;
   line-height: 1;
   color: #4c4c4c;
-  margin-top: 50px; }
+  margin-top: 50px;
+}
 
 section.masthead span {
-  font-size: inherit; }
+  font-size: inherit;
+}
 
 .bed-title h3 {
   font-size: 27px;
-  text-align:center;
+  text-align: center;
   font-weight: 700;
-  color: $gb-green; }
+  color: $gb-green;
+}
 
 .bed-title h4 {
   font-size: 28px;
   font-weight: 500;
-  color: #4c4c4c; }
+  color: #4c4c4c;
+}
 
 .bed-title p {
   font-size: 18px;
-  font-weight: 300 !important; }
+  font-weight: 300 !important;
+}
 
 span.bed-price {
   font-size: 19px !important;
   font-weight: 700;
   text-decoration: line-through;
-  color: #a2a2a2; }
+  color: #a2a2a2;
+}
 
 span.bed-price-discount {
   font-size: 23px !important;
   font-weight: 700;
-  color: $gb-green; }
-
+  color: $gb-green;
+}
 @media (max-width: 480px) {
   .row {
-    margin-bottom: 0; } }
-
+    margin-bottom: 0;
+  }
+}
 @media (max-width: 376px) {
   .container-fluid {
     padding-right: 0;
-    padding-left: 0; }
+    padding-left: 0;
+  }
+
   .bed-title h3 {
-    font-size: 28px; }
+    font-size: 28px;
+  }
+
   .bed-title h4 {
-    font-size: 20px; }
+    font-size: 20px;
+  }
+
   section.masthead h5 {
     margin-top: 100px;
-    font-size: 20px; } }
-
+    font-size: 20px;
+  }
+}
 @media (min-width: 480px) {
   section.masthead h1 {
-    font-size: 48px; }
-  section.masthead h2 {
-    font-size: 30px; }
-  section.masthead h5 {
-    font-size: 18px; } }
+    font-size: 48px;
+  }
 
+  section.masthead h2 {
+    font-size: 30px;
+  }
+
+  section.masthead h5 {
+    font-size: 18px;
+  }
+}
 @media (min-width: 768px) {
   .container-fluid {
     padding-right: 15px;
-    padding-left: 15px; }
-  section.masthead h1 {
-    font-size: 50px; }
-  section.masthead h2 {
-    font-size: 28px; }
-  section.masthead h5 {
-    font-size: 20px; } }
+    padding-left: 15px;
+  }
 
+  section.masthead h1 {
+    font-size: 50px;
+  }
+
+  section.masthead h2 {
+    font-size: 28px;
+  }
+
+  section.masthead h5 {
+    font-size: 20px;
+  }
+}
 @media (min-width: 992px) {
   section.masthead h1 {
-    font-size: 52px; }
-  section.masthead h2 {
-    font-size: 32px; }
-  section.masthead h5 {
-    font-size: 22px; } }
+    font-size: 52px;
+  }
 
+  section.masthead h2 {
+    font-size: 32px;
+  }
+
+  section.masthead h5 {
+    font-size: 22px;
+  }
+}
 @media (min-width: 1028px) {
   section.masthead h1 {
-    font-size: 72px; }
-  section.masthead h2 {
-    font-size: 38px; }
-  section.masthead h5 {
-    font-size: 28px; }
-  .vrule {
-    border-right: #b7b7b7 1px solid; }
-  .vrule-b {
-    border-left: #b7b7b7 1px solid; } }
+    font-size: 72px;
+  }
 
+  section.masthead h2 {
+    font-size: 38px;
+  }
+
+  section.masthead h5 {
+    font-size: 28px;
+  }
+
+  .vrule {
+    border-right: #b7b7b7 1px solid;
+  }
+
+  .vrule-b {
+    border-left: #b7b7b7 1px solid;
+  }
+}
 @media (max-width: 1198px) and (min-width: 992px) {
   .vrule-c {
-    border-right: #b7b7b7 1px solid; } }
-
+    border-right: #b7b7b7 1px solid;
+  }
+}
 /**********Select bed menu and button**********/
 @media (min-width: 1366px) {
   .select-bed-wrap {
     width: 50%;
-    margin: auto; } }
+    margin: auto;
+  }
+}
 
 .select-bed {
-  margin: 20px 0; }
+  margin: 20px 0;
+}
 
 a.btn-order {
   padding: 12px 0;
@@ -632,178 +859,213 @@ a.btn-order {
   color: #fff;
   font-weight: 700;
   font-size: 20px;
-  margin-top: 20px; }
+  margin-top: 20px;
+}
 
 a.btn-order:hover {
-  background: #75eaf2; }
+  background: #75eaf2;
+}
 
 .product-link {
-  margin-top: 10px; }
+  margin-top: 10px;
+}
 
 .product-link a {
-  color: $gb-subtitle-blue; }
-
+  color: $gb-subtitle-blue;
+}
 /**********diagram comparision**********/
 @media (min-width: 1366px) {
   .diagram-compare {
-    padding: 10px 70px; } }
+    padding: 10px 70px;
+  }
+}
 
 .diagram-compare {
-  margin-top: 75px; }
+  margin-top: 75px;
+}
 
 .diagram-compare p {
   line-height: 1;
   margin: 0;
-  font-weight: 100; }
+  font-weight: 100;
+}
 
 .diagram-compare img {
   padding: 10px 40px;
-  margin: 0 auto; }
+  margin: 0 auto;
+}
 
 .row-50-up {
-  margin-top: -50px; }
-
+  margin-top: -50px;
+}
 /**********Section Testimonials - all**********/
 section.testimonials {
   background: #3d9adf;
   background: linear-gradient(27deg, #3d9adf 0%, #3aaade 51%, #1cdbe8 100%);
-  color: #fff; }
+  color: #fff;
+}
 
 section.testimonials .row {
-  margin-bottom: 0; }
+  margin-bottom: 0;
+}
 
 section.testimonials h1 {
-  font-weight: 100; }
+  font-weight: 100;
+}
 
 section.testimonials p {
   font-weight: 400;
   font-size: 24px;
   margin: 20px 0;
   line-height: 1;
-  color: white; }
-
+  color: white;
+}
 @media (max-width: 376px) {
   section.testimonials p {
-    font-size: 18px; } }
-
+    font-size: 18px;
+  }
+}
 @media (min-width: 576px) {
   section.testimonials h1 {
-    font-size: 32px; }
+    font-size: 32px;
+  }
   /*section.testimonials p {
 			font-size: 18px;
 		}*/
   .hidden-lg {
     padding-bottom: 20px;
-    margin-bottom: 20px; } }
-
+    margin-bottom: 20px;
+  }
+}
 @media (min-width: 768px) {
   section.testimonials h1 {
-    font-size: 32px; } }
-
+    font-size: 32px;
+  }
+}
 @media (min-width: 992px) {
   section.testimonials h1 {
-    font-size: 42px; } }
-
+    font-size: 42px;
+  }
+}
 @media (min-width: 1024px) {
   section.testimonials h1 {
-    font-size: 52px; } }
+    font-size: 52px;
+  }
+}
 
 .fa-star {
   color: #e6e641;
   font-size: 80%;
   margin-top: -5px;
-  -webkit-text-stroke: 1px #fff; }
-
+  -webkit-text-stroke: 1px #fff;
+}
 /**********Section In Common**********/
 section.in-common h1 {
   font-size: 52px;
   margin: 50px 0;
-  font-weight: 500; }
+  font-weight: 500;
+}
 
 section.in-common span {
-  font-size: inherit; }
+  font-size: inherit;
+}
 
 section.in-common img {
   width: 188px;
   margin: 0 auto;
   display: block;
-  text-align: center; }
-
+  text-align: center;
+}
 @media (max-width: 375px) {
   section.in-common h1 {
     font-size: 32px;
     margin: 0;
-    font-weight: 500; }
+    font-weight: 500;
+  }
+
   section.in-common img {
-    width: 150px; } }
+    width: 150px;
+  }
+}
 
 section.in-common p {
   font-size: 22px;
-  font-weight: 100; }
-
+  font-weight: 100;
+}
 /**********Section You Should Choose - list styles**********/
 ol {
   list-style: none;
   color: $gb-subtitle-blue;
   text-align: left;
   margin: 0;
-  padding: 0; }
+  padding: 0;
+}
 
 ol li {
   font-size: 28pt;
   font-weight: 700;
   position: relative;
   margin-bottom: 20px;
-  border-bottom: #ccc 1px solid; }
+  border-bottom: #ccc 1px solid;
+}
 
 li p {
   font-size: 14pt;
   font-weight: 100;
   color: #555;
-  padding-left: 40px; }
-
+  padding-left: 40px;
+}
 /**********Section Compare Text**********/
 section.compare-text {
   background: #f4f4f4;
-  padding-top: 100px; }
-
+  padding-top: 100px;
+}
 @media (min-width: 992px) {
   .row-eq-height {
     display: -webkit-box;
     display: -webkit-flex;
     display: -ms-flexbox;
-    display: flex; } }
-
+    display: flex;
+  }
+}
 @media (max-width: 376px) {
   .mar-bottom-50 {
-    margin-bottom: 0px; }
+    margin-bottom: 0;
+  }
+
   section.compare-text {
-    padding-top: 30px; } }
+    padding-top: 30px;
+  }
+}
 
 .mar-bottom-50 {
-  margin-bottom: 50px; }
-
+  margin-bottom: 50px;
+}
 /**********Section Still Undecided**********/
 section.still-undecided h1 {
   font-size: 62px;
   font-weight: 100;
   color: #4c4c4c;
-  margin: 50px 0 100px 0; }
+  margin: 50px 0 100px;
+}
 
 section.still-undecided h2 {
   font-size: 46px;
   font-weight: 100;
   color: #4c4c4c;
-  margin: 50px 0 0 0;
-  padding-bottom: 53px; }
-
+  margin: 50px 0 0;
+  padding-bottom: 53px;
+}
 @media (max-width: 376px) {
   section.still-undecided h1 {
     font-size: 42px;
-    margin: 0 0 50px 0; }
-  section.still-undecided h2 {
-    font-size: 20px !important; } }
+    margin: 0 0 50px;
+  }
 
+  section.still-undecided h2 {
+    font-size: 20px !important;
+  }
+}
 /********** ul list styles **********/
 ul.list-b {
   list-style: none !important;
@@ -818,53 +1080,64 @@ ul.list-b {
 
 ul.list-b li {
   position: relative;
-  margin-bottom: 60px !important; }
+  margin-bottom: 60px !important;
+}
 
 .list-b li p {
   font-size: 16pt;
   font-weight: 100;
   color: #555;
-  padding-left: 90px; }
+  padding-left: 90px;
+}
 
 span.ul-lg {
   position: absolute;
-  margin-top: -12px; }
+  margin-top: -12px;
+}
 
 span.ul-lg img {
-  width: 80px; }
+  width: 80px;
+}
 
 .spacing-2 {
-  padding-top: 142px; }
+  padding-top: 142px;
+}
 
 .spacing-3 {
-  padding-top: 85px; }
+  padding-top: 85px;
+}
 
-  .page-id-34453 .custom-dropdown-b {
-      width: auto !important;
-  }
+.page-id-34453 .custom-dropdown-b {
+  width: auto !important;
+}
 @media (max-width: 1024px) {
   .spacing-2 {
-    padding-top: 0px;
-    padding-bottom: 30px; }
-  .spacing-3 {
-    padding-top: 0px;
-    padding-bottom: 30px; } }
+    padding-top: 0;
+    padding-bottom: 30px;
+  }
 
+  .spacing-3 {
+    padding-top: 0;
+    padding-bottom: 30px;
+  }
+}
 /**********Section Sleep Safely**********/
 section.sleep-safely {
   color: #fff;
-  font-weight: 100; }
+  font-weight: 100;
+}
 
 section.sleep-safely h2:first-of-type {
   font-weight: 100;
   font-size: 72px;
-  margin-top: 100px; }
+  margin-top: 100px;
+}
 
 section.sleep-safely h2 {
   font-weight: 100;
   font-size: 28px;
-  margin-bottom: 30px; }
-
+  margin-bottom: 30px;
+}
 @media (min-width: 992px) {
   div.circle {
     width: 60em;
@@ -874,50 +1147,59 @@ section.sleep-safely h2 {
     background: linear-gradient(27deg, #5daa30 0%, #88c759 100%);
     border: 4px solid #fff;
     box-shadow: 0 0 0 5px #5daa30;
-    margin: auto; } }
+    margin: auto;
+  }
+}
 
 section.sleep-safely ol {
   list-style: none;
   color: #fff;
   text-align: left;
   margin: 0;
-  padding: 0; }
+  padding: 0;
+}
 
 section.sleep-safely ol li {
   font-size: 28pt;
   font-weight: 700;
   position: relative;
   margin-bottom: -20px;
-  border-bottom: none; }
+  border-bottom: none;
+}
 
 section.sleep-safely li p {
   font-size: 16pt;
   font-weight: 100;
   color: #fff;
-  padding-left: 25px; }
+  padding-left: 25px;
+}
 
 section.sleep-safely span {
   position: absolute;
-  line-height: 24px; }
+  line-height: 24px;
+}
 
 .img-certi {
-  width: 190px; }
-
+  width: 190px;
+}
 /**********Section Fit Frame**********/
 section.fit-frame h1 {
   font-size: 52px;
   margin: 0;
-  font-weight: 500; }
+  font-weight: 500;
+}
 
 section.fit-frame p {
-  margin-top: 32px; }
+  margin-top: 32px;
+}
 
 section.fit-frame h2 {
   font-size: 42px;
   margin: 50px 0;
   color: #5a5a5a;
   font-weight: 500;
-  text-align: center; }
+  text-align: center;
+}
 
 section.fit-frame span {
   font-size: inherit;
@@ -925,76 +1207,96 @@ section.fit-frame span {
   letter-spacing: 0.02em;
   font-size: 46px;
   /* box-shadow: 10px 10px 10px; */
-  text-shadow: 3px 2px 4px #efefef; }
+  text-shadow: 3px 2px 4px #efefef;
+}
 
 section.fit-frame p {
   font-size: 22px;
-  font-weight: 100; }
+  font-weight: 100;
+}
 
 section.fit-frame img {
   margin: 50px 0;
-  max-width: 920px; }
-
+  max-width: 920px;
+}
 @media (max-width: 376px) {
   section.fit-frame h1 {
-    font-size: 32px; }
-  section.fit-frame img {
-    margin: 0; } }
+    font-size: 32px;
+  }
 
+  section.fit-frame img {
+    margin: 0;
+  }
+}
 @media (min-width: 1440px) {
   .table-padding {
-    padding: 0 50px; } }
+    padding: 0 50px;
+  }
+}
 
 thead {
-  padding: 10px; }
+  padding: 10px;
+}
 
 td {
-  padding: 10px; }
+  padding: 10px;
+}
 
-td, th:first-child {
-  padding-left: 20px; }
-
+td,
+th:first-child {
+  padding-left: 20px;
+}
 /**********Section Shipping**********/
 section.super-fast h1 {
   font-weight: 100;
   font-size: 62px;
   margin-top: 50px;
-  margin-bottom: 20px; }
+  margin-bottom: 20px;
+}
 
 section.super-fast h1 span {
   font-weight: 700;
   font-size: inherit;
-  margin-top: 100px; }
+  margin-top: 100px;
+}
 
 section.super-fast h2 span {
   font-weight: 700;
   font-size: inherit;
-  margin-top: 100px; }
+  margin-top: 100px;
+}
 
 section.super-fast p {
   font-weight: 100;
   font-size: 24px;
-  line-height: 1.2; }
+  line-height: 1.2;
+}
 
 section.super-fast h2 {
   font-weight: 700;
   font-size: 48px;
-  margin-top: 50px; }
-
+  margin-top: 50px;
+}
 @media (max-width: 376px) {
   section.super-fast h1 {
     font-size: 38px;
-    margin-top: 0; }
+    margin-top: 0;
+  }
+
   section.super-fast h2 {
     font-size: 38px;
     margin-top: 20px;
-    margin-bottom: 50px; }
+    margin-bottom: 50px;
+  }
+
   section.super-fast p {
-    font-size: 20px; } }
+    font-size: 20px;
+  }
+}
 
 strike {
-  font-size: inherit; }
-
+  font-size: inherit;
+}
 /**********ul list styles **********/
 ul.list-c {
   list-style: none;
@@ -1003,102 +1305,125 @@ ul.list-c {
   margin: 0;
   padding: 0;
   line-height: 1.25;
-  margin-top: 20px; }
+  margin-top: 20px;
+}
 
 ul.list-c li {
   position: relative;
-  margin-bottom: 60px; }
+  margin-bottom: 60px;
+}
 
 .list-c li p {
   font-size: 16pt;
   font-weight: 100;
   color: #555;
-  padding-left: 160px; }
+  padding-left: 160px;
+}
 
 span.ul-lg-b {
   position: absolute;
-  margin-top: 0px; }
+  margin-top: 0;
+}
 
 span.ul-lg-b img {
-  width: 130px; }
+  width: 130px;
+}
 
 .top-info {
-  font-size: 20px !important; }
+  font-size: 20px !important;
+}
 
 .cir-exp-wrap {
   position: absolute;
   right: 120px;
-  width: 200px; }
+  width: 200px;
+}
 
 .cir-exp {
   position: relative;
   top: 0;
-  right: 0; }
+  right: 0;
+}
 
 .cir-exp-b {
   width: 150px;
-  margin-bottom: 50px; }
+  margin-bottom: 50px;
+}
 
 .top-info-text {
   position: absolute;
-  margin-top: 8%; }
+  margin-top: 8%;
+}
 
 .padding-left-50 {
-  padding-left: 50px; }
+  padding-left: 50px;
+}
 
 .padding-right-50 {
-  padding-right: 50px; }
-
+  padding-right: 50px;
+}
 /**********Section Customer Service**********/
 section.customer-service {
-  background: #f4f4f4; }
+  background: #f4f4f4;
+}
 
 section.customer-service h1 {
   font-size: 52px;
   font-weight: 100;
-  margin-top: 25px; }
-
+  margin-top: 25px;
+}
 @media (max-width: 376px) {
   section.customer-service h1 {
-    font-size: 32px; } }
+    font-size: 32px;
+  }
+}
 
 section.customer-service h2 {
   font-size: 28px;
   font-weight: 700;
-  margin-top: 25px; }
+  margin-top: 25px;
+}
 
 section.customer-service p {
   font-size: 20px;
   font-weight: 100;
-  line-height: 1.2; }
+  line-height: 1.2;
+}
 
 section.customer-service span {
   font-size: inherit;
-  font-weight: 700; }
+  font-weight: 700;
+}
 
 .padding-top-50 {
-  padding-top: 50px; }
-
+  padding-top: 50px;
+}
 /**********Section End**********/
 section.compare-end h1 {
   font-size: 52px;
   font-weight: 700;
-  margin-top: 25px; }
+  margin-top: 25px;
+}
 
 section.compare-end h2 {
   font-size: 32px;
   font-weight: 700;
-  margin-top: 25px; }
-
+  margin-top: 25px;
+}
 @media (max-width: 376px) {
   section.compare-end h1 {
-    font-size: 32px; }
+    font-size: 32px;
+  }
+
   section.compare-end h2 {
-    font-size: 20px !important; } }
+    font-size: 20px !important;
+  }
+}
 
 section.compare-end span {
   font-size: inherit;
-  font-weight: 700; }
+  font-weight: 700;
+}
 
 .success-msg {
   font-size: 20px;
@@ -1107,19 +1432,23 @@ section.compare-end span {
   font-weight: 900;
   letter-spacing: 0.04em;
   visibility: hidden;
-  display: none; }
-
+  display: none;
+}
 @media (max-width: 480px) {
   h2 {
-    font-size: 12.5vw !important; } }
+    font-size: 12.5vw !important;
+  }
+}
 
 article s {
   color: grey;
-  padding-right: 5px; }
+  padding-right: 5px;
+}
 
 article td b {
   color: #00cc68;
-  font-size: 18px; }
+  font-size: 18px;
+}
 
 thead th {
   border: none;
@@ -1128,21 +1457,26 @@ thead th {
   font-size: 18px;
   vertical-align: top !important;
   text-transform: capitalize !important;
-  padding: 20px 11px !important; }
+  padding: 20px 11px !important;
+}
 
 #rated-one .col-md-4 p:last-of-type {
   font-size: 16px;
-  line-height: 1.4; }
+  line-height: 1.4;
+}
 
 #rated-one .col-md-4:nth-of-type(2) img {
-  left: 0 !important; }
+  left: 0 !important;
+}
 
 article .col-md-6 ul {
-  margin-left: 45px; }
-
+  margin-left: 45px;
+}
 @media (max-width: 600px) {
   #compare-mattresses.whygb .col-md-4 {
-    height: auto !important; }
+    height: auto !important;
+  }
+
   .title-holder h1 {
     font-weight: 400;
     line-height: 1 !important;
@@ -1150,99 +1484,148 @@ article .col-md-6 ul {
     text-align: center;
     padding-top: 15px;
     font-size: 31px !important;
-    padding-top: 23px; }
+    padding-top: 23px;
+  }
+
   .title-holder p {
     display: block !important;
     text-align: center !important;
     margin: 0 auto !important;
     line-height: 1;
     font-size: 22px;
-    color:#ffffff;}
+    color: #ffffff;
+  }
+
   .title-holder p br {
-    display: none; }
+    display: none;
+  }
+
   .title-holder p b:first-of-type {
-    display: none; }
+    display: none;
+  }
+
   .title-holder p b:nth-of-type(2) {
     font-weight: 100;
     margin-top: 10px;
-    display: block; }
-  #bones-section .col-md-4 img {
-    width: 230px; } }
+    display: block;
+  }
 
+  #bones-section .col-md-4 img {
+    width: 230px;
+  }
+}
 @media (max-width: 906px) {
   article div:first-of-type ul li {
     display: block;
     padding: 5px;
     text-align: center;
     font-size: 17px;
-    line-height: 1; }
+    line-height: 1;
+  }
+
   article div:first-of-type ul {
-    text-align: left; } }
+    text-align: left;
+  }
+}
 
 .cta-btn:hover {
-  color: #ffffff !important; }
+  color: #ffffff !important;
+}
 
-article, article {
-  padding-bottom: 0; }
+article,
+article {
+  padding-bottom: 0;
+}
 
 td {
-  text-align: center !important; }
+  text-align: center !important;
+}
 
 td:first-child {
-  text-align: left !important; }
+  text-align: left !important;
+}
 
 #industry-critics span:last-child {
   position: absolute;
   right: 40px;
   bottom: -40px;
   font-size: 21px;
-  font-weight: 900; }
+  font-weight: 900;
+}
 
 .yotpo .pull-left {
   float: none !important;
   margin: 0 auto;
   display: inline-block;
   width: 100%;
-  text-align: center; }
-  #customer-service h2 {
+  text-align: center;
+}
 
-  padding-left: 0; }
+#customer-service h2 {
+  padding-left: 0;
+}
 
-article h3, article > p {
-  padding: 0 15px; }
+article > p,
+article h3 {
+  padding: 0 15px;
+}
 
 #awards .col-md-6:nth-of-type(2) {
-  margin-left: -75px; }
-
+  margin-left: -75px;
+}
 @media (max-width: 991px) {
   #awards .col-md-6:nth-of-type(2) {
-    margin-left: 0; }
+    margin-left: 0;
+  }
+
   #rated-one .col-md-4 p:last-of-type {
-    max-width: 100% !important; }
+    max-width: 100% !important;
+  }
+
   article .col-md-6:nth-of-type(2) > div p {
     margin: 0 auto;
-    text-align: center; }
+    text-align: center;
+  }
+
   #cs img {
-    width: 700px; }
+    width: 700px;
+  }
+
   #affirm li img {
     display: block;
-    margin: 14px auto; }
+    margin: 14px auto;
+  }
+
   #affirm li span {
     display: block;
-    text-align: center; }
+    text-align: center;
+  }
+
   #compare-mattresses ul {
     margin: 21px auto;
-    padding: 0px 24px !important; }
+    padding: 0 24px !important;
+  }
+
   #compare-mattresses h3 {
     padding: 12px 0;
-    margin: 0 auto; }
+    margin: 0 auto;
+  }
+
   #awards .col-md-6:first-of-type img {
     width: 165px;
-    margin-bottom: 26px; }
+    margin-bottom: 26px;
+  }
+
   #rated-one .col-md-4 img {
-    padding-top: 0; }
-  #awards .row, #awards .col-md-6, #awards h2 {
-    text-align: center !important; }
+    padding-top: 0;
+  }
+
+  #awards .col-md-6,
+  #awards .row,
+  #awards h2 {
+    text-align: center !important;
+  }
+
   article .col-md-6:nth-of-type(2) > div {
     position: static;
     margin: 0 auto;
@@ -1250,33 +1633,50 @@ article h3, article > p {
     line-height: 41px;
     border-radius: 8px;
     text-align: center;
-    width: 100%; }
+    width: 100%;
+  }
+
   .mobile {
-    display: block; }
+    display: block;
+  }
+
   .mobile-text {
     display: block;
-    padding-top: 23px; }
+    padding-top: 23px;
+  }
+
   .mobile-text p {
-    margin-bottom: 28px !important; }
+    margin-bottom: 28px !important;
+  }
+
   .desktop {
-    display: none; }
+    display: none;
+  }
+
   section.sleep-safely {
     background: #5daa30;
     background: linear-gradient(27deg, #5daa30 0%, #88c759 100%);
-    text-align: left; }
+    text-align: left;
+  }
+
   section.sleep-safely h2:first-of-type {
     font-weight: 100;
     font-size: 48px;
-    margin-top: 50px; } }
+    margin-top: 50px;
+  }
+}
 
 #compare-mattresses .row {
   border-bottom: 1px solid #dcdcdc;
   margin-bottom: 20px;
-  padding-bottom: 20px; }
+  padding-bottom: 20px;
+}
 
-  #compare-mattresses.whygb .col-md-4 {height:auto !important;}
+#compare-mattresses.whygb .col-md-4 {
+  height: auto !important;
+}
 
-  section.still-undecided .bed-title {
-      max-width: 95% !important;
-      margin: 0 auto !important;
-  }
+section.still-undecided .bed-title {
+  max-width: 95% !important;
+  margin: 0 auto !important;
+}
