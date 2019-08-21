@@ -37,9 +37,8 @@ do_action( 'neve_before_primary_end' );
         </div>
         <div class="col-md-6 col-sm-12 col-12">
             <div class="row">
-                <div class="col-lg-7 col-md-7 col-sm-12 col-12">
+                <div style="margin-top: auto;margin-bottom: auto;" class="col-lg-7 col-md-7 col-sm-12 col-12">
                     <span class="gb-f-j" style="display: block;">Join our email list for updates and promotions!</span>
-
                 </div>
                 <div class="col-lg-5 col-md-5 col-sm-12 col-12 ">
                   <div class="klaviyo-form-HEqkjT"></div>
