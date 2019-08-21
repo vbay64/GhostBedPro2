@@ -24,6 +24,7 @@ get_header();
 </style>
 
 <div class="<?php echo esc_attr( $container_class ); ?> single-page-container">
+
   <div class="row">
 <div class="content-left-wrap col-md-8">
 <div id="top-ad" style="display:none; color:#FFF;">
@@ -42,6 +43,10 @@ get_header();
     <div class="nv-single-page-wrap col">
       <?php
       do_action( 'neve_page_header', 'single-page' );
+      echo "by <a href='#'> Marc Werner, Founder - Ghostbed</a> ";
+	  echo "<p class='education_date_title'> Last Updated on ";
+	  echo the_time('F jS, Y');
+	  echo "</p>";
       do_action( 'neve_before_content', 'single-page' );
       if ( have_posts() ) {
         while ( have_posts() ) {
