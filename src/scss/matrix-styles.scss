@@ -76,10 +76,13 @@ $background_color_1: #f8f8f8;
 	}
 	.col-xs-1.gbl_sc_numb {
 		font-weight: 900;
-		padding: 0;
-		font-size: 22px !important;
-		position: relative;
-		left: 0;
+    padding: 0;
+    font-size: 22px!important;
+    position: relative;
+    left: -14px;
+    display: inline !important;
+    position: absolute;
+    width: auto;
 	}
 	img.gbl_s_mattress {
 		float: left;
@@ -221,6 +224,17 @@ $background_color_1: #f8f8f8;
 		.col-md-6 {
 			&:nth-of-type(2) {
 				margin-top: 40px;
+			}
+		}
+	}
+}
+@media (max-width:575px) {
+	#matrix {
+		#gbl_sizing {
+			.row {
+				img, .gbl_sz_frame {
+					display: inline !important;
+				}
 			}
 		}
 	}
