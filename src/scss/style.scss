@@ -1233,6 +1233,11 @@ li#menu-item-42880 {
   max-width: 1200px;
   text-align: left;
 }
+.edu-greenbord {
+    background-color: #f7f8fa;
+    text-align: center;
+    padding: 10px;
+}
 .education-border {
     border-top: 3px solid #77bd1e;
     background-color: #f7f8fa;
@@ -1253,6 +1258,27 @@ li#menu-item-42880 {
     margin: 0 !important;
     font-weight: bold;
     font-size: 20px;
+}
+h2.edu-score {
+    font-size: 36px;
+}
+.edu-pcat {
+    margin: 0;
+    font-weight: bold;
+    font-size: 20px;
+}
+.edu-greencut {
+    display: inline-block;
+    width: 49%;
+    color: #77bd1e;
+    border-right: 1px solid #ccc;
+    vertical-align: middle;
+}
+.edu-rcat {
+    display: inline-block;
+    width: 49%;
+    color: #77bd1e;
+    vertical-align: middle;
 }
 .education-rscore {
     display: inline-block;
