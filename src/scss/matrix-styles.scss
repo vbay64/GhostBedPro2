@@ -11,7 +11,7 @@ $background_color_1: #f8f8f8;
 		background-position: 43% 80%;
 		height: 1275px;
 	}
-	#proud-text {top:62px;}
+	#proud-text {text-align: left !important;}
 	#call-out {
 		width: 100px !important;
 	}
@@ -193,6 +193,10 @@ $background_color_1: #f8f8f8;
 			line-height: 1;
 			letter-spacing: 0 !important;
 			margin-bottom: 15px;
+		}
+		.proudly-made-section {
+			display:block;
+			padding: 16px 10px;
 		}
 		#gbl_coolest {
 			height: 600px;
