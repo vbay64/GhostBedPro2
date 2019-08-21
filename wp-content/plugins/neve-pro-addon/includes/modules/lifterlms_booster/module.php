@@ -29,10 +29,10 @@ class Module extends Abstract_Module {
 	 *
 	 * @access  public
 	 * @return void
-	 * @property string $this->slug        The slug of the module.
-	 * @property string $this->name        The pretty name of the module.
-	 * @property string $this->description The description of the module.
-	 * @property string $this->order       Optional. The order of display for the module. Default 0.
+	 * @property string  $this->slug        The slug of the module.
+	 * @property string  $this->name        The pretty name of the module.
+	 * @property string  $this->description The description of the module.
+	 * @property string  $this->order       Optional. The order of display for the module. Default 0.
 	 * @property boolean $this->active      Optional. Default `false`. The state of the module by default.
 	 *
 	 * @version 1.0.0
@@ -42,17 +42,18 @@ class Module extends Abstract_Module {
 		$this->name              = __( 'LifterLMS Booster', 'neve' );
 		$this->description       = __( 'Boost your users learning process with cool new features designed to work smoothly with LifterLMS.', 'neve' );
 		$this->dependent_plugins = array(
-			'elementor' => array(
+			'lifterlms' => array(
 				'path' => 'lifterlms/lifterlms.php',
 				'name' => 'LifterLMS',
 			),
 		);
 		// TODO: Add documentation link
-		$this->documentation = array(
-			'url'   => '#',
+		$this->documentation   = array(
+			'url'   => 'https://docs.themeisle.com/article/1084-lifterlms-booster-documentation',
 			'label' => __( 'Learn more', 'neve' ),
 		);
-		$this->order         = 8;
+		$this->order           = 8;
+		$this->min_req_license = 2;
 	}
 
 	/**
@@ -106,7 +107,7 @@ class Module extends Abstract_Module {
 
 		global $wp_query;
 
-		wp_enqueue_style( 'neve-pro-addon-lifter-booster', NEVE_PRO_INCLUDES_URL . 'modules/lifterlms_booster/assets/style.min.css', array(), apply_filters( 'neve_version_filter', NEVE_VERSION ) );
+		$this->rtl_enqueue_style( 'neve-pro-addon-lifter-booster', NEVE_PRO_INCLUDES_URL . 'modules/lifterlms_booster/assets/style.min.css', array(), NEVE_PRO_VERSION );
 
 		wp_register_script( 'neve-pro-addon-lifter-booster', NEVE_PRO_INCLUDES_URL . 'modules/lifterlms_booster/assets/js/script.js', array(), NEVE_PRO_VERSION, true );
 
@@ -114,8 +115,8 @@ class Module extends Abstract_Module {
 			'neve-pro-addon-lifter-booster',
 			'neveLifterBooster',
 			array(
-				'infiniteCoursesEndpoint'     => rest_url( '/courses/v1/page/' ),
-				'infiniteMembershipsEndpoint' => rest_url( '/memberships/v1/page/' ),
+				'infiniteCoursesEndpoint'     => rest_url( NEVE_PRO_REST_NAMESPACE . '/courses/page/' ),
+				'infiniteMembershipsEndpoint' => rest_url( NEVE_PRO_REST_NAMESPACE . '/memberships/page/' ),
 				'infiniteScrollQuery'         => json_encode( $wp_query->query ),
 				'nonce'                       => wp_create_nonce( 'wp_rest' ),
 			)

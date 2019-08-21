@@ -200,8 +200,11 @@ function updateValues(repeater) {
 				itemValue = {};
 		_.each( inputs, function(input, index) {
 			let key = input.dataset.key, value;
-
-			value = input.dataset.value ? input.dataset.value : input.value;
+			if( input.getAttribute( 'type' ) === 'checkbox' ) {
+				value = input.checked;
+			} else {
+				value = input.dataset.value ? input.dataset.value : input.value;
+			}
 			itemValue[key] = value;
 		} );
 		newValue.push( itemValue );

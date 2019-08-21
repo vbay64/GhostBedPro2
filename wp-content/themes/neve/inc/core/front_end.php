@@ -104,58 +104,164 @@ class Front_End {
 	 * @return array
 	 */
 	private function get_ti_demo_content_support_data() {
-		$theme_options = wp_get_theme();
-		$theme_name    = apply_filters( 'ti_wl_theme_name', $theme_options->__get( 'Name' ) );
-
+		$theme_options           = wp_get_theme();
+		$theme_name              = apply_filters( 'ti_wl_theme_name', $theme_options->__get( 'Name' ) );
+		$onboarding_folder_url   = get_template_directory_uri();
 		$this->onboarding_config = array(
 			'editors'     => array(
 				'elementor',
+				'brizy',
 			),
 			'local'       => array(
 				'elementor' => array(
-					'neve-main'          => array(
+					'neve-main'            => array(
 						'url'   => 'https://demo.themeisle.com/neve/',
 						'title' => 'Original',
 					),
-					'neve-restaurant'    => array(
+					'neve-restaurant'      => array(
 						'url'              => 'https://demo.themeisle.com/neve-restaurant/',
 						'title'            => 'Restaurant',
 						'unsplash_gallery' => 'https://unsplash.com/collections/4587624/restaurant',
 					),
-					'neve-charity'       => array(
+					'neve-charity'         => array(
 						'url'              => 'https://demo.themeisle.com/neve-charity/',
 						'title'            => 'Charity',
 						'unsplash_gallery' => 'https://unsplash.com/collections/4587605/charity',
 					),
-					'neve-vet-center'    => array(
+					'neve-vet-center'      => array(
 						'url'              => 'https://demo.themeisle.com/neve-vet-center/',
 						'title'            => 'Vet Center',
 						'unsplash_gallery' => 'https://unsplash.com/collections/4587611/vet-center',
 					),
-					'neve-doctors'       => array(
+					'neve-doctors'         => array(
 						'url'              => 'https://demo.themeisle.com/neve-doctors/',
 						'title'            => 'Doctors',
 						'unsplash_gallery' => 'https://unsplash.com/collections/4587593/doctor',
 					),
-					'neve-energy-panels' => array(
+					'neve-architecture'    => array(
+						'url'              => 'https://demo.themeisle.com/neve-architecture/',
+						'title'            => 'Architecture',
+						'unsplash_gallery' => 'https://unsplash.com/collections/6802313/architecture/f59e19df059789d86d1066ea80130a87',
+					),
+					'neve-fitness'         => array(
+						'url'              => 'https://demo.themeisle.com/neve-fitness/',
+						'title'            => 'Fitness',
+						'unsplash_gallery' => 'https://unsplash.com/collections/6800490/fitness-gym',
+					),
+					'neve-vacation-rental' => array(
+						'url'   => 'https://demo.themeisle.com/neve-vacation-rental/',
+						'title' => 'Vacation Rental',
+					),
+					'neve-music-band'      => array(
+						'url'              => 'https://demo.themeisle.com/neve-music-band/',
+						'title'            => 'Music Band',
+						'unsplash_gallery' => 'https://unsplash.com/collections/7338489/music/746c95e4a72ad242a07001a2ca0fa7cb',
+					),
+					'neve-wedding'         => array(
+						'url'              => 'https://demo.themeisle.com/neve-wedding/',
+						'title'            => 'Wedding',
+						'unsplash_gallery' => 'https://unsplash.com/collections/8116784/wedding/9afa9f6ba14422f348e1c7a49a9d51e9',
+					),
+					'neve-themotion'       => array(
+						'url'              => 'https://demo.themeisle.com/neve-themotion/',
+						'title'            => 'Video Blog',
+						'unsplash_gallery' => 'https://unsplash.com/collections/8256651/neve-the-motion/79f8c5a63926e7cee4deed75bc6724fc',
+					),
+					'neve-amadeus'         => array(
+						'url'   => 'https://demo.themeisle.com/neve-amadeus/',
+						'title' => 'Music Teacher',
+					),
+					'neve-oblique'         => array(
+						'url'   => 'https://demo.themeisle.com/neve-oblique/',
+						'title' => 'Vintage',
+					),
+					'neve-rokophoto'       => array(
+						'url'   => 'https://demo.themeisle.com/neve-rokophoto/',
+						'title' => 'Photography',
+					),
+					'neve-energy-panels'   => array(
 						'url'   => 'https://demo.themeisle.com/neve-energy-panels/',
 						'title' => 'Energy Panels',
 					),
-					'neve-lawyers'       => array(
+					'neve-lawyers'         => array(
 						'url'   => 'https://demo.themeisle.com/neve-lawyers/',
 						'title' => 'Lawyers',
 					),
-					'neve-freelancer'    => array(
+					'neve-freelancer'      => array(
 						'url'   => 'https://demo.themeisle.com/neve-freelancer/',
 						'title' => 'Freelancer',
 					),
-					'neve-shop'          => array(
+					'neve-shop'            => array(
 						'url'   => 'https://demo.themeisle.com/neve-shop/',
 						'title' => 'Shop',
 					),
-					'neve-zelle'         => array(
+					'neve-zelle'           => array(
 						'url'   => 'https://demo.themeisle.com/neve-zelle/',
 						'title' => 'Travel Agency',
+					),
+				),
+				'brizy'     => array(
+					'neve-brizy-main'            => array(
+						'url'        => 'https://demo.themeisle.com/neve-onboarding-brizy/',
+						'title'      => 'Original',
+						'screenshot' => $onboarding_folder_url . '/onboarding/neve-main/screenshot.jpg',
+					),
+					'neve-brizy-restaurant'      => array(
+						'url'              => 'https://demo.themeisle.com/neve-restaurant-brizy/',
+						'title'            => 'Restaurant',
+						'unsplash_gallery' => 'https://unsplash.com/collections/4587624/restaurant',
+						'screenshot'       => $onboarding_folder_url . '/onboarding/neve-restaurant/screenshot.jpg',
+					),
+					'neve-brizy-charity'         => array(
+						'url'              => 'https://demo.themeisle.com/neve-charity-brizy/',
+						'title'            => 'Charity',
+						'unsplash_gallery' => 'https://unsplash.com/collections/4587605/charity',
+						'screenshot'       => $onboarding_folder_url . '/onboarding/neve-charity/screenshot.jpg',
+					),
+					'neve-brizy-vet-center'      => array(
+						'url'              => 'https://demo.themeisle.com/neve-vet-center-brizy/',
+						'title'            => 'Vet Center',
+						'unsplash_gallery' => 'https://unsplash.com/collections/4587611/vet-center',
+						'screenshot'       => $onboarding_folder_url . '/onboarding/neve-vet-center/screenshot.jpg',
+					),
+					'neve-brizy-doctors'         => array(
+						'url'              => 'https://demo.themeisle.com/neve-doctors-brizy/',
+						'title'            => 'Doctors',
+						'unsplash_gallery' => 'https://unsplash.com/collections/4587593/doctor',
+						'screenshot'       => $onboarding_folder_url . '/onboarding/neve-doctors/screenshot.jpg',
+					),
+					'neve-brizy-architecture'    => array(
+						'url'              => 'https://demo.themeisle.com/neve-architecture-brizy/',
+						'title'            => 'Architecture',
+						'unsplash_gallery' => 'https://unsplash.com/collections/6802313/architecture/f59e19df059789d86d1066ea80130a87',
+						'screenshot'       => $onboarding_folder_url . '/onboarding/neve-architecture/screenshot.jpg',
+					),
+					'neve-brizy-fitness'         => array(
+						'url'              => 'https://demo.themeisle.com/neve-fitness-brizy/',
+						'title'            => 'Fitness',
+						'unsplash_gallery' => 'https://unsplash.com/collections/6802313/architecture/f59e19df059789d86d1066ea80130a87',
+						'screenshot'       => $onboarding_folder_url . '/onboarding/neve-fitness/screenshot.jpg',
+					),
+					'neve-brizy-vacation-rental' => array(
+						'url'        => 'https://demo.themeisle.com/neve-vacation-rental-brizy/',
+						'title'      => 'Vacation Rental',
+						'screenshot' => $onboarding_folder_url . '/onboarding/neve-vacation-rental/screenshot.jpg',
+					),
+					'neve-brizy-music-band'      => array(
+						'url'              => 'https://demo.themeisle.com/neve-music-band-brizy/',
+						'title'            => 'Music Band',
+						'unsplash_gallery' => 'https://unsplash.com/collections/7338489/music/746c95e4a72ad242a07001a2ca0fa7cb',
+						'screenshot'       => $onboarding_folder_url . '/onboarding/neve-music-band/screenshot.jpg',
+					),
+					'neve-brizy-shop'            => array(
+						'url'        => 'https://demo.themeisle.com/neve-shop-brizy/',
+						'title'      => 'Shop',
+						'screenshot' => $onboarding_folder_url . '/onboarding/neve-shop/screenshot.jpg',
+					),
+					'neve-brizy-zelle'           => array(
+						'url'        => 'https://demo.themeisle.com/neve-zelle-brizy/',
+						'title'      => 'Travel Agency',
+						'screenshot' => $onboarding_folder_url . '/onboarding/neve-zelle/screenshot.jpg',
 					),
 				),
 			),
@@ -163,13 +269,18 @@ class Front_End {
 				'elementor' => array(
 					'neve-cafe'          => array(
 						'url'        => 'https://demo.themeisle.com/neve-cafe/',
-						'screenshot' => 'https://demo.themeisle.com/hestia-pro-demo-content/wp-content/uploads/sites/105/2019/06/neve-cafe-demo-screenshot-big.png',
-						'title'      => 'Coffe Shop',
+						'screenshot' => 'https://demo.themeisle.com/hestia-pro-demo-content/wp-content/uploads/sites/105/2019/06/neve-caffe-new-ss.jpg',
+						'title'      => 'Coffee Shop',
 					),
 					'neve-constructions' => array(
 						'url'        => 'https://demo.themeisle.com/neve-constructions/',
-						'screenshot' => 'https://demo.themeisle.com/hestia-pro-demo-content/wp-content/uploads/sites/105/2019/06/neve-constructions-demo-screenshot-big.png',
+						'screenshot' => 'https://demo.themeisle.com/hestia-pro-demo-content/wp-content/uploads/sites/105/2019/06/neve-construction-new-screenshot.jpg',
 						'title'      => 'Constructions Company',
+					),
+					'neve-fashion'       => array(
+						'url'        => 'https://demo.themeisle.com/neve-fashion/',
+						'screenshot' => 'https://demo.themeisle.com/hestia-pro-demo-content/wp-content/uploads/sites/105/2019/07/neve-fashion-demo-screenshot.png',
+						'title'      => 'Fashion',
 					),
 					'neve-showcase'      => array(
 						'url'        => 'https://demo.themeisle.com/neve-showcase/',
@@ -180,6 +291,23 @@ class Front_End {
 						'url'        => 'https://demo.themeisle.com/neve-consultants/',
 						'screenshot' => 'https://demo.themeisle.com/hestia-pro-demo-content/wp-content/uploads/sites/105/2019/06/neve-consulting-demo-screenshot-big.png',
 						'title'      => 'Business Consulting',
+					),
+				),
+				'brizy'     => array(
+					'neve-brizy-cafe'    => array(
+						'url'        => 'https://demo.themeisle.com/neve-cafe-brizy/',
+						'screenshot' => 'https://demo.themeisle.com/hestia-pro-demo-content/wp-content/uploads/sites/105/2019/06/neve-caffe-new-ss.jpg',
+						'title'      => 'Coffee Shop',
+					),
+					'neve-constructions' => array(
+						'url'        => 'https://demo.themeisle.com/neve-constructions-brizy/',
+						'screenshot' => 'https://demo.themeisle.com/hestia-pro-demo-content/wp-content/uploads/sites/105/2019/06/neve-construction-new-screenshot.jpg',
+						'title'      => 'Constructions Company',
+					),
+					'neve-fashion'       => array(
+						'url'        => 'https://demo.themeisle.com/neve-fashion-brizy/',
+						'screenshot' => 'https://demo.themeisle.com/hestia-pro-demo-content/wp-content/uploads/sites/105/2019/07/neve-fashion-demo-screenshot.png',
+						'title'      => 'Fashion',
 					),
 				),
 			),
@@ -232,8 +360,9 @@ class Front_End {
 		$this->onboarding_config['editors'][]          = 'gutenberg';
 		$this->onboarding_config['local']['gutenberg'] = array(
 			'neve-main-gutenberg' => array(
-				'url'   => 'https://demo.themeisle.com/neve-onboarding-gutenberg',
-				'title' => 'Original',
+				'url'        => 'https://demo.themeisle.com/neve-onboarding-gutenberg',
+				'title'      => 'Original',
+				'screenshot' => get_template_directory_uri() . '/onboarding/neve-main/screenshot.jpg',
 			),
 		);
 
@@ -490,7 +619,7 @@ class Front_End {
 	 * Add WooCommerce support
 	 */
 	private function add_woo_support() {
-		if ( ! class_exists( 'WooCommerce' ) ) {
+		if ( ! class_exists( 'WooCommerce', false ) ) {
 			return;
 		}
 
@@ -529,7 +658,7 @@ class Front_End {
 	 * Enqueue styles.
 	 */
 	private function add_styles() {
-		if ( class_exists( 'WooCommerce' ) ) {
+		if ( class_exists( 'WooCommerce', false ) ) {
 			wp_register_style( 'neve-woocommerce', NEVE_ASSETS_URL . 'css/woocommerce' . ( ( NEVE_DEBUG ) ? '' : '.min' ) . '.css', array(), apply_filters( 'neve_version_filter', NEVE_VERSION ) );
 			wp_style_add_data( 'neve-woocommerce', 'rtl', 'replace' );
 			wp_style_add_data( 'neve-woocommerce', 'suffix', '.min' );
@@ -563,6 +692,11 @@ class Front_End {
 			)
 		);
 		wp_enqueue_script( 'neve-script' );
+		if ( class_exists( 'WooCommerce', false ) && is_woocommerce() ) {
+			wp_register_script( 'neve-shop-script', NEVE_ASSETS_URL . 'js/shop.js', array(), NEVE_VERSION, true );
+			wp_enqueue_script( 'neve-shop-script' );
+		}
+
 
 		if ( is_singular() ) {
 			wp_enqueue_script( 'comment-reply' );

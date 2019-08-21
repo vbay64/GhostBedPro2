@@ -74,9 +74,6 @@ $background_color_4: #ffffff;
 		background: linear-gradient(rgba(31, 31, 31, 0.45), rgba(25, 25, 25, 0.45)) !important;
 	}
 }
-.carousel-inner {
-	overflow: inherit !important;
-}
 .slick-arrow {
 	&:hover {
 		background: none !important;
@@ -397,6 +394,13 @@ $background_color_4: #ffffff;
 		bottom: 25px;
 	}
 }
+.title {
+	font-weight: 100;
+	padding: 37px;
+	padding-bottom: 23px;
+	font-size: 49px;
+	color: $color_7;
+}
 
 .buttonTest a {
   text-decoration: none !important;
@@ -653,7 +657,7 @@ a.cta-btn {
 				height: 400px;
 				margin: 0 5px;
 				background: #ffffff;
-				border-radius: 32px;
+				border-radius: 44px;
 				border: 3px solid #def6ff;
 				position: relative;
 				span {
@@ -963,7 +967,7 @@ a.cta-btn {
 	h2 {
 		color: $color_14;
 		font-size: 43px;
-		font-weight: 900;
+		font-weight: 800;
 	}
 	background: #e6e6e6 !important;
 	border-top: 5px solid #79cc3a;
@@ -991,6 +995,20 @@ a.cta-btn {
 		font-weight: 900;
 	}
 }
+.critic-stars {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    width: 100%;
+    img {
+      width: auto !important;
+      display: block !important;
+      min-width: 130px;
+      margin: 0 auto;
+    }
+}
 #customer-service {
 	margin: 0 auto;
 	width: 100%;
@@ -1008,7 +1026,7 @@ a.cta-btn {
 		padding: 25px 0;
 	}
 	h2 {
-		font-size: 36px;
+		font-size: 29px;
 		text-align: left;
 	}
 }
@@ -1102,6 +1120,10 @@ a.cta-btn {
 	}
 }
 #social-reviews {
+  .container {max-width: 1200px !important;}
+  .slick-prev {
+        left: -55px;
+  }
 	.item {
 		height: auto !important;
 		border: 2px solid #80808045;

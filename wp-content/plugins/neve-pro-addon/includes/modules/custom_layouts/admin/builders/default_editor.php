@@ -68,12 +68,12 @@ class Default_Editor extends Abstract_Builders {
 		remove_all_actions( 'neve_do_header' );
 		remove_all_actions( 'neve_do_top_bar' );
 		$content_post = get_post( $post_id );
-		$content      = $content_post->post_content;
-		$content      = apply_filters( 'the_content', $content );
-		$content      = str_replace( ']]>', ']]&gt;', $content );
+		$content      = apply_filters( 'neve_post_content', $content_post->post_content );
 
 		if ( defined( 'THEMEISLE_GUTENBERG_BLOCKS_VERSION' ) && version_compare( THEMEISLE_GUTENBERG_BLOCKS_VERSION, '1.2.2' ) >= 0 ) {
 			$this->otter_instance->render_server_side_css( $post_id );
+			$this->render_otter_fa( $post_id );
+
 		}
 		echo wp_kses_post( $content );
 	}
@@ -99,8 +99,9 @@ class Default_Editor extends Abstract_Builders {
 		$post = get_post( $post_id );
 		if ( defined( 'THEMEISLE_GUTENBERG_BLOCKS_VERSION' ) && version_compare( THEMEISLE_GUTENBERG_BLOCKS_VERSION, '1.2.2' ) >= 0 ) {
 			$this->otter_instance->render_server_side_css( $post_id );
+			$this->render_otter_fa( $post_id );
 		}
-		echo $post->post_content;
+		echo apply_filters( 'neve_post_content', $post->post_content );
 	}
 
 	/**
@@ -131,8 +132,9 @@ class Default_Editor extends Abstract_Builders {
 					$post = get_post( $post_id );
 					if ( defined( 'THEMEISLE_GUTENBERG_BLOCKS_VERSION' ) && version_compare( THEMEISLE_GUTENBERG_BLOCKS_VERSION, '1.2.2' ) >= 0 ) {
 						$this->otter_instance->render_server_side_css( $post_id );
+						$this->render_otter_fa( $post_id );
 					}
-					echo $post->post_content;
+					echo apply_filters( 'neve_post_content', $post->post_content );
 				},
 				$priority
 			);
@@ -146,5 +148,21 @@ class Default_Editor extends Abstract_Builders {
 	 */
 	function get_builder_id() {
 		return 'default';
+	}
+
+	/**
+	 * Render Font Awesome from otter in case one of the blocks that use fa is in any custom field.
+	 *
+	 * @param int $post_id Post id.
+	 */
+	private function render_otter_fa( $post_id ) {
+		if ( has_block( 'themeisle-blocks/button-group', $post_id ) ||
+			has_block( 'themeisle-blocks/font-awesome-icons', $post_id ) ||
+			has_block( 'themeisle-blocks/sharing-icons', $post_id ) ||
+			has_block( 'themeisle-blocks/plugin-cards', $post_id ) ||
+			has_block( 'block', $post_id ) ) {
+			wp_enqueue_style( 'font-awesome-5', WP_PLUGIN_URL . '/otter-blocks/assets/fontawesome/css/all.min.css' );
+			wp_enqueue_style( 'font-awesome-4-shims', WP_PLUGIN_URL . '/otter-blocks/assets/fontawesome/css/v4-shims.min.css' );
+		}
 	}
 }

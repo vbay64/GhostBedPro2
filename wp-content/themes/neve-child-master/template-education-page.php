@@ -14,16 +14,17 @@ get_header();
 <style>
 .container-fluid {
   max-width: 1170px;
-  margin-top: 8%;
+  margin-top: 2%;
 }
 .nv-page-title-wrap.nv-big-title .nv-page-title {display:block !important;}
   @media (max-width:660px)
   {
-    .container-fluid{margin-top:22%;}
+    .container-fluid{margin-top:0;}
   }
 </style>
 
 <div class="<?php echo esc_attr( $container_class ); ?> single-page-container">
+
   <div class="row">
 <div class="content-left-wrap col-md-8">
 <div id="top-ad" style="display:none; color:#FFF;">
@@ -42,6 +43,10 @@ get_header();
     <div class="nv-single-page-wrap col">
       <?php
       do_action( 'neve_page_header', 'single-page' );
+      echo "by <a href='/author/marc-werner/'> Marc Werner, Founder - Ghostbed</a> ";
+	  echo "<p class='education_date_title'> Last Updated on ";
+	  echo the_time('F jS, Y');
+	  echo "</p>";
       do_action( 'neve_before_content', 'single-page' );
       if ( have_posts() ) {
         while ( have_posts() ) {
@@ -54,6 +59,80 @@ get_header();
       do_action( 'neve_after_content', 'single-page' );
       ?>
     </div><!-- #primary -->
+    <div id="marc-footer">
+		<div class="marc-bio-box">
+			<div class="marc-bio-box-info">
+				<a class="marc-bio-box-image" href="/author/marc-werner/" ><figure class="marc-img-box"><img class="marc-img" alt="Marc Wener" src="https://www.ghostbed.com/wp-content/uploads/2019/01/ceo-marc-headshot.jpg" height="170" width="170"></figure></a>
+				<div class="marc-bio-box-profile">
+					<span class="marc-bio-box-name"><a href="/author/marc-werner/">Marc Werner</a></span>
+					<div class="marc-bio-box-subline">Founder - Ghostbed</div>
+				</div>
+			</div>
+			<p class="social-media-marc">
+					<a href="https://twitter.com/mlwerner1"><i class="fab fa-twitter"></i></a>
+                    <a href=" https://www.linkedin.com/in/marclwerner/ "><i class="fab fa-linkedin-in"></i></a>
+					</p>
+			<div class="marc-bio-box-dek">
+				<p>After undergoing three neck surgeries, Marc knew what it was like to live and sleep in constant pain. In 2001, after searching fruitlessly for a comfortable pillow and mattress that supported his neck and back...<a href="/author/marc-werner/" target="_blank" rel="nofollow" >Read More</a></p>
+			</div>
+		</div>
+
+	</div>
+<style>
+.entry-meta {
+    display: block !important;
+	padding: 0;
+    margin: 0;
+}
+.single .byline, .group-blog .byline {
+    display: none;
+}
+.entry-meta .posted-on {
+    display: block;
+}
+#marc-footer {
+    margin-bottom: 100px;
+}
+span.tag-name {
+    font-size: 16px;
+    font-style: italic;
+    font-weight: 500;
+    margin: -20px 0 0 0px;
+    padding: 25px 0 0px 0px;
+    display: block;
+}
+figure.marc-img-box {
+    float: left;
+    margin-right: 20px;
+}
+img.marc-img {
+    border-radius: 100px;
+	width:60px;
+}
+.marc-bio-box-profile {
+    float: left;
+}
+.marc-bio-box-dek p {
+    margin: 40px 0 0 80px;
+}
+p.social-media-marc {
+    text-align: right;
+	margin-right: 35px;
+}
+span.marc-bio-box-name {
+    font-size: 25px;
+    line-height: 1;
+    font-weight: 600;
+}
+.marc-bio-box-subline {
+    font-size: 14px;
+}
+.marc-bio-box {
+    padding: 10px;
+    background: #f7f8fa;
+    border-radius: 15px;
+}
+</style>
 </div>
 <div class="sidebar-wrap col-md-4 content-left-wrap">
 	<div id="secondary" class="widget-area" role="complementary" style="text-align:left;">

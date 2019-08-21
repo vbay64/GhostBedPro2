@@ -740,8 +740,13 @@ defined( 'ABSPATH' ) or die("Cheating........Uh!!");
 						} elseif ( isset( $options['vertical_comment_container_id'] ) ) {
 							$commentform_container_id = $options['vertical_comment_container_id'];
 						}
+						if ( ! isset( $options['horizontal_re_providers'] ) ) {
+							$options['horizontal_re_providers'] = array();
+						}
+						if ( ! isset( $options['vertical_re_providers'] ) ) {
+							$options['vertical_re_providers'] = array();
+						}
 						?>
-
 						<tbody id="heateor_sss_instagram_options" <?php echo ! isset( $options['horizontal_re_providers'] ) || ! in_array( 'instagram', $options['horizontal_re_providers'] ) ? 'style = "display: none"' : '';?> >
 							<tr>
 								<th>
@@ -2084,6 +2089,7 @@ defined( 'ABSPATH' ) or die("Cheating........Uh!!");
 				echo sprintf( __( 'You can appreciate the effort put in this free plugin by rating it <a href="%s" target="_blank">here</a>', 'sassy-social-share' ), 'https://wordpress.org/support/view/plugin-reviews/sassy-social-share' );
 				?>
 			</p>
+			<a href="https://easy.roihunter.com/?referralCode=KWna_YiwQ_Iic4_y1u2" target="_blank"><img style="width:800px;margin-top:7px;" src="<?php echo plugins_url('../../images/roihunter.png', __FILE__) ?>" /></a>
 			</form>
 
 			<div class="stuffbox">

@@ -56,12 +56,6 @@ strong {
   left: 0;
   padding: 20px; }
 
-.lb-title-holder h1 {
-  font-size: 90px !important;
-  line-height: 1.2 !important;
-  letter-spacing: -0.025em;
-  font-weight: 700; }
-
 .lb-fstitle {
   font-weight: 400;
   font-size: 32px;
@@ -83,7 +77,7 @@ strong {
   margin: 10px;
   text-align: center;
   display: inline-block;
-  background: #36D1DC;
+  background: $gb-subtitle-blue;
   position: relative;
   overflow: hidden;
   border-radius: 9px;
@@ -147,7 +141,7 @@ strong {
   margin: 10px;
   text-align: center;
   display: inline-block;
-  background: #36D1DC;
+  background: $gb-subtitle-blue;
   position: relative;
   overflow: hidden;
   border-radius: 9px;
@@ -183,7 +177,7 @@ strong {
   margin: 10px;
   text-align: center;
   display: inline-block;
-  background: #36D1DC;
+  background: $gb-subtitle-blue;
   position: relative;
   overflow: hidden;
   border-radius: 9px;
@@ -260,12 +254,12 @@ div#lb-Fourthsection h2 {
   top: -8px; }
 
 .lb-color-top {
-  color: #36D1DC;
+  color: $gb-subtitle-blue;
   font-size: 70px;
   font-weight: 700; }
 
 .lb-color {
-  color: #36D1DC;
+  color: $gb-subtitle-blue;
   font-size: 22px; }
 
 /* Consumer Report Style */
@@ -278,7 +272,7 @@ div#lb-Fourthsection h2 {
   font-weight: 400; }
 
 .lcd-cr h2 span {
-  color: #36D1DC;
+  color: $gb-subtitle-blue;
   font-weight: 700; }
 
 .lcd-cr p {
@@ -289,7 +283,7 @@ div#lb-Fourthsection h2 {
   margin: 10px;
   text-align: center;
   display: inline-block;
-  background: #36D1DC;
+  background: $gb-subtitle-blue;
   color: #FFF;
   position: relative;
   overflow: hidden;
@@ -422,7 +416,7 @@ div#lb-Fourthsection h2 {
     text-align: center;
     margin-top: 0%; }
   .lcd-cr h2 span {
-    color: #36D1DC;
+    color: $gb-subtitle-blue;
     font-weight: 700; }
   .lcd-cr p {
     text-align: center;

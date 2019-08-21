@@ -30,11 +30,13 @@
   @media (min-width: 960px) {
     .header--row.is_sticky_on_scroll:not(.hide-on-desktop) {
       max-height: 1500px;
+      overflow: initial;
     }
   }
   @media (max-width: 959px) {
     .header--row.is_sticky_on_scroll:not(.hide-on-tablet) {
       max-height: 1500px;
+      overflow: initial;
     }
   }
 }
@@ -51,5 +53,5 @@
 
 
 header.sticky-on {
-  z-index: 100000;
+  z-index: 99999;
 }

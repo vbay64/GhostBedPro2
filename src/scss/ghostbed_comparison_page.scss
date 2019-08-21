@@ -7,9 +7,6 @@
 
 
 @charset "UTF-8";
-/* 1 - Globle Style*/
-.row {
-  margin-bottom: 0; }
 
 .space100 {
   margin: 0 auto; }
@@ -35,17 +32,17 @@
   font-size: inherit !important; }
 
 .text-lt-blue {
-  color: #36D1DC;
+  color: $gb-subtitle-blue;
   font-size: inherit;
   display:inline !important;}
 
 .text-lt-blue-s {
-  color: #36D1DC;
+  color: $gb-subtitle-blue;
   font-weight: 100;
   font-size: inherit !important; }
 
 .text-lt-blue-r {
-  color: #36D1DC;
+  color: $gb-subtitle-blue;
   font-weight: 500;
   font-size: inherit !important; }
 
@@ -142,7 +139,7 @@ a.btn-order:hover {
   margin-top: 10px; }
 
 .product-link a {
-  color: #36D1DC; }
+  color: $gb-subtitle-blue; }
 
 .freesheets {
   margin-bottom: 5px;
@@ -154,11 +151,13 @@ a.btn-order:hover {
 /* 1 - end*/
 /* 2 - Compared all 3 Ghostbed Mattresses*/
 #masthead h1 {
-  font-size: 4em; }
+  font-size: 45px; }
 
 #masthead h2 {
   font-size: 2.5em;
-  margin-bottom: 50px; }
+  margin-bottom: 50px;
+  display:block;
+  color:$gb-subtitle-blue;}
 
 .gb-ca3gm {
   background: #f8f4f1;
@@ -212,11 +211,12 @@ a.btn-order:hover {
 /* 2 - end*/
 /* 3 - Which GhostBed is Right for You?*/
 #which_gb_is_r4u h2 {
-  font-size: 4em;
+  font-size: 45px;
   font-weight: 200; }
 
 #which_gb_is_r4u h3 {
-  font-size: 2.5em; }
+  font-size: 30px;
+  margin-bottom: 70px; }
 
 #which_gb_is_r4u h4 {
   font-size: 2.1em;
@@ -232,7 +232,7 @@ a.btn-order:hover {
 
 ol {
   list-style: none;
-  color: #36D1DC;
+  color: $gb-subtitle-blue;
   text-align: left;
   margin: 0;
   padding: 0; }
@@ -252,23 +252,19 @@ li p {
 
 span.ol-lg {
   position: absolute;
-  line-height: 32px;
-  font-size: inherit; }
+  line-height: inherit;
+  font-size: 25px;
+  top: 10px;
+  left: -24px; }
 
 /* 3 - Which GhostBed is Right for You? - Media Queries*/
 @media (max-width: 1440px) {
-  #which_gb_is_r4u h2 {
-    font-size: 4em;
-    font-weight: 200; }
   #which_gb_is_r4u .img-responsive {
     width: 300px;
     margin: 25px 0;
     display: inline-block; } }
 
 @media (max-width: 1024px) {
-  #which_gb_is_r4u h2 {
-    font-size: 3em;
-    font-weight: 200; }
   #which_gb_is_r4u h3 {
     font-size: 2em; }
   #which_gb_is_r4u .img-responsive {
@@ -277,9 +273,6 @@ span.ol-lg {
     display: inline-block; } }
 
 @media (max-width: 768px) {
-  #which_gb_is_r4u h2 {
-    font-size: 3em;
-    font-weight: 200; }
   #which_gb_is_r4u h3 {
     font-size: 2em; }
   #which_gb_is_r4u .img-responsive {
@@ -310,7 +303,7 @@ span.ol-lg {
   font-weight: 100;
   font-size: 24px;
   margin: 20px 0;
-  line-height: 1;
+  line-height: 1.3;
   color: white; }
 
 #testimonials p:nth-of-type(2) {
@@ -357,9 +350,9 @@ span.ol-lg {
   text-align: center; }
 
 #in-common h2 {
-  font-size: 52px;
+  font-size: 45px;
   font-weight: 500;
-  margin-bottom: 50px; }
+  margin-bottom: 60px; }
 
 #in-common span {
   font-size: inherit; }
@@ -515,7 +508,7 @@ h2.gbl_r_title {
 /********** ul list styles **********/
 ul.list-b {
   list-style: none;
-  color: #36D1DC;
+  color: $gb-subtitle-blue;
   text-align: left;
   margin: 0;
   padding: 0;
@@ -573,8 +566,8 @@ ol li {
   margin-bottom: 20px;
   border-bottom: none; }
 
-#sleep-safely li p {
-  color: #fff; }
+#sleep-safely li p, #sleep-safely li p b {
+  color: #fff !important; }
 
 #sleep-safely .col-md-push-9 {
   left: 55%; }
@@ -722,7 +715,7 @@ strike {
 /**********ul list styles **********/
 ul.list-c {
   list-style: none;
-  color: #36D1DC;
+  color: $gb-subtitle-blue;
   text-align: left;
   margin: 0;
   padding: 0;
@@ -795,7 +788,7 @@ span.ul-lg-b img {
     font-size: 32px; } }
 
 #customer-service h2 {
-  font-size: 28px;
+  font-size: 26px;
   font-weight: 700;}
 
 #customer-service p {

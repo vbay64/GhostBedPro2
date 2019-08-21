@@ -92,6 +92,7 @@ class Loader {
 			'Modules\White_Label\Module',
 			'Modules\Custom_Layouts\Module',
 			'Modules\LifterLMS_Booster\Module',
+			'Modules\Typekit_Fonts\Module',
 		);
 		$modules_to_load = apply_filters( 'neve_pro_add_pluggable_modules', $modules_to_load );
 		foreach ( $modules_to_load as $module_name ) {

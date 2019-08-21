@@ -81,11 +81,12 @@ export const styles2 = () => {
 }
 
 export const images = () => {
-  return src('src/images/**/*.{jpg,jpeg,png,svg,gif,webp}')
-    .pipe(newer('src/images/**/*.{jpg,jpeg,png,svg,gif,webp}'))
+  return src('src/images/**/*.png')
+    .pipe(newer('src/images/**/*.png'))
     .pipe(gulpif(PRODUCTION, imagemin()))
     .pipe(gulpif(PRODUCTION, webp({
           quality: 75,
+          alphaQuality: 100,
           lossless: true
         })))
     .pipe(dest('dist/images'));

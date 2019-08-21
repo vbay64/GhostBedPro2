@@ -37,31 +37,13 @@ do_action( 'neve_before_primary_end' );
         </div>
         <div class="col-md-6 col-sm-12 col-12">
             <div class="row">
-                <div class="col-lg-7 col-md-12 col-sm-12 col-12">
+                <div style="margin-top: auto;margin-bottom: auto;" class="col-lg-7 col-md-7 col-sm-12 col-12">
                     <span class="gb-f-j" style="display: block;">Join our email list for updates and promotions!</span>
-
                 </div>
-                <div class="col-lg-5 col-md-12 col-sm-12 col-12 ">
-                    <form id="email_signup" class="klaviyo_styling klaviyo_gdpr_embed_LIST_ID"
-                        action="//manage.kmail-lists.com/subscriptions/subscribe" data-ajax-submit="//manage.kmail-
-						lists.com/ajax/subscriptions/subscribe" method="GET" target="_blank" novalidate="novalidate">
-                        <input type="hidden" name="g" value="HrKRGA">
-                        <input type="hidden" name="$fields" value="$consent">
-                        <input type="hidden" name="$list_fields" value="$consent">
-                        <div class="klaviyo_field_group">
-                            <input class="" type="email" value="" name="email" id="k_id_email"
-                                placeholder="Your email" />
-                            <button type="submit" class="klaviyo_submit_button">Subscribe</button>
-                        </div>
-                        <div class="klaviyo_messages">
-                            <div class="success_message" style="display:none;">
-                                <p class="thank_you">Thanks for signing up!</p>
-                            </div>
-                            <div class="error_message" style="display:none;"></div>
-                        </div>
-                        <div class="klaviyo_form_actions">
-                        </div>
-                    </form>
+                <div class="col-lg-5 col-md-5 col-sm-12 col-12 ">
+                  <div class="klaviyo-form-HEqkjT"></div>
+
+
                 </div>
             </div>
         </div>
@@ -111,8 +93,10 @@ do_action( 'neve_before_primary_end' );
                             </li>
                             <li>
                                 <a href="/mattress/ghostbed-flex/" title="GhostBed Flex Mattress">GhostBed Flex</a>
-                                <span
-                                    style="font-size: 12px;position: absolute;color: #76bd1d;font-weight: 700;line-height:1;">NEW</span>
+                            </li>
+                            <li>
+                                <a href="/mattress/ghostbed-3d-matrix/" title="GhostBed Flex Mattress">GhostBed 3D Matrix</a>
+                                <span style="font-size: 12px;position: absolute;color: #76bd1d;font-weight: 700;line-height:1;">NEW</span>
                             </li>
                             <li>
                                 <a href="/mattress/" title="Compare GhostBed Mattresses">Compare Our Mattresses</a>
@@ -194,6 +178,9 @@ do_action( 'neve_before_primary_end' );
                                 <a href="/finance/affirm/" title="GhostBed Affirm Financing">Affirm Financing</a>
                             </li>
                             <li>
+                                <a href="/ghostbed-product-setup/" title="Product Setup Guide">Product Setup Guide</a>
+                            </li>
+                            <li>
                                 <a href="/shipping-and-returns/" title="Shipping & Returns">Shipping & Returns</a>
                             </li>
                             <li>
@@ -271,6 +258,7 @@ if ( apply_filters( 'neve_filter_toggle_content_parts', true, 'footer' ) === tru
 ?>
 
 <script src="/dist/js/rotate_banner.js"></script>
+<script src="/dist/js/global_js.js"></script>
 
 </div>
 <!--/.wrapper-->

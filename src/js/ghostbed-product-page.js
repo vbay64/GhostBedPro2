@@ -125,6 +125,18 @@ $(document).ready(function(){
     generateLinks($(".desktop-form, .add-ons form"));
     affirmUpdate($(".desktop-form, .add-ons form"));
     }
+    /*for the ghostbed MATRIX page */
+    else if ($(location).attr('href').indexOf('/mattress/ghostbed-3d-matrix/') > 1) {
+      m = new Bed(4); //linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + m.getProductID(4) + "," + "&apply_coupon=" + m.getCouponCode(3) +"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
+      //REMOVED ONCHANGE FROM HTML, DEFINING IT HERE INSTEAD
+      $(".desktop-form, .add-ons form").on("change", function(event) {
+           generateLinks(this);
+           affirmUpdate(this);
+      });
+    //prep the page on load with data from master file
+    generateLinks($(".desktop-form, .add-ons form"));
+    affirmUpdate($(".desktop-form, .add-ons form"));
+    }
     //for individual product pages
     else {
     	m = new Bed(1);
@@ -179,6 +191,8 @@ $(document).ready(function(){
 
         //adding the sheets
         if($('#addsheets').is(':checked')){
+
+          $('#addsheets ul').css("display", "block");
           //if white sheets
           if($('#white').is(':checked')){
             sheetsID = m.getAccessoryID(2, sizeIndex);
@@ -255,13 +269,14 @@ $(document).ready(function(){
 
 		  if($('#addfoundation').is(':checked') == false) {foundationPrice = 0 ;foundationAmount = -1 ; foundationID = "";}
 		  if($('#addprotector').is(':checked') == false) {protectorPrice = 0 ;protectorAmount = -1 ;protectorID="";}
-		  if($('#addsheets').is(':checked') == false) {sheetsPrice = 0 ;sheetsAmount = -1 ;sheetsID = "";}
+		  if($('#addsheets').is(':checked') == false) {sheetsPrice = 0 ;sheetsAmount = -1 ;sheetsID = ""; $('#addsheets ul').css("display", "none");}
 		  if($('#addadjustable').is(':checked') == false) {adjustablePrice = 0 ;adjustableAmount = -1 ;adjustableID ="";}
 		}
 
 		function calculateTotal (){
 		  totalPrice = mattressPrice + (pillowPrice * pillowAmount) + foundationPrice + (sheetsPrice * sheetsAmount) + (protectorPrice * protectorAmount) + (adjustablePrice * adjustableAmount);
-		  discountedPrice = totalPrice - discount ;
+      if (m.bedType == 4){discount = 0;}
+      discountedPrice = totalPrice - discount ;
 		}
 
     function setAccessories_mini(sizeIndex){

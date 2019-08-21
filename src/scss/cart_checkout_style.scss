@@ -1,9 +1,12 @@
 @import 'variables.scss';
 @import 'fonts.scss';
 /*Global Page*/
-.quantity {
-  display: block !important;
+.page-id-13, .page-id-14{
+  .quantity {
+    display: block !important;
+  }
 }
+
 /*Cart Page*/
 .page-id-13 {
   //Page specific Change
@@ -344,18 +347,53 @@
     }
   }
 }
-/*checkout page csss*/
+/*
+======================
+======       ========
+checkout page csss
+=====       ========
+====================*/
 
 .page-id-14 {
+  .bundled_table_item .bundled_table_item_indent .remove, .bundled_table_item .bundled_table_item_indent .quantity{display: none!important;}
   td.product-name {
     text-align: left !important;
   }
-
+  p#kl_newsletter_checkbox_field {
+      float: left;
+      margin-left: 23px;
+  }
   .woocommerce-page .woocommerce .quantity input.input-text {
     position: relative;
     left: 0;
     top: 0;
   }
+  .woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table {
+    table-layout: fixed;
+}
+
+.woocommerce form .form-row input.input-text{
+  padding: 12px;
+  font-size: 16px;
+}
+.woocommerce-checkout .select2-container--default .select2-selection--single {
+    height: 44px;
+}
+span#select2-billing_state-container {
+    padding: 8px;
+}
+input#ship-to-different-address-checkbox {
+    display: block;
+}
+tr.cart-discount th {
+    color: red;
+}
+ul.wc_payment_methods.payment_methods.methods li label {
+    font-size: 15px;
+}
+}
+.woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table td, .woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table th, .woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table tr {
+    border-bottom: 1px solid #f0f0f0 !important;
 }
 @media (max-width:768px) {
   .page-id-14 .nv-content-wrap.entry-content {

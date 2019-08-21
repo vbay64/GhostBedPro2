@@ -32,8 +32,19 @@
   display: block;
   background: rgba(0, 0, 0, 0.51); }
 
-.hero-header > div > span:first-of-type {
-  margin-top: 91px; }
+.hero-header>div>span:first-of-type {
+      margin-top: 91px;
+      text-transform: uppercase;
+      background: #78be20;
+      padding: 4px 11px;
+      font-weight: 600;
+      margin-bottom: 10px;
+      letter-spacing: .14em;
+      border-radius: 3px;
+      font-size: 15px;
+      display: inline-block;
+      color: #fff!important;
+  }
 
 a.selected {
   background-color: #1F75CC;
@@ -90,7 +101,7 @@ label {
   font-weight: 600; }
 
 .item .item-num {
-  font-size: 30px;
+  font-size: 28px;
   line-height: 1.1;
   color: #77bc1f; }
 
@@ -140,9 +151,6 @@ label {
   padding-bottom: 54px;
   margin: auto;
   left: 0px; }
-
-.row {
-  float: none; }
 
 .middle {
   height: auto;
@@ -233,7 +241,7 @@ strong {
   margin: 0 auto; }
 
 #lb-Mainheader {
-  background: url(/wp-content/uploads/2018/08/labor-day-hero-header-background.png);
+  background: url(/dist/images/labor-day-hero-header-background.png);
   background-repeat: no-repeat;
   background-size: cover;
   padding: 200px 0;
@@ -285,7 +293,7 @@ strong {
   margin: 10px;
   text-align: center;
   display: inline-block;
-  background: #36D1DC;
+  background: $gb-subtitle-blue;
   position: relative;
   overflow: hidden;
   border-radius: 9px;
@@ -310,7 +318,7 @@ strong {
   text-shadow: 3px 2px 4px rgba(64, 64, 64, 0.52);
   color: #fff;
   margin-bottom: 0;
-  padding: 14px 19px;
+  padding: 10px;
   transition: 0.7s; }
 
 #lcd-consumerreport img {
@@ -330,18 +338,18 @@ strong {
   text-align: center; }
 
 #lb-Secondsection .row {
-  padding-top: 40px; }
+  padding-top: 0px; }
 
 #lb-Secondsection h2 {
   color: #fff;
   text-align: center;
-  font-size: 38px !important;
+  font-size: 36px !important;
   text-shadow: 3px 2px 4px rgba(64, 64, 64, 0.52); }
 
 #lb-Secondsection p {
   color: #fff;
   font-weight: 300;
-  font-size: 20px;
+  font-size: 16px;
   text-align: center;
   text-shadow: 3px 2px 4px rgba(64, 64, 64, 0.52); }
 
@@ -349,7 +357,7 @@ strong {
   margin: 10px;
   text-align: center;
   display: inline-block;
-  background: #36D1DC;
+  background: $gb-subtitle-blue;
   position: relative;
   overflow: hidden;
   border-radius: 9px;
@@ -374,7 +382,8 @@ strong {
 #gb-luxe h2 {
   text-align: center;
   margin-bottom: 0;
-  font-size: 40px !important; }
+  font-size: 40px !important;
+line-height: 1;}
 
 #gb-classic p,
 #gb-luxe p {
@@ -385,7 +394,7 @@ strong {
   margin: 10px;
   text-align: center;
   display: inline-block;
-  background: #36D1DC;
+  background: $gb-subtitle-blue;
   position: relative;
   overflow: hidden;
   border-radius: 9px;
@@ -445,13 +454,13 @@ div#lb-Fourthsection h2 {
 .lb-line {
   position: relative;
   top: -50px;
-  width: 200px;
-  background: #34d0dc; }
+  width: 400px;
+  border-color: #34d0dc; }
 
 .lb-line-2 {
   position: relative;
-  width: 200px;
-  background: #34d0dc; }
+  width: 400px;
+  border-color: #34d0dc; }
 
 .text {
   text-align: left;
@@ -462,12 +471,12 @@ div#lb-Fourthsection h2 {
   top: -8px; }
 
 .lb-color-top {
-  color: #36D1DC;
+  color: $gb-subtitle-blue;
   font-size: 70px;
   font-weight: 700; }
 
 .lb-color {
-  color: #36D1DC;
+  color: $gb-subtitle-blue;
   font-size: 22px; }
 
 /* Consumer Report Style */
@@ -480,7 +489,7 @@ div#lb-Fourthsection h2 {
   font-weight: 400; }
 
 .lcd-cr h2 span {
-  color: #36D1DC;
+  color: $gb-subtitle-blue;
   font-weight: 700; }
 
 .lcd-cr p {
@@ -491,7 +500,7 @@ div#lb-Fourthsection h2 {
   margin: 10px;
   text-align: center;
   display: inline-block;
-  background: #36D1DC;
+  background: $gb-subtitle-blue;
   color: #FFF;
   position: relative;
   overflow: hidden;
@@ -626,7 +635,7 @@ div#lb-Fourthsection h2 {
     text-align: center;
     margin-top: 0%; }
   .lcd-cr h2 span {
-    color: #36D1DC;
+    color: $gb-subtitle-blue;
     font-weight: 700; }
   .lcd-cr p {
     text-align: center;

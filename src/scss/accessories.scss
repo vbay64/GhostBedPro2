@@ -5,7 +5,18 @@
 
 
 // Custom Media Query Variables
+.page-id-41305 {
+  .top-header h1::before{
+    content: none !important;
+  }
+  .top-header{
+    background-image: url(/dist/images/bg_pic.png) !important;
 
+  }
+  .wrapper {
+    margin-top: 65px !important;
+}
+}
 
 .custom-cart-buyblock {
   width: 250px;
@@ -39,9 +50,6 @@
 .custom-cart-shop:hover {
   background: #ffad48 !important; }
 
-.row {
-  float: none !important; }
-
 .pic-class {
   height: 530px;
   background-size: cover;
@@ -50,7 +58,6 @@
 .top-header {
   color: white;
   text-align: center;
-  background-image: url(/dist/images/bg_pic.png);
   height: 276px;
   width: auto;
   background-repeat: no-repeat;

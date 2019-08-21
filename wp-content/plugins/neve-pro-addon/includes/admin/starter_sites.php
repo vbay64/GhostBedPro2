@@ -48,14 +48,19 @@ class Starter_Sites {
 			'elementor' => array(
 				'neve-cafe'          => array(
 					'url'        => 'https://demo.themeisle.com/neve-cafe/',
-					'screenshot' => 'https://demo.themeisle.com/hestia-pro-demo-content/wp-content/uploads/sites/105/2019/06/neve-cafe-demo-screenshot-big.png',
+					'screenshot' => 'https://demo.themeisle.com/hestia-pro-demo-content/wp-content/uploads/sites/105/2019/06/neve-caffe-new-ss.jpg',
 					'title'      => 'Coffe Shop',
 				),
 				'neve-constructions' => array(
 					'url'              => 'https://demo.themeisle.com/neve-constructions/',
-					'screenshot'       => 'https://demo.themeisle.com/hestia-pro-demo-content/wp-content/uploads/sites/105/2019/06/neve-constructions-demo-screenshot-big.png',
+					'screenshot'       => 'https://demo.themeisle.com/hestia-pro-demo-content/wp-content/uploads/sites/105/2019/06/neve-construction-new-screenshot.jpg',
 					'title'            => 'Constructions Company',
 					'unsplash_gallery' => 'https://unsplash.com/collections/4847783/construction',
+				),
+				'neve-fashion'       => array(
+					'url'        => 'https://demo.themeisle.com/neve-fashion/',
+					'screenshot' => 'https://demo.themeisle.com/hestia-pro-demo-content/wp-content/uploads/sites/105/2019/07/neve-fashion-demo-screenshot.png',
+					'title'      => 'Fashion',
 				),
 				'neve-showcase'      => array(
 					'url'        => 'https://demo.themeisle.com/neve-showcase/',
@@ -66,6 +71,18 @@ class Starter_Sites {
 					'url'        => 'https://demo.themeisle.com/neve-consultants/',
 					'screenshot' => 'https://demo.themeisle.com/hestia-pro-demo-content/wp-content/uploads/sites/105/2019/06/neve-consulting-demo-screenshot-big.png',
 					'title'      => 'Business Consulting',
+				),
+			),
+			'brizy'     => array(
+				'neve-brizy-cafe'    => array(
+					'url'        => 'https://demo.themeisle.com/neve-cafe-brizy/',
+					'screenshot' => 'https://demo.themeisle.com/hestia-pro-demo-content/wp-content/uploads/sites/105/2019/06/neve-caffe-new-ss.jpg',
+					'title'      => 'Coffee Shop',
+				),
+				'neve-constructions' => array(
+					'url'        => 'https://demo.themeisle.com/neve-constructions-brizy/',
+					'screenshot' => 'https://demo.themeisle.com/hestia-pro-demo-content/wp-content/uploads/sites/105/2019/06/neve-construction-new-screenshot.jpg',
+					'title'      => 'Constructions Company',
 				),
 			),
 		);

@@ -286,7 +286,7 @@
   left: 25px;
 }
 tr.table-header-color {
-    background: #36d1dc !important;
+    background: $gb-subtitle-blue !important;
 }
 span.hide-rst {
   text-transform: lowercase !important;
@@ -297,7 +297,7 @@ span.hide-rst {
 }
 #exampleModalCenter .guided-color {
   font-size: 1em;
-  color: #36d1dc; }
+  color: $gb-subtitle-blue; }
 
 #exampleModalCenter h2.sub-heading {
   position: absolute;
@@ -308,7 +308,7 @@ span.hide-rst {
   line-height: 16px; }
 
 .table-header-color {
-  background: #36d1dc;
+  background: $gb-subtitle-blue;
   border-color: #6ec1c7;
   color: #fff !important; }
 
@@ -392,8 +392,7 @@ span.hide-rst {
   color: $gb-black; }
 
 #social-reviews h2 b {
-  color: #1eddea;
-  font-weight: 600px; }
+  color: #1eddea;}
 
 #social-reviews .carousel-inner {
   overflow: inherit!important;
@@ -431,14 +430,6 @@ span.hide-rst {
 
 .slick-next {
   right: -85px; }
-
-#social-reviews .item {
-  border: 2px solid #80808045;
-  border-radius: 16px;
-  margin: 14px !important;
-  box-shadow: 0px 0px 19px -1px rgba(35, 35, 35, 0.2);
-  height: auto !important;
- }
 
 #social-reviews .item > div {
   height: 420px;

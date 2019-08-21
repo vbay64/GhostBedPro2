@@ -2,6 +2,12 @@
 @import 'fonts.scss';
 // Converted Variables
 /* Global Css */
+
+.page-id-42157 .custom-dropdown-b {
+
+    width: 250px;
+
+}
 .max-w-lvl-2 {
     max-width: 1800px;
     margin: 0 auto;
@@ -457,7 +463,7 @@ a.btn-order:hover {
 }
 
 .product-link a {
-    color: #36D1DC;
+    color: $gb-subtitle-blue;
 }
 
 .freesheets {

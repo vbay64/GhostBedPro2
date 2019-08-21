@@ -168,4 +168,19 @@ trait Core {
 
 		return 1;
 	}
+
+	/**
+	 * Enqueue with RTL support.
+	 *
+	 * @param string $handle       style handle.
+	 * @param string $src          style src.
+	 * @param array  $dependencies dependencies.
+	 * @param string $version      version.
+	 */
+	public function rtl_enqueue_style( $handle, $src, $dependencies, $version ) {
+		wp_register_style( $handle, $src, $dependencies, $version );
+		wp_style_add_data( $handle, 'rtl', 'replace' );
+		wp_style_add_data( $handle, 'suffix', '.min' );
+		wp_enqueue_style( $handle );
+	}
 }

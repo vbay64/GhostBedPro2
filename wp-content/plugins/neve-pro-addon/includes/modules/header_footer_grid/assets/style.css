@@ -5,6 +5,7 @@
   flex-wrap: wrap;
 }
 .nv-social-icons-list li:not(:first-child) {
+  /*rtl:remove*/
   margin-left: 10px;
 }
 .nv-social-icons-list a {
@@ -20,6 +21,12 @@
   opacity: .75;
 }
 
+/*rtl:begin:ignore*/
+body.rtl li:not(:last-child) {
+  margin-left: 10px;
+}
+
+/*rtl:end:ignore*/
 .nv-contact-list {
   display: flex;
   align-items: center;
@@ -116,11 +123,13 @@
 @media (min-width: 960px) {
   .sticky-on .header--row.is_sticky_on_scroll:not(.hide-on-desktop) {
     max-height: 1500px;
+    overflow: initial;
   }
 }
 @media (max-width: 959px) {
   .sticky-on .header--row.is_sticky_on_scroll:not(.hide-on-tablet) {
     max-height: 1500px;
+    overflow: initial;
   }
 }
 
@@ -135,9 +144,13 @@
 }
 
 header.sticky-on {
-  z-index: 100000;
+  z-index: 99999;
 }
 
+.site-header.neve-transparent-header .header-menu-sidebar.dropdown {
+  position: absolute;
+  top: 100%;
+}
 .site-header.neve-transparent-header .header--row .header--row-inner {
   background-color: transparent !important;
 }

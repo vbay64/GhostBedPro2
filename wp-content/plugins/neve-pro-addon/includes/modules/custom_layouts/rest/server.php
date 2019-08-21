@@ -47,9 +47,9 @@ class Server {
 	/**
 	 * Editor mode endpoint get.
 	 *
-	 * @param array  $object     Post.
+	 * @param array  $object Post.
 	 * @param string $field_name Field name.
-	 * @param Object $request    Request object.
+	 * @param Object $request Request object.
 	 *
 	 * @return mixed
 	 */
@@ -60,8 +60,8 @@ class Server {
 	/**
 	 * Editor mode endpoint update callback.
 	 *
-	 * @param array  $value      Request data.
-	 * @param Object $object     Request object.
+	 * @param array  $value Request data.
+	 * @param Object $object Request object.
 	 * @param string $field_name Field name.
 	 *
 	 * @return bool
@@ -70,11 +70,17 @@ class Server {
 		if ( $field_name !== 'neve_editor_mode' ) {
 			return false;
 		}
-		$meta_value = get_post_meta( $object->ID, $field_name, true );
-		update_post_meta( $object->ID, $field_name, '0' );
-		if ( empty( $meta_value ) || $meta_value === '0' ) {
-			update_post_meta( $object->ID, $field_name, '1' );
+
+		if ( ! current_user_can( 'manage_options' ) ) {
+			return false;
 		}
+
+		$meta_value    = get_post_meta( $object->ID, $field_name, true );
+		$updated_value = '0';
+		if ( empty( $meta_value ) || $meta_value === '0' ) {
+			$updated_value = '1';
+		}
+		update_post_meta( $object->ID, $field_name, $updated_value );
 
 		return true;
 	}
@@ -82,8 +88,8 @@ class Server {
 	/**
 	 * Editor content endpoint update callback.
 	 *
-	 * @param array  $value      Request data.
-	 * @param Object $object     Request object.
+	 * @param array  $value Request data.
+	 * @param Object $object Request object.
 	 * @param string $field_name Field name.
 	 *
 	 * @return mixed
@@ -92,6 +98,11 @@ class Server {
 		if ( $field_name !== 'neve_editor_content' ) {
 			return false;
 		}
+
+		if ( ! current_user_can( 'manage_options' ) ) {
+			return false;
+		}
+
 		$post_id       = $object->ID;
 		$file_name     = 'neve-custom-script-' . $post_id;
 		$wp_upload_dir = wp_upload_dir( null, false );

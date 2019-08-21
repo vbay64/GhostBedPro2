@@ -1,4 +1,62 @@
 
+ ### v2.4.0 - 2019-08-14 
+ **Changes:** 
+ * Fix issue with standard fonts not loading
+* Fix compatibility with Async loading of javascript files
+* Fix issue with page title on pages built with Elementor
+* Adds individual line-height option
+* Adds breadcrumbs compatibility with Yoast, Seopress, Rankmath and NavXT
+* Performance improvements to the codebase, optimize CSS/JS file loading
+* Adds 5 more starter sites
+  ### v2.3.22 - 2019-08-02 
+ **Changes:** 
+ * Speed updates for the Starter Sites Library
+ 
+ ### v2.3.21 - 2019-07-30 
+ **Changes:** 
+ * [Feat] Color options for each header and footer rows
+* [Feat] New Starter Sites in the library: Architecture, Fitness, Vacation Rental, and Music Band
+* [Fix] Posts overlapping when the Masonry layout was enabled on a slow Internet connection
+* [Fix] Importing options from any child theme of Zelle
+* [Fix] Updated the Google Fonts Library
+* [Fix] Improved layout of the My Account page
+* [Fix] Updated components default width in the Header builder to better accommodate each one
+* [Fix] Issue with multiple Shipping methods not aligning properly on the Cart page
+* [Fix] Sale tag that was cut off in the Exclusive Product section
+* [Fix] Redone the spacing control option
+* [Fix] Removed Neve's custom integration with Gutenberg by default
+* [Fix] Vertically align widgets in the footer area
+* [Fix] Slightly larger default height for buttons and inputs for a better layout
+* [Perf] Moved customizer CSS code to inline code for better speed results
+ 
+ ### v2.3.20 - 2019-07-15 
+ **Changes:** 
+ * Updated composer
+* Fixed z-index issue with the About page
+ 
+ ### v2.3.19 - 2019-07-15 
+ **Changes:** 
+ * Removed duplicated starter sites screenshots
+	* Fixed issue with admin menu overlapping the header
+ 
+ ### v2.3.18 - 2019-07-15 
+ **Changes:** 
+ * Multiple speed optimizations: minified scripts, improved enqueued scripts logic, proper size for the gravatar images
+* Removed author gravatar image by default and created a new option for it
+* Updates for current Starter Sites library
+* New Brizy Starter Sites library
+ 
+ ### v2.3.17 - 2019-07-08 
+ **Changes:** 
+ * Fixed theme check warning
+ 
+ ### v2.3.16 - 2019-07-08 
+ **Changes:** 
+ * Fixed divider layout in the custom Mega Menu integration
+* Fixed onboarding popup for child themes
+* Fixed lists styling in the comments area
+* Fixed warnings from order control
+ 
  ### v2.3.15 - 2019-06-28 
  **Changes:** 
  * Fixed primary menu on mobile devices not closing for anchor links

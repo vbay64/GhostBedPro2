@@ -112,9 +112,9 @@ class Module extends Abstract_Module {
 	function register_styles() {
 		// While rendering in fronted, the enqueue will be triggered inside the widget. But on the edit side, we'll enqueue globally
 		if ( \Elementor\Plugin::$instance->preview->is_preview_mode() ) {
-			wp_enqueue_style( 'neve-elementor-widgets-styles', NEVE_PRO_INCLUDES_URL . 'modules/elementor_booster/assets/css/public.css' );
+			$this->rtl_enqueue_style( 'neve-elementor-widgets-styles', NEVE_PRO_INCLUDES_URL . 'modules/elementor_booster/assets/css/public.min.css', array(), NEVE_PRO_VERSION );
 		} else {
-			wp_register_style( 'neve-elementor-widgets-styles', NEVE_PRO_INCLUDES_URL . 'modules/elementor_booster/assets/css/public.css', array(), NEVE_PRO_VERSION );
+			wp_register_style( 'neve-elementor-widgets-styles', NEVE_PRO_INCLUDES_URL . 'modules/elementor_booster/assets/css/public.min.css', array(), NEVE_PRO_VERSION );
 		}
 	}
 

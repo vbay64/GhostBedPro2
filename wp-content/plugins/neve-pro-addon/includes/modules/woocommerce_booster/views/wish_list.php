@@ -126,13 +126,16 @@ class Wish_List extends Abstract_Shop_Product {
 		$position        = get_theme_mod( 'neve_wish_list', 'none' );
 		$icon_class      = 'add-to-wl';
 		$product_id      = $product->get_id();
-		$wish_list_label = apply_filters( 'neve_wish_list_label', esc_html__( 'Add to wishlist', 'neve' ) );
+		$wish_list_label = apply_filters( 'neve_wish_list_label', __( 'Add to wishlist', 'neve' ) );
+		/* translators: %s - product title */
+		$title_sr = apply_filters( 'neve_sr_title', sprintf( __( 'Add %s to wishlist', 'neve' ), get_the_title() ) );
+
 		if ( $this->is_product_in_wishlist( $product_id ) ) {
 			$icon_class .= ' item-added';
 		}
 
 		echo '<div class="nv-wl-wrap ' . esc_attr( $position ) . '">';
-		echo '<a href="#wishlist" class="' . esc_attr( $icon_class ) . '" data-pid="' . esc_attr( $product_id ) . '">';
+		echo '<a href="#" class="' . esc_attr( $icon_class ) . '" data-pid="' . esc_attr( $product_id ) . '" aria-label="' . esc_html( $title_sr ) . '">';
 		echo '<svg width="18" height="18" viewBox="0 0 512 512"><path xmlns="http://www.w3.org/2000/svg" fill="currentColor" d="M462.3 62.6C407.5 15.9 326 24.3 275.7 76.2L256 96.5l-19.7-20.3C186.1 24.3 104.5 15.9 49.7 62.6c-62.8 53.6-66.1 149.8-9.9 207.9l193.5 199.8c12.5 12.9 32.8 12.9 45.3 0l193.5-199.8c56.3-58.1 53-154.3-9.8-207.9z"/></svg>';
 		echo '<span class="tooltip tooltip-left">' . esc_html( $wish_list_label ) . '</span>';
 		echo '</a>';
@@ -197,7 +200,7 @@ class Wish_List extends Abstract_Shop_Product {
 		$url   = wc_get_endpoint_url( 'nv-wish-list', '', get_permalink( get_option( 'woocommerce_myaccount_page_id' ) ) );
 
 		$wl .= '<' . esc_attr( $tag ) . ' class="' . esc_attr( $class ) . '">';
-		$wl .= '<a href="' . esc_url( $url ) . '" class="wl-icon-wrapper">';
+		$wl .= '<a href="' . esc_url( $url ) . '" class="wl-icon-wrapper" aria-label="' . __( 'Wish list', 'neve' ) . '">';
 		$wl .= '<svg width="18" height="18" viewBox="0 0 512 512"><path xmlns="http://www.w3.org/2000/svg" fill="currentColor" d="M462.3 62.6C407.5 15.9 326 24.3 275.7 76.2L256 96.5l-19.7-20.3C186.1 24.3 104.5 15.9 49.7 62.6c-62.8 53.6-66.1 149.8-9.9 207.9l193.5 199.8c12.5 12.9 32.8 12.9 45.3 0l193.5-199.8c56.3-58.1 53-154.3-9.8-207.9z"/></svg>';
 		$wl .= '<span class="screen-reader-text">' . __( 'Wish list', 'neve' ) . '</span>';
 		if ( ! empty( $label ) ) {
@@ -329,7 +332,7 @@ class Wish_List extends Abstract_Shop_Product {
 	 * Render function for wish list notification
 	 */
 	public function render_wl_notifications() {
-		echo '<div class="nv-wl-notification">';
+		echo '<div class="nv-wl-notification" role="dialog">';
 		echo '<div class="wl-notification-icon">';
 		echo '<svg width="50" height="50" viewBox="0 0 512 512"><path xmlns="http://www.w3.org/2000/svg" fill="currentColor" d="M462.3 62.6C407.5 15.9 326 24.3 275.7 76.2L256 96.5l-19.7-20.3C186.1 24.3 104.5 15.9 49.7 62.6c-62.8 53.6-66.1 149.8-9.9 207.9l193.5 199.8c12.5 12.9 32.8 12.9 45.3 0l193.5-199.8c56.3-58.1 53-154.3-9.8-207.9z"/></svg>';
 		echo '</div>';

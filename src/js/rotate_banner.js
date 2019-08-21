@@ -22,8 +22,8 @@ $(document).ready(function() {
         var title;
 
         $('#msg2').css('display') == 'none' ?
-            (desktop_src = "https://www.ghostbed.com/wp-content/uploads/2019/06/Pop-a.jpg", mobile_src = "https://www.ghostbed.com/wp-content/uploads/2019/06/Pop-a.jpg", link = "/mattress/the-ghostbed/", title = "Shop and Save up to $200 Off + Up to 2 Free Pillows!") :
-            (desktop_src = "https://www.ghostbed.com/wp-content/uploads/2019/06/Pop-b.jpg", mobile_src = "https://www.ghostbed.com/wp-content/uploads/2019/06/Pop-b.jpg", link = "/bundles/", title = "Save up to $799 on a GhostBed Bundle!");
+            (desktop_src = "https://www.ghostbed.com/images/Labor_Day_2019_PopoverA.jpg", mobile_src = "https://www.ghostbed.com/images/Labor_Day_2019_PopoverA.jpg", link = "/mattress/the-ghostbed/", title = "Shop and Save up to $200 Off + Up to 2 Free Pillows!") :
+            (desktop_src = "https://www.ghostbed.com/images/Labor_Day_2019_PopoverB.jpg", mobile_src = "https://www.ghostbed.com/images/Labor_Day_2019_PopoverB.jpg", link = "/bundles/", title = "Save up to $799 on a GhostBed Bundle!");
 
         changeSrc(desktop_src, mobile_src, link, title);
         //pass in 2 strings, one for the mobile, one for the deskop

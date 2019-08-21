@@ -18,14 +18,16 @@ get_header();
 
 		    })
 		</script>
+		<script src="/dist/js/homepage_scripts.js"></script>
 		    <div class="test-container">
 		        <div class="title-holder">
-		            <h1>Amazing Price, Quality & Cooling Comfort<br><b>Shop <b style="font-weight: 400; font-size:inherit;">Summer Deals</b> Now!</b></h1><br>
+		            <h1>Amazing Price, Quality & Cooling Comfort<br><b>Shop <b style="font-weight: 400; font-size:inherit;">Labor Day Deals</b> Now!</b></h1><br>
 		            <p>Award Winning Mattress with<br>25,000+ Positive Reviews</p><br>
 
 		            <div style="display: block;">
+
 		                <div class="buttonTest">
-		                    <a href="/mattress/shop/">Shop Now</a>
+		                    <a href="/mattress/the-ghostbed/">Shop Now</a>
 		                </div>
 		                <div class="buttonTest"
 		                    style="margin-left: 17px !important;background: rgb(255, 255, 255);box-sizing: border-box; border: 3px solid #FF9800;">
@@ -41,9 +43,9 @@ get_header();
 		            </div>
 		        </div>
 		        <picture>
-		            <source srcset="/dist/images/Awards.webp" type="image/webp">
-		            <source srcset="/dist/images/Awards.png" type="image/png">
-		            <img src="/dist/images/Awards.webp">
+		            <source srcset="/src/images/Awards2019.png" type="image/webp">
+		            <source srcset="/src/images/Awards2019.png" type="image/png">
+		            <img src="/src/images/Awards2019.png">
 		        </picture>
 		    </div>
 
@@ -52,6 +54,7 @@ get_header();
 		            width: auto !important;
 		            filter: drop-shadow(0 0 25px #ffffff) brightness(97%) contrast(106%);
 		        }
+						/* #compare-mattresses .col-md-4:first-child, #compare-mattresses .col-md-4:nth-child(2) {border:none !important;} */
 		    </style>
 
 
@@ -72,7 +75,7 @@ get_header();
 		            <div class="col-md-4 col-sm-12 luxe_bg">
 		                <div>
 		                    <h3>Discover GhostBed Luxe</h3>
-		                    <p>The Coolest Bed in the World<b style="font-weight: 400;">&#x2122;&#xfe0f;</b></p>
+		                    <p>The Coolest Bed in the World<b style="font-weight: 400; color:#606060;">&#x2122;&#xfe0f;</b></p>
 		                </div>
 		                <a class="cta-btn" href="/mattress/ghostbed-luxe/">SHOP GHOSTBED LUXE</a>
 		            </div>
@@ -86,7 +89,7 @@ get_header();
 		                <picture>
 		                    <source srcset="/dist/images/badge-mattress-advisor_1a.webp" type="image/webp">
 		                    <source srcset="/dist/images/badge-mattress-advisor_1a.png" type="image/png">
-		                    <img id="call-out" alt="Brand New GhostBed Flex Mattress"
+		                    <img id="call-out-homepage" alt="Brand New GhostBed Flex Mattress"
 		                        src="/dist/images/badge-mattress-advisor_1a.png">
 		                </picture>
 		            </div>
@@ -173,11 +176,13 @@ get_header();
 
 			<div class="section" id="marc-journey">
 				<div class="row">
-					<div class="col-lg-7 col-md-12 offset-lg-5">
-						<div class="col-md-12">
+					<div class="col-lg-7 offset-lg-5">
+						<div class="row">
+						<div class="col-12">
 							<h2 class="mc-j-title">Get to Know GhostBed's Founder, Marc Werner</h2>
 							<p class="mc-j-subtitle">"We just make a much better product than most of our competitors"</p>
 						</div>
+					</div>
 						<div class="row">
 						<div class="col-md-4 col-sm-4"><a data-fancybox="gallery" href="https://vimeo.com/339146291">
 							<picture>
@@ -223,7 +228,7 @@ get_header();
 		#marc-journey .mc-j-title {
 		    text-align: left !important;
 			font-weight: 300;
-			font-size: 48px;
+			font-size: 40px;
 		    line-height: 1;
 		    padding: 0;
 			margin-bottom: 10px;
@@ -275,6 +280,7 @@ get_header();
 		                        <p>GhostBed made it their goal to provide a quality mattress at a reasonable cost, and I think
 		                            they did a good job in succeeding in that goal.</p>
 		                    </div>
+												<div class="critic-stars"><img src="https://www.ghostbed.com/images/critic-stars.jpg" class="critic-star-image"></div>
 		                </div>
 		            </div>
 
@@ -299,6 +305,7 @@ get_header();
 		                            softens up during sleep, the... GhostBed is able to meet the needs of a large number of
 		                            sleepers.</p>
 		                    </div>
+												<div class="critic-stars"><img src="https://www.ghostbed.com/images/critic-stars.jpg" class="critic-star-image"></div>
 		                </div>
 		            </div>
 
@@ -322,6 +329,7 @@ get_header();
 		                        <p>Bottom line, if you are a hot sleeper the GhostBed Luxe is one of the best options
 		                            available. </p>
 		                    </div>
+												<div class="critic-stars"><img src="https://www.ghostbed.com/images/critic-stars.jpg" class="critic-star-image"></div>
 		                </div>
 		            </div>
 
@@ -371,12 +379,7 @@ get_header();
 
 		                        <div>
 		                            <span class="socialpic1"></span>
-		                            <picture>
-		                                <source srcset="/dist/images/instagram-icon.webp" type="image/webp">
-		                                <source srcset="/dist/images/instagram-icon.png"
-		                                    type="image/png">
 		                                <img src="/dist/images/instagram-icon.png">
-		                            </picture>
 		                            <p>Yes Boy.
 		                                I Love You So Much.
 		                                <b>#daddy #dadsofinstagram #baby #babiesofinstagram #picoftheday</b></p>
@@ -399,12 +402,7 @@ get_header();
 
 		                        <div>
 		                            <span class="socialpic2"></span>
-		                            <picture>
-		                                <source srcset="/dist/images/instagram-icon.webp" type="image/webp">
-		                                <source srcset="/dist/images/instagram-icon.png"
-		                                    type="image/png">
 		                                <img src="/dist/images/instagram-icon.png">
-		                            </picture>
 		                            <p>If you have bad insomnia like me, you will definitely love this product! It’s literally
 		                                the softest pillow I’ve ever laid on. And I went to sleep maybe 5 min after laying on
 		                                it.</p>
@@ -426,12 +424,7 @@ get_header();
 
 		                        <div>
 		                            <span class="socialpic3"></span>
-		                            <picture>
-		                                <source srcset="/dist/images/instagram-icon.webp" type="image/webp">
-		                                <source srcset="/dist/images/instagram-icon.png"
-		                                    type="image/png">
 		                                <img src="/dist/images/instagram-icon.png">
-		                            </picture>
 		                            <p>We got the GhostBed mattress and adjustable base and couldn’t love it more</p>
 		                            <div>
 		                                <picture>
@@ -451,12 +444,7 @@ get_header();
 
 		                        <div>
 		                                <span class="socialpic4"></span>
-		                            <picture>
-		                                <source srcset="/dist/images/instagram-icon.webp" type="image/webp">
-		                                <source srcset="/dist/images/instagram-icon.png"
-		                                    type="image/png">
 		                                <img src="/dist/images/instagram-icon.png">
-		                            </picture>
 		                            <p>Someone is loving her new bed! &#x2764;&#xfe0f;<b>#ghostbed</b></p>
 		                            <div>
 		                                <picture>
@@ -476,12 +464,7 @@ get_header();
 
 		                        <div>
 		                                <span class="socialpic5"></span>
-		                            <picture>
-		                                <source srcset="/dist/images/instagram-icon.webp" type="image/webp">
-		                                <source srcset="/dist/images/instagram-icon.png"
-		                                    type="image/png">
 		                                <img src="/dist/images/instagram-icon.png">
-		                            </picture>
 		                            <p>Speaking of naps our new <b>#ghostbed</b> is on fleek. Highly recommended @ghostbed
 		                                thanks for the good z"s <b>#bernesepuppy #bernerlife</b></p>
 		                            <div>
@@ -502,12 +485,7 @@ get_header();
 
 		                        <div>
 		                            <span class="socialpic6"></span>
-		                            <picture>
-		                                <source srcset="/dist/images/instagram-icon.webp" type="image/webp">
-		                                <source srcset="/dist/images/instagram-icon.png"
-		                                    type="image/png">
 		                                <img src="/dist/images/instagram-icon.png">
-		                            </picture>
 		                            <p>When you find one of the most comfortable beds and don't want to move!! <b>#Tourlife
 		                                    #roadie #Slay #ghostbed</b></p>
 		                            <div>
@@ -752,7 +730,6 @@ get_header();
 		                                    <div class="col"><a href="#1">
 		                                            <div>
 		                                                    <span class="reviewheader3" ></span>
-		                                                    >
 		                                                <picture>
 		                                                    <source srcset="/dist/images/stars.webp"
 		                                                        type="image/webp">

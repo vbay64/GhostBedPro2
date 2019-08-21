@@ -1,17 +1,17 @@
 [
     {
         "name": "codeinwp/themeisle-sdk",
-        "version": "3.0.8",
-        "version_normalized": "3.0.8.0",
+        "version": "3.0.10",
+        "version_normalized": "3.0.10.0",
         "source": {
             "type": "git",
             "url": "https://github.com/Codeinwp/themeisle-sdk.git",
-            "reference": "0f2e90ba354f710d5105c531003330756c43aade"
+            "reference": "3e96da74027d8a5f1ebd40642eb6b791bcde9bfe"
         },
         "dist": {
             "type": "zip",
-            "url": "https://api.github.com/repos/Codeinwp/themeisle-sdk/zipball/0f2e90ba354f710d5105c531003330756c43aade",
-            "reference": "0f2e90ba354f710d5105c531003330756c43aade",
+            "url": "https://api.github.com/repos/Codeinwp/themeisle-sdk/zipball/3e96da74027d8a5f1ebd40642eb6b791bcde9bfe",
+            "reference": "3e96da74027d8a5f1ebd40642eb6b791bcde9bfe",
             "shasum": ""
         },
         "require-dev": {
@@ -19,7 +19,7 @@
             "squizlabs/php_codesniffer": "^3.1",
             "wp-coding-standards/wpcs": "^1.0.0"
         },
-        "time": "2019-05-28T08:56:53+00:00",
+        "time": "2019-07-16T16:44:55+00:00",
         "type": "library",
         "installation-source": "dist",
         "notification-url": "https://packagist.org/downloads/",

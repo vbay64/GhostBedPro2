@@ -663,7 +663,7 @@ class Layouts_Metabox {
 		echo '</td>';
 		echo '<td>';
 		echo '<select id="nv-custom-layout" name="nv-custom-layout">';
-		echo '<option value="0">' . esc_html__( 'Select', 'astra-addon' ) . '</option>';
+		echo '<option value="0">' . esc_html__( 'Select', 'neve' ) . '</option>';
 		foreach ( $this->layouts as $layout_value => $layout_name ) {
 			echo '<option ' . selected( $layout_value, $layout ) . ' value="' . esc_attr( $layout_value ) . '">' . esc_html( $layout_name ) . '</option>';
 		}

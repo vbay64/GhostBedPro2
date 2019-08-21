@@ -33,14 +33,72 @@
     "neve_h6_font_size": "{\"suffix\":{\"mobile\":\"em\",\"tablet\":\"em\",\"desktop\":\"em\"},\"mobile\":0.75,\"tablet\":0.75,\"desktop\":1}",
     "neve_headings_line_height": "{\"mobile\":1.6,\"tablet\":1.6,\"desktop\":1.3}",
     "neve_headings_font_weight": "600",
-    "neve_generated_style_version": 1557244635,
+    "ti_about_recommended_plugins": {
+      "otter-blocks": "visible"
+    },
+    "neve_generated_style_version": 1563003265,
     "__ti_import_menus_location": {
       "top-bar": "very-top",
       "primary": "main",
       "footer": "main"
     }
   },
-  "wp_options": [],
+  "wp_options": {
+    "obfx_data": {
+      "core_settings": [],
+      "module_status": {
+        "social-sharing": {
+          "showed_notices": []
+        },
+        "image-cdn": {
+          "showed_notices": []
+        },
+        "uptime-monitor": {
+          "showed_notices": []
+        },
+        "google-analytics": {
+          "showed_notices": []
+        },
+        "elementor-widgets": {
+          "showed_notices": [],
+          "active": true
+        },
+        "template-directory": {
+          "showed_notices": [],
+          "active": false
+        },
+        "menu-icons": {
+          "showed_notices": [],
+          "active": false
+        },
+        "mystock-import": {
+          "showed_notices": [],
+          "active": false
+        },
+        "policy-notice": {
+          "showed_notices": []
+        },
+        "safe-updates": {
+          "showed_notices": [],
+          "active": false
+        },
+        "gutenberg-blocks": {
+          "showed_notices": [],
+          "active": false
+        }
+      },
+      "module_settings": {
+        "image-cdn": {
+          "enable_cdn_replacer": "0",
+          "obfx_connect_api_key": ""
+        },
+        "safe-updates": {
+          "auto_update_checks": "0"
+        }
+      }
+    },
+    "elementor_load_fa4_shim": "yes"
+  },
   "widgets": {
     "blog-sidebar": {
       "search-2": {
@@ -60,13 +118,12 @@
       }
     }
   },
-  "recommended_plugins": {
+  "recommended_plugins": [],
+  "mandatory_plugins": {
+    "elementor": "Elementor Page Builder",
     "themeisle-companion": "Orbit Fox by ThemeIsle"
   },
-  "mandatory_plugins": {
-    "elementor": "Elementor Page Builder"
-  },
-  "default_off_recommended_plugins": null,
+  "default_off_recommended_plugins": [],
   "front_page": {
     "front_page": "neve-doctors-homepage",
     "blog_page": "neve-doctors-demo-blog"

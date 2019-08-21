@@ -103,13 +103,18 @@ class Themeisle_OB_Theme_Mods_Importer {
 
 		$this->options = isset( $data['wp_options'] ) ? $data['wp_options'] : array();
 		foreach ( $this->options as $key => $value ) {
-			if ( $value === 'true' ) {
-				$value = true;
-			}
-
-			if ( $value === 'false' ) {
-				$value = false;
-			}
+			array_walk_recursive(
+				$value,
+				function ( &$item ) {
+					if ( $item == 'true' ) {
+						$item = true;
+					} elseif ( $item == 'false' ) {
+						$item = false;
+					} elseif ( is_numeric( $item ) ) {
+						$item = intval( $item );
+					}
+				}
+			);
 			update_option( $key, $value );
 		}
 
@@ -135,7 +140,7 @@ class Themeisle_OB_Theme_Mods_Importer {
 	 *
 	 * @param array $menus represents the menu data as as [location => slug] retrieved from the API.
 	 */
-	private function setup_nav_menus( $menus ) {
+	public function setup_nav_menus( $menus ) {
 		do_action( 'themeisle_ob_before_nav_menus_setup' );
 
 		if ( empty( $menus ) || ! is_array( $menus ) ) {
