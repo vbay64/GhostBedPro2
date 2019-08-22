@@ -4,11 +4,11 @@
 
 .page-id-34453 {
   .webp .test-container {
-    background-image: url("/dist/images/HERO.webp") !important;
+    background-image: url(/dist/images/HERO.webp) !important;
   }
 
   .no-webp .test-container {
-    background-images: url("/dist/images/HERO.jpg") !important;
+    background-images: url(/dist/images/HERO.jpg) !important;
   }
 
   .test-container {
