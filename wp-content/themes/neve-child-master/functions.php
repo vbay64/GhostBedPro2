@@ -553,6 +553,7 @@ End for above
 
 /***********************************************************************************************
  Stripe apple checkout
+ added 7/18/2019 by Jean
 ************************************************************************************************/
 
 add_filter( 'wc_stripe_show_payment_request_on_checkout', '__return_true' );
@@ -563,7 +564,8 @@ End for above
 ************************************************************************************************/
 
 /***********************************************************************************************
- Reorder checkout page added at 4:14pm on 7/18/2019
+ Reorder checkout page
+ added at 4:14pm on 7/18/2019 by Jean
 ************************************************************************************************/
 function gb_move_checkout_field( $fields  ) {
     $fields['billing_email']['priority'] = 25;
@@ -600,8 +602,9 @@ function gb_label_side_by_side_shipping_fields( $fields ) {
 End for above
 ************************************************************************************************/
 
-/* **********************************************************************************************
-Woocommerce checkout Page remove the order note and more field athe bottom added at 4:14pm on 7/18/2019
+/* ***********************************************************************************************
+Woocommerce checkout Page remove the order note and more field athe bottom
+added at 4:14pm on 7/18/2019 by Jean
 ************************************************************************************************/
 
 // Hook in
@@ -622,7 +625,8 @@ End for above
 
 
 /* **********************************************************************************************
-Woocommerce cart and ceckout Page to auto update the quantity  added at 4:46pm on 7/18/2019
+Woocommerce cart and ceckout Page to auto update the quantity
+added at 4:46pm on 7/18/2019 by Jean
 ************************************************************************************************/
 add_action( 'wp_footer', 'bbloomer_cart_refresh_update_qty' );
 
@@ -643,7 +647,8 @@ End for above
 *********************************************************************************************** */
 
 /* **********************************************************************************************
-Woocomerce coupon added at 4:59pm on 7/18/2019
+Woocomerce coupon
+added at 4:59pm on 7/18/2019 by Jean
 ************************************************************************************************/
 remove_action( 'woocommerce_before_checkout_form', 'woocommerce_checkout_coupon_form');
 add_action( 'woocommerce_after_checkout_form', 'woocommerce_checkout_coupon_form' );
@@ -723,7 +728,8 @@ End for above
 *********************************************************************************************** */
 
 /************************************************************************************************
-Express checkout section  added 7/24/2019 at 10:26am
+Express checkout section
+added 7/24/2019 at 10:26am by Jean
 ************************************************************************************************/
   function output_opening_div() {
     //echo'<div class="log-out-az" style="display:none;"><a href="/checkout/?amazon_payments_advanced=true&amp;amazon_logout=true" id="amazon-logout">Log out »</a></div>';
@@ -760,7 +766,8 @@ End for above
 
 
 /* **********************************************************************************************
-Icon after order placements button added 7/25/2019 at 10:45am
+Icon after order placements button
+added 7/25/2019 at 10:45am by Jean
 ************************************************************************************************/
 
 		add_action( 'woocommerce_review_order_after_submit', 'gb_icon_after_order_button', 10 );
@@ -788,6 +795,49 @@ Icon after order placements button added 7/25/2019 at 10:45am
 		}
 
 /* **********************************************************************************************
+End for above
+************************************************************************************************/
+
+
+/************************************************************************************************
+Show subtotal for cart page and change it to red.
+added 8/22/2019 at 10:23am by Jean
+*********************************************************************************************** */
+
+add_filter( 'woocommerce_cart_item_subtotal', 'show_coupon_item_subtotal_discount', 100, 3 );
+    function show_coupon_item_subtotal_discount( $subtotal, $cart_item, $cart_item_key ){
+        if( $cart_item['line_subtotal'] !== $cart_item['line_total'] && !is_checkout() ) {
+            $subtotal = sprintf( '<del style="font-size:inherit;color:#F44336;">%s</del> <ins style="background:none;">%s<ins>',  wc_price($cart_item['line_subtotal']), wc_price($cart_item['line_total']) );
+        }/* //if we want the discounted price to show on the checkout page instead of the original / starting price.
+         else if( $cart_item['line_subtotal'] !== $cart_item['line_total'] && is_checkout() ) {
+            //$subtotal = sprintf( '<del>%s</del> <ins>%s<ins>',  wc_price($cart_item['line_subtotal']), wc_price($cart_item['line_total']) );
+            $subtotal = sprintf( '<ins>%s<ins>', wc_price($cart_item['line_total']) );
+
+        } */
+        return $subtotal;
+    }
+
+
+    add_filter( 'woocommerce_cart_subtotal', 'show_cart_subtotal_if_discount', 100, 3 );
+
+    function show_cart_subtotal_if_discount( $cart_subtotal, $compound, $obj ){
+    global $woocommerce;
+
+    if ( $woocommerce->cart->get_cart_discount_total() <> 0 && !is_checkout() ) {
+    $new_cart_subtotal = wc_price( WC()->cart->subtotal - $woocommerce->cart->get_total_tax() - $woocommerce->cart->get_cart_discount_tax_total() -$woocommerce->cart->get_cart_discount_total() );
+    $cart_subtotal = sprintf( '<del style="font-size:inherit;color:#F44336;">%s</del> <b>%s</b>', $cart_subtotal , $new_cart_subtotal );
+    }elseif($woocommerce->cart->get_cart_discount_total() <> 0 && is_checkout()){
+        $cart_subtotal = sprintf( '<b>%s</b>', $cart_subtotal);
+
+    }
+
+    return $cart_subtotal;
+
+
+
+    }
+
+/************************************************************************************************
 End for above
 ************************************************************************************************/
 
