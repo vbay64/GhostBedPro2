@@ -857,27 +857,10 @@ End for above
 *********************************************************************************************** */
 
 /************************************************************************************************
-Phone Number Dashes
+Hide Zibby at Checkout by default
 *********************************************************************************************** */
 
-$url = 'http://' . $_SERVER['SERVER_NAME'] . $_SERVER['REQUEST_URI'];
 
-	if ((strpos($url,'zibby') !== false)) {
-		  echo '<style>
-			li.payment_method_zibby { display: block; }
-			li.payment_method_affirm { display: none; }
-			</style>';
-	} else if ((strpos($url,'?cancel_order=true') !== false)) {
-			echo'<style>
-			li.payment_method_zibby { display: block; }
-			</style>
-			';
-	} else {
-			echo'<style>
-			li.payment_method_zibby { display: none; }
-			</style>
-			';
-	}
 
 /************************************************************************************************
 End for above
