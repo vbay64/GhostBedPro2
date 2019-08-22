@@ -39,29 +39,11 @@ defined( 'ABSPATH' ) || exit;
  <?php endif; ?>
  <style>
  #cart-head{background: #F5F5F5;margin-top: -32px; padding:50px 0; text-align:center; margin-bottom: 9.2%;}
- p.cart-empty {
-     margin-bottom: 10px;
-		 background: #F5F5F5 !important;
- }
- .cart-empty::before{
-	 content: none !important;
- }
- .woocommerce-page .woocommerce a.button {
-     font-size: 24px;
-     margin-left: 0;
- }
- .return-to-shop {
-     margin-bottom: 5px;
- }
+ p.cart-empty {margin-bottom: 10px; background: #F5F5F5 !important; }
+ .cart-empty::before{ content: none !important; }
+ .woocommerce-page .woocommerce a.button {font-size: 24px;margin-left: 0;}
+ .return-to-shop {margin-bottom: 5px;}
  #cart-head h2{font-weight: 600 !important; margin-bottom: 0!important;line-height: 1!important;}
- #cart-head h3 {
-     font-size: 14px;
- }
- #footend {
-     padding: 0;
-     position: fixed;
-     bottom: 0px;
-     left: 0;
-     right: 0;
- }
+ #cart-head h3 {font-size: 14px;}
+ #footend {padding: 0;position: fixed;bottom: 0px;left: 0;right: 0;}
  </style>
