@@ -5,10 +5,18 @@
 .page-id-34453 {
   .webp .test-container {
     background-image: url(/dist/images/HERO.webp) !important;
+    background-position: 41% 53%;
+    height: 555px;
+    background-size: cover;
+    background-repeat: no-repeat;
   }
 
   .no-webp .test-container {
-    background-images: url(/dist/images/HERO.jpg) !important;
+    background-image: url(/dist/images/HERO.jpg) !important;
+    background-position: 41% 53%;
+    height: 555px;
+    background-size: cover;
+    background-repeat: no-repeat;
   }
 
   .test-container {
@@ -457,6 +465,8 @@
     text-align: left;
     padding-left: 0;
     margin-left: 0;
+    list-style: disc;
+    list-style-type: disc;
   }
 
   #ult-comfort .col-md-6:nth-of-type(2) > div {
@@ -504,6 +514,7 @@
     font-family: $font-awesome-fam;
     color: #00cad5;
     font-size: 38px;
+    font-weight: 600 !important;
     vertical-align: middle;
     padding-right: 10px;
     margin-left: -45px;
