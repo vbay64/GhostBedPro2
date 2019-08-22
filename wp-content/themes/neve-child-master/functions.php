@@ -786,6 +786,104 @@ function payment_gateway_waterfall_manager( $available_gateways ) {
 
 add_filter( 'woocommerce_available_payment_gateways', 'payment_gateway_waterfall_manager' );
 
+
+/************************************************************************************************
+Checkout order button name change base on payment gateways
+*********************************************************************************************** */
+
+add_filter( 'woocommerce_available_payment_gateways', 'woocommerce_available_payment_gateways' );
+function woocommerce_available_payment_gateways( $available_gateways ) {
+    if (! is_checkout() ) return $available_gateways;  // stop doing anything if we're not on checkout page.
+    if (array_key_exists('zibby',$available_gateways) && !is_admin()) {
+        // Gateway ID for zibby is 'zibby'.
+         $available_gateways['zibby']->order_button_text = __( 'Continue to Zibby', 'woocommerce' );
+    }
+    if (array_key_exists('affirm',$available_gateways)) {
+        // Gateway ID for affirm is 'affirm'.
+         $available_gateways['affirm']->order_button_text = __( 'Continue to Affirm', 'woocommerce' );
+    }
+    return $available_gateways;
+}
+
+/************************************************************************************************
+End for above
+*********************************************************************************************** */
+
+/************************************************************************************************
+Prevent Customer Service to refund
+*********************************************************************************************** */
+
+function admin_rest_refund() {
+	$user = wp_get_current_user();
+	if (in_array( 'shop_manager', (array) $user->roles ) ) {
+						echo '<style type="text/css">
+					.refund-items {
+						display: none !important;
+					}
+				</style>';
+	}
+}
+add_action('admin_head', 'admin_rest_refund');
+
+
+/************************************************************************************************
+End for above
+*********************************************************************************************** */
+
+/************************************************************************************************
+Phone Number Dashes
+*********************************************************************************************** */
+
+add_action( 'woocommerce_review_order_after_submit' , function () {
+	?><script type="text/javascript">
+		jQuery(document).ready(function($){
+
+			$('#billing_phone, #shipping_phone').keyup(function() {
+			      var val = this.value.replace(/\D/g, '');
+			  if(val.length > 10) {
+			    this.value = this.value.slice(0,12);
+			  } else {
+			    this.value = (val.slice(0,3) + ' ' + val.slice(3,6) + ' ' + val.slice(6,10)).trim();
+			  }
+			});
+
+		});
+	</script><?php
+} );
+
+
+/************************************************************************************************
+End for above
+*********************************************************************************************** */
+
+/************************************************************************************************
+Phone Number Dashes
+*********************************************************************************************** */
+
+$url = 'http://' . $_SERVER['SERVER_NAME'] . $_SERVER['REQUEST_URI'];
+
+	if ((strpos($url,'zibby') !== false)) {
+		  echo '<style>
+			li.payment_method_zibby { display: block; }
+			li.payment_method_affirm { display: none; }
+			</style>';
+	} else if ((strpos($url,'?cancel_order=true') !== false)) {
+			echo'<style>
+			li.payment_method_zibby { display: block; }
+			</style>
+			';
+	} else {
+			echo'<style>
+			li.payment_method_zibby { display: none; }
+			</style>
+			';
+	}
+
+/************************************************************************************************
+End for above
+*********************************************************************************************** */
+
+
 /* **********************************************************************************************
 Icon after order placements button added 7/25/2019 at 10:45am
 ************************************************************************************************/
