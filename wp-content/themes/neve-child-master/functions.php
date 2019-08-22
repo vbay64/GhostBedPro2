@@ -815,7 +815,7 @@ Prevent Customer Service to refund
 
 function admin_rest_refund() {
 	$user = wp_get_current_user();
-	if (in_array( 'shop_manager', (array) $user->roles ) ) {
+	if (in_array( 'shop_manager', (array) $user->roles ) && is_admin() ) {
 						echo '<style type="text/css">
 					.refund-items {
 						display: none !important;
