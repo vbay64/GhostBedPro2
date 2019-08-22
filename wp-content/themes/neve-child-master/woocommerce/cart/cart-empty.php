@@ -53,7 +53,7 @@ defined( 'ABSPATH' ) || exit;
  .return-to-shop {
      margin-bottom: 5px;
  }
- #cart-head h2{font-weight: 600 !important;}
+ #cart-head h2{font-weight: 600 !important; margin-bottom: 0!important;line-height: 1!important;}
  #cart-head h3 {
      font-size: 14px;
  }
