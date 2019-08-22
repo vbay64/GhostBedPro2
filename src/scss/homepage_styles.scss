@@ -394,7 +394,6 @@ $background_color_4: #ffffff;
 		bottom: 25px;
 	}
 }
-
 .title {
 	font-weight: 100;
 	padding: 37px;
@@ -417,6 +416,13 @@ $background_color_4: #ffffff;
   margin-bottom: 0;
   padding: 12px 30px;
   transition: 0.7s;
+}
+.title {
+	font-weight: 100;
+	padding: 37px;
+	padding-bottom: 23px;
+	font-size: 49px;
+	color: $color_7;
 }
 .product-title {
 	font-size: 20px;
