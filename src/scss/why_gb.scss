@@ -4,11 +4,11 @@
 
 .page-id-34453 {
   .webp .test-container {
-    background: url("/dist/images/HERO.webp");
+    background-image: url("/dist/images/HERO.webp") !important;
   }
 
   .no-webp .test-container {
-    background: url("/dist/images/HERO.jpg");
+    background-images: url("/dist/images/HERO.jpg") !important;
   }
 
   .test-container {
@@ -434,7 +434,7 @@
   }
 
   #ult-comfort div:first-of-type ul {
-    max-width: 900px;
+    max-width: 1100px;
     margin: 0 auto;
     text-align: left;
   }
@@ -465,7 +465,7 @@
     right: -260px;
     padding-top: 30px;
     vertical-align: middle;
-    height: 366px;
+    height: auto;
     width: 100%;
   }
 
@@ -492,7 +492,7 @@
     padding: 17px;
     text-align: left;
     font-size: 16px;
-    line-height: 1.2em;
+    line-height: 1;
     padding-left: 0;
   }
 
@@ -504,7 +504,7 @@
     font-family: $font-awesome-fam;
     color: #00cad5;
     font-size: 38px;
-    vertical-align: top;
+    vertical-align: middle;
     padding-right: 10px;
     margin-left: -45px;
     position: relative;
@@ -871,6 +871,7 @@
     display: inline-block;
     /* vertical-align: middle; */
     margin: 2px;
+    width: 230px;
   }
 
   .custom-dropdown-b select {
@@ -897,7 +898,7 @@
     width: 0;
     height: 0;
     border: 6px solid transparent;
-    border-color: #4c4c4c transparent transparent transparent;
+    /*border-color: #4c4c4c transparent transparent transparent;*/
   }
 
   a.btn-order {
