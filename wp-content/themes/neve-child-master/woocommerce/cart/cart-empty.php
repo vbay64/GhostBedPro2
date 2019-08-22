@@ -22,14 +22,18 @@ defined( 'ABSPATH' ) || exit;
  */
  if ( wc_get_page_id( 'cart' ) > 0 ) : ?>
  <div id="cart-head" class="row header-rwo">
- <?php do_action( 'woocommerce_cart_is_empty' ); ?>
- <h2>18 years of sleep technology = 3 amazing mattresses</h2>
- 	<p class="return-to-shop">
- 		<a class="button wc-backward" href="<?php echo esc_url( apply_filters( 'woocommerce_return_to_shop_redirect', wc_get_page_permalink( 'home' ) ) ); ?>">
- 			<?php esc_html_e( 'Shop Products', 'woocommerce' ); ?>
- 		</a>
- 	</p>
- 	<h3>Free shipping & hassle-free returns on every order</h3>
+	 <div class="col-12">
+<?php do_action( 'woocommerce_cart_is_empty' ); ?>
+	 </div>
+ <div class="col-12">
+	 <h2>18 years of sleep technology = 3 amazing mattresses</h2>
+   	<p class="return-to-shop">
+   		<a class="button wc-backward" href="<?php echo esc_url( apply_filters( 'woocommerce_return_to_shop_redirect', wc_get_page_permalink( 'home' ) ) ); ?>">
+   			<?php esc_html_e( 'Shop Products', 'woocommerce' ); ?>
+   		</a>
+   	</p>
+   	<h3>Free shipping & hassle-free returns on every order</h3>
+ </div>
  </div>
 
  <?php endif; ?>
