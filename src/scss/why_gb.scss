@@ -2,29 +2,23 @@
 @import 'fonts.scss'; // Converted Variables
 // Custom Media Query Variables
 
+.webp .page-id-34453 .test-container {
+  background-image: url(/dist/images/HERO.webp) !important;
+  background-position: 41% 53%;
+  height: 555px;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.no-webp .page-id-34453 .test-container {
+  background-image: url(/dist/images/HERO.jpg) !important;
+  background-position: 41% 53%;
+  height: 555px;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
 .page-id-34453 {
-  .webp .test-container {
-    background-image: url(/dist/images/HERO.webp) !important;
-    background-position: 41% 53%;
-    height: 555px;
-    background-size: cover;
-    background-repeat: no-repeat;
-  }
-
-  .no-webp .test-container {
-    background-image: url(/dist/images/HERO.jpg) !important;
-    background-position: 41% 53%;
-    height: 555px;
-    background-size: cover;
-    background-repeat: no-repeat;
-  }
-
-  .test-container {
-    background-position: 41% 53%;
-    height: 555px;
-    background-size: cover;
-    background-repeat: no-repeat;
-  }
 
   #compare-mattresses .col-md-4 {
     background-image: none !important;
