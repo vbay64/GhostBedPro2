@@ -27,7 +27,7 @@ textarea,
 ul {
   font-family: 'Gordita', sans-serif !important;
   color: $text-black;
-  font-weight: 400 !important;
+  font-weight: 400;
 }
 
 b {font-weight:600 !important;}
@@ -102,7 +102,7 @@ color: #2d2926 !important;
   position: absolute!important;
   right: 0;
   left: 0;
-  top: 67px!important;
+  top: 104px!important;
   padding: 0!important;
   margin: 0 auto;
 }
