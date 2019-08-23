@@ -159,6 +159,8 @@
   display: inline-block;
   vertical-align: middle;
   margin: 2px; /* demo only */
+  width: 100% !important;
+  max-width: 200px !important;
   }
 
   .custom-dropdown select {
