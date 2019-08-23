@@ -13,6 +13,42 @@ $header_classes = apply_filters( 'nv_header_classes', 'header' );
 <html <?php language_attributes(); ?>>
 
 <head>
+	<?php
+$clickid = " ";
+if (isset($_GET['irclickid'])) {
+	$clickid = $_GET['irclickid'];
+	setcookie('clickid', $clickid, time() + (86400 * 30), "/");
+}
+
+?>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KVDNC3');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Impact Universal Code -->
+<script type="text/javascript">
+(function(a,b,c,d,e,f,g){e['ire_o']=c;e[c]= e[c]||function(){(e[c].a=e[c].a||[]).push(arguments)};f=d.createElement(b);g=d.getElementsByTagName(b)[0];f.async=1;f.src=a;g.parentNode.insertBefore(f,g);})('//d.impactradius-event.com/A1382511-1280-490f-a16b-9b1bd5f29ea21.js','script','ire',document,window);
+</script>
+
+<!-- Analytics for Specific Browsers -->
+<script>
+if (navigator.userAgent.toLowerCase().indexOf('firefox') !== -1) {
+(function(i,s,o,g,r,a,m){i["GoogleAnalyticsObject"]=r;i[r]=i[r]||function(){
+            (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+            m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+            })(window,document,"script","//www.google-analytics.com/analytics.js","ga");
+                        ga("create", "UA-27445192-6", "https://ghostbed.com");
+                        ga("send", "pageview");
+}
+</script>
+
+<meta name="p:domain_verify" content="f94c414e7a03721ab8855407ee86f4c3"/>
+<meta name="google-site-verification" content="-64cijlEwJmIpUNkDquaHIRDAGbMQcBg5KnGImvjynk" />
 	<meta charset="<?php bloginfo( 'charset' ); ?>">
 	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
 	<link rel="profile" href="http://gmpg.org/xfn/11">
@@ -24,6 +60,15 @@ $header_classes = apply_filters( 'nv_header_classes', 'header' );
 
 <body <?php body_class(); ?> <?php echo wp_kses( apply_filters( 'neve_body_data_attrs', '' ), array( '[class]' => true ) ); ?>>
 <?php wp_body_open(); ?>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KVDNC3"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<!-- Impact Identity Function -->
+<script type="text/javascript">
+ire('identify', {customerId: '', customerEmail: '<?php echo esc_html( $order->billing_email ); ?>'});
+</script>
 <div class="wrapper">
 	<header class="<?php echo esc_attr( $header_classes ); ?>" role="banner">
 		<a class="neve-skip-link show-on-focus" href="#content" tabindex="0">
