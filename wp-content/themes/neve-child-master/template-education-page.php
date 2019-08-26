@@ -43,7 +43,7 @@ get_header();
     <div class="nv-single-page-wrap col">
       <?php
       do_action( 'neve_page_header', 'single-page' );
-      echo "by <a href='/author/marc-werner/'> Marc Werner, Founder - Ghostbed</a> ";
+      echo "<p class='education_author_name'>by <a href='/author/marc-werner/'> Marc Werner, Founder - Ghostbed</a> </p>";
 	  echo "<p class='education_date_title'> Last Updated on ";
 	  echo the_time('F jS, Y');
 	  echo "</p>";
