@@ -67,6 +67,7 @@ if ( ! $checkout->is_registration_enabled() && $checkout->is_registration_requir
 
 <style>
 .woocommerce form .form-row .required {visibility:hidden; display:none;}
+tfoot {font-size: 16px !important;}
 </style>
 
 <script>
