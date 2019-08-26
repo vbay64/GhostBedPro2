@@ -1,3 +1,5 @@
+@import 'variables.scss';
+@import 'fonts.scss';
 /*Global*/
 
 .max-w {
@@ -359,3 +361,16 @@ div#gb_super_fast img {
   color: #404040;
 }
 /*Super Fast section end*/
+
+
+.cta-btn {
+  background: $gb-cta-orange;
+  padding: 15px 35px;
+  border-radius: 4px;
+  letter-spacing: .05em;
+  margin: 15px auto;
+  display: inline-block;
+  text-transform: capitalize;
+  color: #fff!important;
+  text-align: center;
+}

@@ -5132,7 +5132,7 @@ input[type=checkbox]:checked ~ label {
 .risk-free-section .row .col-md-6:nth-of-type(2) span a {
   font-size: 20px;
   color: #fff !important;
-  background-color: #FF9800;
+  background-color: $gb-cta-orange;
   border-radius: 7px;
   padding: 11px 29px;
   letter-spacing: 0.04em;
@@ -5963,7 +5963,7 @@ p.gbl_floa_subtitle span {
 
 #main_add_to_cart_2,
 #main_add_to_cart_4 {
-  background-color: #FF9800 !important;
+  background-color: $gb-cta-orange !important;
   color: white !important;
   font-weight: 900 !important;
   letter-spacing: 0.04em !important;
