@@ -253,6 +253,9 @@ get_header();
 			padding:60px 0;
 		}}
 	#industry-critics.homepage .col-md-4>div.box {height:435px;}
+	.social_ig_icon{    position: absolute;
+    top: 9px;
+    left: 10px;}
 		</style>
 
 		    <div class="section homepage" id="industry-critics">
@@ -284,7 +287,7 @@ get_header();
 													<picture>
 															<source srcset="/dist/images/critic-stars.webp" type="image/webp">
 															<source srcset="/dist/images/critic-stars.jpg" type="image/jpg">
-															<imgclass="critic-star-image" src="/dist/images/critic-stars.jpg">
+															<img class="critic-star-image" src="/dist/images/critic-stars.jpg">
 													</picture>
 													</div>
 		                </div>
@@ -314,7 +317,7 @@ get_header();
 												<div class="critic-stars"><picture>
 														<source srcset="/dist/images/critic-stars.webp" type="image/webp">
 														<source srcset="/dist/images/critic-stars.jpg" type="image/jpg">
-														<imgclass="critic-star-image" src="/dist/images/critic-stars.jpg">
+														<img class="critic-star-image" src="/dist/images/critic-stars.jpg">
 												</picture></div>
 		                </div>
 		            </div>
@@ -342,7 +345,7 @@ get_header();
 												<div class="critic-stars"><picture>
 														<source srcset="/dist/images/critic-stars.webp" type="image/webp">
 														<source srcset="/dist/images/critic-stars.jpg" type="image/jpg">
-														<imgclass="critic-star-image" src="/dist/images/critic-stars.jpg">
+														<img class="critic-star-image" src="/dist/images/critic-stars.jpg">
 												</picture></div>
 		                </div>
 		            </div>
@@ -396,7 +399,7 @@ get_header();
 																<picture>
 				                            <source srcset="/dist/images/instagram-icon.webp" type="image/webp">
 				                            <source srcset="/dist/images/instagram-icon.png" type="image/png">
-				                            <img src="/dist/images/instagram-icon.png">
+				                            <img class="social_ig_icon" src="/dist/images/instagram-icon.png">
 				                        </picture>
 		                            <p>Yes Boy.
 		                                I Love You So Much.
@@ -406,7 +409,7 @@ get_header();
 		                                    <source srcset="/dist/images/igpic1.webp" type="image/webp">
 		                                    <source srcset="/dist/images/igpic1.png"
 		                                        type="image/png">
-		                                    <img src="/dist/images/igpic1.png">
+		                                    <img  src="/dist/images/igpic1.png">
 		                                </picture>
 		                                <p>Justin Thomas Servais<br><b>@justinservais</b></p>
 		                            </div>
@@ -423,8 +426,9 @@ get_header();
 																<picture>
 																		<source srcset="/dist/images/instagram-icon.webp" type="image/webp">
 																		<source srcset="/dist/images/instagram-icon.png" type="image/png">
-																		<img src="/dist/images/instagram-icon.png">
-																</picture>		                            <p>If you have bad insomnia like me, you will definitely love this product! It’s literally
+																		<img class="social_ig_icon" src="/dist/images/instagram-icon.png">
+																</picture>
+																 <p>If you have bad insomnia like me, you will definitely love this product! It’s literally
 		                                the softest pillow I’ve ever laid on. And I went to sleep maybe 5 min after laying on
 		                                it.</p>
 		                            <div>
@@ -448,8 +452,9 @@ get_header();
 																<picture>
 																		<source srcset="/dist/images/instagram-icon.webp" type="image/webp">
 																		<source srcset="/dist/images/instagram-icon.png" type="image/png">
-																		<img src="/dist/images/instagram-icon.png">
-																</picture>		                            <p>We got the GhostBed mattress and adjustable base and couldn’t love it more</p>
+																		<img class="social_ig_icon" src="/dist/images/instagram-icon.png">
+																</picture>
+																<p>We got the GhostBed mattress and adjustable base and couldn’t love it more</p>
 		                            <div>
 		                                <picture>
 		                                    <source srcset="/dist/images/igpic3.webp" type="image/webp">
@@ -471,8 +476,9 @@ get_header();
 																		<picture>
 																				<source srcset="/dist/images/instagram-icon.webp" type="image/webp">
 																				<source srcset="/dist/images/instagram-icon.png" type="image/png">
-																				<img src="/dist/images/instagram-icon.png">
-																		</picture>		                            <p>Someone is loving her new bed! &#x2764;&#xfe0f;<b>#ghostbed</b></p>
+																				<img class="social_ig_icon" src="/dist/images/instagram-icon.png">
+																		</picture>
+																		 <p>Someone is loving her new bed! &#x2764;&#xfe0f;<b>#ghostbed</b></p>
 		                            <div>
 		                                <picture>
 		                                    <source srcset="/dist/images/igpic4.webp" type="image/webp">
@@ -495,7 +501,8 @@ get_header();
 																				<source srcset="/dist/images/instagram-icon.webp" type="image/webp">
 																				<source srcset="/dist/images/instagram-icon.png" type="image/png">
 																				<img src="/dist/images/instagram-icon.png">
-																		</picture>		                            <p>Speaking of naps our new <b>#ghostbed</b> is on fleek. Highly recommended @ghostbed
+																		</picture>
+																		<p>Speaking of naps our new <b>#ghostbed</b> is on fleek. Highly recommended @ghostbed
 		                                thanks for the good z"s <b>#bernesepuppy #bernerlife</b></p>
 		                            <div>
 		                                <picture>
@@ -518,8 +525,9 @@ get_header();
 																<picture>
 																		<source srcset="/dist/images/instagram-icon.webp" type="image/webp">
 																		<source srcset="/dist/images/instagram-icon.png" type="image/png">
-																		<img src="/dist/images/instagram-icon.png">
-																</picture>		                            <p>When you find one of the most comfortable beds and don't want to move!! <b>#Tourlife
+																		<img class="social_ig_icon" src="/dist/images/instagram-icon.png">
+																</picture>
+																<p>When you find one of the most comfortable beds and don't want to move!! <b>#Tourlife
 		                                    #roadie #Slay #ghostbed</b></p>
 		                            <div>
 		                                <picture>
