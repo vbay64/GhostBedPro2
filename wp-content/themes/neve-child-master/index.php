@@ -576,7 +576,7 @@ get_header();
 		        </div>
 		    </div>
 
-		    <div class="banner">
+		    <!-- <div class="banner">
 		        <p>This bed has been life changing!</p>
 		        <p>"When my wife and I purchased our GhostBed and pillows, we had been sleeping on a 5 year old spring mattress
 		            and were at the point where we literally couldn't sleep on it anymore. We researched every 'in the box'
@@ -590,8 +590,29 @@ get_header();
 		                    src="/dist/images/STARS-copy.png"></a>
 		            </picture>
 		        </span>
-		    </div>
+		    </div> -->
+				<!-- Testimonial section  -->
+				<div id="gb_testimonial">
+				    <div class="row max-w">
+				        <div class="offset-md-1 col-md-10 col-sm-11 col-12">
+				            <h4 class="gb_testimonial_title">This bed has been life changing!</h4>
+				            <p class="gb_testimonial_content">When my wife and I purchased our GhostBed and pillows, we had been sleeping on a 5 year old spring mattress
+						            and were at the point where we literally couldn't sleep on it anymore. We researched every 'in the box'
+						            mattress and decided GhostBed was what we wanted to try. GhostBed has great customer service, ordering was
+						            super easy and we received the pillows and bed in a few days.</p>
+				            <p class="gb_testimonial_name">GhostBed Owner – Joshua E., 5-star review
+				                <picture>
+				                    <source srcset="/src/images/testimonial_stars.webp" type="image/webp">
+				                    <source srcset="/src/images/testimonial_stars.png" type="image/png">
+				                    <img src="/src/images/testimonial_stars.png" title="GhostBed rated 5 Stars"
+				                        alt="GhostBed rated 5 Stars">
+				                </picture>
 
+				            </p>
+				        </div>
+				    </div>
+				</div>
+				<!-- Testimonial section  end-->
 		    <div class="section" id="as-seen">
 		        <h2>As Seen In</h2>
 
