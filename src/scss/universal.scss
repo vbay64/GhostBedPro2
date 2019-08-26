@@ -411,7 +411,7 @@ a:hover {text-decoration:none !important;}
     width: 100%;
   }
   .woocommerce-checkout #billing_address_1_field, .woocommerce-checkout #billing_address_2_field, .woocommerce-checkout #shipping_address_1_field, .woocommerce-checkout #shipping_address_2_field {
-    width: 100%;
+    width: 100% !important;
     margin-left: 0% !important;
   }
 }
