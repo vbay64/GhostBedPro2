@@ -73,6 +73,7 @@ tfoot {font-size: 16px !important;}
 <script>
 $(document).ready(function(){
 	$("label[for='billing_city']").text("City");
+	$("[name='billing_postcode'], [name='shipping_postcode']").attr("type", "tel");
 
 	/*updated_checkout event*/
 	$(document.body).on('updated_checkout', function()

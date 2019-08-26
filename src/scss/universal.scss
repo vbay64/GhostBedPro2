@@ -409,9 +409,11 @@ a:hover {text-decoration:none !important;}
 @media (max-width:960px){
   .woocommerce form .form-row-first, .woocommerce form .form-row-last, .woocommerce-page form .form-row-first, .woocommerce-page form .form-row-last {
     width: 100%;
+    margin-bottom:0 !important;
   }
   .woocommerce-checkout #billing_address_1_field, .woocommerce-checkout #billing_address_2_field, .woocommerce-checkout #shipping_address_1_field, .woocommerce-checkout #shipping_address_2_field {
     width: 100% !important;
     margin-left: 0% !important;
+    margin-bottom:0 !important;
   }
 }
