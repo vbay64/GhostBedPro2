@@ -170,8 +170,7 @@
 }
 
 #gb_made_it_usa img {
-  width: 300px;
-  margin: 20px 0;
+  width: 220px;
 }
 
 .gb_made_it_usa_subtitle,
@@ -181,17 +180,25 @@
 }
 
 .gb_made_it_usa_title {
-  font-size: 53px !important;
-  letter-spacing: 0.02em !important;
+  font-size: 40px !important;
+  letter-spacing: -0.02em !important;
   font-weight: 400 !important;
-  line-height: 50px !important;
+  line-height: 1.2 !important;
   margin-bottom: 15px !important;
 }
 
 .gb_made_it_usa_subtitle {
   font-size: 26px !important;
+  line-height: 1.4 !important;
   font-weight: 100 !important;
   margin-bottom: 10px !important;
+}
+@media (max-width: 425px) {
+  .gb_made_it_usa_title {
+    font-size: 30px !important;
+  }
+  .gb_made_it_usa_subtitle {
+    font-size: 20px !important;}
 }
 /*Made in the usa section end*/
 /*Marc founder section */
