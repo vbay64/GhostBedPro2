@@ -74,9 +74,13 @@ tfoot {font-size: 16px !important;}
 $(document).ready(function(){
 	$("label[for='billing_city']").text("City");
 
-	if( $('.cart-discount').length ){
-		$("#show-coupon-form").css("display", "none");
+	/*updated_checkout event*/
+	$(document.body).on('updated_checkout', function()
+	{
+		if( $('.cart-discount').length ){
+			$("#show-coupon-form").css("display", "none");
+		}
+		else {$("#show-coupon-form").css("display", "block");}
 	}
-	else {$("#show-coupon-form").css("display", "block");}
 });
 </script>
