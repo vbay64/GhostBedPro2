@@ -25,28 +25,6 @@
   margin: 0;
   padding: 24px 0; }
 
-  .custom-cart-shop {
-      display: block;
-      border-radius: 5px;
-      background: #FF9800 !important;
-      text-transform: capitalize;
-      color: #FFFFFF;
-      font-size: 21px;
-      line-height: 40px;
-      max-width: 100%;
-      position: relative;
-      text-align: center;
-      letter-spacing: 0.04em;
-      font-weight: 600;
-      padding: 3px 20px;
-      transition: none;
-      -o-transition: color .2s ease-out, background 0.5s ease-in;
-      -ms-transition: color .2s ease-out, background 0.5s ease-in;
-      -moz-transition: color .2s ease-out, background 0.5s ease-in;
-      -webkit-transition: color .2s ease-out, background 0.5s ease-in;
-      transition: color .2s ease-out, background 0.5s ease-in;
-  }
-
 .custom-cart-shop:hover {
   background: #ffad48 !important; }
 

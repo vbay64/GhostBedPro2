@@ -90,7 +90,7 @@ a#main_add_to_cart_1:hover {
 
 #main_add_to_cart_2,
 #main_add_to_cart_4 {
-  background-color: #FF9800 !important;
+  background-color: $gb-cta-orange !important;
   color: white !important;
   font-weight: 900 !important;
   letter-spacing: 0.04em !important;
@@ -100,7 +100,7 @@ a#main_add_to_cart_1:hover {
 }
 
 a#main_add_to_cart_1 {
-  background: linear-gradient(#FF9800, #FF9800) !important;
+  background: linear-gradient($gb-cta-orange, $gb-cta-orange) !important;
   margin-top: 10px;
   color: #fff;
   width: 100%;
