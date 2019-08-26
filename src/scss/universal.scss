@@ -374,3 +374,23 @@ div#gb_super_fast img {
   color: #fff!important;
   text-align: center;
 }
+
+.custom-cart-shop {
+    display: block;
+    border-radius: 5px;
+    background: $gb-cta-orange;
+    text-transform: capitalize;
+    color: #fff;
+    font-size: 21px;
+    line-height: 40px;
+    max-width: 100%;
+    position: relative;
+    text-align: center;
+    letter-spacing: .04em;
+    font-weight: 600;
+    padding: 3px 20px;
+    -webkit-transition: none;
+    transition: none;
+    -webkit-transition: color .2s ease-out,background .5s ease-in;
+    transition: color .2s ease-out,background .5s ease-in;
+}
