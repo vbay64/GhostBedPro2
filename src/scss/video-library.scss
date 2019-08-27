@@ -39,6 +39,13 @@
     -webkit-box-pack: start !important;
     justify-content: initial !important;
 }
+a.active.show {
+  cursor: default;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-right-color: transparent;
+  font-weight: 600;
+  color: $gb-green; }
 }
 
 #gb_vl_review .dropdown-menu{
@@ -196,13 +203,7 @@ div#gb_vl_main_header .gb_vl_video_discription p {
   width: 100%;
   text-align: left; }
 
-.nav-tabs > li.active > a {
-  cursor: default;
-  background-color: #fff;
-  border: 1px solid #ddd;
-  border-right-color: transparent;
-  font-weight: 600;
-  color: #76bd1c; }
+
 
 .nav-tabs > li > a {
   border-radius: 1px 0px 0 0; }
