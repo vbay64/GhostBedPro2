@@ -1830,7 +1830,7 @@ div#contentpage-intro {
 
 #contentpage-intro h2,
 div#contentpage-intro h1 {
-  color: #fff;
+  color: #fff !important;
 }
 
 div#contentpage-intro .content-category {
@@ -1851,6 +1851,10 @@ div#contentpage-intro .content-category {
   line-height: 1;
   margin-bottom: 10px;
 }
+.press_content{
+   font-size: 32px; color: #404040; font-weight: 700; text-align: left;
+}
+/* Press page end */
 /*Footer copyright */
 
 .item--inner.builder-item--footer_copyright p {
