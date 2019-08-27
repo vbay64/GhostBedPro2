@@ -461,6 +461,10 @@ tfoot {
     margin-bottom: 0 !important;
   }
 
+  .woocommerce-checkout #billing_address_2_field, .woocommerce-checkout #shipping_address_2_field {
+    margin-top:5px;
+  }
+
   .woocommerce .woocommerce-message,
   .woocommerce-page .woocommerce-message {
     background: $gb-green !important;
