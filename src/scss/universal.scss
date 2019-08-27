@@ -278,9 +278,10 @@
 }
 
 #gb_return_free p {
-  font-size: 1.8em;
-  line-height: 1 !important;
-  margin-bottom: 70px;
+  font-size: 28px;
+line-height: 1.6!important;
+margin-bottom: 70px;
+letter-spacing: -0.02em;
 }
 
 #gb_return_free h3 {
@@ -297,9 +298,22 @@
 
 #gb_return_free ul li {
   margin-bottom: 10px;
-  font-size: 1.86em;
+  font-size: 18px;
   line-height: 1.4;
   list-style: disc;
+}
+.gb_return_free_content_title {
+    color: $gb-green!important;
+    font-size: 24px;
+    line-height: 1.6;
+    letter-spacing: -0.02em;
+    margin-bottom: 20px !important;
+
+}
+.gb_return_free_content_subtitle{
+    line-height: 32px;
+    font-size: 23px;
+    letter-spacing: .02em;
 }
 /*Return Free section end*/
 /*Sleep Safely section*/
