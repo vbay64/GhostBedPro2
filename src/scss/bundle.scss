@@ -1,6 +1,16 @@
 @import 'variables.scss';
 @import 'fonts.scss'; // Converted Variables
 // Custom Media Query Variables
+// Page Core CSS
+
+.page-id-21111{// change this for
+  .max-w {
+    max-width: 1700px;
+  }
+}
+
+
+
 /* == Global Css == */
 .bright_cyan {
   color: $gb-subtitle-blue !important;
