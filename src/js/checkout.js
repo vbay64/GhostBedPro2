@@ -1,6 +1,7 @@
 $(".header-top, .header-main, #gb-footer").attr("style", "display:none !important;");
 $(".header-bottom").attr("style", "display:block !important;visibility:visible !important;");
 $(document).ready(function(){
+  $("#gb-footer").attr("style", "display:none !important;");
 	$("label[for='billing_city']").text("City");
 	$("[name='billing_postcode'], [name='shipping_postcode']").attr("type", "tel");
 	/*updated_checkout event*/
