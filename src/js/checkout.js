@@ -17,6 +17,15 @@ $("input.js-sv-wc-payment-gateway-credit-card-form-expiry").attr("type", "tel");
 					 $("#billing_postcode").attr('maxlength', 5);
 				  }
 
+      $('#billing_phone, #shipping_phone').keyup(function() {
+          var val = this.value.replace(/\D/g, '');
+          if(val.length > 10) {
+            this.value = this.value.slice(0,12);
+          } else {
+            this.value = (val.slice(0,3) + ' ' + val.slice(3,6) + ' ' + val.slice(6,10)).trim();
+          }
+      });
+
 				//add numeric keyboard on mobile for zip code fields
 				//add numeric keyboard on mobile for zip code fields
 				$("#billing_postcode").attr("type","tel");
