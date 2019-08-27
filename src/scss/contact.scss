@@ -30,14 +30,6 @@ a.gb_main_bc_info_btn:hover {
   box-shadow: none;
 }
 /*Colors end*/
-#gb_main_body_contact,
-#gb_main_email_contact,
-#gbl_customer-service,
-#gbl_faqs,
-#gbl_reviews,
-#gbl_testimanial {
-  padding: 75px 0;
-}
 
 .webp #gb_main_header_contact {
   background: url("/dist/images/Video-gallery-background.webp");
@@ -131,7 +123,9 @@ a.gb_main_bc_info_btn:hover {
 #question .max-w {
   text-align: left;
 }
-
+#gb_main_email_contact h2 {
+    text-align: left;
+}
 input[type="text"],
 input[type="email"],
 input[type="tel"],
@@ -169,87 +163,17 @@ input.contact-send[type="submit"]:hover {
   left: 0 !important;
 }
 
-#review h2 {
-  font-size: 19px;
-  margin-bottom: 5px;
-  line-height: 1;
-}
+// #review h2 {
+//   font-size: 19px;
+//   margin-bottom: 5px;
+//   line-height: 1;
+// }
+//
+// #review p {
+//   font-size: 16px;
+//   line-height: 1.4;
+// }
 
-#review p {
-  font-size: 16px;
-  line-height: 1.4;
-}
-/*gbl faqs Section Css */
-
-#gbl_faqs {
-  background: #fff;
-}
-
-.gbl_fq_title {
-  font-size: 3em;
-  padding-bottom: 70px;
-  font-weight: 400;
-}
-
-.faq-hspace {
-  text-align: left;
-}
-
-.faq-answer {
-  text-align: left;
-}
-
-.faq-question {
-  color: $gb-black;
-}
-
-.gbl_fq_end {
-  font-size: 1.4em;
-  /* margin-bottom: 0; */
-}
-
-#gbl_faqs .select-bed-wrap {
-  margin: 50px 0;
-}
-
-#gbl_faqs .fa-moon {
-  font-size: 3em;
-}
-
-select.mattress-size2 {
-  border-radius: 2px;
-}
-/*gbl faqs Section Css end*/
-/*gbl testimonial Section Css */
-
-#gbl_testimonial {
-  background: linear-gradient(27deg, #3d9adf 0%, #3aaade 51%, #1cdbe8 100%);
-  padding: 50px 0;
-}
-
-h2.gbl_test_title {
-  text-align: left;
-  color: #fff !important;
-}
-
-p.gbl_test_content {
-  text-align: left;
-  font-style: italic !important;
-  margin-bottom: 10px !important;
-  color: #fff !important;
-  font-size: 16px !important;
-}
-
-p.gbl_test_footer {
-  text-align: left;
-  color: #fff !important;
-}
-
-#gbl_testimonial img {
-  width: 100px;
-  vertical-align: text-top;
-}
-/*gbl testimonial Section Css end*/
 :target:before {
   content: "";
   display: block;
@@ -259,9 +183,9 @@ p.gbl_test_footer {
   /* negative fixed header height */
 }
 
-.anchor {
-  display: block;
-}
+// .anchor {
+//   display: block;
+// }
 /*Media*/
 @media (max-width: 768px) {
   #gb_main_header_contact h1 {
