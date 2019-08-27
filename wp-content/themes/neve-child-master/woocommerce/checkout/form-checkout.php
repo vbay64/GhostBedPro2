@@ -70,4 +70,4 @@ if ( ! $checkout->is_registration_enabled() && $checkout->is_registration_requir
 tfoot {font-size: 16px !important;}
 </style>
 
-<script src="/dist/checkout.js"></script>
+<script src="/dist/js/checkout.js"></script>
