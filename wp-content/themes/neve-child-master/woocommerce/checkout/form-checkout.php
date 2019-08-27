@@ -64,24 +64,19 @@ if ( ! $checkout->is_registration_enabled() && $checkout->is_registration_requir
 </form>
 
 <?php do_action( 'woocommerce_after_checkout_form', $checkout ); ?>
+<div class="yotpo yotpo-reviews-carousel"
+ data-background-color="transparent"
+ data-mode="top_rated"
+ data-type="site"
+ data-count="9"
+ data-show-bottomline="1"
+ data-autoplay-enabled="1"
+ data-autoplay-speed="3000"
+ data-show-navigation="1">&nbsp;</div>
 
 <style>
 .woocommerce form .form-row .required {visibility:hidden; display:none;}
 tfoot {font-size: 16px !important;}
 </style>
 
-<script>
-$(document).ready(function(){
-	$("label[for='billing_city']").text("City");
-	$("[name='billing_postcode'], [name='shipping_postcode']").attr("type", "tel");
-
-	/*updated_checkout event*/
-	$(document.body).on('updated_checkout', function()
-	{
-		if( $('.cart-discount').length ){
-			$("#show-coupon-form").css("display", "none");
-		}
-		else {$("#show-coupon-form").css("display", "block");}
-	}
-});
-</script>
+<script src="/dist/js/checkout.js"></script>
