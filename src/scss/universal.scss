@@ -277,7 +277,7 @@
   background: #f7f7f7;
 }
 
-#gb_return_free p {
+.gb_return_free_subtitle {
   font-size: 28px;
 line-height: 1.6!important;
 margin-bottom: 70px;
@@ -314,6 +314,8 @@ letter-spacing: -0.02em;
     line-height: 32px;
     font-size: 23px;
     letter-spacing: .02em;
+    text-align: left;
+
 }
 /*Return Free section end*/
 /*Sleep Safely section*/
