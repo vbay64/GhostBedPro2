@@ -382,9 +382,12 @@ a:hover {text-decoration:none !important;}
   text-align: center;
 }
 button[name="apply_coupon"] {
-  color: #fff;
+  color: #fff !important;
   background-color: $gb-green !important;
-  border: 1px solid #fff;
+  border: 1px solid #fff !important;
+}
+.woocommerce-form-coupon {
+  background-color: #fafafa !important;
 }
 /**HEADER FOR CHECKOUT ONLY, SHOULD ALWAYS BE HIDDEN**/
 .header-bottom {display:none; visibility:hidden;}

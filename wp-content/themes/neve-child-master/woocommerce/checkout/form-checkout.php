@@ -64,6 +64,15 @@ if ( ! $checkout->is_registration_enabled() && $checkout->is_registration_requir
 </form>
 
 <?php do_action( 'woocommerce_after_checkout_form', $checkout ); ?>
+<div class="yotpo yotpo-reviews-carousel"
+ data-background-color="transparent"
+ data-mode="top_rated"
+ data-type="site"
+ data-count="9"
+ data-show-bottomline="1"
+ data-autoplay-enabled="1"
+ data-autoplay-speed="3000"
+ data-show-navigation="1">&nbsp;</div>
 
 <style>
 .woocommerce form .form-row .required {visibility:hidden; display:none;}
