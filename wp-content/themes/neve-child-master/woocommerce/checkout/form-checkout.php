@@ -70,18 +70,4 @@ if ( ! $checkout->is_registration_enabled() && $checkout->is_registration_requir
 tfoot {font-size: 16px !important;}
 </style>
 
-<script>
-$(document).ready(function(){
-	$("label[for='billing_city']").text("City");
-	$("[name='billing_postcode'], [name='shipping_postcode']").attr("type", "tel");
-
-	/*updated_checkout event*/
-	$(document.body).on('updated_checkout', function()
-	{
-		if( $('.cart-discount').length ){
-			$("#show-coupon-form").css("display", "none");
-		}
-		else {$("#show-coupon-form").css("display", "block");}
-	}
-});
-</script>
+<script src="/dist/checkout.js"></script>

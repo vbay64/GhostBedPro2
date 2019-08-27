@@ -382,6 +382,9 @@ a:hover {text-decoration:none !important;}
   text-align: center;
 }
 
+/**HEADER FOR CHECKOUT ONLY, SHOULD ALWAYS BE HIDDEN**/
+.header-bottom {display:none; visibility:hidden;}
+
 .custom-cart-shop {
     display: block;
     border-radius: 5px;
