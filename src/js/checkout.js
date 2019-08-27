@@ -1,16 +1,55 @@
 $(".header-top, .header-main, #gb-footer").attr("style", "display:none !important;");
 $(".header-bottom").attr("style", "display:block !important;visibility:visible !important;");
 $(document).ready(function(){
-  $("#gb-footer").attr("style", "display:none !important;");
-	$("label[for='billing_city']").text("City");
-	$("[name='billing_postcode'], [name='shipping_postcode']").attr("type", "tel");
-  $("input.js-sv-wc-payment-gateway-credit-card-form-expiry").attr("type", "tel");
-	/*updated_checkout event*/
-	$(document.body).on('updated_checkout', function()
-	{
-		if( $('.cart-discount').length ){
-			$("#show-coupon-form").css("display", "none");
-		}
-		else {$("#show-coupon-form").css("display", "block");}
-  });
+$("#gb-footer").attr("style", "display:none !important;");
+$("label[for='billing_city']").text("City");
+$("[name='billing_postcode'], [name='shipping_postcode']").attr("type", "tel");
+$("input.js-sv-wc-payment-gateway-credit-card-form-expiry").attr("type", "tel");
+
+/* document.getElementById('billing_postcode').setAttribute('maxlength', 5);
+                   document.getElementById('shipping_postcode').setAttribute('maxlength', 5);
+
+                   stop amazon from loading when it place in here. so i move it out and place in it own function call.
+                   */
+				 if($('#billing_postcode').is(':visible')){ //if the container is visible on the page
+					 $("#billing_postcode")[0].maxLength = 5;
+					 // OR:
+					 $("#billing_postcode").attr('maxlength', 5);
+				  }
+
+				//add numeric keyboard on mobile for zip code fields
+				//add numeric keyboard on mobile for zip code fields
+				$("#billing_postcode").attr("type","tel");
+				$("#shipping_postcode").attr("type","tel");
+
+				$("#shipping_phone").attr("type","tel");
+
+				$("#billing_postcode, #billing_state, #billing_city, #shipping_postcode, #shipping_state, #shipping_city").on( "blur change", function(){
+						$('body').trigger('update_checkout');
+				});
+
+				$('#shipping_postcode').change(function() {
+					$('#shipping_postcode').val($('#shipping_postcode').val().substring(0, 5));
+				});
+				$( "#billing_postcode" ).change(function() {
+					$('#billing_postcode').val($('#billing_postcode').val().substring(0, 5));
+				});
+
+				if ($('#billing_postcode').any() == true) {
+					var zip = $('#billing_postcode').val();
+
+					if (zip.length > 5) {
+						$('#billing_postcode').val(zip.substring(0, 5));
+						$('#shipping_postcode').val(zip.substring(0, 5));
+						$('body').trigger('update_checkout');
+					}
+				}
+/*updated_checkout event*/
+$(document.body).on('updated_checkout', function()
+{
+	if( $('.cart-discount').length ){
+		$("#show-coupon-form").css("display", "none");
+	}
+	else {$("#show-coupon-form").css("display", "block");}
+});
 });
