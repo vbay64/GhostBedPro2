@@ -123,11 +123,13 @@ font-size: inherit;
 
 .line-top {
     margin: 50px 0;
+    border-top: 1px solid #cacaca !important;
 }
 
 .line-top-2 {
     margin: 10px 0;
 }
+.Number-c {text-align:left;}
 @media(max-width:990px){
     .Number-L{
         float:left;
