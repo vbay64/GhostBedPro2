@@ -120,6 +120,10 @@ font-size: inherit;
     margin-bottom: 20px;
     text-align: left;
 }
+#gb_mdc img {
+    max-width: 130px;
+    width: 100%;
+}
 
 .line-top {
     margin: 50px 0;
@@ -405,6 +409,9 @@ div#gb_mrht .Number-L {
 #gb_mdc .col-md-12 .col-md-4 p {
     text-align: center;
     padding: 0 0px;
+    line-height:1.4;
+    font-size: 16px !important;
+    font-weight:400;
 }
 
 #gb_mdc .col-md-12 .col-md-4 {
