@@ -1051,3 +1051,26 @@ function getBilling ($order) {
 
 		}
 		add_action( 'woocommerce_cart_calculate_fees', 'woo_add_cart_fee' );
+
+
+		/************************************************************************************************
+		Checkout order button name change base on payment gateways
+		*********************************************************************************************** */
+
+		add_filter( 'woocommerce_available_payment_gateways', 'woocommerce_available_payment_gateways' );
+		function woocommerce_available_payment_gateways( $available_gateways ) {
+		    if (! is_checkout() ) return $available_gateways;  // stop doing anything if we're not on checkout page.
+		    if (array_key_exists('zibby',$available_gateways) && !is_admin()) {
+		        // Gateway ID for zibby is 'zibby'.
+		         $available_gateways['zibby']->order_button_text = __( 'Continue to Zibby', 'woocommerce' );
+		    }
+		    if (array_key_exists('affirm',$available_gateways)) {
+		        // Gateway ID for affirm is 'affirm'.
+		         $available_gateways['affirm']->order_button_text = __( 'Continue to Affirm', 'woocommerce' );
+		    }
+		    return $available_gateways;
+		}
+
+		/************************************************************************************************
+		End for above
+		*********************************************************************************************** */
