@@ -419,11 +419,39 @@ a:hover {
 .woocommerce-checkout h3 {
   font-size: 28px !important;
 }
-
-.woocommerce .woocommerce-message,
-.woocommerce-page .woocommerce-message {
-  background: $gb-green !important;
+/**HEADER FOR CHECKOUT ONLY, SHOULD ALWAYS BE HIDDEN**/
+.header-bottom {display:none; visibility:hidden;}
+.woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table .cart-subtotal th, .woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table .shipping th {
+    font-weight: 800 !important;
 }
+
+tfoot {
+    font-size: 16px !important;
+}
+.custom-cart-shop {
+    display: block;
+    border-radius: 5px;
+    background: $gb-cta-orange;
+    text-transform: capitalize;
+    color: #fff;
+    font-size: 21px;
+    line-height: 40px;
+    max-width: 100%;
+    position: relative;
+    text-align: center;
+    letter-spacing: .04em;
+    font-weight: 600;
+    padding: 3px 20px;
+    -webkit-transition: none;
+    transition: none;
+    -webkit-transition: color .2s ease-out,background .5s ease-in;
+    transition: color .2s ease-out,background .5s ease-in;
+}
+
+.woocommerce-checkout h3 {font-size:28px !important;}
+
+.woocommerce .woocommerce-message, .woocommerce-page .woocommerce-message {background:$gb-green !important;}
+
 @media (max-width:960px) {
   .woocommerce form .form-row-first,
   .woocommerce form .form-row-last,
@@ -433,6 +461,14 @@ a:hover {
     margin-bottom: 0 !important;
   }
 
+  .woocommerce-checkout #billing_address_2_field, .woocommerce-checkout #shipping_address_2_field {
+    margin-top:5px;
+  }
+
+  .woocommerce .woocommerce-message,
+  .woocommerce-page .woocommerce-message {
+    background: $gb-green !important;
+  }
   .woocommerce-checkout #billing_address_1_field,
   .woocommerce-checkout #billing_address_2_field,
   .woocommerce-checkout #shipping_address_1_field,
