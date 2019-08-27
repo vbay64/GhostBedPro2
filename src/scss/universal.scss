@@ -381,7 +381,11 @@ a:hover {text-decoration:none !important;}
   color: #fff!important;
   text-align: center;
 }
-
+button[name="apply_coupon"] {
+  color: #fff;
+  background-color: $gb-green !important;
+  border: 1px solid #fff;
+}
 /**HEADER FOR CHECKOUT ONLY, SHOULD ALWAYS BE HIDDEN**/
 .header-bottom {display:none; visibility:hidden;}
 
