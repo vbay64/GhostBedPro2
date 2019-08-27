@@ -421,9 +421,10 @@ a:hover {
 }
 /**HEADER FOR CHECKOUT ONLY, SHOULD ALWAYS BE HIDDEN**/
 .header-bottom {display:none; visibility:hidden;}
-.woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table .shipping th {
+.woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table .cart-subtotal th, .woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table .shipping th {
     font-weight: 800 !important;
 }
+
 tfoot {
     font-size: 16px !important;
 }
