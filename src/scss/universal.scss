@@ -426,24 +426,31 @@ tfoot {
 }
 
 .custom-cart-shop {
-  display: block;
-  border-radius: 5px;
-  background: $gb-cta-orange;
-  text-transform: capitalize;
-  color: #fff;
-  font-size: 21px;
-  line-height: 40px;
-  max-width: 100%;
-  position: relative;
-  text-align: center;
-  letter-spacing: 0.04em;
-  font-weight: 600;
-  padding: 3px 20px;
-  -webkit-transition: none;
-  transition: none;
-  -webkit-transition: color 0.2s ease-out,background 0.5s ease-in;
-  transition: color 0.2s ease-out,background 0.5s ease-in;
+    display: block;
+    border-radius: 5px;
+    background: $gb-cta-orange;
+    text-transform: capitalize;
+    color: #fff;
+    font-size: 21px;
+    line-height: 40px;
+    max-width: 100%;
+    position: relative;
+    text-align: center;
+    letter-spacing: .04em;
+    font-weight: 600;
+    padding: 3px 20px;
+    -webkit-transition: none;
+    transition: none;
+    -webkit-transition: color .2s ease-out,background .5s ease-in;
+    transition: color .2s ease-out,background .5s ease-in;
 }
+
+.woocommerce-checkout h3 {font-size:28px !important;}
+.nv-html-content p {
+  display:inline;
+}
+
+.woocommerce .woocommerce-message, .woocommerce-page .woocommerce-message {background:$gb-green !important;}
 
 .woocommerce-checkout h3 {
   font-size: 28px !important;
