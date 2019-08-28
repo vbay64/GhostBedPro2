@@ -277,18 +277,11 @@
   background: #f7f7f7;
 }
 
-#gb_return_free p {
-  font-size: 28px;
+.gb_return_free_subtitle {
+  font-size: 28px !important;
 line-height: 1.6!important;
 margin-bottom: 70px;
 letter-spacing: -0.02em;
-}
-
-#gb_return_free h3 {
-  text-align: left;
-  line-height: 32px;
-  font-size: 23px;
-  letter-spacing: 0.02em;
 }
 
 #gb_return_free ul {
@@ -304,16 +297,20 @@ letter-spacing: -0.02em;
 }
 .gb_return_free_content_title {
     color: $gb-green!important;
-    font-size: 24px;
+    font-size: 24px!important;
     line-height: 1.6;
     letter-spacing: -0.02em;
-    margin-bottom: 20px !important;
+    margin-bottom: 0px !important;
+    text-align: left;
 
 }
 .gb_return_free_content_subtitle{
-    line-height: 32px;
-    font-size: 23px;
-    letter-spacing: .02em;
+  line-height: 1.6 !important;
+    font-size: 24px !important;
+    letter-spacing: -0.02em;
+    text-align: left;
+    margin-bottom: 20px !important;
+
 }
 /*Return Free section end*/
 /*Sleep Safely section*/
@@ -356,7 +353,9 @@ letter-spacing: -0.02em;
   font-size: 18px;
   line-height: 1.4;
 }
-
+.gb_risk_free_title{
+  text-align: center;
+}
 .gb_risk_free_content p {
   font-size: 16px;
   color: #404040;
