@@ -519,6 +519,12 @@ tfoot {
     margin-left: -60px;
 }
 
+label[for="payment_method_amazon_payments_advanced"] img {
+  width: auto;
+  position: relative;
+  top: 5px;
+}
+
 #tooltip #tooltiptext::after {
     content: "";
     position: absolute;
