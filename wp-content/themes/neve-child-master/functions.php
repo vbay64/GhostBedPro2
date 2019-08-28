@@ -1062,15 +1062,15 @@ function getBilling ($order) {
 		    if (! is_checkout() ) return $available_gateways;  // stop doing anything if we're not on checkout page.
 				if (array_key_exists('authorize_net_aim',$available_gateways)) {
 						// Gateway ID for affirm is 'affirm'.
-						 $available_gateways['authorize_net_aim']->order_button_text = __( '<i id="header-icon" class="fa fa-lock" style="color: #fff"></i> Place Order', 'woocommerce' );
+						 $available_gateways['authorize_net_aim']->order_button_text = __( 'Place Order', 'woocommerce' );
 				}
 		    if (array_key_exists('zibby',$available_gateways) && !is_admin()) {
 		        // Gateway ID for zibby is 'zibby'.
-		         $available_gateways['zibby']->order_button_text = __( '<i id="header-icon" class="fa fa-lock" style="color: #fff"></i> Continue to Zibby', 'woocommerce' );
+		         $available_gateways['zibby']->order_button_text = __( 'Continue to Zibby', 'woocommerce' );
 		    }
 		    if (array_key_exists('affirm',$available_gateways)) {
 		        // Gateway ID for affirm is 'affirm'.
-		         $available_gateways['affirm']->order_button_text = __( '<i id="header-icon" class="fa fa-lock" style="color: #fff"></i> Continue to Affirm', 'woocommerce' );
+		         $available_gateways['affirm']->order_button_text = __( 'Continue to Affirm', 'woocommerce' );
 		    }
 
 		    return $available_gateways;
