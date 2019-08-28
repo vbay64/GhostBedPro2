@@ -19,7 +19,7 @@
 }
 
 //.woocommerce table.shop_table td {text-align:right !important;}
-.cart-discount span.woocommerce-Price-amount.amount {color:red;}
+.cart-discount span.woocommerce-Price-amount.amount {color:red; float: none !important;display: inline !important;}
 /*Cart Page*/
 .page-id-13 {
   //Page specific Change
@@ -576,10 +576,10 @@ form#ui-id-1 {
 }
 
 .woocommerce .checkout_coupon button.button {
-  border: 1px solid $gb-green;
-  background-color: $gb-green;
+  border: 1px solid $gb-green !important;
+  background-color: $gb-green !important;
   font-weight: 600;
-  color: #ffffff;
+  color: #ffffff !important;
 }
 
 #show-coupon-form {
