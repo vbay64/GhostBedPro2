@@ -241,9 +241,10 @@ td.product-name a {
       left: 200px;
       background: none !important;
       padding: 0 !important;
-      margin-top: 0 !important;
+      margin-top: 10px !important;
       border: none !important;
       display: block !important;
+          font-size: 15px;
     }
 
     .woocommerce-cart-form td.product-price {
@@ -253,7 +254,9 @@ td.product-name a {
       border: none !important;
       display: block!important;
       padding: 0 !important;
-      margin-top: 35px !important;
+      margin-top: 38px !important;
+      font-size: 15px;
+
     }
 
     .woocommerce-cart-form td.product-price:before {
@@ -268,8 +271,10 @@ td.product-name a {
       border: none !important;
       display: block!important;
       padding: 0 !important;
-      margin: 140px 0 0 0!important;
+      margin: 135px 0 0 0!important;
       border: none !important;
+      font-size: 15px;
+
     }
 
     .woocommerce-cart-form td.product-quantity {
@@ -295,6 +300,9 @@ td.product-name a {
     .text_center {
       text-align: center !important;
     }
+    .soft79_fill_cart_url {
+    margin-top: 30%;
+}
   }
 
   @media (max-width:425px) {
@@ -319,12 +327,12 @@ td.product-name a {
     .woocommerce-cart-form td.product-name {
       left: 125px;
       margin: 5px 0 0 0!important !important;
-      font-size: 12px !important;
+      font-size: 14px !important;
     }
 
     .woocommerce-cart-form td.product-price {
       left: 125px;
-      margin-top: 30px !important;
+      margin-top: 35px !important;
       font-size: 14px !important;
     }
 
@@ -335,13 +343,13 @@ td.product-name a {
 
     .woocommerce-cart-form td.product-subtotal {
       left: 125px;
-      margin: 115px 0 0 0!important !important;
+      margin: 115px 0 0 0!important;
       font-size: 14px !important;
     }
 
     .woocommerce-cart-form td.product-quantity {
       left: 125px;
-      margin-top: 55px !important;
+      margin-top: 58px !important;
       font-size: 14px !important;
     }
 
