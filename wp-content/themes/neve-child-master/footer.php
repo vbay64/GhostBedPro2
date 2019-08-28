@@ -11,6 +11,28 @@
 do_action( 'neve_before_primary_end' );
 ?>
 </main>
+
+
+<?php
+$url = 'http://' . $_SERVER['SERVER_NAME'] . $_SERVER['REQUEST_URI'];
+
+if ((strpos($url,'zibby') !== false)) {
+    echo '<style>
+	li.payment_method_zibby { display: block; }
+	li.payment_method_affirm { display: none; }
+	</style>';
+} else if ((strpos($url,'?cancel_order=true') !== false)) {
+	echo'<style>
+	li.payment_method_zibby { display: block; }
+	</style>
+	';
+} else {
+	echo'<style>
+	li.payment_method_zibby { display: none; }
+	</style>
+	';
+}
+?>
 <!--/.neve-main-->
 
 <?php do_action( 'neve_after_primary' ); ?>
