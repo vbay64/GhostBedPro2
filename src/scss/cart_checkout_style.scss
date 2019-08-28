@@ -1,13 +1,18 @@
 @import 'variables.scss';
-@import 'fonts.scss';
-/*Global Page*/
-.page-id-13, .page-id-14{
+@import 'fonts.scss'; /*Global Page*/
+// page-id-13 === cart page highest level tag
+// page-id-14 === checkout page highest level tag
+
+.page-id-13,
+.page-id-14 {
   .quantity {
     display: block !important;
   }
 }
 
-.woocommerce label {color:$gb-black !important;}
+.woocommerce label {
+  color: $gb-black !important;
+}
 /*Cart Page*/
 .page-id-13 {
   //Page specific Change
@@ -65,6 +70,7 @@
 
   a.checkout-button.button.alt.wc-forward {
     background: $gb-green !important;
+    font-weight: 600 !important;
   }
 
   a.checkout-button.button.alt.wc-forward:before {
@@ -133,9 +139,14 @@
   .woocommerce-message {
     margin: 0 !important;
   }
+  del .woocommerce-Price-amount, del .woocommerce-Price-currencySymbol {
+    color: #F44336 !important;
 }
-@media (max-width:768px) {
-  .page-id-13 {
+td.product-name a {
+    font-weight: 600 !important;
+    color: #404040 !important;
+}
+  @media (max-width:768px) {
     .wrapper {
       margin-top: 65px !important;
     }
@@ -281,9 +292,7 @@
       text-align: center !important;
     }
   }
-}
-@media (max-width:425px) {
-  .page-id-13 {
+  @media (max-width:425px) {
     .woocommerce table.shop_table_responsive tr,
     .woocommerce-page table.shop_table_responsive tr {
       display: table-row;
@@ -340,12 +349,14 @@
       font-size: 15px !important;
     }
   }
-}
-@media (max-width:375px) {
-  .page-id-13 {
+  @media (max-width:375px) {
     #cart-head .header-checkout-btn .checkout-button.button.alt.wc-forward {
       font-size: 0.9em;
     }
+  }
+  // cart Empty Page
+  a.button.wc-backward{
+    background: $gb-green !important;
   }
 }
 /*
@@ -356,45 +367,60 @@ checkout page csss
 ====================*/
 
 .page-id-14 {
-  .bundled_table_item .bundled_table_item_indent .remove, .bundled_table_item .bundled_table_item_indent .quantity{display: none!important;}
+  .bundled_table_item .bundled_table_item_indent .quantity,
+  .bundled_table_item .bundled_table_item_indent .remove {
+    display: none!important;
+  }
+
   td.product-name {
     text-align: left !important;
   }
+
   p#kl_newsletter_checkbox_field {
-      float: left;
-      margin-left: 23px;
+    float: left;
+    margin-left: 23px;
   }
+
   .woocommerce-page .woocommerce .quantity input.input-text {
     position: relative;
     left: 0;
     top: 0;
   }
+
   .woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table {
     table-layout: fixed;
+  }
+
+  .woocommerce form .form-row input.input-text {
+    padding: 12px;
+    font-size: 16px;
+  }
+
+  .woocommerce-checkout .select2-container--default .select2-selection--single {
+    height: 44px;
+  }
+
+  span#select2-billing_state-container {
+    padding: 8px;
+  }
+
+  input#ship-to-different-address-checkbox {
+    display: block;
+  }
+
+  tr.cart-discount th {
+    color: red;
+  }
+
+  ul.wc_payment_methods.payment_methods.methods li label {
+    font-size: 15px;
+  }
 }
 
-.woocommerce form .form-row input.input-text{
-  padding: 12px;
-  font-size: 16px;
-}
-.woocommerce-checkout .select2-container--default .select2-selection--single {
-    height: 44px;
-}
-span#select2-billing_state-container {
-    padding: 8px;
-}
-input#ship-to-different-address-checkbox {
-    display: block;
-}
-tr.cart-discount th {
-    color: red;
-}
-ul.wc_payment_methods.payment_methods.methods li label {
-    font-size: 15px;
-}
-}
-.woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table td, .woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table th, .woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table tr {
-    border-bottom: 1px solid #f0f0f0 !important;
+.woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table td,
+.woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table th,
+.woocommerce-checkout .woocommerce-checkout-review-order .woocommerce-checkout-review-order-table tr {
+  border-bottom: 1px solid #f0f0f0 !important;
 }
 @media (max-width:768px) {
   .page-id-14 .nv-content-wrap.entry-content {
