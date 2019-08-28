@@ -53,12 +53,14 @@ $("input.js-sv-wc-payment-gateway-credit-card-form-expiry").attr("type", "tel");
 						$('body').trigger('update_checkout');
 					}
 				}
+
+});
 /*updated_checkout event*/
 $(document.body).on('updated_checkout', function()
 {
+	$("button[name='woocommerce_checkout_place_order']").prepend( "<i id='header-icon' class='fa fa-lock' style='color: #fff'></i> " );
 	if( $('.cart-discount').length ){
 		$("#show-coupon-form").css("display", "none");
 	}
 	else {$("#show-coupon-form").css("display", "block");}
-});
 });

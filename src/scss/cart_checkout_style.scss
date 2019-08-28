@@ -20,6 +20,11 @@
     display: none;
   }
 
+  .woocommerce-checkout input[type=radio]:after, .woocommerce-checkout input[type=radio]:checked:after  {
+    top: -4px !important;
+    left: -3px !important;
+  }
+
   .quantity {
     position: unset !important;
   }
