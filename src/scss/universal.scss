@@ -388,16 +388,16 @@ div#gb_super_fast img {
 
 /*How does it Feel section  */
 .gb_how_does_it_feel_gcs{
-  font-size: 24px;
-  color:#404040;
+  font-size: 24px !important;
+  color:#404040 !important;
 }
 .gb_how_does_it_feel_com{
-  color: $gb-green;
-  font-size: 40px;
+  color: $gb-green !important;
+  font-size: 40px !important;
 }
 .gb_how_does_it_feel_fis{
-  color:#333;
-  font-size: 20px;
+  color:#333!important;
+  font-size: 20px!important;
 }
 
 /*How does it Feel section end*/
