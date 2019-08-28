@@ -381,10 +381,10 @@
   text-align: center;
 }
 
-.gb_risk_free_content p {
-  font-size: 16px;
-  color: #404040;
-  line-height: 1.6;
+#gb_risk_free .gb_risk_free_content p {
+  font-size: 16px !important;
+  color: #404040 !important;
+  line-height: 1.6 !important;
 }
 /*Risk Free section end*/
 /*Super Fast section*/
@@ -429,7 +429,7 @@ div#gb_super_fast img {
 /*How does it Feel section end*/
 
 /*Fits your existing frame or foundation*/
-.gb_frame_and_foundation_frame {
+.gb_frame_and_foundation_frame strong {
     font-weight: 600 !important;
     color: #404040;
 }
