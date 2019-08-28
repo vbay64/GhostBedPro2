@@ -524,6 +524,13 @@ form#ui-id-1 {
   padding: 10px !important;
 }
 
+.woocommerce .checkout_coupon button.button {
+  border: 1px solid $gb-green;
+  background-color: $gb-green;
+  font-weight: 600;
+  color: #ffffff;
+}
+
 #show-coupon-form {
   padding: 0 15px;
 }
