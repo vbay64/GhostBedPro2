@@ -400,11 +400,11 @@ div#gb_super_fast img {
   max-width: 175px;
 }
 
-.gb_super_fast_content p {
-  font-size: 16px;
-  color: #404040;
-  line-height: 1.6;
-  font-weight: 400;
+#gb_super_fast .gb_super_fast_content p {
+  font-size: 16px!important;
+  color: #404040!important;
+  line-height: 1.6!important;
+  font-weight: 400!important;
 }
 
 .gb_super_fast_content b {
