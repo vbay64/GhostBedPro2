@@ -511,7 +511,7 @@ tfoot {
 }
 
 label[for="payment_method_amazon_payments_advanced"] img {
-  width: auto;
+  width: auto !important;
   position: relative;
   top: 5px;
 }
