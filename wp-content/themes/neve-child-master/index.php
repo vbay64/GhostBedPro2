@@ -56,6 +56,7 @@ get_header();
 		            width: auto !important;
 		            filter: drop-shadow(0 0 25px #ffffff) brightness(97%) contrast(106%);
 		        }
+						#bubbles img {width:auto !important;}
 						#homepage-hero {background-position: 10% 36%;}
 						.title-holder {
 							    top: 17%;
