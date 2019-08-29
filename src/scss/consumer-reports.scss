@@ -96,6 +96,11 @@
 #rated-one {
   background-color: #f8fafc; }
 
+#rated-one .col-md-4 p:first-of-type {
+    font-size: 16px!important;
+    line-height: 1.6 !important;
+}
+
 #rated-one > div {
   padding-top: 50px;
   margin-bottom: 0;
