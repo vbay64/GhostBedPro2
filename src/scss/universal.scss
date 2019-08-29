@@ -1,6 +1,6 @@
 @import 'variables.scss';
-@import 'fonts.scss';
-/*Global*/
+@import 'fonts.scss'; /*Global*/
+
 .max-w {
   max-width: 1400px;
   margin: 0 auto;
@@ -37,7 +37,6 @@
   padding: 50px 0;
 }
 /*Testimonial*/
-
 #gb_testimonial {
   background: linear-gradient(27deg, rgba(61, 154, 223, 1) 0%, rgba(58, 170, 222, 1) 51%, rgba(28, 219, 232, 1) 100%);
   padding: 50px 0;
@@ -69,7 +68,6 @@
 }
 /*Testimonial end*/
 /*Faqs Section*/
-
 .gb_faqs_title {
   font-size: 3em;
   padding-bottom: 70px;
@@ -101,7 +99,7 @@
 }
 
 .gb_faqs_answer {
-  word-spacing: 2.2px;
+  word-spacing: 0px;
   line-height: 29px;
   background: #fff;
   font-weight: 400;
@@ -130,12 +128,11 @@
 }
 /*Faqs Section end*/
 /* REVIEWs section*/
-
 .gb_reviews_title {
   font-size: 36px;
   line-height: 1.2;
   font-weight: 500 !important;
-      color: #333 !important;
+  color: #333 !important;
 }
 
 .gb_reviews_subtitle {
@@ -143,7 +140,6 @@
 }
 /*REVIEWs Section end*/
 /*Customer Service section*/
-
 #gb_customer_service h2 {
   margin-bottom: 40px;
 }
@@ -172,7 +168,6 @@
 }
 /*Customer Service section end*/
 /*Made in the usa section section*/
-
 #gb_made_it_usa {
   background: #76bd1e;
   padding: 40px 0;
@@ -213,7 +208,6 @@
 }
 /*Made in the usa section end*/
 /*Marc founder section */
-
 #gb_marc_founder {
   background: linear-gradient(to right, #3e9bdf, #34d1dc);
   filter: drop-shadow();
@@ -246,7 +240,6 @@
 }
 /*Marc founder section end */
 /*Price and Size section*/
-
 #gb_price_and_sizing {
   padding: 50px 0;
   background: #f7f7f7;
@@ -268,11 +261,13 @@
   line-height: 20px;
   padding: 0 0 0 10px!important !important;
 }
-.gb_price_and_sizing_mattress_info strong{
+
+.gb_price_and_sizing_mattress_info strong {
   font-weight: 900 !important;
   color: #333 !important;
 }
-.gb_price_and_sizing_mattress_info span{
+
+.gb_price_and_sizing_mattress_info span {
   font-weight: 900 !important;
   font-size: 18px !important;
   color: #333 !important;
@@ -292,7 +287,6 @@
 }
 /*Price and Size section end*/
 /*Return Free section*/
-
 #gb_return_free {
   background: -webkit-gradient(linear, left top, left bottom, from(#fff), to(#f4f4f4));
   background: linear-gradient(to bottom, #fff, #f4f4f4);
@@ -336,7 +330,6 @@
 }
 /*Return Free section end*/
 /*Sleep Safely section*/
-
 #gb_sleep_safely {
   background: #76bd1e;
 }
@@ -368,7 +361,6 @@
 }
 /*Sleep Safely section end*/
 /*Risk Free section*/
-
 #gb_risk_free img {
   max-width: 175px;
 }
@@ -390,7 +382,6 @@
 }
 /*Risk Free section end*/
 /*Super Fast section*/
-
 p.gb_super_fast_subtitle {
   font-size: 20px;
   line-height: 1.6;
@@ -414,6 +405,7 @@ div#gb_super_fast img {
 }
 /*Super Fast section end*/
 /*How does it Feel section  */
+
 .gb_how_does_it_feel_gcs {
   font-size: 24px !important;
   color: #404040 !important;
@@ -422,6 +414,7 @@ div#gb_super_fast img {
 .gb_how_does_it_feel_com {
   color: $gb-green !important;
   font-size: 40px !important;
+  font-weight: 600 !important;
 }
 
 .gb_how_does_it_feel_fis {
@@ -429,14 +422,13 @@ div#gb_super_fast img {
   font-size: 20px!important;
 }
 /*How does it Feel section end*/
-
 /*Fits your existing frame or foundation*/
 .gb_frame_and_foundation_frame strong {
-    font-weight: 600 !important;
-    color: #404040;
+  font-weight: 600 !important;
+  color: #404040;
 }
-
 /*Fits your existing frame or foundation end*/
+
 a:hover {
   text-decoration: none !important;
 }
@@ -477,7 +469,6 @@ a:hover {
   font-size: 28px !important;
 }
 /**HEADER FOR CHECKOUT ONLY, SHOULD ALWAYS BE HIDDEN**/
-
 .header-bottom {
   display: none;
   visibility: hidden;
