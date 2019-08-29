@@ -37,6 +37,8 @@ get_header();
 								margin-right: 6px;
 								margin-bottom: 2px;
 								font-weight: 100;
+								position: relative;
+								top: -3px;
 								" class="fas fa-play"></i>
 		                        Watch Video</a>
 		                </div>
