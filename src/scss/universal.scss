@@ -518,6 +518,8 @@ label[for="payment_method_amazon_payments_advanced"] img {
 
 .woocommerce-checkout #payment ul.payment_methods li input {visibility:hidden !important;}
 
+.woocommerce-checkout #payment div.payment_box input.input-text {visibility:visible !important;}
+
 .woocommerce ul.woocommerce-error li {color:#fff !important;}
 
 #tooltip #tooltiptext::after {
