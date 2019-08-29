@@ -1,6 +1,9 @@
 $(".header-top, .header-main, #gb-footer").attr("style", "display:none !important;");
 $(".header-bottom").attr("style", "display:block !important;visibility:visible !important;");
 $(document).ready(function(){
+	//$("#before_checkout_shipping_form_email").parent().append("<p class='small-info'>Used to send order & tracking confirmation</p>");
+//$("#shipping_phone").parent().append("<p class='small-info'>Used to send you delivery info</p>");
+
 $("#gb-footer").attr("style", "display:none !important;");
 $("label[for='billing_city']").text("City");
 $("[name='billing_postcode'], [name='shipping_postcode']").attr("type", "tel");
@@ -58,6 +61,7 @@ $("input.js-sv-wc-payment-gateway-credit-card-form-expiry").attr("type", "tel");
 /*updated_checkout event*/
 $(document.body).on('updated_checkout', function()
 {
+	$(".fee").children().first().css("position", "relative").append("<span id='tooltip'><i class='fa fa-question-circle' aria-hidden='true'></i><span id='tooltiptext'>New laws in your state require for mattress recycling fees to be collected and sent directly to the state government to help support their mattress recycling programs. Learn more at: <a target='_blank' href='http://www.mattressrecyclingcouncil.org/'>www.mattressrecyclingcouncil.org</a><br>Recycling fee is non-refundable.</span></span>");
 	$("button[name='woocommerce_checkout_place_order']").prepend( "<i id='header-icon' class='fa fa-lock' style='color: #fff'></i> " );
 	if( $('.cart-discount').length ){
 		$("#show-coupon-form").css("display", "none");

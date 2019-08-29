@@ -19,7 +19,7 @@ get_header();
 		    })
 		</script>
 		<script src="/dist/js/homepage_scripts.js"></script>
-		    <div class="test-container">
+		    <div id="homepage-hero" class="test-container">
 		        <div class="title-holder">
 		            <h1>Amazing Price, Quality & Cooling Comfort<br><b>Shop <b style="font-weight: 400; font-size:inherit;">Labor Day Deals</b> Now!</b></h1><br>
 		            <p>Award Winning Mattress with<br>25,000+ Positive Reviews</p><br>
@@ -37,6 +37,8 @@ get_header();
 								margin-right: 6px;
 								margin-bottom: 2px;
 								font-weight: 100;
+								position: relative;
+								top: -3px;
 								" class="fas fa-play"></i>
 		                        Watch Video</a>
 		                </div>
@@ -54,6 +56,11 @@ get_header();
 		            width: auto !important;
 		            filter: drop-shadow(0 0 25px #ffffff) brightness(97%) contrast(106%);
 		        }
+						#homepage-hero {background-position: 10% 36%;}
+						.title-holder {
+							    top: 17%;
+						}
+						.test-container img {top: 35px;}
 						/* #compare-mattresses .col-md-4:first-child, #compare-mattresses .col-md-4:nth-child(2) {border:none !important;} */
 		    </style>
 

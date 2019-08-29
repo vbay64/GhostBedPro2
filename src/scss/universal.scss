@@ -483,6 +483,64 @@ tfoot {
   font-size: 16px !important;
 }
 
+#tooltip {
+    position: relative;
+    display: inline-block;
+    border-bottom: 1px dotted black;
+    margin-left: 10px;
+}
+
+#tooltip #tooltiptext {
+    font-size: 11px !important;
+    font-weight: 400;
+    visibility: hidden;
+    width: 250px;
+    background-color: rgba(29, 29, 29, 0.7607843137254902);
+    text-transform: none !important;
+    color: #ffffff;
+    text-align: left;
+    border-radius: 6px;
+    padding: 5px 0;
+    line-height: 16px;
+    padding-left: 5px;
+    position: absolute;
+    z-index: 1;
+    bottom: 100%;
+    left: 50%;
+    margin-left: -60px;
+}
+
+label[for="payment_method_amazon_payments_advanced"] img {
+  width: auto;
+  position: relative;
+  top: 5px;
+}
+
+#tooltip #tooltiptext::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 24%;
+    margin-left: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: black transparent transparent transparent;
+}
+
+#tooltip:hover #tooltiptext {
+    visibility: visible;
+}
+
+@media (max-width:337px) {
+    #tooltip #tooltiptext::after {
+        left: 6% !important;
+    }
+    #tooltip #tooltiptext {
+        left: 104% !important;
+        margin-left: -24px !important;
+    }
+}
+
 .custom-cart-shop {
   display: block;
   border-radius: 5px;
