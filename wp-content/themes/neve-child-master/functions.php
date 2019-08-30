@@ -187,107 +187,107 @@ function get_coupon_value ( $id ){
 	switch ($id) {
 			//twin
 		case "90":
-			$coupon = new WC_Coupon( 'JULY4GBCSAVE' );
+			$coupon = new WC_Coupon( 'LABORCLSAVE' );
 			return $coupon->get_amount();
 
 			//twin xl
 		case "83":
-			$coupon = new WC_Coupon( 'JULY4GBCSAVE');
+			$coupon = new WC_Coupon( 'LABORCLSAVE' );
 			return $coupon->get_amount();
 
 			//full
 		case "118":
-			$coupon = new WC_Coupon( 'JULY4GBCSAVE' );
+			$coupon = new WC_Coupon( 'LABORCLSAVE' );
 			return $coupon->get_amount();
 
 			//queen
 		case "146":
-			$coupon = new WC_Coupon( 'JULY4GBCSALE' );
+			$coupon = new WC_Coupon( 'LABORCLSALE' );
 			return $coupon->get_amount();
 
 			//king
 		case "132":
-			$coupon = new WC_Coupon( 'JULY4GBCSALE' );
+			$coupon = new WC_Coupon( 'LABORCLSALE' );
 			return $coupon->get_amount();
 
 			//california king
 		case "104":
-			$coupon = new WC_Coupon( 'JULY4GBCSALE' );
+			$coupon = new WC_Coupon( 'LABORCLSALE' );
 			return $coupon->get_amount();
 
 			//split king
 		case "2x83":
-			$coupon = new WC_Coupon( 'JULY4GBCSPLIT' );
+			$coupon = new WC_Coupon( 'LABORCLSPLIT' );
 			return $coupon->get_amount();
 
 			//twin LUXE
 		case "168":
-			$coupon = new WC_Coupon( 'JULY4GBLSAVE' );
+			$coupon = new WC_Coupon( 'LABORLXSAVE' );
 			return $coupon->get_amount();
 
 			//twin xl LUXE
 		case "170":
-			$coupon = new WC_Coupon( 'JULY4GBLSAVE' );
+			$coupon = new WC_Coupon( 'LABORLXSAVE' );
 			return $coupon->get_amount();
 
 			//full LUXE
 		case "171":
-			$coupon = new WC_Coupon( 'JULY4GBLSAVE' );
+			$coupon = new WC_Coupon( 'LABORLXSAVE' );
 			return $coupon->get_amount();
 
 			//queen LUXE
 		case "172":
-			$coupon = new WC_Coupon( 'JULY4GBLSALE' );
+			$coupon = new WC_Coupon( 'LABORLXSALE' );
 			return $coupon->get_amount();
 
 			//king LUXE
 		case "173":
-			$coupon = new WC_Coupon( 'JULY4GBLSALE' );
+			$coupon = new WC_Coupon( 'LABORLXSALE' );
 			return $coupon->get_amount();
 
 			//california king LUXE
 		case "174":
-			$coupon = new WC_Coupon( 'JULY4GBLSALE' );
+			$coupon = new WC_Coupon( 'LABORLXSALE' );
 			return $coupon->get_amount();
 
 			//split king LUXE
 		case "2x170":
-			$coupon = new WC_Coupon( 'JULY4GBLSPLIT' );
+			$coupon = new WC_Coupon( 'LABORLXSPLIT' );
 			return $coupon->get_amount();
 
 			//twin FLEX
 		case "220":
-			$coupon = new WC_Coupon( 'JULY4GBFSAVE' );
+			$coupon = new WC_Coupon( 'LABORFXSAVE' );
 			return $coupon->get_amount();
 
 			//twin xl FLEX
 		case "222":
-			$coupon = new WC_Coupon( 'JULY4GBFSAVE' );
+			$coupon = new WC_Coupon( 'LABORFXSAVE' );
 			return $coupon->get_amount();
 
 			//full FLEX
 		case "223":
-			$coupon = new WC_Coupon( 'JULY4GBFSAVE' );
+			$coupon = new WC_Coupon( 'LABORFXSAVE' );
 			return $coupon->get_amount();
 
 			//queen FLEX
 		case "224":
-			$coupon = new WC_Coupon( 'JULY4GBFSALE' );
+			$coupon = new WC_Coupon( 'LABORFXSALE' );
 			return $coupon->get_amount();
 
 			//king FLEX
 		case "225":
-			$coupon = new WC_Coupon( 'JULY4GBFSALE' );
+			$coupon = new WC_Coupon( 'LABORFXSALE' );
 			return $coupon->get_amount();
 
 			//california king FLEX
 		case "226":
-			$coupon = new WC_Coupon( 'JULY4GBFSALE' );
+			$coupon = new WC_Coupon( 'LABORFXSALE' );
 			return $coupon->get_amount();
 
 			//split king FLEX
 		case "2x222":
-			$coupon = new WC_Coupon( 'JULY4GBFSPLIT' );
+			$coupon = new WC_Coupon( 'LABORFXSPLIT' );
 			return $coupon->get_amount();
 
 			//twin MATRIX
@@ -335,87 +335,87 @@ function get_coupon_code ( $id ){
 	switch ($id) {
 			//twin
 		case "90":
-			return 'JULY4GBCSAVE' ;
+			return 'LABORCLSAVE' ;
 
 			//twin xl
 		case "83":
-			return 'JULY4GBCSAVE';
+			return 'LABORCLSAVE' ;
 
 			//full
 		case "118":
-			return 'JULY4GBCSAVE';
+			return 'LABORCLSAVE' ;
 
 			//queen
 		case "146":
-			return 'JULY4GBCSALE';
+			return 'LABORCLSALE';
 
 			//king
 		case "132":
-			return 'JULY4GBCSALE';
+			return 'LABORCLSALE';
 
 			//california king
 		case "104":
-			return 'JULY4GBCSALE';
+			return 'LABORCLSALE';
 
 			//split king
 		case "2x83":
-			return 'JULY4GBCSPLIT';
+			return 'LABORCLSPLIT';
 
 			//twin LUXE
 		case "168":
-			return 'JULY4GBLSAVE';
+			return 'LABORLXSAVE';
 
 			//twin xl LUXE
 		case "170":
-			return 'JULY4GBLSAVE';
+			return 'LABORLXSAVE';
 
 			//full LUXE
 		case "171":
-			return 'JULY4GBLSAVE';
+			return 'LABORLXSAVE';
 
 			//queen LUXE
 		case "172":
-			return 'JULY4GBLSALE';
+			return 'LABORLXSALE';
 
 			//king LUXE
 		case "173":
-			return 'JULY4GBLSALE';
+			return 'LABORLXSALE';
 
 			//california king LUXE
 		case "174":
-			return 'JULY4GBLSALE';
+			return 'LABORLXSALE';
 
 			//split king LUXE
 		case "2x170":
-			return 'JULY4GBLSPLIT';
+			return 'LABORLXSPLIT';
 
 			//twin FLEX
 		case "220":
-			return 'JULY4GBFSAVE';
+			return 'LABORFXSAVE';
 
 			//twin xl FLEX
 		case "222":
-			return 'JULY4GBFSAVE';
+			return 'LABORFXSAVE';
 
 			//full FLEX
 		case "223":
-			return 'JULY4GBFSAVE';
+			return 'LABORFXSAVE';
 
 			//queen FLEX
 		case "224":
-			return 'JULY4GBFSALE';
+			return 'LABORFXSALE';
 
 			//king FLEX
 		case "225":
-			return 'JULY4GBFSALE';
+			return 'LABORFXSALE';
 
 			//california king FLEX
 		case "226":
-			return 'JULY4GBFSALE';
+			return 'LABORFXSALE';
 
 			//split king FLEX
 		case "2x222":
-			return 'JULY4GBFSPLIT';
+			return 'LABORFXSPLIT';
 
 			//twin MATRIX
 		case "266":
