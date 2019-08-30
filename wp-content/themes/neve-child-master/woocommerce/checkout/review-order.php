@@ -271,4 +271,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 			width: 100px;
 		}
 	}
+	@media (max-width: 768px){
+		.page-id-14 .nv-content-wrap.entry-content {
+		    margin-top: 0 !important;;
+		}
+	}
 </style>
