@@ -516,10 +516,6 @@ label[for="payment_method_amazon_payments_advanced"] img {
   top: 5px;
 }
 
-#header-icon {
-  display:flex;
-}
-
 @media (max-width:685px) {
   .nv-html-content p {
     font-size: 13px;
@@ -532,6 +528,7 @@ label[for="payment_method_amazon_payments_advanced"] img {
     top: 18px;
     font-size: 17px;
     left: -8px;
+    display:flex;
   }
 }
 
