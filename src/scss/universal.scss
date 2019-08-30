@@ -521,9 +521,18 @@ label[for="payment_method_amazon_payments_advanced"] img {
 }
 
 @media (max-width:685px) {
+  .nv-html-content p {
     font-size: 13px;
     line-height: 1;
     display: table-cell;
+  }
+  #header-icon {
+    line-height: 1;
+    position: relative;
+    top: 18px;
+    font-size: 17px;
+    left: -8px;
+  }
 }
 
 .woocommerce-checkout #payment ul.payment_methods li input {visibility:hidden !important;}
