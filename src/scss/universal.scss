@@ -520,14 +520,19 @@ label[for="payment_method_amazon_payments_advanced"] img {
   .nv-html-content p {
     font-size: 13px;
     line-height: 1;
-    display: table-cell;
+    display: flex !important;
+    align-content: baseline;
+    top: -7px;
+    position: relative;
+    text-align: left;
+    height: auto;
   }
   #header-icon {
     line-height: 1;
     position: relative;
     top: 18px;
     font-size: 17px;
-    left: -8px;
+    left: -21px;
     display:flex;
   }
 }
