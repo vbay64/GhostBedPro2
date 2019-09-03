@@ -63,6 +63,13 @@ if ( ! $checkout->is_registration_enabled() && $checkout->is_registration_requir
 
 </form>
 
+<style>
+.yotpo-reviews-carousel {
+	max-width:1300px !important;
+}
+</style>
+
+
 <?php do_action( 'woocommerce_after_checkout_form', $checkout ); ?>
 <div style="margin:0 auto;max-width:1300px !important;" class="yotpo yotpo-reviews-carousel"
  data-background-color="transparent"
