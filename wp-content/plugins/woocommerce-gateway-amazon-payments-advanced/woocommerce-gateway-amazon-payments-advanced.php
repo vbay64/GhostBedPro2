@@ -459,8 +459,8 @@ class WC_Amazon_Payments_Advanced {
 
 		}
 
-		add_action( 'woocommerce_before_checkout_form', array( $this, 'checkout_button' ), 5 );
-		add_action( 'before_woocommerce_pay', array( $this, 'checkout_button' ), 5 );
+		add_action( 'woocommerce_before_checkout_form', array( $this, 'checkout_message' ), 5 );
+		add_action( 'before_woocommerce_pay', array( $this, 'checkout_message' ), 5 );
 
 		// Don't try to render the Amazon widgets if we don't have the prerequisites
 		// for each mode.
