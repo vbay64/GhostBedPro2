@@ -69,7 +69,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 			  </tr>
 				<tr>
 					<td>Phone:</td>
-					<td>Maria Anders</td>
+					<td><?php echo $order->get_billing_phone(); ?></td>
 				</tr>
 			</table>
 
