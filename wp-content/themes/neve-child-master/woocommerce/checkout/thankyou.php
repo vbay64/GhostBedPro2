@@ -61,7 +61,17 @@ if ( ! defined( 'ABSPATH' ) ) {
 				<!--add the share the love code snippet here-->
 			</div>
 
-
+			<h3>Customer Details</h3>
+			<table>
+			  <tr>
+			    <td>Email:</td>
+			    <td><?php echo $order->get_billing_email(); ?></td>
+			  </tr>
+				<tr>
+					<td>Phone:</td>
+					<td>Maria Anders</td>
+				</tr>
+			</table>
 
 			<ul class="woocommerce-order-overview woocommerce-thankyou-order-details order_details">
 
