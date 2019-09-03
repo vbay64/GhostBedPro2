@@ -1,0 +1,19 @@
+@import 'variables.scss';
+@import 'fonts.scss'; /*Global*/
+
+.woocommerce-order-received {
+  .thank-you--mast {
+    height:auto;
+    width:100%;
+    background-image: url(/src/images/thank_you_page_header.png);
+  }
+  p {
+    text-align:center;
+    margin:0 auto;
+  }
+  p.woocommerce-notice {
+    font-size:50px;
+    color:#fff;
+    margin-bottom:10px;
+  }
+}
