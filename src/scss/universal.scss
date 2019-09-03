@@ -7,14 +7,12 @@
   text-align: center;
 }
 
-.product_section_heading {
+.product-section-heading {
   font-size: 40px !important;
   line-height: 1.2 !important;
   font-weight: 600 !important;
   letter-spacing: -0.02em!important;
 }
-
-#price-section.row {margin: 20px 0 !important;}
 
 #gb_101_rate,
 #gb_coolest,
@@ -513,37 +511,10 @@ tfoot {
 }
 
 label[for="payment_method_amazon_payments_advanced"] img {
-  width: auto !important;
+  width: auto;
   position: relative;
   top: 5px;
 }
-
-@media (max-width:685px) {
-  .nv-html-content p {
-    font-size: 13px;
-    line-height: 1;
-    display: flex !important;
-    align-content: baseline;
-    top: -7px;
-    position: relative;
-    text-align: left;
-    height: auto;
-  }
-  #header-icon {
-    line-height: 1;
-    position: relative;
-    top: 18px;
-    font-size: 17px;
-    left: -21px;
-    display:flex;
-  }
-}
-
-.woocommerce-checkout #payment ul.payment_methods li input {visibility:hidden !important;}
-
-.woocommerce-checkout #payment div.payment_box input.input-text {visibility:visible !important;}
-
-.woocommerce ul.woocommerce-error li {color:#fff !important;}
 
 #tooltip #tooltiptext::after {
     content: "";
