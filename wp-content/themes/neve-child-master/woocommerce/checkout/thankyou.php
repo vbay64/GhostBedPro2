@@ -37,19 +37,34 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 		<?php else : ?>
 
-			<p class="woocommerce-notice woocommerce-notice--success woocommerce-thankyou-order-received"><?php echo apply_filters( 'woocommerce_thankyou_order_received_text', __( 'Thank you. test message to check!!! Your order has been received.', 'woocommerce' ), $order ); ?></p>
-
-			<ul class="woocommerce-order-overview woocommerce-thankyou-order-details order_details">
-
+<!--TOP GREEN HERO MAST WIHT TITLE AND ORDER NUMBER-->
+			<div class="thank-you--mast">
+				<!-- THANK YOU MESSAGE, TOP-->
+				<p class="woocommerce-notice woocommerce-notice--success woocommerce-thankyou-order-received"><?php echo apply_filters( 'woocommerce_thankyou_order_received_text', __( 'Thank youThank you for your order!', 'woocommerce' ), $order ); ?></p>
+				<!--ORDER NUMBER-->
 				<li class="woocommerce-order-overview__order order">
-					<?php _e( 'Order number:', 'woocommerce' ); ?>
+					<?php _e( 'Order #', 'woocommerce' ); ?>
 					<strong><?php echo $order->get_order_number(); ?></strong>
 				</li>
 
+				<p>Your order has been recieved, and you should recieve confirmation <b>within 24 hours.</b></p>
+
 				<li class="woocommerce-order-overview__date date">
-					<?php _e( 'Date:', 'woocommerce' ); ?>
+					<?php _e( 'Order placed:', 'woocommerce' ); ?>
 					<strong><?php echo wc_format_datetime( $order->get_date_created() ); ?></strong>
 				</li>
+
+			</div>
+<!--END TOP GREEN HERO MAST-->
+
+			<div class="share-the-love">
+				<!--add the share the love code snippet here-->
+			</div>
+
+
+
+			<ul class="woocommerce-order-overview woocommerce-thankyou-order-details order_details">
+
 
 				<?php if ( is_user_logged_in() && $order->get_user_id() === get_current_user_id() && $order->get_billing_email() ) : ?>
 					<li class="woocommerce-order-overview__email email">
