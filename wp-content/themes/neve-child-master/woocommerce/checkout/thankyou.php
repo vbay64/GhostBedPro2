@@ -61,7 +61,47 @@ if ( ! defined( 'ABSPATH' ) ) {
 				<!--add the share the love code snippet here-->
 			</div>
 
+			<!--CUSTOMER DETAILS-->
+			<h3>Customer Details</h3>
+			<table>
+			  <tr>
+			    <td>Email:</td>
+			    <td><?php echo $order->get_billing_email(); ?></td>
+			  </tr>
+				<tr>
+					<td>Phone:</td>
+					<td><?php echo $order->get_billing_phone(); ?></td>
+				</tr>
+			</table>
 
+			<div class="row">
+				<div class="col-md-6">
+					<h4>Shipping</h4>
+					<span><?php echo $order->get_billing_first_name() . ' ' . $order->get_billing_last_name(); ?></span><br>
+					<span><?php echo $order->get_shipping_address_1() . ', ' . $order->get_shipping_address_2(); ?></span><br>
+					<span><?php echo $order->get_shipping_city() . ', ' .$order->get_shipping_state() . ' ' .$order->get_shipping_postcode();?></span>
+				</div>
+				<div class="col-md-6">
+					<h4>Billing</h4>
+					<span><?php echo $order->get_billing_first_name() . ' ' . $order->get_billing_last_name(); ?></span><br>
+					<span><?php echo $order->get_billing_address_1() . ', ' . $order->get_billing_address_2(); ?></span><br>
+					<span><?php echo $order->get_billing_city() . ', ' .$order->get_billing_state() . ' ' .$order->get_billing_postcode();?></span>
+				</div>
+			</div>
+
+
+			<!--ORDER DETAILS-->
+			<h3>Order Details</h3>
+			<table>
+			  <tr>
+			    <td>Email:</td>
+			    <td><?php echo $order->get_billing_email(); ?></td>
+			  </tr>
+				<tr>
+					<td>Phone:</td>
+					<td><?php echo $order->get_billing_phone(); ?></td>
+				</tr>
+			</table>
 
 			<ul class="woocommerce-order-overview woocommerce-thankyou-order-details order_details">
 
