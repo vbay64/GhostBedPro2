@@ -161,6 +161,28 @@ function add_substitute_coupon()
 	return true;
 }
 
+
+/* **********************************************************************************************
+Free product increase by two instead of one
+************************************************************************************************/
+
+
+add_filter( 'wjecf_free_product_amount_for_coupon', function ( $amount, $coupon ) {
+   /* if ( $coupon->get_code() == 'presfxfull' || $coupon->get_code() == 'presfxsale' || $coupon->get_code() == 'presclfull' || $coupon->get_code() == 'presclsale' || $coupon->get_code() == 'preslxfull' || $coupon->get_code() == 'preslxsale' || $coupon->get_code() == 'springclsale' || $coupon->get_code() == 'springlxsale' || $coupon->get_code() == 'springfxsale' || $coupon->get_code() == 'springclsale-bx50' || $coupon->get_code() == 'springlxsale-bx50' || $coupon->get_code() == 'springfxsale-bx50' || $coupon->get_code() == 'newyearlxsale' ) {
+      $amount *= 2;
+    }*/
+
+	//no longer checking by manually added coupon codes, dynamically check by meta data for double free products instead
+	if ( WJECF_Wrap( $coupon )->get_meta( '_wjecf_double_free_products' ) === 'yes' ){return $amount*2;}
+
+    return $amount;
+  }, 10, 2 );
+
+
+/************************************************************************************************
+End for above
+*********************************************************************************************** */
+
 /* **********************************************************************************************
 End for above
 ************************************************************************************************/
@@ -456,19 +478,17 @@ function get_free_item_type ( $code ){
 	$free_product_ids = WJECF_API()->get_coupon_free_product_ids( $code ) ;
 	$check = array();
 
-
-
 	//return array of categories for which this free product falls under
 	$categories = array();
 	$i = 1 ;
 	foreach( wp_get_post_terms( $free_product_ids[0], 'product_cat' ) as $term ){
-		if( $term ){
-			$categories[0] = $term->name ; // product category name
+        if( $term ){
+            $categories[0] = $term->name ; // product category name
 			break;
 			//return json_encode($term->name);
-		}
+        }
 		$i++;
-	}
+    }
 
 	//only need to check the first one since each product only has 1 category
 	//Switch statment checking item type by category
@@ -488,6 +508,7 @@ function get_free_item_type ( $code ){
 	//this return statement only runs if no return from the case statements, error message only
 	return json_encode('Error: No Item Type Found');
 }
+
 
 function get_sale_name (){
 	//edit this every time we change the sale, this gets passed to the master file when updating the promo title line on the product pages
