@@ -56,11 +56,13 @@ get_header();
 		            width: auto !important;
 		            filter: drop-shadow(0 0 25px #ffffff) brightness(97%) contrast(106%);
 		        }
+						#bubbles img {width:auto !important;}
 						#homepage-hero {background-position: 10% 36%;}
 						.title-holder {
 							    top: 17%;
 						}
 						.test-container img {top: 35px;}
+						#positive-reviews .item {height:auto !important;}
 						/* #compare-mattresses .col-md-4:first-child, #compare-mattresses .col-md-4:nth-child(2) {border:none !important;} */
 		    </style>
 
@@ -715,9 +717,9 @@ get_header();
 		        <div class="row">
 		            <div class="col-md-6">
 		                <picture>
-		                    <source srcset="/dist/images/truck-logo.webp" type="image/webp">
-		                    <source srcset="/dist/images/truck-logo.png" type="image/png">
-		                    <img src="/dist/images/truck-logo.png">
+		                    <source srcset="/dist/images/truck - Copy.png" type="image/webp">
+		                    <source srcset="/dist/images/truck - Copy.png" type="image/png">
+		                    <img src="/dist/images/truck - Copy.png">
 		                </picture>
 		                <p>Spooky-Fast Shipping</p>
 		                <p>GhostBed has 8 warehouses across the USA. That means we've got the fastest shipping time in the
@@ -725,9 +727,9 @@ get_header();
 		            </div>
 		            <div class="col-md-6">
 		                <picture>
-		                    <source srcset="/dist/images/shipping-box.webp" type="image/webp">
-		                    <source srcset="/dist/images/shipping-box.png" type="image/png">
-		                    <img src="/dist/images/shipping-box.png">
+		                    <source srcset="/dist/images/shipping-box - Copy.png" type="image/webp">
+		                    <source srcset="/dist/images/shipping-box - Copy.png" type="image/png">
+		                    <img src="/dist/images/shipping-box - Copy.png">
 		                </picture>
 		                <p>Your brand new GhostBed</p>
 		                <p>will be vacuum-compressed and rolled, saving you money on shipping and makes your mattress WAY easier
