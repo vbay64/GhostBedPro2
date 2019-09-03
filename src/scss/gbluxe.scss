@@ -165,57 +165,13 @@ span#discount {
   display: none !important;
 }
 
-.strong_blue {
-  color: #0089d7 !important;
-}
 
-.strong_green {
-  color: #78BE20 !important;
-  font-weight: inherit;
-}
-
-.max-w-lvl-2 {
-  max-width: 1500px;
-  margin: 0 auto;
-  text-align: center;
-}
-
-.max-w-lvl-3 {
-  max-width: 1700px;
-  margin: 0 auto;
-  text-align: center;
-}
 
 .col-pad-lr50 {
   padding: 0 50px;
 }
 
-#gbl_101-rate,
-#gbl_coolest,
-#gbl_customer-service,
-#gbl_faqs,
-#gbl_feel,
-#gbl_floating,
-#gbl_made_it_usa,
-#gbl_report,
-#gbl_reviews,
-#gbl_risk-free,
-#gbl_sizzing,
-#gbl_staycool,
-#gbl_super-fast,
-#gbl_testimanial {
-  margin: 60px 0;
-}
 
-#gbl_return,
-#gbl_safely {
-  padding: 50px 0;
-}
-
-span,
-strong {
-  font-size: inherit;
-}
 
 .adjust-col-pad-left {
   padding-left: 0;
@@ -5668,7 +5624,7 @@ span.custom-cart-chat img {
 }
 
 .gbl_c_b_title {
-  Font-size: 40px;
+  Font-size: 40px !important;
   Line-height: 1.2;
   Font-weight: 600;
   Letter-spacing: -0.02em;
