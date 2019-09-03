@@ -459,8 +459,8 @@ class WC_Amazon_Payments_Advanced {
 
 		}
 
-		add_action( 'woocommerce_before_checkout_form', array( $this, 'checkout_button' ), 5 );
-		add_action( 'before_woocommerce_pay', array( $this, 'checkout_button' ), 5 );
+		add_action( 'woocommerce_before_checkout_form', array( $this, 'checkout_message' ), 5 );
+		add_action( 'before_woocommerce_pay', array( $this, 'checkout_message' ), 5 );
 
 		// Don't try to render the Amazon widgets if we don't have the prerequisites
 		// for each mode.
@@ -600,23 +600,7 @@ class WC_Amazon_Payments_Advanced {
 			return;
 		}
 
-		if ( empty( $this->reference_id ) && empty( $this->access_token ) ) {
-			echo '<div id="pay_with_amazon"></div> ';
-		} else {
-			echo '<div class="wc-amazon-checkout-message wc-amazon-payments-advanced-populated">';
-			$logout_url = $this->get_amazon_logout_url();
-			$logout_msg_html = '<div class="woocommerce-info info">' . apply_filters( 'woocommerce_amazon_pa_checkout_logout_message', __( 'You\'re logged in with your Amazon Account.', 'woocommerce-gateway-amazon-payments-advanced' ) ) . ' <a href="' . esc_url( $logout_url ) . '" id="amazon-logout">' . __( 'Log out &raquo;', 'woocommerce-gateway-amazon-payments-advanced' ) . '</a></div>';
-			echo apply_filters( 'woocommerce_amazon_payments_logout_checkout_message_html', $logout_msg_html );
-			echo '</div>';
-			?>
-			<style type="text/css">
-			.ec{display: none !important;}
-			.woocommerce-page .woocommerce #order_review { top: -635px;}
-			#customer_details {display: none;}
-			</style>
-			<?php
-
-		}
+		echo '<div id="pay_with_amazon"></div>';
 	}
 
 	/**

@@ -794,7 +794,7 @@ add_action( 'woocommerce_before_checkout_billing_form', array( WC_Stripe_Payment
 add_action( 'woocommerce_before_checkout_billing_form', array( WC_Stripe_Payment_Request::instance(), 'display_payment_request_button_separator_html' ), 30 );
 
 function move_amazon_pay() {
-    remove_action( 'woocommerce_before_checkout_billing_form', array( wc_apa(), 'checkout_message' ), 5 );
+    remove_action( 'woocommerce_before_checkout_billing_form', array( wc_apa(), 'checkout_button' ), 5 );
     add_action( 'woocommerce_before_checkout_billing_form', array( wc_apa(), 'checkout_button' ), 4 );
 
 }
