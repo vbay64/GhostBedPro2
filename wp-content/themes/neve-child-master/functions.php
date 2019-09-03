@@ -39,7 +39,7 @@ function _themename_assets() {
 
 	//enqueue slick for the modal / sweet alert
 	wp_enqueue_script( 'fsweetalert-1','//unpkg.com/sweetalert2@7.11.0/dist/sweetalert2.all.js', array(),'', true );
-	wp_enqueue_script( 'fsweetalert-2','//ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js', array(),'', true );
+//	wp_enqueue_script( 'fsweetalert-2','//ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js', array(),'', true );
 
 	//enqueue slick for flickcity
 	wp_enqueue_style('flickity-css', '/dist/css/flickity.min.css');
