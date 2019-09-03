@@ -34,16 +34,16 @@ function _themename_assets() {
 	wp_enqueue_script( 'fancybox-js','//cdnjs.cloudflare.com/ajax/libs/fancybox/3.2.5/jquery.fancybox.min.js', array(),'', true );
 
 	//enqueue slick for the Lightbox
-	wp_enqueue_style('fancybox', '/dist/css/flickity.min.css');
-	wp_enqueue_script( 'fancybox-js','/dist/js/lightbox.js', array(),'', true );
+	wp_enqueue_style('lightbox', '/dist/css/flickity.min.css');
+	wp_enqueue_script( 'lightbox-js','/dist/js/lightbox.js', array(),'', true );
 
 	//enqueue slick for the modal / sweet alert
 	wp_enqueue_script( 'fsweetalert-1','//unpkg.com/sweetalert2@7.11.0/dist/sweetalert2.all.js', array(),'', true );
 	wp_enqueue_script( 'fsweetalert-2','//ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js', array(),'', true );
 
 	//enqueue slick for flickcity
-	wp_enqueue_style('flickity_css', '/dist/css/flickity.min.css');
-	wp_enqueue_script( 'flickity_js','//unpkg.com/flickity@2/dist/flickity.pkgd.min.js', array(),'', true );
+	wp_enqueue_style('flickity-css', '/dist/css/flickity.min.css');
+	wp_enqueue_script( 'flickity-js','//unpkg.com/flickity@2/dist/flickity.pkgd.min.js', array(),'', true );
 
 }
 add_action('wp_enqueue_scripts', '_themename_assets', 10);
