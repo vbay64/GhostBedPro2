@@ -40,7 +40,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 <!--TOP GREEN HERO MAST WIHT TITLE AND ORDER NUMBER-->
 			<div class="thank-you--mast">
 				<!-- THANK YOU MESSAGE, TOP-->
-				<p class="woocommerce-notice woocommerce-notice--success woocommerce-thankyou-order-received"><?php echo apply_filters( 'woocommerce_thankyou_order_received_text', __( 'Thank youThank you for your order!', 'woocommerce' ), $order ); ?></p>
+				<p class="woocommerce-notice woocommerce-notice--success woocommerce-thankyou-order-received"><?php echo apply_filters( 'woocommerce_thankyou_order_received_text', __( 'Thank you for your order!', 'woocommerce' ), $order ); ?></p>
 				<!--ORDER NUMBER-->
 				<li class="woocommerce-order-overview__order order">
 					<?php _e( 'Order #', 'woocommerce' ); ?>
