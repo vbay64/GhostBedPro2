@@ -600,7 +600,17 @@ class WC_Amazon_Payments_Advanced {
 			return;
 		}
 
-		echo '<div id="pay_with_amazon"></div>';
+		if ( empty( $this->reference_id ) && empty( $this->access_token ) ) {
+			echo '<div id="pay_with_amazon"></div> ';
+		} else {
+			echo '<div class="wc-amazon-checkout-message wc-amazon-payments-advanced-populated">';
+			$logout_url = $this->get_amazon_logout_url();
+			$logout_msg_html = '<div class="woocommerce-info info">' . apply_filters( 'woocommerce_amazon_pa_checkout_logout_message', __( 'You\'re logged in with your Amazon Account.', 'woocommerce-gateway-amazon-payments-advanced' ) ) . ' <a href="' . esc_url( $logout_url ) . '" id="amazon-logout">' . __( 'Log out &raquo;', 'woocommerce-gateway-amazon-payments-advanced' ) . '</a></div>';
+			echo apply_filters( 'woocommerce_amazon_payments_logout_checkout_message_html', $logout_msg_html );
+			echo '</div>';
+
+
+		}
 	}
 
 	/**
