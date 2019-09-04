@@ -108,10 +108,41 @@ if ( ! defined( 'ABSPATH' ) ) {
 				    $item_total = $item_data->get_subtotal(); // Get the item line total
 						echo '<tr>' ;
 						echo '<td>'. $product_img . ' ' . $product_name . '</td>' ;
-						echo '<td><i class="fas fa-times"></i>' . $item_quantity . '</td>' ;
+						echo '<td><i style="margin-right:7px;" class="fas fa-times"></i>' . $item_quantity . '</td>' ;
 						echo '<td>$' . $item_total . '</td>' ;
 						echo '</tr>';
 				}
+				?>
+			</table>
+
+			<!--PURCHASE SUMMARY-->
+			<h3>Purchase Summary</h3>
+			<table>
+				<?php
+						echo '<tr>' ;
+						echo '<td>Subtotal</td>' ;
+						echo '<td>$'.$order->get_subtotal().'</td>' ;
+						echo '</tr>';
+
+						echo '<tr>' ;
+						echo '<td>Discount</td>' ;
+						echo '<td>$'.$order->get_discount_total().'</td>' ;
+						echo '</tr>';
+
+						echo '<tr>' ;
+						echo '<td>Shipping</td>' ;
+						echo '<td>$'.$order->get_shipping_method().'</td>' ;
+						echo '</tr>';
+
+						echo '<tr>' ;
+						echo '<td>Payment Method</td>' ;
+						echo '<td>$'.$order->get_tax_totals().'</td>' ;
+						echo '</tr>';
+
+						echo '<tr>' ;
+						echo '<td>Total</td>' ;
+						echo '<td>$'.get_total().'</td>' ;
+						echo '</tr>';
 				?>
 			</table>
 
