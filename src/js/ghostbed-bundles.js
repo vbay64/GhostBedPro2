@@ -25,7 +25,7 @@ $('#adjustable_base_combo').on("click change", function(){
         included_items = "GhostBed Luxe Twin XL Mattress";
         included_items_2 = "A matching fully adjustable, wireless remote-controlled Bed Base ";
         discount_amount = "$399.50";
-        discount = 399.50;
+        discount = Math.round(399.50);
         bundle_id = 249; // bundle product
 
 
@@ -39,7 +39,7 @@ $('#adjustable_base_combo').on("click change", function(){
         included_items = "GhostBed Luxe Queen Mattress";
         included_items_2 = "A matching fully adjustable, wireless remote-controlled Bed Base ";
         discount_amount = "$499.50";
-        discount = 499.50;
+        discount = Math.round(499.50);
         bundle_id = 251; // bundle product
 
 
@@ -82,7 +82,7 @@ $('#adjustable_base_combo').on("click change", function(){
         included_items = "GhostBed Flex Twin XL Mattress";
         included_items_2 = "A matching fully adjustable, wireless remote-controlled Bed Base ";
         discount_amount = "$399.50";
-        discount = 399.50;
+        discount = Math.round(399.50);
         bundle_id = 255; // bundle product
 
 
@@ -96,7 +96,7 @@ $('#adjustable_base_combo').on("click change", function(){
         included_items = "GhostBed Flex Queen Mattress";
         included_items_2 = "A matching fully adjustable, wireless remote-controlled Bed Base ";
         discount_amount = "$499.50";
-        discount = 499.50;
+        discount = Math.round(499.50);
         bundle_id = 257; // bundle product
 
 
