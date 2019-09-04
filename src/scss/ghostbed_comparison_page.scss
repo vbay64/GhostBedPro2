@@ -161,8 +161,7 @@ a.btn-order:hover {
 
 .gb-ca3gm {
   background: #f8f4f1;
-  max-width: 30%;
-  margin: 0 1.6%;
+  border: #fff solid 15px;
   padding: 50px 0; }
 
 .gb-ca3gm h3 {
@@ -180,10 +179,6 @@ a.btn-order:hover {
     font-size: 2em; } }
 
 @media (max-width: 991px) {
-  .gb-ca3gm {
-    width: 100%;
-    margin: 1.8% 0;
-    max-width:unset !important; }
   .flex-badge {
     width: 135px;
     right: 100px; } }
