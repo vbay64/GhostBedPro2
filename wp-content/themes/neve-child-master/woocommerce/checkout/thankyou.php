@@ -105,9 +105,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 				    $product_name = $product->get_name(); // Get the product name
 						$product_img = $product->get_image() ;
 				    $item_quantity = $item_data->get_quantity(); // Get the item quantity
-				    $item_total = $item_data->get_total(); // Get the item line total
+				    $item_total = $item_data->get_subtotal(); // Get the item line total
 						echo '<tr>' ;
-						echo '<td><img src="'. $product_img . '">'. $product_name . '</td>' ;
+						echo '<td>'. $product_img . ' ' . $product_name . '</td>' ;
 						echo '<td>' . $item_quantity . '</td>' ;
 						echo '<td>$' . $item_total . '</td>' ;
 						echo '</tr>';
