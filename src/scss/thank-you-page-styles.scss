@@ -43,4 +43,13 @@
     font-size:25px;
     text-align:left;
   }
+  h3, table, .nv-single-page-wrap .row {
+    max-width:1500px;
+    margin:0 auto !important;
+  }
+  @media (max-width: 768px){
+  .nv-content-wrap.entry-content {
+      margin-top:0 !important;
+  }
+}
 }
