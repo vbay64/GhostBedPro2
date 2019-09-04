@@ -65,11 +65,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 			<h3>Customer Details</h3>
 			<table>
 			  <tr>
-			    <td>Email:</td>
+			    <td class="title">Email:</td>
 			    <td><?php echo $order->get_billing_email(); ?></td>
 			  </tr>
 				<tr>
-					<td>Phone:</td>
+					<td class="title">Phone:</td>
 					<td><?php echo $order->get_billing_phone(); ?></td>
 				</tr>
 			</table>
@@ -94,9 +94,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 			<h3>Order Details</h3>
 			<table>
 				<tr>
-					<th>Item</th>
-					<th>Quantity</th>
-					<th>Cost</th>
+					<th class="title">Item</th>
+					<th class="title">Quantity</th>
+					<th class="title">Cost</th>
 				</tr>
 			  <?php
 				// Iterating through each "line" items in the order

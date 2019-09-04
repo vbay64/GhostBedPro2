@@ -58,6 +58,11 @@
     max-width:1500px;
     margin:0 auto !important;
   }
+  td.title, th.title {
+    text-transform:uppercase;
+    font-weight:800;
+    font-size:22px;
+  }
   @media (max-width: 768px){
   .nv-content-wrap.entry-content {
       margin-top:0 !important;
