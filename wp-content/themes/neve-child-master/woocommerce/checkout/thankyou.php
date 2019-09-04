@@ -98,14 +98,20 @@ if ( ! defined( 'ABSPATH' ) ) {
 					<th>Quantity</th>
 					<th>Cost</th>
 				</tr>
-			  <tr>
-			    <td>Emailllll:</td>
-			    <td><?php echo $order->get_billing_email(); ?></td>
-			  </tr>
-				<tr>
-					<td>Phone:</td>
-					<td><?php echo $order->get_billing_phone(); ?></td>
-				</tr>
+			  <?php
+				// Iterating through each "line" items in the order
+				foreach ($order->get_items() as $item_id => $item_data) {
+				    $product = $item_data->get_product();  // Get an instance of corresponding the WC_Product object
+				    $product_name = $product->get_name(); // Get the product name
+				    $item_quantity = $item_data->get_quantity(); // Get the item quantity
+				    $item_total = $item_data->get_total(); // Get the item line total
+						echo '<tr>' ;
+						echo '<td><img src="'. $product->get_image() '">'. $product_name . '</td>' ;
+						echo '<td>' . $item_quantity . '</td>' ;
+						echo '<td>$' . $item_total . '</td>' ;
+						echo '</tr>';
+				}
+				?>
 			</table>
 
 
