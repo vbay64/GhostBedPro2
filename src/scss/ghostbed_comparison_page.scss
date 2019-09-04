@@ -226,6 +226,10 @@ a.btn-order:hover {
 #which_gb_is_r4u ol li {
   line-height: 1.4; }
 
+#which_gb_is_r4u b {
+  color:$gb-black !important;
+}
+
 ol {
   list-style: none;
   color: $gb-subtitle-blue;
