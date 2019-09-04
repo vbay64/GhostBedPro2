@@ -204,7 +204,7 @@ $('#head_to_toe_bundle').on("click change", function(){
         included_items_3 = "1 Cooling GhostPillows";
         discount = 240;
 
-        bundle_id = 465947; // bundle product
+        bundle_id = 239; // bundle product
       //
 
         coupon = "luxebundlexl"; // coupon code
@@ -219,7 +219,7 @@ $('#head_to_toe_bundle').on("click change", function(){
         included_items_3 = "2 Cooling GhostPillows";
         discount = 425;
 
-        bundle_id = 465948; // bundle product
+        bundle_id = 241; // bundle product
       //
 
         coupon = "luxebundleqn"; // coupon code
@@ -234,7 +234,7 @@ $('#head_to_toe_bundle').on("click change", function(){
         included_items_3 = "2 Cooling GhostPillows";
         discount = 480;
 
-        bundle_id = 465949; // bundle product
+        bundle_id = 242; // bundle product
       //
 
         coupon = "luxebundlekg"; // coupon code
@@ -249,7 +249,7 @@ $('#head_to_toe_bundle').on("click change", function(){
         included_items_3 = "2 Cooling GhostPillows";
         discount = 530;
 
-        bundle_id = 465950; // bundle product
+        bundle_id = 243; // bundle product
       //
 
         coupon = "luxebundlesk"; // coupon code
@@ -266,7 +266,7 @@ $('#head_to_toe_bundle').on("click change", function(){
         included_items_2 = "A fully adjustable, wireless remote-controlled bed base";
         included_items_3 = "1 Cooling GhostPillows";
 
-        bundle_id = 465951; // bundle product
+        bundle_id = 244; // bundle product
        //
 
         coupon = "flexbundlexl"; // coupon code
@@ -281,7 +281,7 @@ $('#head_to_toe_bundle').on("click change", function(){
         included_items_2 = "A fully adjustable, wireless remote-controlled bed base";
         included_items_3 = "2 Cooling GhostPillows";
 
-        bundle_id = 465952; // bundle product
+        bundle_id = 246; // bundle product
        //
 
         coupon = "flexbundleqn"; // coupon code
@@ -296,7 +296,7 @@ $('#head_to_toe_bundle').on("click change", function(){
         included_items_3 = "2 Cooling GhostPillows";
         discount = 480;
 
-        bundle_id = 465953; // bundle product
+        bundle_id = 247; // bundle product
        //
 
         coupon = "flexbundlekg"; // coupon code
@@ -311,7 +311,7 @@ $('#head_to_toe_bundle').on("click change", function(){
         included_items_2 = "2 Twin XL fully adjustable, wireless remote-controlled bed base";
         included_items_3 = "2 Cooling GhostPillows";
 
-        bundle_id = 465954; // bundle product
+        bundle_id = 248; // bundle product
        //
 
         coupon = "flexbundlesk"; // coupon code
