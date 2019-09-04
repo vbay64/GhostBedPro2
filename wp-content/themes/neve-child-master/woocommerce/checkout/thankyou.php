@@ -131,7 +131,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 						echo '<tr>' ;
 						echo '<td>Shipping</td>' ;
-						echo '<td>$'.$order->get_shipping_method().'</td>' ;
+						echo '<td>'.$order->get_shipping_method().'</td>' ;
 						echo '</tr>';
 
 						echo '<tr>' ;
@@ -141,7 +141,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 						echo '<tr>' ;
 						echo '<td>Payment Method</td>' ;
-						echo '<td>$'.$order->get_payment_method().'</td>' ;
+						echo '<td>$'.$order->get_payment_method_title().'</td>' ;
 						echo '</tr>';
 
 						echo '<tr>' ;
