@@ -66,11 +66,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 			<table>
 			  <tr>
 			    <td class="head-txt">Email:</td>
-			    <td><?php echo $order->get_billing_email(); ?></td>
+			    <td style="width: 13%;"><?php echo $order->get_billing_email(); ?></td>
 			  </tr>
 				<tr>
 					<td class="head-txt">Phone:</td>
-					<td><?php echo $order->get_billing_phone(); ?></td>
+					<td style="width: 13%;"><?php echo $order->get_billing_phone(); ?></td>
 				</tr>
 			</table>
 
@@ -121,7 +121,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 				<?php
 						echo '<tr>' ;
 						echo '<td class="head-txt">Subtotal</td>' ;
-						echo '<td>$'.$order->get_subtotal().'</td>' ;
+						echo '<td style="width: 13%;">$'.$order->get_subtotal().'</td>' ;
 						echo '</tr>';
 
 						echo '<tr>' ;
