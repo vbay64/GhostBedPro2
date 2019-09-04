@@ -65,16 +65,16 @@ if ( ! defined( 'ABSPATH' ) ) {
 			<h3>Customer Details</h3>
 			<table>
 			  <tr>
-			    <td>Email:</td>
+			    <td class="title">Email:</td>
 			    <td><?php echo $order->get_billing_email(); ?></td>
 			  </tr>
 				<tr>
-					<td>Phone:</td>
+					<td class="title">Phone:</td>
 					<td><?php echo $order->get_billing_phone(); ?></td>
 				</tr>
 			</table>
 
-			<div class="row">
+			<div style="margin: 35px auto !important;" class="row">
 				<div class="col-md-6">
 					<h4>Shipping</h4>
 					<span><?php echo $order->get_billing_first_name() . ' ' . $order->get_billing_last_name(); ?></span><br>
@@ -94,9 +94,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 			<h3>Order Details</h3>
 			<table>
 				<tr>
-					<th>Item</th>
-					<th>Quantity</th>
-					<th>Cost</th>
+					<th class="title">Item</th>
+					<th class="title">Quantity</th>
+					<th class="title">Cost</th>
 				</tr>
 			  <?php
 				// Iterating through each "line" items in the order
@@ -108,7 +108,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 				    $item_total = $item_data->get_subtotal(); // Get the item line total
 						echo '<tr>' ;
 						echo '<td>'. $product_img . ' ' . $product_name . '</td>' ;
-						echo '<td>' . $item_quantity . '</td>' ;
+						echo '<td><i class="fas fa-times"></i>' . $item_quantity . '</td>' ;
 						echo '<td>$' . $item_total . '</td>' ;
 						echo '</tr>';
 				}
