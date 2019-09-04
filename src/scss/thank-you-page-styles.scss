@@ -50,6 +50,24 @@
   .ship-free {
     max-width:1500px;
     background-color:$gb-green;
+    margin:0 auto;
+    color:#fff;
+    h2 {
+      b{
+        color:#fff;
+      }
+    }
+    img {
+      max-width: 200px;
+      background: #fff;
+      border-radius: 100%;
+      height: 130px;
+      width: auto;
+      padding: 15px;
+    }
+    span {
+      color:#fff;
+    }
   }
   h3 {
     padding: 7px 11px 6px!important;

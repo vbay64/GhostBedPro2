@@ -154,15 +154,15 @@ if ( ! defined( 'ABSPATH' ) ) {
 			<div class="ship-free">
 				<h2>All orders ship free <b>within 24 hours</b></h2>
 				<div class="row">
-					<div class="col-6">
+					<div class="col-4">
 						<img src="/dist/images/moon.png">
 						<span>101 Night Sleep Trial</span>
 					</div>
-					<div class="col-6">
+					<div class="col-4">
 						<img src="/dist/images/truck.png">
 						<span>Free Shipping</span>
 					</div>
-					<div class="col-6">
+					<div class="col-4">
 						<img src="/dist/images/star.png">
 						<span>25 Year Warranty</span>
 					</div>
