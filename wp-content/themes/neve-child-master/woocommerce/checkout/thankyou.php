@@ -141,7 +141,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 						echo '<tr>' ;
 						echo '<td>Total</td>' ;
-						echo '<td>$'.get_total().'</td>' ;
+						echo '<td>$'.$order->get_total().'</td>' ;
 						echo '</tr>';
 				?>
 			</table>
