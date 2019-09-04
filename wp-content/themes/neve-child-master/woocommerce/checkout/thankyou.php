@@ -120,43 +120,44 @@ if ( ! defined( 'ABSPATH' ) ) {
 			<table>
 				<?php
 						echo '<tr>' ;
-						echo '<td>Subtotal</td>' ;
+						echo '<td style="text-transform:uppercase;">Subtotal</td>' ;
 						echo '<td>$'.$order->get_subtotal().'</td>' ;
 						echo '</tr>';
 
 						echo '<tr>' ;
-						echo '<td>Discount</td>' ;
+						echo '<td style="text-transform:uppercase;">Discount</td>' ;
 						echo '<td>- $'.$order->get_discount_total().'</td>' ;
 						echo '</tr>';
 
 						echo '<tr>' ;
-						echo '<td>Shipping</td>' ;
+						echo '<td style="text-transform:uppercase;">Shipping</td>' ;
 						echo '<td>'.$order->get_shipping_method().'</td>' ;
 						echo '</tr>';
 
 						echo '<tr>' ;
-						echo '<td>Tax</td>' ;
+						echo '<td style="text-transform:uppercase;">Tax</td>' ;
 						echo '<td>$'.$order->get_total_tax().'</td>' ;
 						echo '</tr>';
 
 						echo '<tr>' ;
-						echo '<td>Payment Method</td>' ;
+						echo '<td style="text-transform:uppercase;">Payment Method</td>' ;
 						echo '<td>$'.$order->get_payment_method_title().'</td>' ;
 						echo '</tr>';
 
 						echo '<tr>' ;
-						echo '<td>Total</td>' ;
+						echo '<td style="text-transform:uppercase;">Total</td>' ;
 						echo '<td>$'.$order->get_total().'</td>' ;
 						echo '</tr>';
 				?>
 			</table>
 
+			<div class="">
+			</div>
+
 
 
 		<?php endif; ?>
 
-<?php do_action( 'woocommerce_thankyou_' . $order->get_payment_method(), $order->get_id() ); ?>
-		<?php do_action( 'woocommerce_thankyou', $order->get_id() ); ?>
 
 	<?php else : ?>
 
