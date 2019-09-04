@@ -26,6 +26,19 @@
 }
 /*Cart Page*/
 
+dl.variation dt.variation-:first-of-type {
+display: none !important;
+}
+dd.variation- p {
+line-height: 1.42857143;
+font-size: 16px;
+color: #76bd1d;
+font-weight: 700;
+}
+dl.variation {
+margin: 0 !important;
+}
+
 .page-id-13 {
   //Page specific Change
   th.product-remove {
@@ -322,18 +335,7 @@
     .bundled_table_item {
       height: 145px !important;
     }
-    dl.variation dt.variation-:first-of-type {
-    display: none !important;
-}
-dd.variation- p {
-    line-height: 1.42857143;
-    font-size: 16px;
-    color: #76bd1d;
-    font-weight: 700;
-}
-dl.variation {
-    margin: 0 !important;
-}
+
   }
   @media (max-width:425px) {
     .woocommerce table.shop_table_responsive tr,
