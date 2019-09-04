@@ -389,7 +389,7 @@ td.product-name a {
 checkout page csss
 =====       ========
 ====================*/
-#customer_details {
+#amazon_customer_details.wc-amazon-payments-advanced-populated+#customer_details {
   display: block !important;
 }
 
@@ -493,7 +493,6 @@ h3#ship-to-different-address {
 
 .woocommerce-checkout #customer_details {
   border: none !important;
-  display: block !important;
 }
 
 .woocommerce form .form-row label {
