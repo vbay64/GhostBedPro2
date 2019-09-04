@@ -413,6 +413,14 @@ checkout page csss
 
 
 .page-id-14 {
+  .variation- p {
+      width: 120px;
+  }
+  .variation {
+    position: relative;
+    top: -40px;
+    right: 30px;
+}
   .bundled_table_item .bundled_table_item_indent .quantity,
   .bundled_table_item .bundled_table_item_indent .remove {
     display: none!important;
