@@ -65,7 +65,8 @@ if ( ! $checkout->is_registration_enabled() && $checkout->is_registration_requir
 
 <style>
 .yotpo-reviews-carousel {
-	max-width:1300px !important;
+	max-width: 1500px !important;
+	margin-top: 50px !important;
 }
 </style>
 
