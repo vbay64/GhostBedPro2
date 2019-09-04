@@ -154,15 +154,15 @@ if ( ! defined( 'ABSPATH' ) ) {
 			<div class="ship-free">
 				<h2>All orders ship free <b>within 24 hours</b></h2>
 				<div class="row">
-					<div class="col-4">
+					<div class="col-md-4">
 						<img src="/dist/images/moon.png">
 						<span>101 Night Sleep Trial</span>
 					</div>
-					<div class="col-4">
+					<div class="col-md-4">
 						<img src="/dist/images/truck.png">
 						<span>Free Shipping</span>
 					</div>
-					<div class="col-4">
+					<div class="col-md-4">
 						<img src="/dist/images/star.png">
 						<span>25 Year Warranty</span>
 					</div>
@@ -171,11 +171,12 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 			<style>
 			.yotpo-reviews-carousel {
-				max-width:1300px !important;
+				max-width:1500px !important;
+				margin-top:50px !important;
 			}
 			</style>
 
-			<div style="margin:0 auto;max-width:1300px !important;" class="yotpo yotpo-reviews-carousel"
+			<div style="margin:0 auto;max-width:1500px !important;" class="yotpo yotpo-reviews-carousel"
 			 data-background-color="transparent"
 			 data-mode="top_rated"
 			 data-type="site"
