@@ -440,7 +440,11 @@ h2.gbl_r_title {
 .mat-layer {
   font-weight: bold;
   font-size: 16px;
-  margin: 20px 0; }
+  margin: 20px 0;
+  text-align: left;
+  line-height: 1.4 !important;
+  font-weight: 600 !important; }
+.mat-layer + p {font-weight:600 !important;text-align:left;}
 
 #compare_features ul {
   margin: 0 0 0.8em 0.4em;
