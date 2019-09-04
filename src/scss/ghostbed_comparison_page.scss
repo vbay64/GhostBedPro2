@@ -4,8 +4,6 @@
 
 
 // Custom Media Query Variables
-
-
 @charset "UTF-8";
 
 .space100 {
@@ -163,7 +161,8 @@ a.btn-order:hover {
 .gb-ca3gm {
   background: #f8f4f1;
   border: #fff solid 15px;
-  padding: 50px 0; }
+  padding: 50px 0;
+  margin:0 ;}
 
 .gb-ca3gm h3 {
   font-weight: 300;
@@ -226,6 +225,10 @@ a.btn-order:hover {
 #which_gb_is_r4u ol li {
   line-height: 1.4; }
 
+#which_gb_is_r4u b {
+  color:$gb-black !important;
+}
+
 ol {
   list-style: none;
   color: $gb-subtitle-blue;
@@ -250,8 +253,9 @@ span.ol-lg {
   position: absolute;
   line-height: inherit;
   font-size: 25px;
-  top: 10px;
-  left: -24px; }
+  top: 0px;
+  left: -14px;
+  color: $gb-subtitle-blue;}
 
 /* 3 - Which GhostBed is Right for You? - Media Queries*/
 @media (max-width: 1440px) {
@@ -426,7 +430,8 @@ h2.gbl_r_title {
 #compare_features {
   background: #f8f5f2;
   padding: 100px 0;
-  margin-top: 0px; }
+  margin-top: 0px;
+  margin-bottom:50px; }
 
 #compare_features h2 {
   font-size: 2.5em;
@@ -440,7 +445,11 @@ h2.gbl_r_title {
 .mat-layer {
   font-weight: bold;
   font-size: 16px;
-  margin: 20px 0; }
+  margin: 20px 0;
+  text-align: left;
+  line-height: 1.4 !important;
+  font-weight: 600 !important; }
+.mat-layer + p {font-weight:600 !important;text-align:left;}
 
 #compare_features ul {
   margin: 0 0 0.8em 0.4em;
