@@ -8,22 +8,22 @@
     }
   }
   .white-sheets {
-    .carousel-cell:first-child {background-image: url("/dist/images/white-sheets-4-2.webp");}
-    .carousel-cell:nth-child(2) {background-image: url("/dist/images/white-sheets-6.webp");}
-    .carousel-cell:nth-child(3) {background-image: url("/dist/images/white-sheets-new-2.webp");}
-    .carousel-cell:nth-child(4) {background-image: url("/dist/images/sheets-9-1.webp");}
-    .carousel-cell:nth-child(5) {background-image: url("/dist/images/main-packaging-sheets.webp");}
-    .carousel-cell:nth-child(6) {background-image: url("/dist/images/white-fitted-band.webp");}
-    .carousel-cell:nth-child(7) {background-image: url("/dist/images/white-sheets-room.webp");}
+    .carousel-cell:first-child, [aria-label="Page dot 1"] {background-image: url("/dist/images/white-sheets-4-2.webp") !important;}
+    .carousel-cell:nth-child(2), [aria-label="Page dot 2"] {background-image: url("/dist/images/white-sheets-6.webp") !important;}
+    .carousel-cell:nth-child(3), [aria-label="Page dot 3"] {background-image: url("/dist/images/white-sheets-new-2.webp") !important;}
+    .carousel-cell:nth-child(4), [aria-label="Page dot 4"] {background-image: url("/dist/images/sheets-9-1.webp") !important;}
+    .carousel-cell:nth-child(5), [aria-label="Page dot 5"] {background-image: url("/dist/images/main-packaging-sheets.webp") !important;}
+    .carousel-cell:nth-child(6), [aria-label="Page dot 6"] {background-image: url("/dist/images/white-fitted-band.webp") !important;}
+    .carousel-cell:nth-child(7), [aria-label="Page dot 7"] {background-image: url("/dist/images/white-sheets-room.webp") !important;}
   }
   .grey-sheets {
-    .carousel-cell:first-child {background-image: url("/dist/images/grey-sheets-folded-1.webp");}
-    .carousel-cell:nth-child(2) {background-image: url("/dist/images/grey-sheets-5.webp");}
-    .carousel-cell:nth-child(3) {background-image: url("/dist/images/gray-sheets-9.webp");}
-    .carousel-cell:nth-child(4) {background-image: url("/dist/images/sheets-9-1.webp");}
-    .carousel-cell:nth-child(5) {background-image: url("/dist/images/main-packaging-sheets.webp");}
-    .carousel-cell:nth-child(6) {background-image: url("/dist/images/fitted-band-grey-sheets.webp");}
-    .carousel-cell:nth-child(7) {background-image: url("/dist/images/grey-sheets-room-1.webp");}
+    .carousel-cell:first-child, [aria-label="Page dot 1"] {background-image: url("/dist/images/grey-sheets-folded-1.webp") !important;}
+    .carousel-cell:nth-child(2), [aria-label="Page dot 1"] {background-image: url("/dist/images/grey-sheets-5.webp") !important;}
+    .carousel-cell:nth-child(3), [aria-label="Page dot 1"] {background-image: url("/dist/images/gray-sheets-9.webp") !important;}
+    .carousel-cell:nth-child(4), [aria-label="Page dot 1"] {background-image: url("/dist/images/sheets-9-1.webp") !important;}
+    .carousel-cell:nth-child(5), [aria-label="Page dot 1"] {background-image: url("/dist/images/main-packaging-sheets.webp") !important;}
+    .carousel-cell:nth-child(6), [aria-label="Page dot 1"] {background-image: url("/dist/images/fitted-band-grey-sheets.webp") !important;}
+    .carousel-cell:nth-child(7), [aria-label="Page dot 1"] {background-image: url("/dist/images/grey-sheets-room-1.webp") !important;}
   }
   .opening-section {
     background: transparent;
