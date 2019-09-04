@@ -3,15 +3,15 @@
 // Custom Media Query Variables
 // Page Core CSS
 
-.page-id-21111{// change this for
+.page-id-21111 {
+  // change this for
+
   .max-w {
     max-width: 1700px;
   }
 }
-
-
-
 /* == Global Css == */
+
 .bright_cyan {
   color: $gb-subtitle-blue !important;
   font-weight: inherit !important;
@@ -50,6 +50,10 @@ strong {
     font-size: medium !important;
     font-weight: bold !important;
   }
+
+  .custom-dropdown-b select {
+    width: 100% !important;
+  }
 }
 
 .row.max-w h2 {
@@ -79,7 +83,7 @@ a#main_add_to_cart_1:hover {
 #bundle_the_ghostbed_comfort ul,
 #bundle_the_head-to-toe ul,
 #bundle_the_luxe ul {
-  margin: 0;
+  margin: 0 0 20px;
 }
 
 #bundle_the_ghostbed p,
@@ -89,7 +93,9 @@ a#main_add_to_cart_1:hover {
   font-size: 18px;
   font-weight: 300;
   max-width: 100% !important;
-  color:#404040;
+  color: #404040;
+  letter-spacing: -0.02em;
+  margin-bottom: 20px;
 }
 
 #bundle_bab p,
@@ -133,6 +139,7 @@ a#main_add_to_cart_1:hover {
   position: relative;
   display: block;
   height: auto;
+  margin-bottom: 20px !important;
 }
 
 #second-block {
@@ -175,16 +182,7 @@ a#main_add_to_cart_1:hover {
 span.ortxt {
   position: absolute;
   right: -9px;
-  top: 43px;
-  background: #ffffff;
-  z-index: 1;
-  padding: 5px 0;
-}
-
-span.ortxt {
-  position: absolute;
-  right: -9px;
-  top: 43px;
+  top: 30%;
   background: #ffffff;
   z-index: 1;
   padding: 5px 0;
@@ -338,7 +336,6 @@ span.pay-text {
   pointer-events: none;
 }
 /* == GhostBed Bundles Header Css == */
-
 #bundle_hero_header {
   background: url("/dist/images/BundlesHero_w_overlay.jpg");
   background-position: center;
@@ -371,14 +368,12 @@ span.pay-text {
 }
 /* == GhostBed Bundles Header Css End == */
 /* == GhostBed Bundles bellow Header Hero Css == */
-
 #bundle_bab p {
   font-size: 28px;
   text-align: center;
 }
 /* == GhostBed Bundles bellow Header Hero Css End == */
 /* == GhostBed Bundles icon Css == */
-
 div#bundle_icons {
   background: #f7f7f7;
   padding: 50px 0;
@@ -408,7 +403,6 @@ div#bundle_icons img {
 }
 /* == GhostBed Bundles icon Css End == */
 /* == GhostBed The Luxe Bundles Css == */
-
 #bundle_the_luxe .col-md-4 {
   text-align: left;
   padding-top: 50px;
@@ -429,7 +423,6 @@ div#bundle_icons img {
 }
 /* == GhostBed The Luxe Bundles Css End == */
 /* == GhostBed bundel Testimonial Global Css == */
-
 #bundle_testimonial {
   background: linear-gradient($gb-subtitle-blue , #0089d7);
   padding: 50px 0;
@@ -462,7 +455,6 @@ div#bundle_icons img {
 }
 /* == GhostBed bundel Testimonial Global Css End == */
 /* == GhostBed The Head-to-toe Bundles Css == */
-
 #bundle_the_head-to-toe .col-md-4 {
   text-align: left;
   padding-top: 50px;
@@ -483,7 +475,6 @@ div#bundle_icons img {
 }
 /* == GhostBed The Head-to-toe Bundles Css End == */
 /* == The GhostBed Comfort Bundles Css == */
-
 #bundle_the_ghostbed_comfort .col-md-4 {
   text-align: left;
   padding-top: 50px;
@@ -504,7 +495,6 @@ div#bundle_icons img {
 }
 /* == The GhostBed Comfort Bundles Css End == */
 /* == The GhostBed Bundles Css == */
-
 #bundle_the_ghostbed .col-md-4 {
   text-align: left;
   padding-top: 50px;

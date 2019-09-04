@@ -1,6 +1,6 @@
 @import 'variables.scss';
-@import 'fonts.scss'; /*Global*/
-
+@import 'fonts.scss';
+/*Global*/
 .max-w {
   max-width: 1400px;
   margin: 0 auto;
@@ -12,6 +12,13 @@
   line-height: 1.2 !important;
   font-weight: 600 !important;
   letter-spacing: -0.02em!important;
+}
+
+.bundle-section-heading {
+  font-size: 48px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -0.02em;
 }
 
 #gb_101_rate,
@@ -37,6 +44,7 @@
   padding: 50px 0;
 }
 /*Testimonial*/
+
 #gb_testimonial {
   background: linear-gradient(27deg, rgba(61, 154, 223, 1) 0%, rgba(58, 170, 222, 1) 51%, rgba(28, 219, 232, 1) 100%);
   padding: 50px 0;
@@ -68,6 +76,7 @@
 }
 /*Testimonial end*/
 /*Faqs Section*/
+
 .gb_faqs_title {
   font-size: 3em;
   padding-bottom: 70px;
@@ -99,7 +108,7 @@
 }
 
 .gb_faqs_answer {
-  word-spacing: 0px;
+  word-spacing: 0;
   line-height: 29px;
   background: #fff;
   font-weight: 400;
@@ -128,6 +137,7 @@
 }
 /*Faqs Section end*/
 /* REVIEWs section*/
+
 .gb_reviews_title {
   font-size: 36px;
   line-height: 1.2;
@@ -140,6 +150,7 @@
 }
 /*REVIEWs Section end*/
 /*Customer Service section*/
+
 #gb_customer_service h2 {
   margin-bottom: 40px;
 }
@@ -168,6 +179,7 @@
 }
 /*Customer Service section end*/
 /*Made in the usa section section*/
+
 #gb_made_it_usa {
   background: #76bd1e;
   padding: 40px 0;
@@ -208,6 +220,7 @@
 }
 /*Made in the usa section end*/
 /*Marc founder section */
+
 #gb_marc_founder {
   background: linear-gradient(to right, #3e9bdf, #34d1dc);
   filter: drop-shadow();
@@ -240,6 +253,7 @@
 }
 /*Marc founder section end */
 /*Price and Size section*/
+
 #gb_price_and_sizing {
   padding: 50px 0;
   background: #f7f7f7;
@@ -287,6 +301,7 @@
 }
 /*Price and Size section end*/
 /*Return Free section*/
+
 #gb_return_free {
   background: -webkit-gradient(linear, left top, left bottom, from(#fff), to(#f4f4f4));
   background: linear-gradient(to bottom, #fff, #f4f4f4);
@@ -330,6 +345,7 @@
 }
 /*Return Free section end*/
 /*Sleep Safely section*/
+
 #gb_sleep_safely {
   background: #76bd1e;
 }
@@ -361,6 +377,7 @@
 }
 /*Sleep Safely section end*/
 /*Risk Free section*/
+
 #gb_risk_free img {
   max-width: 175px;
 }
@@ -382,6 +399,7 @@
 }
 /*Risk Free section end*/
 /*Super Fast section*/
+
 p.gb_super_fast_subtitle {
   font-size: 20px;
   line-height: 1.6;
@@ -405,7 +423,6 @@ div#gb_super_fast img {
 }
 /*Super Fast section end*/
 /*How does it Feel section  */
-
 .gb_how_does_it_feel_gcs {
   font-size: 24px !important;
   color: #404040 !important;
@@ -423,12 +440,12 @@ div#gb_super_fast img {
 }
 /*How does it Feel section end*/
 /*Fits your existing frame or foundation*/
+
 .gb_frame_and_foundation_frame strong {
   font-weight: 600 !important;
   color: #404040;
 }
 /*Fits your existing frame or foundation end*/
-
 a:hover {
   text-decoration: none !important;
 }
@@ -469,6 +486,7 @@ a:hover {
   font-size: 28px !important;
 }
 /**HEADER FOR CHECKOUT ONLY, SHOULD ALWAYS BE HIDDEN**/
+
 .header-bottom {
   display: none;
   visibility: hidden;
@@ -484,30 +502,30 @@ tfoot {
 }
 
 #tooltip {
-    position: relative;
-    display: inline-block;
-    border-bottom: 1px dotted black;
-    margin-left: 10px;
+  position: relative;
+  display: inline-block;
+  border-bottom: 1px dotted black;
+  margin-left: 10px;
 }
 
 #tooltip #tooltiptext {
-    font-size: 11px !important;
-    font-weight: 400;
-    visibility: hidden;
-    width: 250px;
-    background-color: rgba(29, 29, 29, 0.7607843137254902);
-    text-transform: none !important;
-    color: #ffffff;
-    text-align: left;
-    border-radius: 6px;
-    padding: 5px 0;
-    line-height: 16px;
-    padding-left: 5px;
-    position: absolute;
-    z-index: 1;
-    bottom: 100%;
-    left: 50%;
-    margin-left: -60px;
+  font-size: 11px !important;
+  font-weight: 400;
+  visibility: hidden;
+  width: 250px;
+  background-color: rgba(29, 29, 29, 0.7607843137254902);
+  text-transform: none !important;
+  color: #ffffff;
+  text-align: left;
+  border-radius: 6px;
+  padding: 5px 0;
+  line-height: 16px;
+  padding-left: 5px;
+  position: absolute;
+  z-index: 1;
+  bottom: 100%;
+  left: 50%;
+  margin-left: -60px;
 }
 
 label[for="payment_method_amazon_payments_advanced"] img {
@@ -517,28 +535,28 @@ label[for="payment_method_amazon_payments_advanced"] img {
 }
 
 #tooltip #tooltiptext::after {
-    content: "";
-    position: absolute;
-    top: 100%;
-    left: 24%;
-    margin-left: -5px;
-    border-width: 5px;
-    border-style: solid;
-    border-color: black transparent transparent transparent;
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 24%;
+  margin-left: -5px;
+  border-width: 5px;
+  border-style: solid;
+  border-color: black transparent transparent transparent;
 }
 
 #tooltip:hover #tooltiptext {
-    visibility: visible;
+  visibility: visible;
 }
-
 @media (max-width:337px) {
-    #tooltip #tooltiptext::after {
-        left: 6% !important;
-    }
-    #tooltip #tooltiptext {
-        left: 104% !important;
-        margin-left: -24px !important;
-    }
+  #tooltip #tooltiptext::after {
+    left: 6% !important;
+  }
+
+  #tooltip #tooltiptext {
+    left: 104% !important;
+    margin-left: -24px !important;
+  }
 }
 
 .custom-cart-shop {
