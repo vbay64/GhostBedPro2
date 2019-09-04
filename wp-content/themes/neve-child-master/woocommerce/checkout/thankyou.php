@@ -74,7 +74,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 				</tr>
 			</table>
 
-			<div class="row">
+			<div style="margin: 35px auto !important;" class="row">
 				<div class="col-md-6">
 					<h4>Shipping</h4>
 					<span><?php echo $order->get_billing_first_name() . ' ' . $order->get_billing_last_name(); ?></span><br>
@@ -108,7 +108,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 				    $item_total = $item_data->get_subtotal(); // Get the item line total
 						echo '<tr>' ;
 						echo '<td>'. $product_img . ' ' . $product_name . '</td>' ;
-						echo '<td>' . $item_quantity . '</td>' ;
+						echo '<td><i class="fas fa-times"></i>' . $item_quantity . '</td>' ;
 						echo '<td>$' . $item_total . '</td>' ;
 						echo '</tr>';
 				}
