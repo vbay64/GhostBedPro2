@@ -126,7 +126,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 						echo '<tr>' ;
 						echo '<td>Discount</td>' ;
-						echo '<td>$'.$order->get_discount_total().'</td>' ;
+						echo '<td>- $'.$order->get_discount_total().'</td>' ;
 						echo '</tr>';
 
 						echo '<tr>' ;
@@ -135,8 +135,13 @@ if ( ! defined( 'ABSPATH' ) ) {
 						echo '</tr>';
 
 						echo '<tr>' ;
+						echo '<td>Tax</td>' ;
+						echo '<td>$'.$order->get_total_tax().'</td>' ;
+						echo '</tr>';
+
+						echo '<tr>' ;
 						echo '<td>Payment Method</td>' ;
-						echo '<td>$'.$order->get_tax_totals().'</td>' ;
+						echo '<td>$'.$order->get_payment_method().'</td>' ;
 						echo '</tr>';
 
 						echo '<tr>' ;
