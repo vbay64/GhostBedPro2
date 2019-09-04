@@ -4,8 +4,6 @@
 
 
 // Custom Media Query Variables
-
-
 @charset "UTF-8";
 
 .space100 {
@@ -254,8 +252,9 @@ span.ol-lg {
   position: absolute;
   line-height: inherit;
   font-size: 25px;
-  top: 10px;
-  left: -24px; }
+  top: 0px;
+  left: -14px;
+  color: $gb-blue;}
 
 /* 3 - Which GhostBed is Right for You? - Media Queries*/
 @media (max-width: 1440px) {
