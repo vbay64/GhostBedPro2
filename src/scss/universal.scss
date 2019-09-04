@@ -33,6 +33,12 @@
   margin: 50px 0;
 }
 
+@media (max-width:1024px){
+  .hfg-item-left .site-logo {
+    justify-content: center !important;
+  }
+}
+
 #gb_return_free,
 #gb_sleep_safely {
   padding: 50px 0;
