@@ -99,7 +99,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 					<th>Cost</th>
 				</tr>
 			  <tr>
-			    <td>Email:</td>
+			    <td>Emailllll:</td>
 			    <td><?php echo $order->get_billing_email(); ?></td>
 			  </tr>
 				<tr>
