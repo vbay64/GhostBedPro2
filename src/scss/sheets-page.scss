@@ -11,6 +11,7 @@
   .custom-dropdown select {    width: 161px!important;}
 
   .flickity-page-dots .dot {border-radius: 0 !important;}
+
   .white-sheets {
     .carousel-cell:first-child, [aria-label="Page dot 1"] {background-image: url("/dist/images/white-sheets-4-2.webp") !important;}
     .carousel-cell:nth-child(2), [aria-label="Page dot 2"] {background-image: url("/dist/images/white-sheets-6.webp") !important;}
@@ -473,6 +474,7 @@
       transform: scaleX(1);
     }
     @media (max-width:991px){
+      h2.video-title {font-size: 18px !important;}
       .sheets-info .pic-class {height: 400px !important;
         background-size: cover !important;
         background-position: 49% 52% !important;    border-bottom: 5px solid #7eaa00;}
