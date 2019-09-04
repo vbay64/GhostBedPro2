@@ -27,7 +27,7 @@ if (isset($_GET['irclickid'])) {
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-KW7HPVX');</script>
+})(window,document,'script','dataLayer','GTM-KVDNC3');</script>
 <!-- End Google Tag Manager -->
 
 <!-- Impact Universal Code -->
@@ -56,12 +56,32 @@ if (navigator.userAgent.toLowerCase().indexOf('firefox') !== -1) {
 		<link rel="pingback" href="<?php bloginfo( 'pingback_url' ); ?>">
 	<?php endif; ?>
 	<?php wp_head(); ?>
+<link rel="preconnect" href="//apis.google.com">
+<link rel="preconnect" href="//cdnjs.cloudflare.com">
+<link rel="preconnect" href="//www.google.com">
+<link rel="preconnect" href="//s.amazon-adsystem.com">
+<link rel="preconnect" href="https://2wzy7w43us223kywo2jtmttl-wpengine.netdna-ssl.com">
+
+<link rel="preconnect" href="//hotjar.com">
+<link rel="preconnect" href="//www.zibby.com">
+<link rel="preconnect" href="//affirm.com">
+<link rel="preconnect" href="//zopim.com">
+<link rel="preconnect" href="//use.typekit.net">
+<link rel="preconnect" href="//www.googletagmanager.com">
+<link rel="preconnect" href="//trackcmp.net">
+<link rel="preconnect" href="//d3rxaij56vjege.cloudfront.net">
+<link rel="preconnect" href="//zdassets.com">
+<link rel="preconnect" href="//googleads.g.doubleclick.net">
+<link rel="preconnect" href="//connect.facebook.net">
+<link rel="preconnect" href="//apis.google.com">
+<link rel="preconnect" href="//vars.hotjar.com">
+<link rel="preconnect" href="//www.upsellit.com">
 </head>
 
 <body <?php body_class(); ?> <?php echo wp_kses( apply_filters( 'neve_body_data_attrs', '' ), array( '[class]' => true ) ); ?>>
 <?php wp_body_open(); ?>
 <!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KW7HPVX"
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KVDNC3"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 

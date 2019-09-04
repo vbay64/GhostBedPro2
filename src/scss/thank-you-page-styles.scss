@@ -27,6 +27,7 @@
     font-size:50px;
     color:#fff;
     margin-bottom:10px;
+    line-height: 1;
   }
   .woocommerce-order-overview__order.order  {
     display: inline-block;
@@ -56,6 +57,7 @@
     h2 {
       font-size: 35px;
       font-weight: 200;
+      text-align:center;
       b{
         color:#fff;
       }
@@ -72,7 +74,7 @@
       color:#fff;
       display:block;
     }
-    .col-4 {text-align:center;}
+    .col-md-4 {text-align:center !important; margin-bottom:10px !important;}
   }
   h3 {
     padding: 7px 11px 6px!important;
