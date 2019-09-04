@@ -9,7 +9,8 @@
 @charset "UTF-8";
 
 .space100 {
-  margin: 0 auto; }
+  margin: 50px auto;
+}
 
 .spaceb50 {
   margin-bottom: 50px; }
@@ -460,6 +461,9 @@ h2.gbl_r_title {
 
 /* 7 - end*/
 /* 8 - Still Undecided*/
+#still-undecided {
+    margin: 50px 0;
+}
 #still-undecided h2 {
   font-size: 3.2em;
   font-weight: 100;
@@ -478,10 +482,10 @@ h2.gbl_r_title {
   margin: 50px 0 0 0; }
 
 .suspace-2 {
-  padding-bottom: 84px; }
+  padding-bottom: 111px; }
 
 .suspace-3 {
-  padding-bottom: 27px; }
+  padding-bottom: 58px; }
 
 /* 14 - Media Queries*/
 @media (max-width: 991px) {
