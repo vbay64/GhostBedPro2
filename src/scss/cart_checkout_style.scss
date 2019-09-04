@@ -389,6 +389,9 @@ td.product-name a {
 checkout page csss
 =====       ========
 ====================*/
+#customer_details {
+  display: block !important;
+}
 
 .page-id-14 {
   .bundled_table_item .bundled_table_item_indent .quantity,
@@ -490,6 +493,7 @@ h3#ship-to-different-address {
 
 .woocommerce-checkout #customer_details {
   border: none !important;
+  display: block !important;
 }
 
 .woocommerce form .form-row label {
