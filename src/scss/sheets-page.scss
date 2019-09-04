@@ -7,6 +7,10 @@
       background-position: 54% 53%;
     }
   }
+
+  .custom-dropdown select {    width: 161px!important;}
+
+  .flickity-page-dots .dot {border-radius: 0 !important;}
   .white-sheets {
     .carousel-cell:first-child, [aria-label="Page dot 1"] {background-image: url("/dist/images/white-sheets-4-2.webp") !important;}
     .carousel-cell:nth-child(2), [aria-label="Page dot 2"] {background-image: url("/dist/images/white-sheets-6.webp") !important;}
@@ -488,5 +492,8 @@
     }
     @media (max-width:1444px) {
       #top-line-p {margin-right:0 !important;}
+    }
+    @media (max-width:1070px){
+          .custom-dropdown select { width: 161px!important;}
     }
   }
