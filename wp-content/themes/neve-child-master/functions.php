@@ -911,6 +911,31 @@ function iconic_cart_count_fragments( $fragments ) {
 End for above
 *********************************************************************************************** */
 
+/************************************************************************************************
+Cart Product value
+added by Jean 9/4/19 at 5:00
+************************************************************************************************/
+
+add_filter( 'woocommerce_get_item_data', 'cart_product_value', 10, 2 );
+
+
+function cart_product_value( $other_data, $cart_item )
+{
+    global $woocommerce;
+    $discount = $woocommerce->cart->get_cart_discount_total();
+    $product = new WC_Product( $cart_item['product_id'] );
+    $price = $product->get_price();
+    if($cart_item['line_subtotal']=='Free!'){
+         $other_data[] = array(
+            'value' => '$'.($cart_item['quantity'] * $price). ' value!'
+        );}
+
+    return $other_data;
+}
+
+/************************************************************************************************
+End for above
+************************************************************************************************/
 
 		add_action( 'woocommerce_order_status_pending_to_processing_notification', 'wc_cheque_payment_method_email_notification', 10, 1 );
 		add_action( 'woocommerce_order_status_failed_to_processing_notification', 'wc_cheque_payment_method_email_notification', 10, 1 );
