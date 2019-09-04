@@ -144,14 +144,29 @@ if ( ! defined( 'ABSPATH' ) ) {
 						echo '<td>$'.$order->get_payment_method_title().'</td>' ;
 						echo '</tr>';
 
-						echo '<tr>' ;
+						echo '<tr id="total">' ;
 						echo '<td class="head-txt">Total</td>' ;
 						echo '<td>$'.$order->get_total().'</td>' ;
 						echo '</tr>';
 				?>
 			</table>
 
-			<div class="">
+			<div class="ship-free">
+				<h2>All orders ship free <b>within 24 hours</b></h2>
+				<div class="row">
+					<div class="col-6">
+						<img src="/dist/images/moon.png">
+						<span>101 Night Sleep Trial</span>
+					</div>
+					<div class="col-6">
+						<img src="/dist/images/truck.png">
+						<span>Free Shipping</span>
+					</div>
+					<div class="col-6">
+						<img src="/dist/images/star.png">
+						<span>25 Year Warranty</span>
+					</div>
+				</div>
 			</div>
 
 

@@ -43,6 +43,14 @@
     color: #fff;
     margin-top: 30px;
   }
+  tr#total {
+        border-top: 2px solid #ccc;
+  }
+  tr#total td {font-size: 27px;}
+  .ship-free {
+    max-width:1500px;
+    background-color:$gb-green;
+  }
   h3 {
     padding: 7px 11px 6px!important;
     background-color: transparent!important;
