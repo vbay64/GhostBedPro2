@@ -594,6 +594,7 @@ End for above
 /***********************************************************************************************
  Stripe apple checkout
  added 7/18/2019 by Jean
+ Modify:
 ************************************************************************************************/
 
 add_filter( 'wc_stripe_show_payment_request_on_checkout', '__return_true' );
@@ -606,6 +607,7 @@ End for above
 /***********************************************************************************************
  Reorder checkout page
  added at 4:14pm on 7/18/2019 by Jean
+ Modify:
 ************************************************************************************************/
 function gb_move_checkout_field( $fields  ) {
     $fields['billing_email']['priority'] = 25;
@@ -645,6 +647,7 @@ End for above
 /* ***********************************************************************************************
 Woocommerce checkout Page remove the order note and more field athe bottom
 added at 4:14pm on 7/18/2019 by Jean
+Modify:
 ************************************************************************************************/
 
 // Hook in
@@ -667,6 +670,7 @@ End for above
 /* **********************************************************************************************
 Woocommerce cart and ceckout Page to auto update the quantity
 added at 4:46pm on 7/18/2019 by Jean
+Modify:
 ************************************************************************************************/
 add_action( 'wp_footer', 'bbloomer_cart_refresh_update_qty' );
 
@@ -689,6 +693,7 @@ End for above
 /* **********************************************************************************************
 Woocomerce coupon
 added at 4:59pm on 7/18/2019 by Jean
+Modify:
 ************************************************************************************************/
 remove_action( 'woocommerce_before_checkout_form', 'woocommerce_checkout_coupon_form');
 add_action( 'woocommerce_after_checkout_form', 'woocommerce_checkout_coupon_form' );
@@ -770,6 +775,7 @@ End for above
 /************************************************************************************************
 Express checkout section
 added 7/24/2019 at 10:26am by Jean
+Modify:
 ************************************************************************************************/
   function output_opening_div() {
     //echo'<div class="log-out-az" style="display:none;"><a href="/checkout/?amazon_payments_advanced=true&amp;amazon_logout=true" id="amazon-logout">Log out »</a></div>';
@@ -808,6 +814,7 @@ End for above
 /* **********************************************************************************************
 Icon after order placements button
 added 7/25/2019 at 10:45am by Jean
+Modify:
 ************************************************************************************************/
 
 		add_action( 'woocommerce_review_order_after_submit', 'gb_icon_after_order_button', 10 );
@@ -842,6 +849,7 @@ End for above
 /************************************************************************************************
 Show subtotal for cart page and change it to red.
 added 8/22/2019 at 10:23am by Jean
+Modify:
 *********************************************************************************************** */
 
 add_filter( 'woocommerce_cart_item_subtotal', 'show_coupon_item_subtotal_discount', 100, 3 );
@@ -880,6 +888,28 @@ add_filter( 'woocommerce_cart_item_subtotal', 'show_coupon_item_subtotal_discoun
 /************************************************************************************************
 End for above
 ************************************************************************************************/
+
+/************************************************************************************************
+ajaxify the new header for cart page
+added by Jean 9/4/2019 at 9:44am
+Modify:
+*********************************************************************************************** */
+
+add_filter( 'woocommerce_add_to_cart_fragments', 'iconic_cart_count_fragments', 10, 1 );
+
+function iconic_cart_count_fragments( $fragments ) {
+
+    $fragments['span.header-cart-count'] = '<span class="header-cart-count">' . WC()->cart->get_cart_contents_count() . '</span>';
+    $fragments['span.header-cart-money-count'] = '<span class="header-cart-money-count">' . WC()->cart->get_cart_subtotal() . '</span>';
+
+    return $fragments;
+
+}
+
+
+/************************************************************************************************
+End for above
+*********************************************************************************************** */
 
 
 		add_action( 'woocommerce_order_status_pending_to_processing_notification', 'wc_cheque_payment_method_email_notification', 10, 1 );

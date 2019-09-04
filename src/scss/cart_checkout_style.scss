@@ -389,6 +389,9 @@ td.product-name a {
 checkout page csss
 =====       ========
 ====================*/
+#amazon_customer_details.wc-amazon-payments-advanced-populated+#customer_details {
+  display: block !important;
+}
 
 .page-id-14 {
   .bundled_table_item .bundled_table_item_indent .quantity,

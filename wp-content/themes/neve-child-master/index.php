@@ -717,9 +717,9 @@ get_header();
 		        <div class="row">
 		            <div class="col-md-6">
 		                <picture>
-		                    <source srcset="/dist/images/truck - Copy.png" type="image/webp">
-		                    <source srcset="/dist/images/truck - Copy.png" type="image/png">
-		                    <img src="/dist/images/truck - Copy.png">
+		                    <source srcset="/dist/images/truck-Copy.png" type="image/webp">
+		                    <source srcset="/dist/images/truck-Copy.png" type="image/png">
+		                    <img src="/dist/images/truck-Copy.png">
 		                </picture>
 		                <p>Spooky-Fast Shipping</p>
 		                <p>GhostBed has 8 warehouses across the USA. That means we've got the fastest shipping time in the
@@ -727,9 +727,9 @@ get_header();
 		            </div>
 		            <div class="col-md-6">
 		                <picture>
-		                    <source srcset="/dist/images/shipping-box - Copy.png" type="image/webp">
-		                    <source srcset="/dist/images/shipping-box - Copy.png" type="image/png">
-		                    <img src="/dist/images/shipping-box - Copy.png">
+		                    <source srcset="/dist/images/shipping-box-Copy.png" type="image/webp">
+		                    <source srcset="/dist/images/shipping-box-Copy.png" type="image/png">
+		                    <img src="/dist/images/shipping-box-Copy.png">
 		                </picture>
 		                <p>Your brand new GhostBed</p>
 		                <p>will be vacuum-compressed and rolled, saving you money on shipping and makes your mattress WAY easier
