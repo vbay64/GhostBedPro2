@@ -12,7 +12,7 @@
     background-size: cover;
     padding: 40px 0;
   }
-  img.wp-post-image {
+  .attachment-woocommerce_thumbnail {
     max-width: 100px;
     width: auto;
     margin-right: 10px;
@@ -58,7 +58,7 @@
     max-width:1500px;
     margin:0 auto !important;
   }
-  td.title, th.title {
+  td.head-txt, th.head-txt {
     text-transform:uppercase;
     font-weight:800;
     font-size:22px;
