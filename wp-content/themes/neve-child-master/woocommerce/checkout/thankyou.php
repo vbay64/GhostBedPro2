@@ -47,7 +47,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 					<strong><?php echo $order->get_order_number(); ?></strong>
 				</li>
 
-				<p>Your order has been recieved, and you should recieve confirmation <b>within 24 hours.</b></p>
+				<p>Your order has been received, and you should receive confirmation <b>within 24 hours.</b></p>
 
 				<li class="woocommerce-order-overview__date date">
 					<?php _e( 'Order placed:', 'woocommerce' ); ?>
@@ -120,32 +120,32 @@ if ( ! defined( 'ABSPATH' ) ) {
 			<table>
 				<?php
 						echo '<tr>' ;
-						echo '<td style="text-transform:uppercase;">Subtotal</td>' ;
+						echo '<td class="head-txt">Subtotal</td>' ;
 						echo '<td>$'.$order->get_subtotal().'</td>' ;
 						echo '</tr>';
 
 						echo '<tr>' ;
-						echo '<td style="text-transform:uppercase;">Discount</td>' ;
+						echo '<td class="head-txt">Discount</td>' ;
 						echo '<td>- $'.$order->get_discount_total().'</td>' ;
 						echo '</tr>';
 
 						echo '<tr>' ;
-						echo '<td style="text-transform:uppercase;">Shipping</td>' ;
+						echo '<td class="head-txt">Shipping</td>' ;
 						echo '<td>'.$order->get_shipping_method().'</td>' ;
 						echo '</tr>';
 
 						echo '<tr>' ;
-						echo '<td style="text-transform:uppercase;">Tax</td>' ;
+						echo '<td class="head-txt">Tax</td>' ;
 						echo '<td>$'.$order->get_total_tax().'</td>' ;
 						echo '</tr>';
 
 						echo '<tr>' ;
-						echo '<td style="text-transform:uppercase;">Payment Method</td>' ;
+						echo '<td class="head-txt">Payment Method</td>' ;
 						echo '<td>$'.$order->get_payment_method_title().'</td>' ;
 						echo '</tr>';
 
 						echo '<tr>' ;
-						echo '<td style="text-transform:uppercase;">Total</td>' ;
+						echo '<td class="head-txt">Total</td>' ;
 						echo '<td>$'.$order->get_total().'</td>' ;
 						echo '</tr>';
 				?>
