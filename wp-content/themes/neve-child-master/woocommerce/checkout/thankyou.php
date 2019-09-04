@@ -66,11 +66,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 			<table>
 			  <tr>
 			    <td class="head-txt">Email:</td>
-			    <td><?php echo $order->get_billing_email(); ?></td>
+			    <td style="width: 13%;"><?php echo $order->get_billing_email(); ?></td>
 			  </tr>
 				<tr>
 					<td class="head-txt">Phone:</td>
-					<td><?php echo $order->get_billing_phone(); ?></td>
+					<td style="width: 13%;"><?php echo $order->get_billing_phone(); ?></td>
 				</tr>
 			</table>
 
@@ -121,7 +121,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 				<?php
 						echo '<tr>' ;
 						echo '<td class="head-txt">Subtotal</td>' ;
-						echo '<td>$'.$order->get_subtotal().'</td>' ;
+						echo '<td style="width: 13%;">$'.$order->get_subtotal().'</td>' ;
 						echo '</tr>';
 
 						echo '<tr>' ;
@@ -144,14 +144,29 @@ if ( ! defined( 'ABSPATH' ) ) {
 						echo '<td>$'.$order->get_payment_method_title().'</td>' ;
 						echo '</tr>';
 
-						echo '<tr>' ;
+						echo '<tr id="total">' ;
 						echo '<td class="head-txt">Total</td>' ;
 						echo '<td>$'.$order->get_total().'</td>' ;
 						echo '</tr>';
 				?>
 			</table>
 
-			<div class="">
+			<div class="ship-free">
+				<h2>All orders ship free <b>within 24 hours</b></h2>
+				<div class="row">
+					<div class="col-4">
+						<img src="/dist/images/moon.png">
+						<span>101 Night Sleep Trial</span>
+					</div>
+					<div class="col-4">
+						<img src="/dist/images/truck.png">
+						<span>Free Shipping</span>
+					</div>
+					<div class="col-4">
+						<img src="/dist/images/star.png">
+						<span>25 Year Warranty</span>
+					</div>
+				</div>
 			</div>
 
 
