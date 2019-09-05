@@ -136,7 +136,7 @@ span.marc-bio-box-name {
 </div>
 <div class="sidebar-wrap col-md-4 content-left-wrap">
 	<div id="secondary" class="widget-area" role="complementary" style="text-align:left;">
-	<div style="text-align:center; background-color: #f7f8fa; background-image: url(https://ghostbed.com/images/bg-ghostspice.jpg); background-size: cover;" class="textwidget">
+	<div style="text-align:center; background-color: #f7f8fa; background-image: url(https://ghostbed.com/dist/images/bg-ghostspice.jpg); background-size: cover;" class="textwidget">
     <div id="hide-this" style="margin-top:50px; color:#FFF;">
         <h3 style="padding-top: 20px;" class="panel-title">EXCLUSIVE OFFER</h3>
       <div class="panel-body text-center">
@@ -319,7 +319,7 @@ span.marc-bio-box-name {
 <div style="max-width:1200px;" class="mec-fullrow row">
 
 <div style="font-weight:600;margin-bottom: 90px;" class="mec-subcol col-md-6">
-<img src="//www.ghostbed.com/images/education/question2.jpg" style="padding:13px; border:1px solid #434244; border-radius:30px;" />
+<img src="//www.ghostbed.com/dist/images/question2.jpg" style="padding:13px; border:1px solid #434244; border-radius:30px;" />
 <h2 style="font-weight:400;" class="education-intro">Flex Payments</h2>
 36 Month Flex Pay Option <br />
 Order ships within 24 Hours <br />
@@ -328,7 +328,7 @@ Order ships within 24 Hours <br />
 </div>
 
 <div style="font-weight:600;" class="mec-subcol mec-right col-md-6">
-<img src="//www.ghostbed.com/images/education/question1.jpg" style="padding:13px; border:1px solid #434244; border-radius:30px;" />
+<img src="//www.ghostbed.com/dist/images/education/question1.jpg" style="padding:13px; border:1px solid #434244; border-radius:30px;" />
 <h2 style="font-weight:400;" class="education-intro">One Time Payment</h2>
 Pay All At Once <br />
 Order ships within 24 hours<br />
