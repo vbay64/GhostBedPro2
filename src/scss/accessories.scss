@@ -18,6 +18,12 @@
 }
 }
 
+.accessories {
+  .custom-dropdown {
+    width: 100%;
+    max-width: 200px;
+  }
+
 .custom-cart-buyblock {
   width: 250px;
   text-align: left;
@@ -398,3 +404,4 @@ label {
 
 .custom-radios input[type="radio"]:checked + label span img {
   opacity: 1; }
+}
