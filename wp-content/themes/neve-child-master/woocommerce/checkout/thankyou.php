@@ -41,6 +41,12 @@ if ( ! defined( 'ABSPATH' ) ) {
 			<div class="thank-you--mast">
 				<!-- THANK YOU MESSAGE, TOP-->
 				<p class="woocommerce-notice woocommerce-notice--success woocommerce-thankyou-order-received"><?php echo apply_filters( 'woocommerce_thankyou_order_received_text', __( 'Thank you for your order!', 'woocommerce' ), $order ); ?></p>
+				<?php if ($order->payment_method_title == 'Pay Over Time') { echo '<img height="1" width="1" border="0" alt="" src="https://s.amazon-adsystem.com/iui3?d=forester-did&ex-fargs=%3Fid%3Dcc5bc431-86c7-13c2-821f-b69a3326b4c6%26type%3D48%26m%3D1&ex-fch=416613&ex-src=https://www.ghostbed.com/&ex-hargs=v%3D1.0%3Bc%3D2706589544130%3Bp%3DCC5BC431-86C7-13C2-821F-B69A3326B4C6" />'; }
+
+
+
+					 else if ($order->payment_method_title == 'Zibby') { echo '<img height="1" width="1" border="0" alt="" src="https://s.amazon-adsystem.com/iui3?d=forester-did&ex-fargs=%3Fid%3D5b2adb08-2b49-321c-5171-36bfae26214f%26type%3D47%26m%3D1&ex-fch=416613&ex-src=https://www.ghostbed.com/&ex-hargs=v%3D1.0%3Bc%3D2706589544130%3Bp%3D5B2ADB08-2B49-321C-5171-36BFAE26214F" />'; }
+					 else { echo ''; }?>
 				<!--ORDER NUMBER-->
 				<li class="woocommerce-order-overview__order order">
 					<?php _e( 'Order #', 'woocommerce' ); ?>
