@@ -34,7 +34,7 @@ $('.custom-cart-crv').click(function() {
 });*/
 
 var totalPrice ;
-var mainId = 56401 ;
+var mainId = 64 ;
 var basePrice = 85;
 
 $("#pillow-amount").on("change click", function(){
