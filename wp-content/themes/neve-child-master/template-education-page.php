@@ -62,7 +62,7 @@ get_header();
     <div id="marc-footer">
 		<div class="marc-bio-box">
 			<div class="marc-bio-box-info">
-				<a class="marc-bio-box-image" href="/author/marc-werner/" ><figure class="marc-img-box"><img class="marc-img" alt="Marc Wener" src="https://www.ghostbed.com/wp-content/uploads/2019/01/ceo-marc-headshot.jpg" height="170" width="170"></figure></a>
+				<a class="marc-bio-box-image" href="/author/marc-werner/" ><figure class="marc-img-box"><img class="marc-img" alt="Marc Wener" src="/dist/images/ceo-marc-headshot.jpg" height="170" width="170"></figure></a>
 				<div class="marc-bio-box-profile">
 					<span class="marc-bio-box-name"><a href="/author/marc-werner/">Marc Werner</a></span>
 					<div class="marc-bio-box-subline">Founder - Ghostbed</div>
@@ -136,7 +136,7 @@ span.marc-bio-box-name {
 </div>
 <div class="sidebar-wrap col-md-4 content-left-wrap">
 	<div id="secondary" class="widget-area" role="complementary" style="text-align:left;">
-	<div style="text-align:center; background-color: #f7f8fa; background-image: url(https://ghostbed.com/images/bg-ghostspice.jpg); background-size: cover;" class="textwidget">
+	<div style="text-align:center; background-color: #f7f8fa; background-image: url(/dist/images/bg-ghostspice.jpg); background-size: cover;" class="textwidget">
     <div id="hide-this" style="margin-top:50px; color:#FFF;">
         <h3 style="padding-top: 20px;" class="panel-title">EXCLUSIVE OFFER</h3>
       <div class="panel-body text-center">
