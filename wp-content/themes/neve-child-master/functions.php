@@ -86,7 +86,56 @@ End for above
 /***********************************************************************************************
 Dequeu Section
 ************************************************************************************************/
+add_action( 'wp_enqueue_scripts', 'wpdocs_dequeue_script', 100 );
+function wpdocs_dequeue_script() {
+    if( !is_page( array( 'faqs', 'contact-us') )){
+        wp_dequeue_script( 'contact-form-7' );
+        wp_dequeue_style( 'contact-form-7' );
+       }
+	   if ( is_front_page() ) {
+                 wp_dequeue_style( 'angelleye-express-checkout-css' );
+				 wp_dequeue_style( 'wp-block-library' );
+				 wp_dequeue_style( 'wc-block-style' );
+				 wp_dequeue_style( 'woocommerce-layout' );
+				 wp_dequeue_style( 'woocommerce-smallscreen' );
+				 wp_dequeue_style( 'woocommerce-general' );
+				 wp_dequeue_style( 'woocommerce-inline' );
+				 wp_dequeue_style( 'angelleye-express-checkout-css' );
+				 wp_dequeue_style( 'angelleye-express-checkout-css' );
+				 wp_dequeue_style( 'heateor_sss_frontend_css' );
+         		 wp_dequeue_style( 'heateor_sss_sharing_default_svg' );
+				 wp_dequeue_script( 'heateor_sss_sharing_js' );
+				 wp_dequeue_script( 'woocommerce' );
+				 wp_dequeue_script( 'angelleye_frontend' );
+				 wp_dequeue_script( 'yquery' );
+				 wp_dequeue_script( 'google-recaptcha' );
+				 wp_dequeue_script( 'wc-authorize-net-aim' );
+				 wp_dequeue_script( 'wc-authorize-net-aim-accept-js' );
 
+
+
+    }
+}
+
+//Leave this i will delete it when i don't needed it no more. i'm using it to show the name of the enque file so i can deque them
+function shapeSpace_inspect_script_style() {
+
+	global $wp_scripts, $wp_styles;
+
+	echo "\n" .'<!--'. "\n\n";
+
+	echo 'SCRIPT IDs:'. "\n";
+
+	foreach($wp_scripts->queue as $handle) echo $handle . "\n";
+
+	echo "\n" .'STYLE IDs:'. "\n";
+
+	foreach($wp_styles->queue as $handle) echo $handle . "\n";
+
+	echo "\n" .'-->'. "\n\n";
+
+}
+add_action('wp_print_scripts', 'shapeSpace_inspect_script_style');
 
 
 /* **********************************************************************************************
@@ -913,7 +962,7 @@ End for above
 
 /************************************************************************************************
 Cart Product value
-added by Jean 9/4/19 at 5:00 
+added by Jean 9/4/19 at 5:00
 ************************************************************************************************/
 
 add_filter( 'woocommerce_get_item_data', 'cart_product_value', 10, 2 );

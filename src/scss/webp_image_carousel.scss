@@ -86,6 +86,12 @@
 /*===== webp Images for Carousel ======*/
 
 .no-webp .page-id-21109 {
+  .dot_1,
+  .dot_2,
+  .dot_3,
+  .dot_4{
+    background-repeat: no-repeat !important;
+  }
   .vid_img {
     background-image: url("/dist/images/Background.jpg");
   }
@@ -132,6 +138,12 @@
 }
 
 .webp .page-id-21109 {
+  .dot_1,
+  .dot_2,
+  .dot_3,
+  .dot_4{
+    background-repeat: no-repeat !important;
+  }
   .vid_img {
     background-image: url("/dist/images/Background.webp");
   }
