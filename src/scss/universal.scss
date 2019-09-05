@@ -601,6 +601,9 @@ label[for="payment_method_amazon_payments_advanced"] img {
   background: $gb-green !important;
 }
 @media (max-width:1150px){
+  .row .primary-menu-ul {padding-left:30px ;}
+}
+@media (max-width:1150px){
   .row .primary-menu-ul>li, ul#secondary-menu>li {
       padding: 10px 0;
       font-size: 13px;
