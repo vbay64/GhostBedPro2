@@ -601,7 +601,7 @@ label[for="payment_method_amazon_payments_advanced"] img {
   background: $gb-green !important;
 }
 @media (max-width:1490px){
-  .row .primary-menu-ul {padding-left:30px ;}
+  .row .primary-menu-ul {padding-left:30px !important;}
 }
 @media (max-width:1150px){
   .row .primary-menu-ul>li, ul#secondary-menu>li {
