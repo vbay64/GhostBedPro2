@@ -3,7 +3,7 @@ $background_color_1: #f8f8f8;
 
 #matrix {
 	#gbl_coolest {
-		background-image: url(https://www.ghostbed.com/wp-content/uploads/2019/08/bed_bg_2.png), linear-gradient(to bottom, #ffffff, #f4f4f4);
+		background-image: url(/dist/images/bed_bg_2.png), linear-gradient(to bottom, #ffffff, #f4f4f4);
 		background-repeat: no-repeat;
 		background-size: cover;
 		margin: 0 auto;
@@ -91,22 +91,23 @@ $background_color_1: #f8f8f8;
 		padding-left: 2px;
 	}
 	[aria-label="Page dot 1"] {
-		background-image: url(https://www.ghostbed.com/wp-content/uploads/2019/08/top-image.jpg) !important;
+		background-image: url(/dist/images/top-image.jpg) !important;
 	}
 	[aria-label="Page dot 2"] {
-		background-image: url(https://www.ghostbed.com/wp-content/uploads/2019/08/P1122344_2.jpg) !important;
+		background-image: url(/dist/images/P1122344_2.jpg) !important;
 	}
 	[aria-label="Page dot 3"] {
-		background-image: url(https://www.ghostbed.com/wp-content/uploads/2019/08/P1122339_2.jpg) !important;
+		background-image: url(/dist/images/P1122339_2.jpg) !important;
 	}
 	[aria-label="Page dot 4"] {
-		background-image: url(https://www.ghostbed.com/wp-content/uploads/2019/08/P1122370_2.jpg) !important;
+		background-image: url(/dist/images/P1122370_2.jpg) !important;
 	}
 	[aria-label="Page dot 5"] {
-		background-image: url(https://www.ghostbed.com/wp-content/uploads/2019/08/P1122340_2.jpg) !important;
+		background-image: url(/dist/images/P1122340_2.jpg) !important;
 	}
 	[aria-label="Page dot 6"] {
-		background-image: url(https://www.ghostbed.com/wp-content/uploads/2019/08/layers-patented-tech.png) !important;
+		background-image: url(/dist/images/layers-patented-tech.png) !important;
+		background-size: contain !important;
 	}
 }
 #matrix-polymer {
@@ -138,7 +139,7 @@ $background_color_1: #f8f8f8;
 				border-bottom: none !important;
 			}
 			&:before {
-				content: url('https://www.ghostbed.com/wp-content/uploads/2019/08/bullet.png');
+				content: url('/dist/images/bullet.png');
 				zoom: 0.5;
 				left: -60px;
 				position: absolute;

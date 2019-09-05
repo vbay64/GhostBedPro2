@@ -62,7 +62,7 @@ get_header();
     <div id="marc-footer">
 		<div class="marc-bio-box">
 			<div class="marc-bio-box-info">
-				<a class="marc-bio-box-image" href="/author/marc-werner/" ><figure class="marc-img-box"><img class="marc-img" alt="Marc Wener" src="https://www.ghostbed.com/wp-content/uploads/2019/01/ceo-marc-headshot.jpg" height="170" width="170"></figure></a>
+				<a class="marc-bio-box-image" href="/author/marc-werner/" ><figure class="marc-img-box"><img class="marc-img" alt="Marc Wener" src="/dist/images/ceo-marc-headshot.jpg" height="170" width="170"></figure></a>
 				<div class="marc-bio-box-profile">
 					<span class="marc-bio-box-name"><a href="/author/marc-werner/">Marc Werner</a></span>
 					<div class="marc-bio-box-subline">Founder - Ghostbed</div>
