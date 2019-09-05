@@ -88,7 +88,7 @@ Dequeu Section
 ************************************************************************************************/
 add_action( 'wp_enqueue_scripts', 'wpdocs_dequeue_script', 100 );
 function wpdocs_dequeue_script() {
-    if( !is_page( array( 'faqs', 'contact-us') )){
+    if( !is_page( array( '42140', '42155', '42276', '43035') )){
         wp_dequeue_script( 'contact-form-7' );
         wp_dequeue_style( 'contact-form-7' );
        }
