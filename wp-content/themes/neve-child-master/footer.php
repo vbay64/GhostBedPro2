@@ -131,7 +131,11 @@ if ((strpos($url,'zibby') !== false)) {
                     <div class="col-md-12 col-sm-12 col-6">
                         <ul class="gb-footer-menu gb-adjst">
                             <li>
-                                <a href="/bedding/ghostpillow/" title="GhostPillow">GhostPillow</a>
+                                <a href="/bedding/ghostpillow/" title="GhostPillow">GhostPillow Gel</a>
+                            </li>
+                            <li>
+                                <a href="/ghostpillow/faux-down/" title="GhostPillow">GhostPillow Faux Down</a>
+                                <span style="font-size: 12px;position: absolute;color: #76bd1d;font-weight: 700;line-height:1;">NEW</span>
                             </li>
                             <li>
                                 <a href="/frame/adjustable-base/" title="GhostBed Adjustable Base">Adjustable Base</a>
