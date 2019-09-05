@@ -18,6 +18,12 @@
 }
 }
 
+.accessories {
+  .custom-dropdown {
+    width: 100%;
+    max-width: 200px;
+  }
+
 .custom-cart-buyblock {
   width: 250px;
   text-align: left;
@@ -102,8 +108,6 @@
     margin: inherit !important; }
   .pic-class {
     height: 325px !important; }
-  #side-pic {
-    background-position: 45% 82px !important; }
   .custom-cart-buyblock {
     width: auto; } }
 
@@ -127,11 +131,7 @@
     height: auto; }
   .custom-cart-buyblock {
     margin: 0 auto !important;
-    text-align: center; }
-  #side-pic {
-    background-size: contain !important;
-    background-repeat: no-repeat !important;
-    background-position: 45% 34px; } }
+    text-align: center; }}
 
 @media (max-width: 1400px) {
   .section {
@@ -155,7 +155,7 @@
 
 .wht-shirt {
   display: none;
-  background: url(/dist/images/GhostBed-TShirt-White-web.png) !important;
+  background: url(/dist/images/GhostBed_White_T-Shirt_Tee_Front.png) !important;
   background-size: 73% !important;
   background-repeat: no-repeat !important;
   background-position: 50% -27px !important; }
@@ -398,3 +398,4 @@ label {
 
 .custom-radios input[type="radio"]:checked + label span img {
   opacity: 1; }
+}

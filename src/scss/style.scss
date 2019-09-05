@@ -792,13 +792,6 @@ html {
     text-align: center;
     font-weight: 300;
   }
-
-  [class^="col-"],
-  [class*=" col-"] {
-    width: 100%;
-    display: block !important;
-  }
-
   .carousel-cell {height:400px;}
 
   .col-xs-4 {
@@ -1183,6 +1176,10 @@ li#menu-item-42880 {
 
 .education_intro span {
   font-size: 19px;
+  max-width: 900px;
+  display: block;
+  width: auto;
+  margin: 0 auto;
 }
 
 .education_payment img {
