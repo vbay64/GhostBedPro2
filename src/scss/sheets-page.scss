@@ -42,6 +42,7 @@
     overflow: hidden;
     border-top: 9px solid #8BC34A;
     text-align: center;
+    margin-top:40px;
   }
   .opening-section img {
     position: absolute;
@@ -474,7 +475,13 @@
       transform: scaleX(1);
     }
     @media (max-width:991px){
-      .flickity-page-dots .dot {border-radius: 0 !important;}
+      .item {height:auto !important;}
+      .flickity-page-dots .dot
+      {
+        border-radius: 0 !important;
+        width: 40px!important;
+        height: 30px!important;
+      }
       h2.video-title {font-size: 18px !important;}
       .sheets-info .pic-class {height: 400px !important;
         background-size: cover !important;
