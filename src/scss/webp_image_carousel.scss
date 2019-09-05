@@ -83,6 +83,7 @@
   }
 }
 //Ghostbed Luxed Page
+
 /*===== webp Images for Carousel ======*/
 
 .no-webp .page-id-21109 {
@@ -302,6 +303,91 @@
     background-image: url("/dist/images/flex_adjustable.webp") !important;
   }
 }
+
+//Ghostbed 3D Matrix Page
+/*===== webp Images for Carousel ======*/
+.no-webp .page-id-63201 {
+  [aria-label="Page dot 1"],
+  [aria-label="Page dot 2"],
+  [aria-label="Page dot 3"],
+  [aria-label="Page dot 4"],
+  [aria-label="Page dot 5"] {
+    background-position: center !important;
+    background-size: cover !important;
+  }
+
+  [aria-label="Page dot 6"] {
+    background-size: contain !important;
+    background-position: center !important;
+    background-repeat: no-repeat!important;
+  }
+
+  [aria-label="Page dot 1"] {
+    background-image: url("/dist/images/top-image.jpg") !important;
+  }
+
+  [aria-label="Page dot 2"] {
+    background-image: url("/dist/images/P1122344_2.jpg") !important;
+  }
+
+  [aria-label="Page dot 3"] {
+    background-image: url("/dist/images/P1122339_2.png") !important;
+  }
+
+  [aria-label="Page dot 4"] {
+    background-image: url("/dist/images/P1122370_2.jpg") !important;
+  }
+
+  [aria-label="Page dot 5"] {
+    background-image: url("/dist/images/P1122340_2.jpg") !important;
+  }
+
+  [aria-label="Page dot 6"] {
+    background-image: url("/dist/images/layers-patented-tech.png") !important;
+  }
+}
+
+.webp .page-id-63201 {
+  [aria-label="Page dot 1"],
+  [aria-label="Page dot 2"],
+  [aria-label="Page dot 3"],
+  [aria-label="Page dot 4"],
+  [aria-label="Page dot 5"] {
+    background-position: center !important;
+    background-size: cover !important;
+  }
+
+  [aria-label="Page dot 6"] {
+    background-size: contain !important;
+    background-position: center !important;
+    background-repeat: no-repeat!important;
+  }
+
+  [aria-label="Page dot 1"] {
+    background-image: url("/dist/images/top-image.webp") !important;
+  }
+
+  [aria-label="Page dot 2"] {
+    background-image: url("/dist/images/P1122344_2.webp") !important;
+  }
+
+  [aria-label="Page dot 3"] {
+    background-image: url("/dist/images/P1122339_2.webp") !important;
+  }
+
+  [aria-label="Page dot 4"] {
+    background-image: url("/dist/images/P1122370_2.webp") !important;
+  }
+
+  [aria-label="Page dot 5"] {
+    background-image: url("/dist/images/P1122340_2.webp") !important;
+  }
+
+  [aria-label="Page dot 6"] {
+    background-image: url("/dist/images/layers-patented-tech.webp") !important;
+  }
+}
+
 //Ghostbed Compare our mattress Page
 
 .page-id-41302 {}
