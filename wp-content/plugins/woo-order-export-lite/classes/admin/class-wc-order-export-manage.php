@@ -80,6 +80,7 @@ class WC_Order_Export_Manage {
 			'product_categories',
 			'product_vendors',
 			'products',
+			'exclude_products',
 			'shipping_locations',
 			'shipping_methods',
 			'user_roles',
@@ -190,6 +191,7 @@ class WC_Order_Export_Manage {
 		'product_categories'	 => array(),
 		'product_vendors'	 => array(),
 		'products'		 => array(),
+		'exclude_products'	 => array(),
 		'product_taxonomies'	 => array(),
 		'product_custom_fields'	 => array(),
 		'product_attributes'	 => array(),
@@ -226,6 +228,7 @@ class WC_Order_Export_Manage {
 			'product_categories'                       => array(),
 			'product_vendors'                          => array(),
 			'products'                                 => array(),
+			'exclude_products'			   => array(),
 			'product_taxonomies'                       => array(),
 			'product_custom_fields'                    => array(),
 			'product_attributes'                       => array(),
@@ -337,6 +340,7 @@ class WC_Order_Export_Manage {
 						'group_by'       => 'product',
 					),
 			),
+			'summary_report_by_customers' => 0,
 		);
 	}
 
@@ -461,24 +465,29 @@ class WC_Order_Export_Manage {
 				$filter = "woe_get_order_fields_" . $segment;
 			}
 
-			if ( method_exists( 'WC_Order_Export_Data_Extractor_UI', $method ) ) {
-				// woe_get_order_fields_common	filter
-				$segment_fields         = array();
-				$default_segment_fields = array_merge(
-					WC_Order_Export_Data_Extractor_UI::$method( $format ),
-					apply_filters( $filter, array(), $format )
-				);
-				foreach ( $default_segment_fields as $key => $value ) {
-					$order_field            = $value;
-					$order_field['colname'] = $value['label'];
-					$order_field['key']     = $key;
-					$order_field['default'] = 1;
-					unset( $order_field['checked'] );
-					$segment_fields[] = $order_field;
-				}
+			// woe_get_order_fields_common	filter
+			$segment_fields         = array();
+			$default_segment_fields = array();
 
-				$order_fields[ $segment ] = $segment_fields;
+			if ( method_exists( 'WC_Order_Export_Data_Extractor_UI', $method ) ) {
+			    $default_segment_fields = WC_Order_Export_Data_Extractor_UI::$method( $format );
 			}
+
+			$default_segment_fields = array_merge(
+			    $default_segment_fields,
+			    apply_filters( $filter, array(), $format )
+			);
+
+			foreach ( $default_segment_fields as $key => $value ) {
+				$order_field            = $value;
+				$order_field['colname'] = $value['label'];
+				$order_field['key']     = $key;
+				$order_field['default'] = 1;
+				unset( $order_field['checked'] );
+				$segment_fields[] = $order_field;
+			}
+
+			$order_fields[ $segment ] = $segment_fields;
 		}
 
 		return $order_fields;

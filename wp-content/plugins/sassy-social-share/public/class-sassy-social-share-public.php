@@ -72,7 +72,7 @@ class Sassy_Social_Share_Public {
 	}
 
 	/**
-	 * Hook the plugin function on 'init' event.
+	 * Hook the plugin function on 'init' event
 	 *
 	 * @since    1.0.0
 	 */
@@ -85,23 +85,15 @@ class Sassy_Social_Share_Public {
 		// stylesheet files for front-end of website
 		add_action( 'wp_enqueue_scripts', array( $this, 'frontend_css' ) );
 
-		if ( isset( $this->options['amp_enable'] ) ) {
-			$amp_options = array();
-			if ( class_exists( 'AMP_Options_Manager' ) && null !== AMP_Options_Manager::OPTION_NAME ) {
-				$amp_options = get_option( AMP_Options_Manager::OPTION_NAME );
-				if ( isset( $amp_options['theme_support'] ) && ( $amp_options['theme_support'] == 'paired' || $amp_options['theme_support'] == 'native' ) ) {
-					add_action( 'wp_print_styles', array( $this, 'frontend_amp_css' ) );
-				} else {
-					// stylesheet files for AMP pages
-					add_action( 'amp_post_template_css', array( $this, 'frontend_amp_css' ) );
-				}
-			}
+		if ( isset( $this->options['amp_enable'] ) && function_exists( 'is_amp_endpoint' ) ) {
+			add_action( 'wp_print_styles', array( $this, 'frontend_amp_css' ) );
+			add_action( 'amp_post_template_css', array( $this, 'frontend_amp_css' ) );
 		}
 	
 	}
 
 	/**
-	 * Javascript files to load at front end.
+	 * Javascript files to load at front end
 	 *
 	 * @since    1.0.0
 	 */

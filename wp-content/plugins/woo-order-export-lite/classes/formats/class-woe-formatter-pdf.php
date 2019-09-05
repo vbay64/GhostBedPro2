@@ -124,20 +124,30 @@ class WOE_Formatter_PDF extends WOE_Formatter_Csv {
 				}
 			}
 
+			if ( apply_filters('woe_formatter_pdf_use_external_font', false) ) {
+				$this->pdf = apply_filters('woe_formatter_pdf_apply_external_font', $this->pdf);
+			} else {
+				$this->pdf->setFontPath(  dirname( __FILE__ ) . '/../FPDF/font/');
 
-			$this->pdf->SetFont( 'Arial', '', $this->font_size );
+				$this->pdf->AddFont( 'OpenSans', "", "OpenSans-Regular.ttf"  );
+				$this->pdf->AddFont( 'OpenSans', "B", "OpenSans-Bold.ttf"  );
+
+				$this->pdf->SetFont( 'OpenSans', '', $this->font_size );
+			}
+
 			$this->pdf->SetFillColor( null );
-			$this->pdf->setProperties( array(
+
+			$pdf_props = apply_filters( 'woe_formatter_pdf_properties', array(
 				'header'       => array(
 					'title'      => $this->settings['header_text'],
 					'style'      => 'B',
-					'size'       => '10',
+					'size'       => $this->font_size,
 					'text_color' => $this->hex2RGB( $this->settings['page_header_text_color'] ),
-					'logo' => array(
-						'source'   => $this->settings['logo_source_id'] ? get_attached_file( $this->settings['logo_source_id'], true ) : $this->settings['logo_source'],
-						'width'    => $this->settings['logo_width'],
-						'height'   => $this->settings['logo_height'],
-						'align'    => $this->settings['logo_align'],
+					'logo'       => array(
+						'source' => $this->settings['logo_source_id'] ? get_attached_file( $this->settings['logo_source_id'], true ) : $this->settings['logo_source'],
+						'width'  => $this->settings['logo_width'],
+						'height' => $this->settings['logo_height'],
+						'align'  => $this->settings['logo_align'],
 					),
 				),
 				'table'        => array(
@@ -146,7 +156,7 @@ class WOE_Formatter_PDF extends WOE_Formatter_Csv {
 					'solid_width'  => $solid_width,
 				),
 				'table_header' => array(
-					'size'             => 10,
+					'size'             => $this->font_size,
 					'repeat'           => $this->repeat_header,
 					'text_color'       => $this->hex2RGB( $this->settings['table_header_text_color'] ),
 					'background_color' => $this->hex2RGB( $this->settings['table_header_background_color'] ),
@@ -159,11 +169,13 @@ class WOE_Formatter_PDF extends WOE_Formatter_Csv {
 				'footer'       => array(
 					'title'      => $this->settings['footer_text'],
 					'style'      => 'B',
-					'size'       => '10',
+					'size'       => $this->font_size,
 					'text_color' => $this->hex2RGB( $this->settings['page_footer_text_color'] ),
 					'pagination' => $this->settings['pagination'],
 				),
-			) );
+			), $this->settings );
+
+			$this->pdf->setProperties( $pdf_props );
 			$this->pdf->SetAligns( explode( ",", $this->settings['cols_align'] ) );
 			do_action("woe_pdf_started", $this->pdf, $this);
 
@@ -199,7 +211,7 @@ class WOE_Formatter_PDF extends WOE_Formatter_Csv {
 			}
 			
 			do_action("woe_pdf_finished", $this->pdf, $this);
-			$this->pdf->Output( 'f', str_replace( '.csv', '.pdf', $this->filename ) );
+			$this->pdf->output_to_destination( 'f', str_replace( '.csv', '.pdf', $this->filename ) );
 
 			delete_transient( $this->get_tmp_data_transient_name() );
 		}

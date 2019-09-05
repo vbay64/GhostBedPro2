@@ -5,7 +5,7 @@ Tags: woocommerce,export,order,xls,csv,xml,woo export lite,export orders,orders 
 Requires PHP: 5.4.0
 Requires at least: 4.7
 Tested up to: 5.2
-Stable tag: 3.0.1
+Stable tag: 3.0.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -108,6 +108,19 @@ Yes, you can email a request to aprokaev@gmail.com. We intensively develop this 
 6. Select orders to export and use "bulk action".
 
 == Changelog ==
+
+= 3.0.3 - 2019-08-29 =
+* Fixed CRITICAL bug - export wrong data if user added customer field "First Order Date" or "Last Order Date"
+* Fixed bug - customer fields "First Order Date" or "Last Order Date" were empty for guests
+* Fixed bug - wrong height for cells (PDF format only)
+
+= 3.0.2 - 2019-08-20 =
+* Added "Summary by customers" report 
+* Format PDF supports UTF8 chars
+* Added filter "Exclude products" to section "Filter by product"
+* New tab "Other items" (in section "Setup fields")  allows to export tax/fee/shipping
+* Fixed bug - XLS export stops at wrong dates
+* Fixed bug - button "ESC" doesn't abort export (Safari only)
 
 = 3.0.1 - 2019-07-22 =
 * Added product field "Product Name (main)" to export name of variable product (not name of variation!)

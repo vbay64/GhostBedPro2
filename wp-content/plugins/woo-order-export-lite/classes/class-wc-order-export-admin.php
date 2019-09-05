@@ -62,9 +62,10 @@ class WC_Order_Export_Admin {
 			}
 		}
 
+		do_action( 'woe_order_export_admin_init', $this );
+		
 		$this->settings = WC_Order_Export_Main_Settings::get_settings();
 
-		do_action( 'woe_order_export_admin_init', $this );
 	}
 
 	public function get_tabs() {
@@ -82,7 +83,6 @@ class WC_Order_Export_Admin {
 	}
 
 	public function add_order_status_column_header( $columns ) {
-
 		if ( ! $this->settings['show_export_status_column'] ) {
 			return $columns;
 		}
@@ -195,8 +195,13 @@ class WC_Order_Export_Admin {
 
 		$this->enqueue_select2_scripts( $active_tab );
 
-		wp_enqueue_script( 'serializejson', $this->url_plugin . 'assets/js/jquery.serializejson.js', array( 'jquery' ),
-			WOE_VERSION );
+		wp_enqueue_script( 'serializejson', $this->url_plugin . 'assets/js/jquery.serializejson.js', array( 'jquery' ), WOE_VERSION );
+
+		// kill learn-press
+		// prevent to rewrite $.fn.serializeJSON
+		add_action( 'learn-press/admin/after-enqueue-scripts', function () {
+			wp_scripts()->dequeue( array('learn-press-utils', 'lp-admin-learnpress', 'lp-admin') );
+		},PHP_INT_MAX );
 
 		wp_enqueue_style( 'export', $this->url_plugin . 'assets/css/export.css', array(), WOE_VERSION );
 
@@ -396,6 +401,8 @@ class WC_Order_Export_Admin {
 
 		$method = 'ajax_' . $_REQUEST['method'];
 		$tab = isset( $_REQUEST['tab'] ) ? $_REQUEST['tab'] : false;
+
+		do_action( 'woe_order_export_admin_ajax_gate_before');
 
 		if ( ! isset( $this->tabs[ $tab ] ) ) {
 			$ajax_handler = apply_filters( 'woe_global_ajax_handler', new WC_Order_Export_Ajax() );

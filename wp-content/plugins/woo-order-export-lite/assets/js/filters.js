@@ -27,6 +27,7 @@ jQuery( document ).ready( function ( $ ) {
 			action: "order_exporter",
 			woe_nonce: settings_form.woe_nonce,
 			tab: settings_form.woe_active_tab,
+			woe_order_post_type: woe_order_post_type,
 		};
 
 		var val_op = jQuery( '#attributes_compare' ).val();
@@ -119,6 +120,7 @@ jQuery( document ).ready( function ( $ ) {
 			action: "order_exporter",
 			woe_nonce: settings_form.woe_nonce,
 			tab: settings_form.woe_active_tab,
+			woe_order_post_type: woe_order_post_type,
 		};
 
 		var val_op = jQuery( '#itemmeta_compare' ).val();
@@ -237,6 +239,7 @@ jQuery( document ).ready( function ( $ ) {
 			action: "order_exporter",
 			woe_nonce: settings_form.woe_nonce,
 			tab: settings_form.woe_active_tab,
+			woe_order_post_type: woe_order_post_type,
 		};
 
 		var val_op = jQuery( '#taxonomies_compare' ).val();
@@ -328,6 +331,7 @@ jQuery( document ).ready( function ( $ ) {
 			action: "order_exporter",
 			woe_nonce: settings_form.woe_nonce,
 			tab: settings_form.woe_active_tab,
+			woe_order_post_type: woe_order_post_type,
 		};
 
 		var val_op = jQuery( '#product_custom_fields_compare' ).val();
@@ -419,6 +423,7 @@ jQuery( document ).ready( function ( $ ) {
 			action: "order_exporter",
 			woe_nonce: settings_form.woe_nonce,
 			tab: settings_form.woe_active_tab,
+			woe_order_post_type: woe_order_post_type,
 		};
 
 		jQuery.post( ajaxurl, data, function ( response ) {
@@ -480,6 +485,7 @@ jQuery( document ).ready( function ( $ ) {
 			action: "order_exporter",
 			woe_nonce: settings_form.woe_nonce,
 			tab: settings_form.woe_active_tab,
+			woe_order_post_type: woe_order_post_type,
 		};
 
 		jQuery.post( ajaxurl, data, function ( response ) {
@@ -542,6 +548,7 @@ jQuery( document ).ready( function ( $ ) {
 			action: "order_exporter",
 			woe_nonce: settings_form.woe_nonce,
 			tab: settings_form.woe_active_tab,
+			woe_order_post_type: woe_order_post_type,
 		};
 
 		jQuery.post( ajaxurl, data, function ( response ) {
@@ -612,6 +619,7 @@ jQuery( document ).ready( function ( $ ) {
 			action: "order_exporter",
 			woe_nonce: settings_form.woe_nonce,
 			tab: settings_form.woe_active_tab,
+			woe_order_post_type: woe_order_post_type,
 		};
 
 		jQuery.post( ajaxurl, data, function ( response ) {
@@ -642,8 +650,7 @@ jQuery( document ).ready( function ( $ ) {
 	} ).trigger( 'change' );
 
 	jQuery( '#add_item_metadata' ).click( function () {
-
-		var val = jQuery( "#text_item_metadata" ).val();
+        var val = ! jQuery( "#text_item_metadata" ).is( ':disabled' ) ? jQuery( "#text_item_metadata" ).val() : jQuery( "#text_order_itemmetadata" ).val();
 		var val2 = jQuery( '#item_metadata' ).val();
 		var val_op = jQuery( '#item_metadata_compare' ).val();
 		if ( val != null && val2 != null && val.length && val2.length ) {
@@ -681,6 +688,7 @@ jQuery( document ).ready( function ( $ ) {
 			action: "order_exporter",
 			woe_nonce: settings_form.woe_nonce,
 			tab: settings_form.woe_active_tab,
+			woe_order_post_type: woe_order_post_type,
 		};
 		var val_op = jQuery( '#select_user_custom_fields' ).val();
 		jQuery( '#text_user_custom_fields' ).val( '' );
@@ -778,6 +786,7 @@ jQuery( document ).ready( function ( $ ) {
 			action: "order_exporter",
 			woe_nonce: settings_form.woe_nonce,
 			tab: settings_form.woe_active_tab,
+			woe_order_post_type: woe_order_post_type,
 		};
 
 		var val_op = jQuery( '#custom_fields_compare' ).val();
