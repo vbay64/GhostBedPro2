@@ -10,13 +10,12 @@
 
 namespace Neve_Pro\Modules\Header_Footer_Grid\Templates;
 
-use function HFG\component_setting;
 use Neve_Pro\Modules\Header_Footer_Grid\Components\Icons;
 use Neve_Pro\Modules\Header_Footer_Grid\Components\Social_Icons as Social_Icons;
 
-$social_icons = json_decode( component_setting( Social_Icons::REPEATER_ID ), true );
-$icon_size    = component_setting( Social_Icons::ICON_SIZE );
-$new_tab      = (bool) component_setting( Social_Icons::NEW_TAB );
+$social_icons = json_decode( \HFG\component_setting( Social_Icons::REPEATER_ID ), true );
+$icon_size    = \HFG\component_setting( Social_Icons::ICON_SIZE );
+$new_tab      = (bool) \HFG\component_setting( Social_Icons::NEW_TAB );
 $target       = $new_tab ? ' target="_blank" ' : '';
 ?>
 <div class="component-wrap">

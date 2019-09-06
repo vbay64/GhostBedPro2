@@ -695,7 +695,7 @@ class Shop_Page extends Base_Customizer {
 	 */
 	public function sanitize_shop_layout( $value ) {
 		$allowed_values = array( 'list', 'grid' );
-		if ( ! in_array( $value, $allowed_values ) ) {
+		if ( ! in_array( $value, $allowed_values, true ) ) {
 			return 'grid';
 		}
 
@@ -711,7 +711,7 @@ class Shop_Page extends Base_Customizer {
 	 */
 	public function sanitize_pagination_type( $value ) {
 		$allowed_values = array( 'number', 'infinite' );
-		if ( ! in_array( $value, $allowed_values ) ) {
+		if ( ! in_array( $value, $allowed_values, true ) ) {
 			return 'number';
 		}
 
@@ -727,7 +727,7 @@ class Shop_Page extends Base_Customizer {
 	 */
 	public function sanitize_add_to_cart_display( $value ) {
 		$allowed_values = array( 'none', 'after', 'on_image' );
-		if ( ! in_array( $value, $allowed_values ) ) {
+		if ( ! in_array( $value, $allowed_values, true ) ) {
 			return 'number';
 		}
 
@@ -756,7 +756,7 @@ class Shop_Page extends Base_Customizer {
 		$decoded = json_decode( $value, true );
 
 		foreach ( $decoded as $val ) {
-			if ( ! in_array( $val, $allowed ) ) {
+			if ( ! in_array( $val, $allowed, true ) ) {
 				return json_encode( $allowed );
 			}
 		}
@@ -773,7 +773,7 @@ class Shop_Page extends Base_Customizer {
 	 */
 	public function sanitize_button_position( $value ) {
 		$allowed_values = array( 'none', 'top', 'bottom' );
-		if ( ! in_array( $value, $allowed_values ) ) {
+		if ( ! in_array( $value, $allowed_values, true ) ) {
 			return 'none';
 		}
 
@@ -789,7 +789,7 @@ class Shop_Page extends Base_Customizer {
 	 */
 	public function sanitize_sale_tag_position( $value ) {
 		$allowed_values = array( 'inside', 'outside' );
-		if ( ! in_array( $value, $allowed_values ) ) {
+		if ( ! in_array( $value, $allowed_values, true ) ) {
 			return 'inside';
 		}
 
@@ -805,7 +805,7 @@ class Shop_Page extends Base_Customizer {
 	 */
 	public function sanitize_sale_tag_alignment( $value ) {
 		$allowed_values = array( 'left', 'right' );
-		if ( ! in_array( $value, $allowed_values ) ) {
+		if ( ! in_array( $value, $allowed_values, true ) ) {
 			return 'left';
 		}
 
@@ -821,7 +821,7 @@ class Shop_Page extends Base_Customizer {
 	 */
 	public function sanitize_product_content_alignment( $value ) {
 		$allowed_values = array( 'left', 'right', 'center' );
-		if ( ! in_array( $value, $allowed_values ) ) {
+		if ( ! in_array( $value, $allowed_values, true ) ) {
 			return 'left';
 		}
 
@@ -837,7 +837,7 @@ class Shop_Page extends Base_Customizer {
 	 */
 	public function sanitize_image_hover( $value ) {
 		$allowed_values = array( 'none', 'swipe', 'zoom' );
-		if ( ! in_array( $value, $allowed_values ) ) {
+		if ( ! in_array( $value, $allowed_values, true ) ) {
 			return 'none';
 		}
 

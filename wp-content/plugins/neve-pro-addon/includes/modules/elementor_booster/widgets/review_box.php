@@ -240,40 +240,40 @@ class Review_Box extends \Elementor\Widget_Base {
 
 		$this->start_controls_section(
 			'section_box_settings',
-			[
+			array(
 				'label'      => __( 'Box Settings', 'neve' ),
 				'tab'        => \Elementor\Controls_Manager::TAB_CONTENT,
 				'show_label' => false,
-			]
+			)
 		);
 
 		$this->add_control(
 			'title',
-			[
+			array(
 				'label'   => __( 'Title', 'neve' ),
 				'type'    => \Elementor\Controls_Manager::TEXT,
 				'default' => __( 'Review Box', 'neve' ),
-			]
+			)
 		);
 
 		$this->add_control(
 			'price',
-			[
+			array(
 				'label'   => __( 'Price', 'neve' ),
 				'type'    => \Elementor\Controls_Manager::TEXT,
 				'default' => '100$',
-			]
+			)
 		);
 
 		$this->add_control(
 			'image',
-			[
+			array(
 				'label'   => __( 'Choose Image', 'neve' ),
 				'type'    => \Elementor\Controls_Manager::MEDIA,
-				'default' => [
+				'default' => array(
 					'url' => \Elementor\Utils::get_placeholder_image_src(),
-				],
-			]
+				),
+			)
 		);
 
 		$this->end_controls_section();
@@ -286,51 +286,51 @@ class Review_Box extends \Elementor\Widget_Base {
 
 		$this->start_controls_section(
 			'section_pros',
-			[
+			array(
 				'label'      => __( 'Pros', 'neve' ),
 				'tab'        => \Elementor\Controls_Manager::TAB_CONTENT,
 				'show_label' => false,
-			]
+			)
 		);
 
 		$this->add_control(
 			'pros_title',
-			[
+			array(
 				'label'   => __( 'Title', 'neve' ),
 				'type'    => \Elementor\Controls_Manager::TEXT,
 				'default' => __( 'Pros', 'neve' ),
-			]
+			)
 		);
 
 		$repeater = new \Elementor\Repeater();
 
 		$repeater->add_control(
 			'text',
-			[
+			array(
 				'label'   => __( 'Label', 'neve' ),
 				'type'    => \Elementor\Controls_Manager::TEXT,
 				'default' => __( 'Pro', 'neve' ),
-			]
+			)
 		);
 
 		$this->add_control(
 			'pro_list',
-			[
+			array(
 				'type'        => \Elementor\Controls_Manager::REPEATER,
 				'fields'      => array_values( $repeater->get_controls() ),
-				'default'     => [
-					[
+				'default'     => array(
+					array(
 						'text' => __( 'Pro #1', 'neve' ),
-					],
-					[
+					),
+					array(
 						'text' => __( 'Pro #2', 'neve' ),
-					],
-					[
+					),
+					array(
 						'text' => __( 'Pro #3', 'neve' ),
-					],
-				],
+					),
+				),
 				'title_field' => '{{{ text }}}',
-			]
+			)
 		);
 
 		$this->end_controls_section();
@@ -342,54 +342,54 @@ class Review_Box extends \Elementor\Widget_Base {
 	protected function _register_cons_controls() {
 		$this->start_controls_section(
 			'section_cons',
-			[
+			array(
 				'label'      => __( 'Cons', 'neve' ),
 				'tab'        => \Elementor\Controls_Manager::TAB_CONTENT,
 				'show_label' => false,
-			]
+			)
 		);
 
 		$this->add_control(
 			'cons_title',
-			[
+			array(
 				'label'   => __( 'Title', 'neve' ),
 				'type'    => \Elementor\Controls_Manager::TEXT,
 				'default' => __( 'Cons', 'neve' ),
-			]
+			)
 		);
 
 		$repeater = new \Elementor\Repeater();
 
 		$repeater->add_control(
 			'text',
-			[
+			array(
 				'label'   => __( 'Text', 'neve' ),
 				'type'    => \Elementor\Controls_Manager::TEXT,
 				'default' => __( 'List con', 'neve' ),
-			]
+			)
 		);
 
 		$this->add_control(
 			'cons_list',
-			[
+			array(
 				'type'        => \Elementor\Controls_Manager::REPEATER,
 				'fields'      => array_values( $repeater->get_controls() ),
-				'default'     => [
-					[
+				'default'     => array(
+					array(
 						'text' => __( 'Con #1', 'neve' ),
 						'icon' => 'fa fa-close',
-					],
-					[
+					),
+					array(
 						'text' => __( 'Con #2', 'neve' ),
 						'icon' => 'fa fa-close',
-					],
-					[
+					),
+					array(
 						'text' => __( 'Con #3', 'neve' ),
 						'icon' => 'fa fa-close',
-					],
-				],
+					),
+				),
 				'title_field' => '{{{ text }}}',
-			]
+			)
 		);
 
 		$this->end_controls_section();
@@ -401,69 +401,69 @@ class Review_Box extends \Elementor\Widget_Base {
 	protected function _register_scores_controls() {
 		$this->start_controls_section(
 			'section_scores',
-			[
+			array(
 				'label'      => __( 'Scores', 'neve' ),
 				'tab'        => \Elementor\Controls_Manager::TAB_CONTENT,
 				'show_label' => false,
-			]
+			)
 		);
 
 		$this->add_control(
 			'scores_list',
-			[
+			array(
 				'type'        => \Elementor\Controls_Manager::REPEATER,
-				'fields'      => [
-					[
+				'fields'      => array(
+					array(
 						'name'  => 'score',
 						'label' => __( 'Score', 'neve' ),
 						'type'  => \Elementor\Controls_Manager::SLIDER,
-						'range' => [
-							'px' => [
+						'range' => array(
+							'px' => array(
 								'min' => 1,
 								'max' => 100,
-							],
-						],
-					],
-					[
+							),
+						),
+					),
+					array(
 						'name'  => 'icon',
 						'label' => __( 'Icon', 'neve' ),
 						'type'  => \Elementor\Controls_Manager::ICON,
-					],
-					[
+					),
+					array(
 						'name'    => 'text',
 						'label'   => __( 'Score Label', 'neve' ),
 						'type'    => \Elementor\Controls_Manager::TEXT,
 						'default' => '',
-					],
-				],
-				'default'     => [
-					[
+					),
+				),
+				'default'     => array(
+					array(
 						'text'  => __( 'Our Rating', 'neve' ),
-						'score' => [
+						'score' => array(
 							'size' => '95',
 							'unit' => 'px',
-						],
+						),
 						'color' => 'fa fa-star',
-					],
-					[
+					),
+					array(
 						'text'  => __( 'User Rating', 'neve' ),
-						'score' => [
+						'score' => array(
 							'size' => '87',
 							'unit' => 'px',
-						],
+						),
 						'icon'  => 'fa fa-star',
-					],
-					[
+					),
+					array(
 						'text'  => __( 'Product Quality', 'neve' ),
-						'score' => [
+						'score' => array(
 							'size' => '65',
 							'unit' => 'px',
-						],
+						),
 						'icon'  => 'fa fa-star',
-					],
-				],
+					),
+				),
 				'title_field' => '{{{ text }}}',
-			]
+			)
 		);
 
 		$this->end_controls_section();

@@ -18,14 +18,6 @@ use Neve_Pro\Modules\Woocommerce_Booster\Views\Wish_List;
  * @package Neve_Pro\Modules\Woocommerce_Booster\Rest
  */
 class Server {
-
-	/**
-	 * Wish list meta key.
-	 *
-	 * @var string
-	 */
-	private $wishlist_meta_key = 'wish_list_products';
-
 	/**
 	 * Wish list class instance.
 	 *
@@ -51,14 +43,6 @@ class Server {
 	 * Server constructor.
 	 */
 	public function __construct() {
-		if ( ! is_user_logged_in() ) {
-			$ses = session_id();
-
-			if ( empty( $ses ) ) {
-				session_start();
-			}
-		}
-
 		$this->wish_list_instance = new Wish_List();
 
 		$this->quick_view_instance = new Quick_View();
@@ -130,6 +114,21 @@ class Server {
 						'validate_callback' => 'is_numeric',
 					),
 				),
+			)
+		);
+
+		/**
+		 * Wish List update endpoint.
+		 */
+		register_rest_route(
+			NEVE_PRO_REST_NAMESPACE,
+			'/update_wishlist/',
+			array(
+				'methods'             => \WP_REST_Server::CREATABLE,
+				'callback'            => array( $this, 'update_wishlist' ),
+				'permission_callback' => function () {
+					return is_user_logged_in();
+				},
 			)
 		);
 	}
@@ -284,7 +283,7 @@ class Server {
 			return new \WP_REST_Response(
 				array(
 					'code'   => 'success',
-					'markup' => neve_kses_svg( $markup ),
+					'markup' => $markup,
 				),
 				200
 			);
@@ -349,8 +348,8 @@ class Server {
 		$attachment_ids[] = get_post_thumbnail_id( $product_id );
 		$attachment_ids   = array_merge( $attachment_ids, $product->get_gallery_image_ids() );
 
-		$thumbnails  = [];
-		$full_images = [];
+		$thumbnails  = array();
+		$full_images = array();
 
 		foreach ( $attachment_ids as $attachment_id ) {
 			$thumbnails[]  = wp_get_attachment_image_url( $attachment_id, 'thumbnail', true );
@@ -391,61 +390,35 @@ class Server {
 	}
 
 	/**
-	 * Toggle the wishlist status of a product.
+	 * Update the wishlist.
 	 *
 	 * @param \WP_REST_Request $request the rest request.
 	 *
 	 * @return \WP_REST_Response
 	 */
-	public function toggle_wishlist_product( \WP_REST_Request $request ) {
-
-		if ( empty( $request['product_id'] ) ) {
-			return new \WP_REST_Response(
-				array(
-					'code'    => 'error',
-					'message' => __( 'Wish List error: Product id is missing.', 'neve' ),
-				),
-				400
-			);
-		}
-
-		$product = intval( $request['product_id'] );
-
-		if ( ! is_user_logged_in() ) {
-			if ( ! isset( $_SESSION['nv-wishlist'] ) ) {
-				$_SESSION['nv-wishlist'] = array();
-			}
-
-			if ( array_key_exists( $product, $_SESSION['nv-wishlist'] ) ) {
-				unset( $_SESSION['nv-wishlist'][ $product ] );
-			} else {
-				$_SESSION['nv-wishlist'][ $product ] = true;
-			}
-
-			return new \WP_REST_Response(
-				array(
-					'code'    => 'success',
-					'message' => esc_html__( 'Product Toggled', 'neve' ),
-				),
-				200
-			);
-		}
-
+	public function update_wishlist( \WP_REST_Request $request ) {
 		$user_id       = get_current_user_id();
-		$current_value = json_decode( get_user_meta( $user_id, $this->wishlist_meta_key, true ), true );
+		$data          = $request->get_json_params() ? $request->get_json_params() : array();
+		$current_value = $this->wish_list_instance->get_meta_wishlist_array( $user_id );
 
-		if ( isset( $current_value[ $product ] ) ) {
-			unset( $current_value[ $product ] );
-		} else {
-			$current_value[ $product ] = true;
+		if ( is_array( $current_value ) && ! empty( $current_value ) ) {
+			$data = array_replace( $current_value, $data );
 		}
 
-		update_user_meta( $user_id, $this->wishlist_meta_key, json_encode( $current_value ) );
+		$data = array_filter( $data );
+
+		if ( sizeof( $data ) >= 50 ) {
+			$first_element = array_keys( $data );
+			unset( $data[ $first_element[0] ] );
+		}
+
+		update_user_meta( $user_id, 'wish_list_products', json_encode( $data ) );
 
 		return new \WP_REST_Response(
 			array(
 				'code'    => 'success',
-				'message' => esc_html__( 'Product Toggled', 'neve' ),
+				'message' => esc_html__( 'Wishlist updated', 'neve' ),
+				'data'    => $data,
 			)
 		);
 	}

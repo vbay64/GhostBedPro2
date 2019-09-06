@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Neve Pro Addon
  * Description:       This plugin is an add-on to Neve WordPress theme which offers exclusive premium features, specially designed for Neve, to enhance your overall WordPress experience.
- * Version:           1.0.3
+ * Version:           1.0.4
  * Author:            ThemeIsle
  * Author URI:        https://themeisle.com
  * License:           GPLv3
@@ -42,28 +42,80 @@ function neve_pro_display_wrong_theme_notice() {
 		return;
 	}
 
-	$dismiss_button =
-		sprintf(
-			'<a href="%s" class="notice-dismiss" style="text-decoration:none;"></a>',
-			'?neve_pro_nag_ignore_theme_notice=0'
-		);
+	$dismiss_button = sprintf(
+		'<a href="%s" class="notice-dismiss" style="text-decoration:none;"></a>',
+		'?neve_pro_nag_ignore_theme_notice=ignore'
+	);
 
-	$themes = wp_get_themes();
+	$strings = array(
+		'errOccured'      => __( 'An error occurred. Please refresh the page and try again.', 'neve' ),
+		'activating'      => __( 'Activating...', 'neve' ),
+		'activate'        => __( 'Activate Neve', 'neve' ),
+		'installActivate' => __( 'Install and Activate Neve' ),
+	);
+
+	$themes      = wp_get_themes();
+	$button_text = $strings['installActivate'];
+	$action      = 'install';
+	$url         = esc_url( admin_url( 'update.php?action=install-theme&theme=neve&_wpnonce=' . wp_create_nonce( 'install-theme_neve' ) ) );
 	if ( isset( $themes['neve'] ) ) {
-		$url = esc_url( 'themes.php?theme=neve' );
-	} else {
-		$url = esc_url( 'theme-install.php?search=neve' );
+		$url         = esc_url( admin_url( 'themes.php?action=activate&amp;template=neve&amp;stylesheet=neve&_wpnonce=' . wp_create_nonce( 'switch-theme_neve' ) ) );
+		$button_text = $strings['activate'];
+		$action      = 'activate';
 	}
 
 	/* translators: %1$s - plugin name, %2$s - theme name, %3$s - call to action */
-	$message = sprintf( __( '%1$s requires the %2$s theme to be activated to work. %3$s', 'neve' ), sprintf( '<strong>%s</strong>', 'Neve Pro' ), sprintf( '<strong>%s</strong>', 'Neve' ), sprintf( '<a href="%1$s">%2$s</a>', $url, __( 'Install &amp; Activate Now', 'neve' ) ) );
+	$message = sprintf( __( '%1$s requires the %2$s theme to be activated to work. %3$s', 'neve' ), sprintf( '<strong>%s</strong>', 'Neve Pro' ), sprintf( '<strong>%s</strong>', 'Neve' ), sprintf( '<br/><a class="install-activate-neve theme-install button button-primary" data-action="%4$s" data-name="Neve" data-slug="neve" href="%1$s" aria-label="%3$s">%2$s</a>', $url, $button_text, $button_text, $action ) );
 
 	printf(
-		'<div class="notice notice-error" style="position:relative;">%1$s<p>%2$s</p></div>',
+		'<div class="notice notice-error install-neve" style="position:relative;">%1$s<p>%2$s</p></div>',
 		$dismiss_button,
 		$message
 	);
+	?>
+	<style>
+		.install-neve .error-message {
+			background-color: #F56E28;
+			color: #fff;
+		}
 
+		.install-neve .install-activate-neve {
+			margin-top: 10px;
+		}
+	</style>
+	<script type="application/javascript">
+			( function($) {
+				let button = $( '.install-activate-neve' );
+
+				$( button ).on( 'click', function(e) {
+					if ( $( this ).data( 'action' ) === 'activate' ) {
+						$( button ).html( '<?php echo esc_html( $strings['activating'] ); ?>' );
+						$( button ).addClass( 'updating-message' );
+						return;
+					}
+					e.preventDefault();
+					wp.updates.installTheme( {
+						slug: 'neve',
+						success: function(response) {
+							if ( response.activateUrl ) {
+								$( button ).html( '<?php echo esc_html( $strings['activating'] ); ?>' );
+								location.href = response.activateUrl;
+							}
+						},
+						error: function(error) {
+							var message;
+							if ( error.errorMessage ) {
+								message = error.errorMessage;
+							} else {
+								message = '<?php echo esc_html( $strings['errOccured'] ); ?>';
+							}
+							$( button ).replaceWith( '<code class="error-message">Error: ' + message + '</code>' );
+						}
+					} );
+				} );
+			} )( jQuery );
+	</script>
+	<?php
 }
 
 /**
@@ -75,14 +127,14 @@ function neve_pro_disable_wrong_theme_notice() {
 	global $current_user;
 	$user_id = $current_user->ID;
 	/* If user clicks to ignore the notice, add that to their user meta */
-	if ( isset( $_GET['neve_pro_nag_ignore_theme_notice'] ) && '0' == $_GET['neve_pro_nag_ignore_theme_notice'] ) {
+	if ( isset( $_GET['neve_pro_nag_ignore_theme_notice'] ) && 'ignore' === $_GET['neve_pro_nag_ignore_theme_notice'] ) {
 		add_user_meta( $user_id, 'neve_pro_nag_ignore_theme_notice', 'true', true );
 	}
 }
 
 define( 'NEVE_PRO_NAME', 'Neve Pro Addon' );
 define( 'NEVE_PRO_REST_NAMESPACE', 'neve_pro/v1' );
-define( 'NEVE_PRO_VERSION', '1.0.3' );
+define( 'NEVE_PRO_VERSION', '1.0.4' );
 define( 'NEVE_PRO_NAMESPACE', 'neve_pro' );
 
 define( 'NEVE_PRO_URL', plugin_dir_url( __FILE__ ) );

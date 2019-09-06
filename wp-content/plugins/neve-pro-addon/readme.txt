@@ -15,6 +15,25 @@ The code is licensed under GPLv3.
 
 == Changelog ==
 
+#### [Version 1.0.4](https://github.com/Codeinwp/neve-pro-addon/compare/v1.0.3...v1.0.4) (2019-08-20)
+
+* **Bug Fixes**
+
+   * add to cart quick view button [[#244](https://github.com/Codeinwp/neve-pro-addon/issues/244)] ([7662a86](https://github.com/Codeinwp/neve-pro-addon/commit/7662a86))
+   * featured product video not working ([e9b2479](https://github.com/Codeinwp/neve-pro-addon/commit/e9b2479))
+   * features not working with async js ([4a90603](https://github.com/Codeinwp/neve-pro-addon/commit/4a90603))
+   * new WPCS errors ([4514033](https://github.com/Codeinwp/neve-pro-addon/commit/4514033))
+
+* **Features**
+
+   * adds two new pro starter sites ([c68df10](https://github.com/Codeinwp/neve-pro-addon/commit/c68df10))
+
+* **Performance Improvements**
+
+   * drop sessions from wish list [[#248](https://github.com/Codeinwp/neve-pro-addon/issues/248)] ([1994463](https://github.com/Codeinwp/neve-pro-addon/commit/1994463))
+
+
+
 #### [Version 1.0.3](https://github.com/Codeinwp/neve-pro-addon/compare/v1.0.2...v1.0.3) (2019-07-30)
 
 * **Bug Fixes**

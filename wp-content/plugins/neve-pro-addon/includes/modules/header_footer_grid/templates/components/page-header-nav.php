@@ -13,7 +13,7 @@ use HFG\Core\Components\SecondNav;
 
 $style = component_setting( SecondNav::STYLE_ID );
 
-$container_classes = [ $style ];
+$container_classes = array( $style );
 
 $container_classes[] = 'nav-menu-secondary';
 

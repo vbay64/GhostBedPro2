@@ -130,21 +130,21 @@ class Layouts_Metabox {
 	 * Setup class properties.
 	 */
 	public function setup_props() {
-		$this->layouts = [
+		$this->layouts = array(
 			'header' => __( 'Header', 'neve' ),
 			'footer' => __( 'Footer', 'neve' ),
 			'hooks'  => __( 'Hooks', 'neve' ),
-		];
+		);
 
-		$this->page_types     = [
+		$this->page_types     = array(
 			'front_page' => __( 'Front Page', 'neve' ),
 			'posts_page' => __( 'Posts Page', 'neve' ),
 			'not_found'  => __( '404', 'neve' ),
-		];
-		$this->login_status   = [
+		);
+		$this->login_status   = array(
 			'logged_in'  => __( 'Logged In', 'neve' ),
 			'logged_out' => __( 'Logged Out', 'neve' ),
-		];
+		);
 		$this->theme_hooks    = neve_hooks();
 		$this->post_types     = $this->get_post_types();
 		$this->all_taxonomies = $this->get_all_taxonomies();
@@ -155,44 +155,44 @@ class Layouts_Metabox {
 		$this->page_templates = $this->get_templates();
 		$this->archive_types  = $this->get_archive_types();
 
-		$this->root_ruleset = [
-			'post'    => [
+		$this->root_ruleset = array(
+			'post'    => array(
 				'label'   => __( 'Post', 'neve' ),
-				'choices' => [
+				'choices' => array(
 					'post_type'     => __( 'Post Type', 'neve' ),
 					'post_taxonomy' => __( 'Post Taxonomy', 'neve' ),
 					'post_author'   => __( 'Post Author', 'neve' ),
 					'post'          => __( 'Post', 'neve' ),
-				],
-			],
-			'page'    => [
+				),
+			),
+			'page'    => array(
 				'label'   => __( 'Page', 'neve' ),
-				'choices' => [
+				'choices' => array(
 					'page_type'     => __( 'Page Type', 'neve' ),
 					'page_template' => __( 'Page Template', 'neve' ),
 					'page'          => __( 'Page', 'neve' ),
-				],
-			],
-			'archive' => [
+				),
+			),
+			'archive' => array(
 				'label'   => __( 'Archive', 'neve' ),
-				'choices' => [
+				'choices' => array(
 					'archive_type'     => __( 'Archive Type', 'neve' ),
 					'archive_taxonomy' => __( 'Archive Taxonomy', 'neve' ),
 					'archive_term'     => __( 'Archive Term', 'neve' ),
 					'archive_author'   => __( 'Archive Author', 'neve' ),
-				],
-			],
-			'user'    => [
+				),
+			),
+			'user'    => array(
 				'label'   => __( 'User', 'neve' ),
-				'choices' => [
+				'choices' => array(
 					'user_status' => __( 'User Status', 'neve' ),
 					'user_role'   => __( 'User Role', 'neve' ),
 					'user'        => __( 'User', 'neve' ),
-				],
-			],
-		];
+				),
+			),
+		);
 
-		$this->end_ruleset = [
+		$this->end_ruleset = array(
 			'post_types'     => $this->post_types,
 			'posts'          => $this->posts,
 			'page_templates' => $this->page_templates,
@@ -204,21 +204,21 @@ class Layouts_Metabox {
 			'users'          => $this->users,
 			'user_status'    => $this->login_status,
 			'user_roles'     => $this->user_roles,
-		];
+		);
 
-		$this->ruleset_map = [
-			'post_types'     => [ 'post_type' ],
-			'posts'          => [ 'post' ],
-			'page_templates' => [ 'page_template' ],
-			'pages'          => [ 'page' ],
-			'page_type'      => [ 'page_type' ],
-			'terms'          => [ 'post_taxonomy', 'archive_term' ],
-			'taxonomies'     => [ 'archive_taxonomy' ],
-			'archive_types'  => [ 'archive_type' ],
-			'users'          => [ 'user', 'post_author', 'archive_author' ],
-			'user_status'    => [ 'user_status' ],
-			'user_roles'     => [ 'user_role' ],
-		];
+		$this->ruleset_map = array(
+			'post_types'     => array( 'post_type' ),
+			'posts'          => array( 'post' ),
+			'page_templates' => array( 'page_template' ),
+			'pages'          => array( 'page' ),
+			'page_type'      => array( 'page_type' ),
+			'terms'          => array( 'post_taxonomy', 'archive_term' ),
+			'taxonomies'     => array( 'archive_taxonomy' ),
+			'archive_types'  => array( 'archive_type' ),
+			'users'          => array( 'user', 'post_author', 'archive_author' ),
+			'user_status'    => array( 'user_status' ),
+			'user_roles'     => array( 'user_role' ),
+		);
 	}
 
 	/**
@@ -232,9 +232,9 @@ class Layouts_Metabox {
 	 * Initialize function.
 	 */
 	public function init() {
-		add_action( 'init', [ $this, 'setup_props' ] );
-		add_action( 'add_meta_boxes', [ $this, 'create_meta_box' ] );
-		add_action( 'save_post', [ $this, 'save_post_data' ] );
+		add_action( 'init', array( $this, 'setup_props' ) );
+		add_action( 'add_meta_boxes', array( $this, 'create_meta_box' ) );
+		add_action( 'save_post', array( $this, 'save_post_data' ) );
 	}
 
 	/**
@@ -270,13 +270,13 @@ class Layouts_Metabox {
 	 *
 	 * @param array $rules The rules.
 	 */
-	private function render_rule_group( $rules = [] ) {
+	private function render_rule_group( $rules = array() ) {
 		if ( empty( $rules ) ) {
-			$rules[] = [
+			$rules[] = array(
 				'root'      => '',
 				'condition' => '===',
 				'end'       => '',
-			];
+			);
 		}
 		?>
 		<div class="nv-rule-group-wrap">
@@ -429,7 +429,7 @@ class Layouts_Metabox {
 				}
 			);
 		}
-		$post_list = [];
+		$post_list = array();
 
 		if ( ! empty( $posts ) ) {
 			foreach ( $posts as $post ) {
@@ -446,7 +446,7 @@ class Layouts_Metabox {
 	 * @return array
 	 */
 	private function get_users() {
-		$users    = [];
+		$users    = array();
 		$wp_users = get_users();
 
 		foreach ( $wp_users as $user_data ) {
@@ -480,18 +480,18 @@ class Layouts_Metabox {
 	 * @return array
 	 */
 	private function get_all_taxonomies() {
-		$taxonomies = [];
+		$taxonomies = array();
 		foreach ( $this->post_types as $post_type => $label ) {
 			$all_taxes = get_object_taxonomies( $post_type );
 			foreach ( $all_taxes as $single_tax ) {
 				$tax_obj   = get_taxonomy( $single_tax );
-				$tax_terms = get_terms( [ 'taxonomy' => $single_tax ] );
+				$tax_terms = get_terms( array( 'taxonomy' => $single_tax ) );
 
-				$taxonomies[ $post_type ][] = [
+				$taxonomies[ $post_type ][] = array(
 					'nicename' => $tax_obj->label,
 					'name'     => $tax_obj->name,
 					'terms'    => $tax_terms,
-				];
+				);
 			}
 		}
 
@@ -505,10 +505,10 @@ class Layouts_Metabox {
 	 */
 	private function get_post_types() {
 		$post_types = array_filter(
-			get_post_types( [ 'public' => true ] ),
+			get_post_types( array( 'public' => true ) ),
 			function ( $post_type ) {
-				$excluded = [ 'attachment', 'neve_custom_layouts' ];
-				if ( in_array( $post_type, $excluded ) ) {
+				$excluded = array( 'attachment', 'neve_custom_layouts' );
+				if ( in_array( $post_type, $excluded, true ) ) {
 					return false;
 				}
 
@@ -567,7 +567,7 @@ class Layouts_Metabox {
 		}
 
 		$choices = array( 'header', 'footer', 'hooks' );
-		if ( ! in_array( $post['nv-custom-layout'], $choices ) ) {
+		if ( ! in_array( $post['nv-custom-layout'], $choices, true ) ) {
 			return false;
 		}
 		update_post_meta(
@@ -597,7 +597,7 @@ class Layouts_Metabox {
 		foreach ( $hooks as $list_of_hooks ) {
 			$available_hooks = array_merge( $available_hooks, $list_of_hooks );
 		}
-		if ( ! in_array( $post['nv-custom-hook'], $available_hooks ) ) {
+		if ( ! in_array( $post['nv-custom-hook'], $available_hooks, true ) ) {
 			return false;
 		}
 
@@ -750,11 +750,11 @@ class Layouts_Metabox {
 	 * @return array
 	 */
 	private function get_archive_types() {
-		$archive_types = [
+		$archive_types = array(
 			'date'   => __( 'Date', 'neve' ),
 			'author' => __( 'Author', 'neve' ),
 			'search' => __( 'Search', 'neve' ),
-		];
+		);
 
 		return array_merge( $archive_types, $this->get_post_types() );
 	}

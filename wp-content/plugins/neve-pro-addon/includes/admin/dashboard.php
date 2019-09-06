@@ -161,7 +161,7 @@ class Dashboard {
 				if ( ! isset( $item2['order'] ) ) {
 					return - 1;
 				}
-				if ( $item1['order'] == $item2['order'] ) {
+				if ( $item1['order'] === $item2['order'] ) {
 					return 0;
 				}
 

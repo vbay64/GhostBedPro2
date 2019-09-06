@@ -89,51 +89,51 @@ class Typed_Headline extends \Elementor\Widget_Base {
 	protected function _register_controls() {
 		$this->start_controls_section(
 			'section_title',
-			[
+			array(
 				'label' => esc_html__( 'Settings', 'neve' ),
-			]
+			)
 		);
 
 		$this->add_control(
 			'before_text',
-			[
+			array(
 				'label'       => __( 'Before', 'neve' ),
 				'type'        => \Elementor\Controls_Manager::TEXT,
 				'default'     => __( 'This is an', 'neve' ),
 				'placeholder' => __( 'Before Typed Text', 'neve' ),
 				'label_block' => true,
-			]
+			)
 		);
 
 		$this->add_control(
 			'typed_text',
-			[
+			array(
 				'label'              => __( 'Typed Text', 'neve' ),
 				'type'               => \Elementor\Controls_Manager::TEXTAREA,
 				'placeholder'        => __( 'Enter each word in a separate line', 'neve' ),
 				'default'            => "Awesome\nEngaging\n",
 				'rows'               => 5,
 				'frontend_available' => true,
-			]
+			)
 		);
 
 		$this->add_control(
 			'after_text',
-			[
+			array(
 				'label'       => __( 'After', 'neve' ),
 				'type'        => \Elementor\Controls_Manager::TEXT,
 				'placeholder' => __( 'After Typed Text', 'neve' ),
 				'default'     => __( 'Typed Text', 'neve' ),
 				'label_block' => true,
-			]
+			)
 		);
 
 		$this->add_control(
 			'tag',
-			[
+			array(
 				'label'   => __( 'HTML Tag', 'neve' ),
 				'type'    => \Elementor\Controls_Manager::SELECT,
-				'options' => [
+				'options' => array(
 					'h1'   => 'H1',
 					'h2'   => 'H2',
 					'h3'   => 'H3',
@@ -143,86 +143,86 @@ class Typed_Headline extends \Elementor\Widget_Base {
 					'div'  => 'div',
 					'span' => 'span',
 					'p'    => 'p',
-				],
+				),
 				'default' => 'h3',
-			]
+			)
 		);
 
 		$this->end_controls_section(); // end section-title
 
 		$this->start_controls_section(
 			'section_style',
-			[
+			array(
 				'label' => __( 'Headline', 'neve' ),
 				'tab'   => \Elementor\Controls_Manager::TAB_STYLE,
-			]
+			)
 		);
 
 		$this->add_control(
 			'color',
-			[
+			array(
 				'label'     => __( 'Color', 'neve' ),
 				'type'      => \Elementor\Controls_Manager::COLOR,
-				'selectors' => [
+				'selectors' => array(
 					'{{WRAPPER}} .eaw-typed-text' => 'color: {{VALUE}};',
-				],
-			]
+				),
+			)
 		);
 
 		$this->add_group_control(
 			\Elementor\Group_Control_Typography::get_type(),
-			[
+			array(
 				'name'     => 'typography',
 				'selector' => '{{WRAPPER}} .eaw-typed-text',
 				'scheme'   => \Elementor\Scheme_Typography::TYPOGRAPHY_1,
-			]
+			)
 		);
 
 		$this->add_responsive_control(
 			'alignment',
-			[
+			array(
 				'label'       => __( 'Alignment', 'neve' ),
 				'type'        => \Elementor\Controls_Manager::CHOOSE,
 				'label_block' => false,
-				'options'     => [
-					'left'   => [
+				'options'     => array(
+					'left'   => array(
 						'title' => __( 'Left', 'neve' ),
 						'icon'  => 'fa fa-align-left',
-					],
-					'center' => [
+					),
+					'center' => array(
 						'title' => __( 'Center', 'neve' ),
 						'icon'  => 'fa fa-align-center',
-					],
-					'right'  => [
+					),
+					'right'  => array(
 						'title' => __( 'Right', 'neve' ),
 						'icon'  => 'fa fa-align-right',
-					],
-				],
+					),
+				),
 				'default'     => 'center',
 				'separator'   => 'before',
-				'selectors'   => [
+				'selectors'   => array(
 					'{{WRAPPER}} .eaw-typed-text' => 'text-align: {{VALUE}}',
-				],
-			]
+				),
+			)
 		);
 
 		$this->add_control(
 			'speed',
-			[
+			array(
 				'label'              => __( 'Typing Duration', 'neve' ),
 				'type'               => \Elementor\Controls_Manager::SLIDER,
-				'range'              => [
-					'px' => [
+				'range'              => array(
+					'px' => array(
 						'min'  => 10,
 						'max'  => 500,
 						'step' => 10,
-					],
-				],
-				'default'            => [
+					),
+				),
+				'default'            => array(
 					'size' => 110,
-				],
+				),
 				'frontend_available' => true,
-			]
+			)
 		);
 
 		$this->end_controls_section();

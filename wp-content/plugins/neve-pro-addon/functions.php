@@ -16,7 +16,7 @@ if ( ! function_exists( 'neve_pro_not_theme_notice' ) ) {
 	 */
 	function neve_pro_not_theme_notice() {
 		$plugin_name = __( 'Neve Pro Addon', 'neve' );
-		$message     = __( 'is not a theme. Please move it to the Plugins folder for it to work properly.', 'neve' );
+		$message     = __( 'is not a WordPress theme. Please install it as a plugin to work properly.', 'neve' );
 
 		printf(
 			'<div class="error"><p><b>%1$s</b> %2$s</p></div>',

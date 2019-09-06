@@ -101,7 +101,7 @@ function changePaginationLinks (type) {
 }
 
 window.addEventListener(
-		'DOMContentLoaded',
+		'load',
 		function () {
 			run();
 		}

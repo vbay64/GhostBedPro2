@@ -40,9 +40,6 @@ class Single_Product_Video extends Base_View {
 	 * Register submodule hooks
 	 */
 	public function register_hooks() {
-		if ( ! is_product() ) {
-			return;
-		}
 		$this->init();
 	}
 
@@ -54,6 +51,9 @@ class Single_Product_Video extends Base_View {
 	 * @return string
 	 */
 	public function add_video_thumbnail_to_placeholder( $src ) {
+		if ( ! is_product() ) {
+			return $src;
+		}
 		$video_url = $this->get_video_url();
 		if ( empty( $video_url ) ) {
 			return $src;
@@ -70,6 +70,9 @@ class Single_Product_Video extends Base_View {
 	 * @return array
 	 */
 	public function add_gallery_classes( $classes ) {
+		if ( ! is_product() ) {
+			return $classes;
+		}
 		$vid_url = $this->get_video_url();
 		if ( empty( $vid_url ) ) {
 			return $classes;

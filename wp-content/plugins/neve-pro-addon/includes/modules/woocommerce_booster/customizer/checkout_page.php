@@ -141,7 +141,7 @@ class Checkout_Page extends Base_Customizer {
 	public function sanitize_checkout_style( $value ) {
 		$allowed = array( 'normal', 'boxed' );
 
-		if ( ! in_array( $value, $allowed ) ) {
+		if ( ! in_array( $value, $allowed, true ) ) {
 			return 'normal';
 		}
 

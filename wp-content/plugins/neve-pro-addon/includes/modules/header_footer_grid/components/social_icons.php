@@ -39,40 +39,40 @@ class Social_Icons extends Abstract_Component {
 	 * @access  private
 	 * @var array
 	 */
-	private $repeater_default = [
-		[
+	private $repeater_default = array(
+		array(
 			'title'            => 'Facebook',
 			'url'              => '#',
 			'icon'             => 'facebook',
 			'visibility'       => 'yes',
 			'icon_color'       => '#fff',
 			'background_color' => '#3b5998',
-		],
-		[
+		),
+		array(
 			'title'            => 'Twitter',
 			'url'              => '#',
 			'icon'             => 'twitter',
 			'visibility'       => 'yes',
 			'icon_color'       => '#fff',
 			'background_color' => '#1da1f2',
-		],
-		[
+		),
+		array(
 			'title'            => 'Youtube',
 			'url'              => '#',
 			'icon'             => 'youtube-play',
 			'visibility'       => 'yes',
 			'icon_color'       => '#fff',
 			'background_color' => '#cd201f',
-		],
-		[
+		),
+		array(
 			'title'            => 'Instagram',
 			'url'              => '#',
 			'icon'             => 'instagram',
 			'visibility'       => 'yes',
 			'icon_color'       => '#fff',
 			'background_color' => '#e1306c',
-		],
-	];
+		),
+	);
 
 	/**
 	 * Button constructor.
@@ -95,46 +95,46 @@ class Social_Icons extends Abstract_Component {
 	 */
 	public function add_settings() {
 		SettingsManager::get_instance()->add(
-			[
+			array(
 				'id'                => self::REPEATER_ID,
 				'group'             => self::COMPONENT_ID,
 				'tab'               => SettingsManager::TAB_GENERAL,
 				'transport'         => 'post' . self::COMPONENT_ID,
-				'sanitize_callback' => [ $this, 'sanitize_social_icons_repeater' ],
+				'sanitize_callback' => array( $this, 'sanitize_social_icons_repeater' ),
 				'default'           => json_encode( $this->repeater_default ),
 				'label'             => __( 'Social Icons', 'neve' ),
 				'type'              => 'Neve_Pro\Customizer\Controls\Repeater',
-				'options'           => [
+				'options'           => array(
 					'type'   => 'neve-repeater',
-					'fields' => [
-						'title'            => [
+					'fields' => array(
+						'title'            => array(
 							'type'  => 'text',
 							'label' => 'Title',
-						],
-						'icon'             => [
+						),
+						'icon'             => array(
 							'type'  => 'icon',
 							'label' => 'Icon',
-						],
-						'url'              => [
+						),
+						'url'              => array(
 							'type'  => 'text',
 							'label' => 'Link',
-						],
-						'icon_color'       => [
+						),
+						'icon_color'       => array(
 							'type'  => 'color',
 							'label' => 'Icon Color',
-						],
-						'background_color' => [
+						),
+						'background_color' => array(
 							'type'  => 'color',
 							'label' => 'Background Color',
-						],
-					],
-				],
+						),
+					),
+				),
 				'section'           => $this->section,
-			]
+			)
 		);
 
 		SettingsManager::get_instance()->add(
-			[
+			array(
 				'id'                => self::NEW_TAB,
 				'group'             => $this->get_id(),
 				'tab'               => SettingsManager::TAB_GENERAL,
@@ -143,15 +143,15 @@ class Social_Icons extends Abstract_Component {
 				'default'           => 0,
 				'label'             => __( 'Open in new tab', 'neve' ),
 				'type'              => '\Neve\Customizer\Controls\Checkbox',
-				'options'           => [
+				'options'           => array(
 					'type' => 'checkbox-toggle',
-				],
+				),
 				'section'           => $this->section,
-			]
+			)
 		);
 
 		SettingsManager::get_instance()->add(
-			[
+			array(
 				'id'                => self::ICON_SIZE,
 				'group'             => self::COMPONENT_ID,
 				'tab'               => SettingsManager::TAB_STYLE,
@@ -160,22 +160,22 @@ class Social_Icons extends Abstract_Component {
 				'default'           => 18,
 				'label'             => __( 'Icon Size', 'neve' ),
 				'type'              => '\Neve\Customizer\Controls\Range',
-				'options'           => [
+				'options'           => array(
 					'type'        => 'range-value',
 					'media_query' => false,
-					'input_attr'  => [
+					'input_attr'  => array(
 						'step'    => 1,
 						'min'     => 10,
 						'max'     => 40,
 						'default' => 18,
-					],
-				],
+					),
+				),
 				'section'           => $this->section,
-			]
+			)
 		);
 
 		SettingsManager::get_instance()->add(
-			[
+			array(
 				'id'                => self::ICON_SPACING,
 				'group'             => self::COMPONENT_ID,
 				'tab'               => SettingsManager::TAB_STYLE,
@@ -184,22 +184,22 @@ class Social_Icons extends Abstract_Component {
 				'default'           => 10,
 				'label'             => __( 'Icon Spacing', 'neve' ),
 				'type'              => '\Neve\Customizer\Controls\Range',
-				'options'           => [
+				'options'           => array(
 					'type'        => 'range-value',
 					'media_query' => false,
-					'input_attr'  => [
+					'input_attr'  => array(
 						'step'    => 1,
 						'min'     => 0,
 						'max'     => 100,
 						'default' => 10,
-					],
-				],
+					),
+				),
 				'section'           => $this->section,
-			]
+			)
 		);
 
 		SettingsManager::get_instance()->add(
-			[
+			array(
 				'id'                => self::BORDER_RADIUS,
 				'group'             => self::COMPONENT_ID,
 				'tab'               => SettingsManager::TAB_STYLE,
@@ -208,22 +208,22 @@ class Social_Icons extends Abstract_Component {
 				'default'           => 5,
 				'label'             => __( 'Border Radius (px)', 'neve' ),
 				'type'              => '\Neve\Customizer\Controls\Range',
-				'options'           => [
+				'options'           => array(
 					'type'        => 'range-value',
 					'media_query' => false,
-					'input_attr'  => [
+					'input_attr'  => array(
 						'step'    => 1,
 						'min'     => 0,
 						'max'     => 50,
 						'default' => 5,
-					],
-				],
+					),
+				),
 				'section'           => $this->section,
-			]
+			)
 		);
 
 		SettingsManager::get_instance()->add(
-			[
+			array(
 				'id'                => self::ICON_PADDING,
 				'group'             => $this->get_id(),
 				'tab'               => SettingsManager::TAB_STYLE,
@@ -254,7 +254,7 @@ class Social_Icons extends Abstract_Component {
 				),
 				'label'             => __( 'Icon Padding', 'neve' ),
 				'type'              => '\HFG\Core\Customizer\SpacingControl',
-				'options'           => [
+				'options'           => array(
 					'linked_choices' => true,
 					'unit_choices'   => array( 'px', 'em', '%' ),
 					'choices'        => array(
@@ -263,9 +263,9 @@ class Social_Icons extends Abstract_Component {
 						'bottom' => __( 'Bottom', 'neve' ),
 						'left'   => __( 'Left', 'neve' ),
 					),
-				],
+				),
 				'section'           => $this->section,
-			]
+			)
 		);
 	}
 
@@ -322,14 +322,14 @@ class Social_Icons extends Abstract_Component {
 	 * @return string
 	 */
 	public function sanitize_social_icons_repeater( $value ) {
-		$fields = [
+		$fields = array(
 			'title',
 			'url',
 			'icon',
 			'visibility',
 			'icon_color',
 			'background_color',
-		];
+		);
 		$valid  = $this->sanitize_repeater_json( $value, $fields );
 
 		if ( $valid === false ) {

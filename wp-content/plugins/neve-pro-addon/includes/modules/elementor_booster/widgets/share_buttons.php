@@ -20,60 +20,60 @@ class Share_Buttons extends \Elementor\Widget_Base {
 	 *
 	 * @var array
 	 */
-	public $brands = [
-		'facebook'   => [
+	public $brands = array(
+		'facebook'   => array(
 			'name' => 'Facebook',
 			'icon' => 'facebook',
-		],
-		'twitter'    => [
+		),
+		'twitter'    => array(
 			'name' => 'Twitter',
 			'icon' => 'twitter',
-		],
-		'google'     => [
+		),
+		'google'     => array(
 			'name' => 'Google+',
 			'icon' => 'google',
-		],
-		'tumblr'     => [
+		),
+		'tumblr'     => array(
 			'name' => 'Tumblr',
 			'icon' => 'tumblr',
-		],
-		'email'      => [
+		),
+		'email'      => array(
 			'name' => 'E-Mail',
 			'icon' => 'envelope',
-		],
-		'pinterest'  => [
+		),
+		'pinterest'  => array(
 			'name' => 'Pinterest',
 			'icon' => 'pinterest',
-		],
-		'linkedin'   => [
+		),
+		'linkedin'   => array(
 			'name' => 'LinkedIn',
 			'icon' => 'linkedin',
-		],
-		'reddit'     => [
+		),
+		'reddit'     => array(
 			'name' => 'Reddit',
 			'icon' => 'reddit',
-		],
-		'xing'       => [
+		),
+		'xing'       => array(
 			'name' => 'XING',
 			'icon' => 'xing',
-		],
-		'whatsapp'   => [
+		),
+		'whatsapp'   => array(
 			'name' => 'WhatsApp',
 			'icon' => 'whatsapp',
-		],
-		'hackernews' => [
+		),
+		'hackernews' => array(
 			'name' => 'Hacker News',
 			'icon' => 'yahoo',
-		],
-		'vk'         => [
+		),
+		'vk'         => array(
 			'name' => 'VK',
 			'icon' => 'vk',
-		],
-		'telegram'   => [
+		),
+		'telegram'   => array(
 			'name' => 'Telegram',
 			'icon' => 'telegram',
-		],
-	];
+		),
+	);
 
 	/**
 	 * Widget slug.
@@ -239,121 +239,121 @@ class Share_Buttons extends \Elementor\Widget_Base {
 	protected function _register_controls() {
 		$this->start_controls_section(
 			'section_title',
-			[
+			array(
 				'label' => esc_html__( 'Social Share Buttons', 'neve' ),
-			]
+			)
 		);
 
 		$repeater = new \Elementor\Repeater();
 
 		$repeater->add_control(
 			'brand',
-			[
+			array(
 				'label'   => __( 'Platform', 'neve' ),
 				'type'    => \Elementor\Controls_Manager::SELECT,
 				'options' => $this->__get_social_options(),
 				'default' => 'facebook',
-			]
+			)
 		);
 
 		$this->add_control(
 			'share_buttons',
-			[
+			array(
 				'type'        => \Elementor\Controls_Manager::REPEATER,
 				'fields'      => array_values( $repeater->get_controls() ),
-				'default'     => [
-					[
+				'default'     => array(
+					array(
 						'brand' => 'facebook',
-					],
-					[
+					),
+					array(
 						'brand' => 'google',
-					],
-					[
+					),
+					array(
 						'brand' => 'twitter',
-					],
-					[
+					),
+					array(
 						'brand' => 'linkedin',
-					],
-				],
+					),
+				),
 				'title_field' => '<i class="fa fa-{{{brand}}}"></i> {{{ brand }}}',
-			]
+			)
 		);
 
 		$this->add_control(
 			'show_icon',
-			[
+			array(
 				'label'        => __( 'Icon', 'neve' ),
 				'type'         => \Elementor\Controls_Manager::SWITCHER,
 				'label_on'     => __( 'Show', 'neve' ),
 				'label_off'    => __( 'Hide', 'neve' ),
 				'return_value' => 'yes',
 				'default'      => 'yes',
-			]
+			)
 		);
 
 		$this->add_control(
 			'show_label',
-			[
+			array(
 				'label'        => __( 'Label', 'neve' ),
 				'type'         => \Elementor\Controls_Manager::SWITCHER,
 				'label_on'     => __( 'Show', 'neve' ),
 				'label_off'    => __( 'Hide', 'neve' ),
 				'return_value' => 'yes',
 				'default'      => 'no',
-			]
+			)
 		);
 
 		$this->add_control(
 			'alignment',
-			[
+			array(
 				'label'     => __( 'Alignment', 'neve' ),
 				'type'      => \Elementor\Controls_Manager::CHOOSE,
-				'options'   => [
-					'left'    => [
+				'options'   => array(
+					'left'    => array(
 						'title' => __( 'Left', 'neve' ),
 						'icon'  => 'fa fa-align-left',
-					],
-					'center'  => [
+					),
+					'center'  => array(
 						'title' => __( 'Center', 'neve' ),
 						'icon'  => 'fa fa-align-center',
-					],
-					'right'   => [
+					),
+					'right'   => array(
 						'title' => __( 'Right', 'neve' ),
 						'icon'  => 'fa fa-align-right',
-					],
-					'justify' => [
+					),
+					'justify' => array(
 						'title' => __( 'Justify', 'neve' ),
 						'icon'  => 'fa fa-align-justify',
-					],
-				],
-				'selectors' => [
+					),
+				),
+				'selectors' => array(
 					'{{WRAPPER}}' => 'text-align: {{VALUE}}',
-				],
-			]
+				),
+			)
 		);
 
 		$this->add_responsive_control(
 			'icon_size',
-			[
+			array(
 				'label'     => __( 'Icon Size', 'neve' ),
 				'type'      => \Elementor\Controls_Manager::SLIDER,
-				'default'   => [
+				'default'   => array(
 					'size' => 25,
-				],
-				'range'     => [
-					'px' => [
+				),
+				'range'     => array(
+					'px' => array(
 						'min' => 15,
 						'max' => 60,
-					],
-				],
-				'selectors' => [
+					),
+				),
+				'selectors' => array(
 					'{{WRAPPER}} .eaw-btn i'          => 'font-size: {{SIZE}}{{UNIT}}; line-height: {{SIZE}}{{UNIT}}; width: {{SIZE}}{{UNIT}}',
 					'{{WRAPPER}} .eaw-btn .eaw-label' => 'line-height: {{SIZE}}{{UNIT}};',
-				],
-				'condition' => [
+				),
+				'condition' => array(
 					'show_icon' => 'yes',
-				],
-			]
+				),
+			)
 		);
 
 		$this->end_controls_section();
@@ -365,7 +365,7 @@ class Share_Buttons extends \Elementor\Widget_Base {
 	 * @return array
 	 */
 	public function __get_social_options() {
-		$options = [];
+		$options = array();
 		foreach ( $this->brands as $id => $brand ) {
 			$options[ $id ] = $brand['name'];
 		}

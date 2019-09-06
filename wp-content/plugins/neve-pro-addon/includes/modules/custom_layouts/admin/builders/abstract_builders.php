@@ -263,10 +263,10 @@ abstract class Abstract_Builders {
 			foreach ( $conditions as $condition ) {
 				$individual_rules[ $index ][] = $this->evaluate_condition( $condition );
 			}
-			$evaluated_groups[ $index ] = ! in_array( false, $individual_rules[ $index ] );
+			$evaluated_groups[ $index ] = ! in_array( false, $individual_rules[ $index ], true );
 		}
 
-		return in_array( true, $evaluated_groups );
+		return in_array( true, $evaluated_groups, true );
 	}
 
 	/**
@@ -274,24 +274,24 @@ abstract class Abstract_Builders {
 	 */
 	private function setup_static_rules() {
 		$this->static_rules = array(
-			'page_type'   => [
+			'page_type'   => array(
 				'front_page' => get_option( 'show_on_front' ) === 'page' && is_front_page(),
 				'not_found'  => is_404(),
 				'posts_page' => is_home(),
-			],
-			'user_status' => [
+			),
+			'user_status' => array(
 				'logged_in'  => is_user_logged_in(),
 				'logged_out' => ! is_user_logged_in(),
-			],
+			),
 		);
 
-		$this->static_rules['archive_type'] = [
+		$this->static_rules['archive_type'] = array(
 			'date'   => is_date(),
 			'author' => is_author(),
 			'search' => is_search(),
-		];
+		);
 
-		$post_types = get_post_types( [ 'public' => true ] );
+		$post_types = get_post_types( array( 'public' => true ) );
 
 		foreach ( $post_types as $post_type ) {
 			if ( $post_type === 'post' ) {
@@ -371,7 +371,7 @@ abstract class Abstract_Builders {
 				break;
 			case 'user_role':
 				$user      = wp_get_current_user();
-				$evaluated = in_array( $condition['end'], $user->roles );
+				$evaluated = in_array( $condition['end'], $user->roles, true );
 				break;
 		}
 		if ( $condition['condition'] === '===' ) {

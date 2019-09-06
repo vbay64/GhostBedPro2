@@ -5,7 +5,7 @@ function run() {
 }
 
 window.addEventListener(
-    'DOMContentLoaded',
+    'load',
     function () {
         run();
     }

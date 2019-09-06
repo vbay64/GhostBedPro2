@@ -153,7 +153,7 @@ class Single_Product extends Base_Customizer {
 		}
 
 		foreach ( $decoded as $val ) {
-			if ( ! in_array( $val, $allowed ) ) {
+			if ( ! in_array( $val, $allowed, true ) ) {
 				return json_encode( $allowed );
 			}
 		}
@@ -199,7 +199,7 @@ class Single_Product extends Base_Customizer {
 	 */
 	public function sanitize_gallery_layout( $value ) {
 		$allowed_values = array( 'normal', 'left' );
-		if ( ! in_array( $value, $allowed_values ) ) {
+		if ( ! in_array( $value, $allowed_values, true ) ) {
 			return 'normal';
 		}
 

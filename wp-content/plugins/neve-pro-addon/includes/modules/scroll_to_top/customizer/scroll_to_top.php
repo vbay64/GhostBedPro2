@@ -260,7 +260,7 @@ class Scroll_To_Top extends Base_Customizer {
 	 */
 	public function sanitize_scroll_to_top_side( $value ) {
 		$allowed_values = array( 'left', 'right' );
-		if ( ! in_array( $value, $allowed_values ) ) {
+		if ( ! in_array( $value, $allowed_values, true ) ) {
 			return 'right';
 		}
 

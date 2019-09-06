@@ -156,7 +156,7 @@ class Rest_Server {
 		$value_keys = array_keys( $value );
 		$key_values = array( 'enabled', 'disabled' );
 		foreach ( $value_keys as $key ) {
-			if ( ! array_key_exists( $key, $default ) || ! in_array( $value[ $key ], $key_values ) ) {
+			if ( ! array_key_exists( $key, $default ) || ! in_array( $value[ $key ], $key_values, true ) ) {
 				return false;
 			}
 		}

@@ -11,7 +11,6 @@
 
 namespace Neve_Pro\Modules\Header_Footer_Grid\Components;
 
-use function HFG\component_setting;
 use HFG\Core\Components\Abstract_Component;
 use HFG\Core\Settings\Manager as SettingsManager;
 use HFG\Main;
@@ -32,7 +31,7 @@ class Yoast_Breadcrumbs extends Abstract_Component {
 	 *
 	 * @var array
 	 */
-	private $allowed_html_tags = [
+	private $allowed_html_tags = array(
 		'div'   => 'div',
 		'span'  => 'span',
 		'small' => 'small',
@@ -43,7 +42,7 @@ class Yoast_Breadcrumbs extends Abstract_Component {
 		'h4'    => 'h4',
 		'h5'    => 'h5',
 		'h6'    => 'h6',
-	];
+	);
 
 	/**
 	 * Breadcrumbs constructor.
@@ -66,25 +65,25 @@ class Yoast_Breadcrumbs extends Abstract_Component {
 	 */
 	public function add_settings() {
 		SettingsManager::get_instance()->add(
-			[
+			array(
 				'id'                => self::HTML_TAG,
 				'group'             => self::COMPONENT_ID,
 				'tab'               => SettingsManager::TAB_GENERAL,
 				'transport'         => 'post' . self::COMPONENT_ID,
-				'sanitize_callback' => [ $this, 'sanitize_breadcrumb_tag' ],
+				'sanitize_callback' => array( $this, 'sanitize_breadcrumb_tag' ),
 				'label'             => __( 'HTML Tag', 'neve' ),
 				'type'              => '\Neve\Customizer\Controls\Range',
 				'default'           => 'small',
-				'options'           => [
+				'options'           => array(
 					'type'    => 'select',
 					'choices' => $this->allowed_html_tags,
-				],
+				),
 				'section'           => $this->section,
-			]
+			)
 		);
 
 		SettingsManager::get_instance()->add(
-			[
+			array(
 				'id'                => self::LINK_COLOR,
 				'group'             => self::COMPONENT_ID,
 				'tab'               => SettingsManager::TAB_STYLE,
@@ -93,11 +92,11 @@ class Yoast_Breadcrumbs extends Abstract_Component {
 				'label'             => __( 'Links Color', 'neve' ),
 				'type'              => '\WP_Customize_Color_Control',
 				'section'           => $this->section,
-			]
+			)
 		);
 
 		SettingsManager::get_instance()->add(
-			[
+			array(
 				'id'                => self::LINK_HOVER_COLOR,
 				'group'             => self::COMPONENT_ID,
 				'tab'               => SettingsManager::TAB_STYLE,
@@ -106,7 +105,7 @@ class Yoast_Breadcrumbs extends Abstract_Component {
 				'label'             => __( 'Links Hover Color', 'neve' ),
 				'type'              => '\WP_Customize_Color_Control',
 				'section'           => $this->section,
-			]
+			)
 		);
 	}
 
@@ -137,15 +136,15 @@ class Yoast_Breadcrumbs extends Abstract_Component {
 	public function add_style( array $css_array = array() ) {
 		$this->default_selector = '.builder-item--' . $this->get_id() . ' .nv--yoast-breadcrumb';
 
-		$color       = component_setting( self::LINK_COLOR, null, $this->id );
-		$hover_color = component_setting( self::LINK_HOVER_COLOR, null, $this->id );
+		$color       = \HFG\component_setting( self::LINK_COLOR, null, $this->id );
+		$hover_color = \HFG\component_setting( self::LINK_HOVER_COLOR, null, $this->id );
 
 		if ( ! empty( $color ) ) {
-			$css_array['.builder-item--yoast_breadcrumbs .nv--yoast-breadcrumb a'] = [ 'color' => sanitize_hex_color( $color ) ];
+			$css_array['.builder-item--yoast_breadcrumbs .nv--yoast-breadcrumb a'] = array( 'color' => sanitize_hex_color( $color ) );
 		}
 
 		if ( ! empty( $hover_color ) ) {
-			$css_array['.builder-item--yoast_breadcrumbs .nv--yoast-breadcrumb a:hover'] = [ 'color' => sanitize_hex_color( $hover_color ) ];
+			$css_array['.builder-item--yoast_breadcrumbs .nv--yoast-breadcrumb a:hover'] = array( 'color' => sanitize_hex_color( $hover_color ) );
 		}
 
 		return parent::add_style( $css_array );
@@ -158,6 +157,7 @@ class Yoast_Breadcrumbs extends Abstract_Component {
 	 * @access  public
 	 */
 	public function render_component() {
+		add_filter( 'neve_show_breadcrumbs', '__return_false' );
 		Main::get_instance()->load( 'component-yoast-breadcrumbs' );
 	}
 

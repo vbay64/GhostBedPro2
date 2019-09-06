@@ -1,14 +1,14 @@
-/* global elementorFrontend, Typed */
+/* global elementorModules, Typed */
 (function ( $, window ) {
 
 	$( window ).on(
 		'elementor/frontend/init', function () {
 
-			var TypedHeadlineHandler = elementorFrontend.Module.extend(
+			var TypedHeadlineHandler = elementorModules.frontend.handlers.Base.extend(
 				{
 
 					onInit: function () {
-						elementorFrontend.Module.prototype.onInit.apply( this, arguments );
+						elementorModules.frontend.handlers.Base.prototype.onInit.apply( this, arguments );
 
 						var settings = this.getElementSettings();
 						if ( typeof settings === 'undefined' ) {

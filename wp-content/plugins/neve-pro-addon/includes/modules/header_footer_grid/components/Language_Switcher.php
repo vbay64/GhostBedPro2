@@ -75,11 +75,11 @@ class Language_Switcher extends Abstract_Component {
 	 * @return bool
 	 */
 	public function is_active() {
-		$plugins = [
+		$plugins = array(
 			'wpml'           => defined( 'ICL_SITEPRESS_VERSION' ),
 			'translatepress' => defined( 'TRP_PLUGIN_VERSION' ),
 			'polylang'       => defined( 'POLYLANG_VERSION' ),
-		];
+		);
 		foreach ( $plugins as $plugin_status ) {
 			if ( $plugin_status === true ) {
 				return true;
