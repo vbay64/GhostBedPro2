@@ -94,13 +94,18 @@ label {
   text-align: center;
   background: #fff; }
 
+  .white-bar li {
+      list-style: none;
+      line-height: 1;
+  }
+
 .white-bar .item {
   display: inline;
   color: $gb-black;
   padding: 0px 9px;
   font-weight: 600; }
 
-.item .item-num {
+.white-bar li a {
   font-size: 28px;
   line-height: 1.1;
   color: #77bc1f; }
@@ -630,6 +635,10 @@ div#lb-Fourthsection h2 {
 
 @media (max-width: 768px) {
   .white-bar .item {height: 230px !important;}
+  #d-bros .top p {
+    font-size: 30px;
+    line-height: 1 !important;
+}
     #d-bros {
   .lcd-cr h2,
   .lcd-cr h2 span {
