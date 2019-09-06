@@ -93,7 +93,7 @@ function wpdocs_dequeue_script() {
         wp_dequeue_style( 'contact-form-7' );
        }
 	   if ( is_front_page() ) {
-                 wp_dequeue_style( 'angelleye-express-checkout-css' );
+         wp_dequeue_style( 'angelleye-express-checkout-css' );
 				 wp_dequeue_style( 'wp-block-library' );
 				 wp_dequeue_style( 'wc-block-style' );
 				 wp_dequeue_style( 'woocommerce-layout' );
@@ -103,7 +103,12 @@ function wpdocs_dequeue_script() {
 				 wp_dequeue_style( 'angelleye-express-checkout-css' );
 				 wp_dequeue_style( 'angelleye-express-checkout-css' );
 				 wp_dequeue_style( 'heateor_sss_frontend_css' );
-         		 wp_dequeue_style( 'heateor_sss_sharing_default_svg' );
+         wp_dequeue_style( 'heateor_sss_sharing_default_svg' );
+				 wp_dequeue_style( 'wc-bundle-style' );
+
+
+				 wp_dequeue_script( 'zibby_config' );
+				 wp_dequeue_script( 'zibby_js' );
 				 wp_dequeue_script( 'heateor_sss_sharing_js' );
 				 wp_dequeue_script( 'woocommerce' );
 				 wp_dequeue_script( 'angelleye_frontend' );

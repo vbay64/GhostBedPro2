@@ -45,7 +45,7 @@ get_header();
 		            </div>
 		        </div>
 		        <picture>
-		            <source srcset="/dist/images/Awards2019.png" type="image/webp">
+		            <source srcset="/dist/images/Awards2019.webp" type="image/webp">
 		            <source srcset="/dist/images/Awards2019.png" type="image/png">
 		            <img src="/dist/images/Awards2019.png">
 		        </picture>
@@ -565,9 +565,9 @@ get_header();
 		            <div class="col-md-6 col-sm-12">
 		                <figure>
 		                    <picture>
-		                        <source srcset="/dist/images/gb_team_update.webp" type="image/webp">
-		                        <source srcset="/dist/images/gb_team_update.jpg" type="image/jpg">
-		                        <img style="border-radius: 17px;" src="/dist/images/gb_team_update.jpg">
+		                        <source srcset="/dist/images/gb_team_update-768x350.webp" type="image/webp">
+		                        <source srcset="/dist/images/gb_team_update-768x350.jpg" type="image/jpg">
+		                        <img style="border-radius: 17px;" src="/dist/images/gb_team_update-768x350.jpg">
 		                    </picture>
 		                    <figcaption style="color:#333;font-size:22px;padding-top:10px;" class="figure-caption">GhostBed Team
 		                    </figcaption>
