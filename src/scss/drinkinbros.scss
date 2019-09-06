@@ -106,7 +106,7 @@ label {
   color: #77bc1f; }
 
 .top {
-  background: linear-gradient(to bottom, rgba(255, 255, 255, 0.16), #272727), url("https://www.ghostbed.com/wp-content/uploads/2017/05/newdb.png");
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0.16), #272727), url("/dist/images/newdb.webp");
   height: auto;
   width: 100%;
   background-position: 51% 47%;
@@ -629,6 +629,7 @@ div#lb-Fourthsection h2 {
     font-size: 40px; } } }
 
 @media (max-width: 768px) {
+  .white-bar .item {height: 230px !important;}
     #d-bros {
   .lcd-cr h2,
   .lcd-cr h2 span {
