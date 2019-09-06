@@ -284,7 +284,7 @@ if ( wc_tax_enabled() ) {
 				if ( wc_tax_enabled() ) {
 					// If taxes are enabled, using this refund amount can cause issues due to taxes not being refunded also.
 					// The refunds should be added to the line items, not the order as a whole.
-					echo 'readonly';
+					echo '';
 				}
 				?>
 				/>
