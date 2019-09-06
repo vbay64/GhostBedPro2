@@ -18,7 +18,7 @@ wp-content/cache/*
 wp-content/cache/supercache/*
 wp-content/themes/neve-child-master/header.php
 wp-content/themes/neve-child-master/footer.php
-
+wp-content/themes/neve-child-master/woocommerce/checkout/thankyou.php
 # wpengine specific
 .smushit-status
 .gitattributes
