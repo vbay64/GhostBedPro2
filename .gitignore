@@ -16,6 +16,8 @@ wp-content/advanced-cache.php
 wp-content/wp-cache-config.php
 wp-content/cache/*
 wp-content/cache/supercache/*
+wp-content/themes/neve-child-master/header.php
+wp-content/themes/neve-child-master/footer.php
 
 # wpengine specific
 .smushit-status
