@@ -1228,3 +1228,35 @@ function getBilling ($order) {
 		/************************************************************************************************
 		End for above
 		*********************************************************************************************** */
+
+		/* start zibby waterfall version 1 */
+
+function payment_gateway_waterfall_manager( $available_gateways ) {
+
+	if ( is_admin() ) return $available_gateways;
+
+	global $woocommerce;
+
+	$url = 'http://' . $_SERVER['SERVER_NAME'] . $_SERVER['REQUEST_URI'];
+	if ( is_checkout() && !is_admin() )
+	{
+		if ( (strpos($url,'&zibby') !== false) && $woocommerce->customer ) {
+			$default_payment_gateway_id = 'zibby'; // select credit card as preselected option
+			WC()->session->set('chosen_payment_method', $default_payment_gateway_id);
+		}
+		else if (strpos($url,'?cancel_order=true') !== false) {
+			$default_payment_gateway_id = 'authorize_net_aim'; // select credit card as preselected option
+			WC()->session->set('chosen_payment_method', $default_payment_gateway_id);
+		}
+		else {
+			$default_payment_gateway_id = 'authorize_net_aim'; // select credit card as preselected option
+			WC()->session->set('chosen_payment_method', $default_payment_gateway_id);
+		}
+	}
+
+	return $available_gateways;
+}
+
+add_filter( 'woocommerce_available_payment_gateways', 'payment_gateway_waterfall_manager' );
+
+/* end zibby waterfall version 1 */
