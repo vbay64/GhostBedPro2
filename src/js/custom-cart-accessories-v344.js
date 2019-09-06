@@ -7,7 +7,6 @@ var m = new Bed(1) ;
 var currentID = '';
 var totalPrice = 0 ;
 
-
 function updateCart (){
     $(".cartcontents").load(window.location.href + " .cartcontents", function() {
        $(this).children(':first').unwrap();
@@ -79,7 +78,7 @@ function generateLinksRemote(obj){
 }*/
 
 //for the shirts
-$("form#shirts-section, form#shirts-section .custom-radios").on("click", function(){
+$("form#shirts-section, form#shirts-section .custom-radios").on("click ready", function(){
     var shirtType = '' ;
     var shirtSize = '';
     var nprice = '';
