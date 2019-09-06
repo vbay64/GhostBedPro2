@@ -634,9 +634,8 @@ div#lb-Fourthsection h2 {
     font-size: 40px; } } }
 
 @media (max-width: 768px) {
-  .white-bar .item {height: 230px !important;}
   #d-bros .top p {
-    font-size: 30px;
+    font-size: 30px !important;
     line-height: 1 !important;
 }
     #d-bros {
