@@ -45,8 +45,10 @@ function woe_change_filename_ext() {
 function woe_show_summary_report( ext ) {
 	if ( woe_is_flat_format( ext ) ) {
 		jQuery( '#summary_report_by_products' ).show();
+		jQuery( '#summary_report_by_customers' ).show();
 	} else {
 		jQuery( '#summary_report_by_products' ).hide();
+		jQuery( '#summary_report_by_customers' ).hide();
 		jQuery( '#summary_setup_fields' ).hide();
 		jQuery( '#summary_report_by_products_checkbox' ).prop( 'checked', false ).trigger( 'change' );
 	}
@@ -224,7 +226,7 @@ jQuery( document ).ready( function ( $ ) {
 
 	woe_show_summary_report( output_format );
 
-	if ( ! summary_mode ) {
+	if ( ! summary_mode_by_products ) {
 		jQuery( '#summary_setup_fields' ).hide();
 	}
 

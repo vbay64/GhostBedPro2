@@ -102,38 +102,42 @@ function woe_waiting_dialog() {
 
 	jQuery( "#background" ).addClass( "loading" );
 
-	jQuery( '#wpbody-content' ).keydown( function ( event ) {
-		if ( event.keyCode == 27 ) {
-			if ( ! window.cancelling ) {
-				event.preventDefault();
-				window.cancelling = true;
+	jQuery( document ).on ('keydown', stop_export );
+}
 
-				jQuery.ajax( {
-					type: "post",
-					data: {
-						action: 'order_exporter',
-						method: 'cancel_export',
-						file_id: window.file_id,
-					},
-					cache: false,
-					url: ajaxurl,
-					dataType: "json",
-					error: function ( xhr, status, error ) {
-						alert( xhr.responseText );
-						woe_export_progress( 100, jQuery( '#progressBar' ) );
-					},
-					success: function ( response ) {
-						woe_export_progress( 100, jQuery( '#progressBar' ) );
-					}
-				} );
+function stop_export(event) {
+    if ( event.keyCode == 27 ) {
+        if ( ! window.cancelling ) {
+            event.preventDefault();
+            window.cancelling = true;
 
-				window.count = 0;
-				window.file_id = '';
-				jQuery( '#wpbody-content' ).off( 'keydown' );
-			}
-			return false;
-		}
-	} );
+            jQuery.ajax( {
+                type: "post",
+                data: {
+                    action: 'order_exporter',
+                    method: 'cancel_export',
+                    file_id: window.file_id,
+                    woe_nonce: settings_form.woe_nonce,
+                    tab: settings_form.woe_active_tab,
+                },
+                cache: false,
+                url: ajaxurl,
+                dataType: "json",
+                error: function ( xhr, status, error ) {
+                    alert( xhr.responseText );
+                    woe_export_progress( 100, jQuery( '#progressBar' ) );
+                },
+                success: function ( response ) {
+                    woe_export_progress( 100, jQuery( '#progressBar' ) );
+                }
+            } );
+
+            window.count = 0;
+            window.file_id = '';
+            jQuery( document ).off( 'keydown', stop_export );
+        }
+        return false;
+    }
 }
 
 function woe_export_progress( percent, $element ) {

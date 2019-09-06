@@ -7,7 +7,7 @@
  * Plugin Name:       Sassy Social Share
  * Plugin URI:        https://www.heateor.com
  * Description:       Slickest, Simplest and Optimized Share buttons. Facebook, Twitter, Reddit, Pinterest, WhatsApp and over 100 more
- * Version:           3.2.27
+ * Version:           3.2.28
  * Author:            Team Heateor
  * Author URI:        https://www.heateor.com
  * Text Domain:       sassy-social-share
@@ -21,7 +21,7 @@ if ( ! defined( 'WPINC' ) ) {
 	die;
 }
 
-define( 'HEATEOR_SSS_VERSION', '3.2.27' );
+define( 'HEATEOR_SSS_VERSION', '3.2.28' );
 define( 'HEATEOR_SSS_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 
 // plugin core class object
@@ -188,7 +188,7 @@ add_action( 'wpmu_new_blog', 'heateor_sss_new_subsite_default_options', 10, 6 );
 require plugin_dir_path( __FILE__ ) . 'includes/class-sassy-social-share.php';
 
 /**
- * Begins execution of the plugin.
+ * Begins execution of the plugin
  *
  * @since    1.0.0
  */

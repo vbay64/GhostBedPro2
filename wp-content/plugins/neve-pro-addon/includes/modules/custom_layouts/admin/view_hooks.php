@@ -40,8 +40,8 @@ class View_Hooks {
 		}
 		$title = __( 'Show Hooks', 'neve' );
 
-		$href = add_query_arg( 'neve_preview_hook', '1' );
-		if ( isset( $_GET['neve_preview_hook'] ) && 1 == $_GET['neve_preview_hook'] ) {
+		$href = add_query_arg( 'neve_preview_hook', 'show' );
+		if ( isset( $_GET['neve_preview_hook'] ) && 'show' === $_GET['neve_preview_hook'] ) {
 			$title = __( 'Hide Hooks', 'neve' );
 			$href  = remove_query_arg( 'neve_preview_hook' );
 		}
@@ -60,7 +60,7 @@ class View_Hooks {
 	 * Render hook placeholder.
 	 */
 	public function render_hook_placeholder() {
-		if ( ! isset( $_GET['neve_preview_hook'] ) || '1' !== $_GET['neve_preview_hook'] ) {
+		if ( ! isset( $_GET['neve_preview_hook'] ) || 'show' !== $_GET['neve_preview_hook'] ) {
 			return;
 		}
 		$hooks = neve_hooks();

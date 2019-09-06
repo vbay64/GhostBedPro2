@@ -123,6 +123,7 @@ class Module extends Abstract_Module {
 
 		global $wp_query;
 		$url = wc_get_endpoint_url( 'nv-wish-list', '', get_permalink( get_option( 'woocommerce_myaccount_page_id' ) ) );
+
 		wp_localize_script(
 			'neve-pro-addon-woo-booster',
 			'neveWooBooster',
@@ -134,9 +135,11 @@ class Module extends Abstract_Module {
 				'galleryLayout'            => $this->get_gallery_layout(),
 				'infiniteProductsEndpoint' => rest_url( NEVE_PRO_REST_NAMESPACE . '/products/page/' ),
 				'modalContentEndpoint'     => rest_url( NEVE_PRO_REST_NAMESPACE . '/products/post/' ),
-				'wishListEndpoint'         => rest_url( NEVE_PRO_REST_NAMESPACE . '/wishlist/' ),
+				'wishListUpdateEndpoint'   => rest_url( NEVE_PRO_REST_NAMESPACE . '/update_wishlist/' ),
+				'userWishlist'             => get_user_meta( get_current_user_id(), 'wish_list_products', true ),
 				'infiniteScrollQuery'      => json_encode( $wp_query->query ),
 				'nonce'                    => wp_create_nonce( 'wp_rest' ),
+				'loggedIn'                 => is_user_logged_in(),
 				'i18n'                     => apply_filters(
 					'neve_wishlist_strings',
 					array(

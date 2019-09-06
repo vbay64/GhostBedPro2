@@ -92,7 +92,7 @@ trait Core {
 	 */
 	public function get_post_at( $location, $hook_name = '' ) {
 		$options = array( 'header', 'footer', 'hooks' );
-		if ( ! in_array( $location, $options ) ) {
+		if ( ! in_array( $location, $options, true ) ) {
 			return false;
 		}
 		$args = array(
@@ -161,7 +161,7 @@ trait Core {
 		}
 
 		foreach ( $this->tier_map as $tier_id => $price_ids_array ) {
-			if ( in_array( $status->price_id, $price_ids_array ) ) {
+			if ( in_array( $status->price_id, $price_ids_array, true ) ) {
 				return (int) $tier_id;
 			}
 		}

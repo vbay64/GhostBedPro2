@@ -41,7 +41,7 @@ class Injector {
 		}
 		$style_classes[] = '\\Neve_Pro\\Views\\Inline\\Colors';
 
-		$additional = [];
+		$additional = array();
 		$settings   = new Settings();
 
 		if ( $settings->is_module_active( 'woocommerce_booster' ) && class_exists( 'WooCommerce' ) ) {

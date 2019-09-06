@@ -86,39 +86,39 @@ class Sticky_Header extends Base_Customizer {
 	public function hook_into_hfg_row_settings( SettingsManager $settings_manager, $row_setting_id = '', $row_id = '', $builder_id = '' ) {
 		if ( $builder_id === 'header' && $row_id !== 'sidebar' ) {
 			$settings_manager->add(
-				[
+				array(
 					'id'                => 'sticky',
 					'group'             => $row_setting_id,
 					'tab'               => $settings_manager::TAB_LAYOUT,
 					'section'           => $row_setting_id,
 					'label'             => __( 'Stick to top', 'neve' ),
 					'type'              => '\Neve\Customizer\Controls\Checkbox',
-					'options'           => [
+					'options'           => array(
 						'type'     => 'checkbox-toggle',
 						'priority' => 1,
-					],
+					),
 					'transport'         => 'post' . $row_setting_id,
 					'sanitize_callback' => 'neve_sanitize_checkbox',
 					'default'           => false,
-				]
+				)
 			);
 
 			$settings_manager->add(
-				[
+				array(
 					'id'                => 'sticky_on_scroll',
 					'group'             => $row_setting_id,
 					'tab'               => $settings_manager::TAB_LAYOUT,
 					'section'           => $row_setting_id,
 					'label'             => __( 'Show only on scroll', 'neve' ),
 					'type'              => '\Neve\Customizer\Controls\Checkbox',
-					'options'           => [
+					'options'           => array(
 						'type'     => 'checkbox-toggle',
 						'priority' => 2,
-					],
+					),
 					'transport'         => 'post' . $row_setting_id,
 					'sanitize_callback' => 'neve_sanitize_checkbox',
 					'default'           => false,
-				]
+				)
 			);
 
 			$this->sticky_rows[ $row_setting_id . '_sticky' ] = $row_setting_id . '_sticky_on_scroll';

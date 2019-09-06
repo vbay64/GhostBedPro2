@@ -33,9 +33,9 @@ class Page_Header extends Abstract_Builder {
 	 */
 	public function init() {
 		$this->set_property( 'title', __( 'Page Header', 'neve' ) );
-		$this->devices = [
+		$this->devices = array(
 			'desktop' => __( 'Page', 'neve' ),
-		];
+		);
 		add_filter( 'hfg_template_locations', array( $this, 'register_template_location' ) );
 		add_action( 'neve_after_header_hook', array( $this, 'render_on_neve_page_header' ), 1, 1 );
 		add_action( 'customize_preview_init', array( $this, 'page_header_customize_preview_init' ) );
@@ -87,7 +87,7 @@ class Page_Header extends Abstract_Builder {
 	 * @access  public
 	 */
 	public function render_on_neve_page_header() {
-		if ( ( ( is_archive() || is_author() || is_category() || is_home() || is_single() || is_tag() ) && 'post' == get_post_type() ) || is_archive() || ( is_page() && ! is_front_page() ) ) {
+		if ( ( ( is_archive() || is_author() || is_category() || is_home() || is_single() || is_tag() ) && 'post' === get_post_type() ) || is_archive() || ( is_page() && ! is_front_page() ) ) {
 			do_action( 'hfg_' . self::BUILDER_NAME . '_render' );
 		}
 	}
@@ -145,9 +145,9 @@ class Page_Header extends Abstract_Builder {
 	 * @return array
 	 */
 	protected function get_rows() {
-		return [
+		return array(
 			'top'    => __( 'Page Header Top', 'neve' ),
 			'bottom' => __( 'Page Header Bottom', 'neve' ),
-		];
+		);
 	}
 }

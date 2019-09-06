@@ -113,4 +113,31 @@ trait WC_Order_Export_Admin_Tab_Abstract_Ajax_Filters {
 		echo json_encode( WC_Order_Export_Data_Extractor_UI::get_order_item_meta_key_values( $_POST['meta_key'] ) );
 	}
 
+	public function ajax_get_used_order_fee_items() {
+
+		$ret = WC_Order_Export_Data_Extractor::get_order_fee_items();
+
+		$ret = array_map(function ($v) { return 'FEE_' . $v; }, $ret);
+
+		echo json_encode( $ret );
+	}
+
+	public function ajax_get_used_order_shipping_items() {
+
+		$ret = WC_Order_Export_Data_Extractor::get_order_shipping_items();
+
+		$ret = array_map(function ($v) { return 'SHIPPING_' . $v; }, $ret);
+
+		echo json_encode( $ret );
+	}
+
+	public function ajax_get_used_order_tax_items() {
+
+		$ret = WC_Order_Export_Data_Extractor::get_order_tax_items();
+
+		$ret = array_map(function ($v) { return 'TAX_' . $v; }, $ret);
+
+		echo json_encode( $ret );
+	}
+
 }

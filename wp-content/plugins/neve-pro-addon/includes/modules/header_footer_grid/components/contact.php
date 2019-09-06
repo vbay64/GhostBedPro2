@@ -32,26 +32,26 @@ class Contact extends Abstract_Component {
 	 * @access  private
 	 * @var array
 	 */
-	private $repeater_default = [
-		[
+	private $repeater_default = array(
+		array(
 			'title'      => 'email@example.com',
 			'icon'       => 'envelope',
 			'item_type'  => 'email',
 			'visibility' => 'yes',
-		],
-		[
+		),
+		array(
 			'title'      => '202-555-0191',
 			'icon'       => 'phone',
 			'item_type'  => 'phone',
 			'visibility' => 'yes',
-		],
-		[
+		),
+		array(
 			'title'      => '499 Pirate Island Plaza',
 			'icon'       => 'map-marker',
 			'item_type'  => 'text',
 			'visibility' => 'yes',
-		],
-	];
+		),
+	);
 
 	/**
 	 * Button constructor.
@@ -74,7 +74,7 @@ class Contact extends Abstract_Component {
 	 */
 	public function add_settings() {
 		SettingsManager::get_instance()->add(
-			[
+			array(
 				'id'                => self::REPEATER_ID,
 				'group'             => self::COMPONENT_ID,
 				'tab'               => SettingsManager::TAB_GENERAL,
@@ -83,54 +83,54 @@ class Contact extends Abstract_Component {
 				'default'           => json_encode( $this->repeater_default ),
 				'label'             => __( 'Content', 'neve' ),
 				'type'              => 'Neve_Pro\Customizer\Controls\Repeater',
-				'options'           => [
+				'options'           => array(
 					'type'   => 'neve-repeater',
-					'fields' => [
-						'title'     => [
+					'fields' => array(
+						'title'     => array(
 							'type'  => 'text',
 							'label' => __( 'Text', 'neve' ),
-						],
-						'icon'      => [
+						),
+						'icon'      => array(
 							'type'  => 'icon',
 							'label' => __( 'Icon', 'neve' ),
-						],
-						'item_type' => [
+						),
+						'item_type' => array(
 							'type'    => 'select',
 							'label'   => __( 'Type', 'neve' ),
-							'choices' => [
+							'choices' => array(
 								'text'  => __( 'Text', 'neve' ),
 								'email' => __( 'Email', 'neve' ),
 								'phone' => __( 'Phone', 'neve' ),
-							],
-						],
-					],
-				],
+							),
+						),
+					),
+				),
 				'section'           => $this->section,
-			]
+			)
 		);
 
 		SettingsManager::get_instance()->add(
-			[
+			array(
 				'id'                => self::ICON_POSITION,
 				'group'             => self::COMPONENT_ID,
 				'tab'               => SettingsManager::TAB_STYLE,
 				'transport'         => 'post' . self::COMPONENT_ID,
-				'sanitize_callback' => [ $this, 'sanitize_icon_position' ],
+				'sanitize_callback' => array( $this, 'sanitize_icon_position' ),
 				'default'           => 'left',
 				'label'             => __( 'Icon Position', 'neve' ),
 				'type'              => 'select',
-				'options'           => [
-					'choices' => [
+				'options'           => array(
+					'choices' => array(
 						'left'  => __( 'Left', 'neve' ),
 						'right' => __( 'Right', 'neve' ),
-					],
-				],
+					),
+				),
 				'section'           => $this->section,
-			]
+			)
 		);
 
 		SettingsManager::get_instance()->add(
-			[
+			array(
 				'id'                => self::ITEM_SPACING,
 				'group'             => self::COMPONENT_ID,
 				'tab'               => SettingsManager::TAB_STYLE,
@@ -139,18 +139,18 @@ class Contact extends Abstract_Component {
 				'default'           => 10,
 				'label'             => __( 'Item Spacing (px)', 'neve' ),
 				'type'              => '\Neve\Customizer\Controls\Range',
-				'options'           => [
+				'options'           => array(
 					'type'        => 'range-value',
 					'media_query' => false,
-					'input_attr'  => [
+					'input_attr'  => array(
 						'step'    => 1,
 						'min'     => 0,
 						'max'     => 50,
 						'default' => 10,
-					],
-				],
+					),
+				),
 				'section'           => $this->section,
-			]
+			)
 		);
 	}
 
@@ -191,7 +191,7 @@ class Contact extends Abstract_Component {
 	 * @return string
 	 */
 	public function sanitize_icon_position( $value ) {
-		if ( ! in_array( $value, [ 'left', 'right' ] ) ) {
+		if ( ! in_array( $value, array( 'left', 'right' ), true ) ) {
 			return 'left';
 		}
 

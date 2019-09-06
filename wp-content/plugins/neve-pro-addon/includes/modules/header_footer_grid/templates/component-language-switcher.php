@@ -10,11 +10,11 @@
 
 namespace Neve_Pro\Modules\Header_Footer_Grid\Templates;
 
-$plugins = [
+$plugins = array(
 	'wpml'           => defined( 'ICL_SITEPRESS_VERSION' ),
 	'translatepress' => defined( 'TRP_PLUGIN_VERSION' ),
 	'polylang'       => defined( 'POLYLANG_VERSION' ),
-];
+);
 $plugin  = null;
 foreach ( $plugins as $key => $status ) {
 	if ( $status !== true ) {

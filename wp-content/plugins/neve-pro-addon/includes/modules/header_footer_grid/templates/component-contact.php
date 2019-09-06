@@ -9,13 +9,11 @@
  */
 
 namespace Neve_Pro\Modules\Header_Footer_Grid\Templates;
-
-use function HFG\component_setting;
 use Neve_Pro\Modules\Header_Footer_Grid\Components\Icons;
 use Neve_Pro\Modules\Header_Footer_Grid\Components\Contact as Contact;
 
-$content       = json_decode( component_setting( Contact::REPEATER_ID ), true );
-$icon_position = component_setting( Contact::ICON_POSITION, 'left' );
+$content       = json_decode( \HFG\component_setting( Contact::REPEATER_ID ), true );
+$icon_position = \HFG\component_setting( Contact::ICON_POSITION, 'left' );
 ?>
 <div class="component-wrap">
 	<ul class="nv-contact-list <?php echo esc_attr( $icon_position ); ?>">

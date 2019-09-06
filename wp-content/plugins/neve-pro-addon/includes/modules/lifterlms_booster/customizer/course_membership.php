@@ -368,7 +368,7 @@ class Course_Membership extends Base_Customizer {
 	 */
 	public function sanitize_pagination_type( $value ) {
 		$allowed_values = array( 'number', 'infinite' );
-		if ( ! in_array( $value, $allowed_values ) ) {
+		if ( ! in_array( $value, $allowed_values, true ) ) {
 			return 'number';
 		}
 
@@ -384,7 +384,7 @@ class Course_Membership extends Base_Customizer {
 	 */
 	public function sanitize_card_layout( $value ) {
 		$allowed_values = array( 'list', 'grid' );
-		if ( ! in_array( $value, $allowed_values ) ) {
+		if ( ! in_array( $value, $allowed_values, true ) ) {
 			return 'grid';
 		}
 

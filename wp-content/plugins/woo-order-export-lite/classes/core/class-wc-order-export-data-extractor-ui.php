@@ -82,12 +82,12 @@ class WC_Order_Export_Data_Extractor_UI extends WC_Order_Export_Data_Extractor {
 									(SELECT DISTINCT order_item_id FROM {$wpdb->prefix}woocommerce_order_items WHERE order_item_type = 'line_item' AND order_id IN ($sql_order_ids))";
 
 		$product_ids = $wpdb->get_col( "SELECT DISTINCT ID FROM {$wpdb->posts} WHERE post_type IN ('product','product_variation') AND ID IN ($sql_products) ORDER BY ID DESC LIMIT 1000" );
-		
+
 		$wp_fields  = array();
 		if($product_ids ) {
 			$product_ids = join(",", $product_ids);
 			$wp_fields = $wpdb->get_col( "SELECT DISTINCT meta_key FROM {$wpdb->postmeta} WHERE post_id IN ($product_ids)  ORDER BY meta_key" );
-		}							
+		}
 
 		return apply_filters( 'get_product_custom_meta_fields_for_orders', $wp_fields );
 	}
@@ -296,7 +296,7 @@ class WC_Order_Export_Data_Extractor_UI extends WC_Order_Export_Data_Extractor {
 		global $wpdb;
 
 		$names = $wpdb->get_results( "SELECT distinct order_item_type,meta_key  FROM  {$wpdb->prefix}woocommerce_order_items AS items
-			INNER JOIN (SELECT ID AS order_id FROM {$wpdb->prefix}posts WHERE post_type='shop_order' ORDER BY ID DESC LIMIT 1000) AS orders ON orders.order_id = items.order_id 
+			INNER JOIN (SELECT ID AS order_id FROM {$wpdb->prefix}posts WHERE post_type='shop_order' ORDER BY ID DESC LIMIT 1000) AS orders ON orders.order_id = items.order_id
 			JOIN {$wpdb->prefix}woocommerce_order_itemmeta AS meta ON meta.order_item_id = items.order_item_id
 			ORDER BY order_item_type,meta_key" );
 
@@ -316,7 +316,7 @@ class WC_Order_Export_Data_Extractor_UI extends WC_Order_Export_Data_Extractor {
 		//we skip serialized and long values!
 		$values = $wpdb->get_col( $wpdb->prepare( "SELECT distinct meta_value FROM  {$wpdb->prefix}woocommerce_order_items AS items
 			JOIN {$wpdb->prefix}woocommerce_order_itemmeta AS meta ON meta.order_item_id = items.order_item_id
-			WHERE items.order_item_type = %s AND meta.meta_key=%s 
+			WHERE items.order_item_type = %s AND meta.meta_key=%s
 				AND meta_value NOT LIKE  'a:%' AND LENGTH(meta_value)<20
 			ORDER BY meta_value", $type, $key ) );
 
@@ -552,7 +552,7 @@ class WC_Order_Export_Data_Extractor_UI extends WC_Order_Export_Data_Extractor {
 				'format'  => 'money',
 			),
 			'summary_report_total_refund_count' => array(
-				'label'   => __( 'Summary Report Total Refund Count', 'woo-order-export-lite' ),
+				'label'   => __( 'Summary Report Total Refunds', 'woo-order-export-lite' ),
 				'checked' => 0,
 				'format'  => 'number',
 			),
@@ -620,23 +620,12 @@ class WC_Order_Export_Data_Extractor_UI extends WC_Order_Export_Data_Extractor {
 
 	public static function get_order_fields( $format, $segments = array() ) {
 		if ( ! $segments ) {
-			$segments = array(
-				'common',
-				'user',
-				'billing',
-				'shipping',
-				'products',
-				'coupons',
-				'cart',
-				'ship_calc',
-				'totals',
-				'misc',
-			);
+			$segments = array_keys(self::get_order_segments());
 		}
 		$map = array();
 		foreach ( $segments as $segment ) {
 			$method      = "get_order_fields_" . $segment;
-			$map_segment = self::$method();
+			$map_segment = method_exists('WC_Order_Export_Data_Extractor_UI', $method) ? self::$method() : array();
 
 			foreach ( $map_segment as $key => $value ) {
 				$map_segment[ $key ]['segment'] = $segment;
@@ -772,6 +761,31 @@ class WC_Order_Export_Data_Extractor_UI extends WC_Order_Export_Data_Extractor {
 				'label'   => __( 'Customer last order date', 'woo-order-export-lite' ),
 				'checked' => 0,
 				'format'  => 'date',
+			),
+			'summary_report_total_count'    => array(
+				'label'   => __( 'Summary Report Total Orders', 'woo-order-export-lite' ),
+				'checked' => 0,
+				'format'  => 'number',
+			),
+			'summary_report_total_amount' => array(
+				'label'   => __( 'Summary Report Total Amount', 'woo-order-export-lite' ),
+				'checked' => 0,
+				'format'  => 'money',
+			),
+			'summary_report_total_amount_paid' => array(
+				'label'   => __( 'Summary Report Total Amount Paid', 'woo-order-export-lite' ),
+				'checked' => 0,
+				'format'  => 'money',
+			),
+			'summary_report_total_refund_count' => array(
+				'label'   => __( 'Summary Report Total Refunds', 'woo-order-export-lite' ),
+				'checked' => 0,
+				'format'  => 'number',
+			),
+			'summary_report_total_refund_amount' => array(
+				'label'   => __( 'Summary Report Total Refund Amount', 'woo-order-export-lite' ),
+				'checked' => 0,
+				'format'  => 'money',
 			),
 		);
 	}
@@ -1125,6 +1139,10 @@ class WC_Order_Export_Data_Extractor_UI extends WC_Order_Export_Data_Extractor {
 		);
 	}
 
+	public static function get_order_fields_other_items() {
+		return array();
+	}
+
 	public static function get_order_fields_misc() {
 		return array(
 			'total_weight_items'    => array(
@@ -1163,18 +1181,19 @@ class WC_Order_Export_Data_Extractor_UI extends WC_Order_Export_Data_Extractor {
 	}
 
 	public static function get_order_segments() {
-		return array(
-			'common'    => __( 'Common', 'woo-order-export-lite' ),
-			'user'      => __( 'User', 'woo-order-export-lite' ),
-			'billing'   => __( 'Billing Address', 'woo-order-export-lite' ),
-			'shipping'  => __( 'Shipping Address', 'woo-order-export-lite' ),
-			'products'  => __( 'Products', 'woo-order-export-lite' ),
-			'coupons'   => __( 'Coupons', 'woo-order-export-lite' ),
-			'cart'      => __( 'Cart', 'woo-order-export-lite' ),
-			'ship_calc' => __( 'Shipping', 'woo-order-export-lite' ),
-			'totals'    => __( 'Totals', 'woo-order-export-lite' ),
-			'misc'      => __( 'Others', 'woo-order-export-lite' ),
-		);
+		return apply_filters('woe_get_order_segments', array(
+			'common'	 => __('Common', 'woo-order-export-lite'),
+			'user'		 => __('User', 'woo-order-export-lite'),
+			'billing'	 => __('Billing Address', 'woo-order-export-lite'),
+			'shipping'	 => __('Shipping Address', 'woo-order-export-lite'),
+			'products'	 => __('Products', 'woo-order-export-lite'),
+			'coupons'	 => __('Coupons', 'woo-order-export-lite'),
+			'other_items'	 => __('Other items', 'woo-order-export-lite'),
+			'cart'		 => __('Cart', 'woo-order-export-lite'),
+			'ship_calc'	 => __('Shipping', 'woo-order-export-lite'),
+			'totals'	 => __('Totals', 'woo-order-export-lite'),
+			'misc'		 => __('Others', 'woo-order-export-lite'),
+		));
 	}
 
 	public static function get_format_fields() {

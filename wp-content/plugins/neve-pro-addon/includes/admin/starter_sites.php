@@ -23,7 +23,7 @@ class Starter_Sites {
 	 * Initialize the starter sites class.
 	 */
 	public function init() {
-		add_filter( 'neve_filter_onboarding_data', array( $this, 'add_starter_sties' ) );
+		add_filter( 'neve_filter_onboarding_data', array( $this, 'add_starter_sites' ) );
 	}
 
 	/**
@@ -33,7 +33,7 @@ class Starter_Sites {
 	 *
 	 * @return mixed
 	 */
-	public function add_starter_sties( $starter_sites ) {
+	public function add_starter_sites( $starter_sites ) {
 		if ( $this->get_license_type() < 2 ) {
 			return $starter_sites;
 		}
@@ -72,6 +72,16 @@ class Starter_Sites {
 					'screenshot' => 'https://demo.themeisle.com/hestia-pro-demo-content/wp-content/uploads/sites/105/2019/06/neve-consulting-demo-screenshot-big.png',
 					'title'      => 'Business Consulting',
 				),
+				'neve-real-estate'   => array(
+					'url'        => 'https://demo.themeisle.com/neve-real-estate/',
+					'screenshot' => 'https://demo.themeisle.com/hestia-pro-demo-content/wp-content/uploads/sites/105/2019/08/neve-real-estate-demo.jpg',
+					'title'      => 'Real Estate',
+				),
+				'neve-events'        => array(
+					'url'        => 'https://demo.themeisle.com/neve-events/',
+					'screenshot' => 'https://demo.themeisle.com/hestia-pro-demo-content/wp-content/uploads/sites/105/2019/08/neve-events-demo.jpg',
+					'title'      => 'Events',
+				),
 			),
 			'brizy'     => array(
 				'neve-brizy-cafe'    => array(
@@ -83,6 +93,11 @@ class Starter_Sites {
 					'url'        => 'https://demo.themeisle.com/neve-constructions-brizy/',
 					'screenshot' => 'https://demo.themeisle.com/hestia-pro-demo-content/wp-content/uploads/sites/105/2019/06/neve-construction-new-screenshot.jpg',
 					'title'      => 'Constructions Company',
+				),
+				'neve-fashion'       => array(
+					'url'        => 'https://demo.themeisle.com/neve-fashion-brizy/',
+					'screenshot' => 'https://demo.themeisle.com/hestia-pro-demo-content/wp-content/uploads/sites/105/2019/07/neve-fashion-demo-screenshot.png',
+					'title'      => 'Fashion',
 				),
 			),
 		);

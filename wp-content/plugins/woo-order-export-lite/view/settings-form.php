@@ -30,23 +30,23 @@ $pdf_format_available_options = array(
 	),
 );
 
-function print_formats_field( $type, $segment = "" ) {
+function print_formats_field( $type, $segment = "", $selected = "", $custom_key = "" ) {
 	if ( ! $type && $type !== 'meta' && $type !== 'field' ) {
 		return '';
 	}
 	$margin_left = 'meta' == $type ? '1px' : '4px';
 	// colname_custom_field
-	$id = $segment ? 'format_custom_' . $type . '_' . $segment : 'format_custom_' . $type;
+	$id = $custom_key ? $custom_key : ($segment ? 'format_custom_' . $type . '_' . $segment : 'format_custom_' . $type);
 
 	$formats_fields_html =
 		'<label for="' . $id . '">' .
 		__( 'Field format', 'woo-order-export-lite' ) . ':' .
 		'</label>' .
-		'<select type="text" id="' . $id . '" style="max-width: 215px; margin-left: ' . $margin_left . '">' .
+		'<select id="' . $id . '" style="max-width: 215px; margin-left: ' . $margin_left . '">' .
 		'<option value="" >' . __( '-', 'woo-order-export-lite' ) . '</option>';
 
 	foreach ( WC_Order_Export_Data_Extractor_UI::get_format_fields() as $format_id => $format_label ) {
-		$formats_fields_html .= "<option value='$format_id' >$format_label</option>";
+		$formats_fields_html .= "<option value='$format_id' ".($selected === $format_id ? 'selected="selected"' : '').">$format_label</option>";
 	};
 	$formats_fields_html .= '</select>';
 
@@ -71,7 +71,10 @@ function remove_time_from_date( $datetime ) {
 
 ?>
 
+<?php $woe_order_post_type = isset($settings['post_type']) ? $settings['post_type'] : (isset($_GET['woe_post_type']) ? $_GET['woe_post_type'] : 'shop_order'); ?>
+
 <script>
+	var woe_order_post_type = '<?php echo $woe_order_post_type ?>';
 	var mode = '<?php echo $mode ?>';
 	var job_id = '<?php echo esc_js( $id ) ?>';
 	var output_format = '<?php echo $settings['format'] ?>';
@@ -86,7 +89,8 @@ function remove_time_from_date( $datetime ) {
 	var order_coupons_custom_meta_fields = <?php echo json_encode( WC_Order_Export_Data_Extractor_UI::get_all_coupon_custom_meta_fields() ) ?>;
 	var order_segments = <?php echo json_encode( WC_Order_Export_Data_Extractor_UI::get_order_segments() ) ?>;
 	var field_formats = <?php echo json_encode( WC_Order_Export_Data_Extractor_UI::get_format_fields() ) ?>;
-	var summary_mode = <?php echo $settings['summary_report_by_products'] ?>;
+	var summary_mode_by_products = <?php echo $settings['summary_report_by_products'] ?>;
+	var summary_mode_by_customers = <?php echo $settings['summary_report_by_customers'] ?>;
 
 	jQuery( document ).ready( function ( $ ) {
 		$( 'input.color_pick' ).wpColorPicker();
@@ -99,10 +103,36 @@ function remove_time_from_date( $datetime ) {
         <div style="width: 100%;">&nbsp;</div>
 	<?php endif; ?>
 
+	<input type="hidden" name="settings[post_type]"
+	   value="<?php echo $woe_order_post_type ?>">
+
+	<?php if ($woe_order_post_type && $woe_order_post_type !== 'shop_order'): ?>
+	    <div id="my-export-post-type" class="my-block" style="width: 100%; max-width: 993px;">
+		<div class="wc-oe-header" style="display: inline-block">
+		    <?php _e( 'Order Type', 'woo-order-export-lite' ) ?>:
+		</div>
+		<div style="display: inline-block">
+		    <?php
+			switch($woe_order_post_type) {
+			    case 'shop_subscription':
+				_e( 'Order Subscription', 'woo-order-export-lite' );
+				break;
+
+			    case 'shop_order_refund':
+				_e( 'Order Refund', 'woo-order-export-lite' );
+				break;
+			}
+		    ?>
+		</div>
+	    </div>
+	    <br>
+	<?php endif; ?>
+
     <div id="my-left" style="float: left; width: 49%; max-width: 500px;">
 		<?php do_action( 'woe_settings_form_view_top', $settings ); ?>
         <input type="hidden" name="settings[version]"
                value="<?php echo isset( $settings['version'] ) ? $settings['version'] : '2.0' ?>">
+
 
 		<?php if ( $show['date_filter'] ) : ?>
             <div id="my-export-date-field" class="my-block">
@@ -153,12 +183,20 @@ function remove_time_from_date( $datetime ) {
                 <button id="my-quick-export-btn" class="button-primary"><?php _e( 'Express export',
 						'woo-order-export-lite' ) ?></button>
 						<br>
-                <div id="summary_report_by_products" style="display:inline-block"><input type="hidden"
+                <div id="summary_report_by_products" style="display:block"><input type="hidden"
                                                                                          name="settings[summary_report_by_products]"
                                                                                          value="0"/><label><input
                                 type="checkbox" id=summary_report_by_products_checkbox
                                 name="settings[summary_report_by_products]"
                                 value="1" <?php checked( $settings['summary_report_by_products'] ) ?> /> <?php _e( "Summary Report By Products",
+							'woo-order-export-lite' ) ?></label>
+                </div>
+                <div id="summary_report_by_customers" style="display:block"><input type="hidden"
+                                                                                         name="settings[summary_report_by_customers]"
+                                                                                         value="0"/><label><input
+                                type="checkbox" id=summary_report_by_customers_checkbox
+                                name="settings[summary_report_by_customers]"
+                                value="1" <?php checked( $settings['summary_report_by_customers'] ) ?> /> <?php _e( "Summary Report By Customers",
 							'woo-order-export-lite' ) ?></label>
                 </div>
             </div>
@@ -193,6 +231,9 @@ function remove_time_from_date( $datetime ) {
 
             <div id='XLS_options' style='display:none'><strong><?php _e( 'XLS options',
 						'woo-order-export-lite' ) ?></strong><br>
+				<?php if ( ! function_exists( "mb_strtolower" ) ): ?>
+                    <div style="color:red"><?php _e( 'Please, install/enable PHP mbstring extension!', 'woo-order-export-lite' ) ?></div>
+				<?php endif ?>
                 <input type=hidden name="settings[format_xls_use_xls_format]" value=0>
                 <input type=hidden name="settings[format_xls_display_column_names]" value=0>
                 <input type=hidden name="settings[format_xls_auto_width]" value=0>
@@ -281,7 +322,7 @@ function remove_time_from_date( $datetime ) {
             <div id='XML_options' style='display:none'><strong><?php _e( 'XML options',
 						'woo-order-export-lite' ) ?></strong><br>
 				<?php if ( ! class_exists( "XMLWriter" ) ): ?>
-                    <div style="color:red"><?php _e( 'Please, install/enable PHP XML Extension!', 'woo-order-export-lite' ) ?></div>
+                    <div style="color:red"><?php _e( 'Please, install/enable PHP XML extension!', 'woo-order-export-lite' ) ?></div>
 				<?php endif ?>
                 <input type=hidden name="settings[format_xml_self_closing_tags]" value=0>
                 <span class="xml-title"><?php _e( 'Prepend XML', 'woo-order-export-lite' ) ?></span><input type=text
@@ -760,11 +801,11 @@ function remove_time_from_date( $datetime ) {
 								<?php _e( 'Please check permissions for your role. You must have capability “edit_themes” to use this box.',
 									'woo-order-export-lite' ); ?>
                             </strong>
-							<?php echo sprintf( '<a href="%s" target=_blank>%s</a>', 
+							<?php echo sprintf( '<a href="%s" target=_blank>%s</a>',
 							               "https://algolplus.freshdesk.com/support/solutions/articles/25000018208-grey-textarea-for-custom-code-in-section-misc-settings-",
-							               __( 'Read how to fix it','woo-order-export-lite' ) 
+							               __( 'Read how to fix it','woo-order-export-lite' )
 							               ); ?>
-                            
+
 						<?php endif; ?>
                         <textarea placeholder="<?php _e( 'Use only unnamed functions!', 'woo-order-export-lite' ) ?>"
                                   name="settings[custom_php_code]" <?php echo $readonly_php ?> class="width-100"
@@ -883,7 +924,7 @@ function remove_time_from_date( $datetime ) {
 						<?php }
 					} ?>
                 </select>
-                <span class="wc-oe-header"><?php _e( 'Vendor/creator', 'woo-order-export-lite' ) ?></span>
+                <span class="wc-oe-header"><?php _e( 'Vendors/creators', 'woo-order-export-lite' ) ?></span>
                 <select id="product_vendors" class="select2-i18n" data-select2-i18n-ajax-method="get_vendors"
                         name="settings[product_vendors][]" multiple="multiple"
                         style="width: 100%; max-width: 25%;">
@@ -899,7 +940,7 @@ function remove_time_from_date( $datetime ) {
 
 				<?php do_action( "woe_settings_filter_by_product_after_vendors", $settings ); ?>
 
-                <span class="wc-oe-header"><?php _e( 'Product', 'woo-order-export-lite' ) ?></span>
+                <span class="wc-oe-header"><?php _e( 'Products', 'woo-order-export-lite' ) ?></span>
 
                 <select id="products" class="select2-i18n" data-select2-i18n-ajax-method="get_products"
                         name="settings[products][]" multiple="multiple"
@@ -1051,13 +1092,28 @@ function remove_time_from_date( $datetime ) {
 					} ?>
                 </select>
 
+		<span class="wc-oe-header"><?php _e( 'Exclude products', 'woo-order-export-lite' ) ?></span>
+
+                <select id="exclude_products" class="select2-i18n" data-select2-i18n-ajax-method="get_products"
+                        name="settings[exclude_products][]" multiple="multiple"
+                        style="width: 100%; max-width: 25%;">
+					<?php
+					if ( $settings['exclude_products'] ) {
+						foreach ( $settings['exclude_products'] as $prod ) {
+							$p = get_the_title( $prod );
+							?>
+                            <option selected value="<?php echo $prod ?>"> <?php echo $p; ?></option>
+						<?php }
+					} ?>
+                </select>
+
             </div>
         </div>
 
         <br>
 
         <div class="my-block">
-			<span class="my-hide-next "><?php _e( 'Filter by customers', 'woo-order-export-lite' ) ?>
+			<span class="my-hide-next "><?php _e( 'Filter by customer', 'woo-order-export-lite' ) ?>
                 <span class="ui-icon ui-icon-triangle-1-s my-icon-triangle"></span></span>
             <div id="my-users" hidden="hidden">
 
@@ -1127,7 +1183,7 @@ function remove_time_from_date( $datetime ) {
         <br>
 
         <div class="my-block">
-			<span class="my-hide-next "><?php _e( 'Filter by coupons', 'woo-order-export-lite' ) ?>
+			<span class="my-hide-next "><?php _e( 'Filter by coupon', 'woo-order-export-lite' ) ?>
                 <span class="ui-icon ui-icon-triangle-1-s my-icon-triangle"></span></span>
             <div id="my-coupons" hidden="hidden">
                 <div>
@@ -1358,21 +1414,20 @@ function remove_time_from_date( $datetime ) {
                 </div>
                 <div></div>
                 <div id='unselected_fields'>
-                    <ul class="subsubsub">
+                    <ul class="subsubsub" style="float: none">
 						<?php $segments = WC_Order_Export_Data_Extractor_UI::get_order_segments(); ?>
 						<?php foreach ( $segments as $id => $segment_title ): ?>
-                            <li>
+			<li class="block-segment-choice" data-segment="<?php echo $id; ?>">
                                 <a class="segment_choice"
                                    data-segment="<?php echo $id; ?>" href="#segment=<?php echo $id; ?>">
 									<?php echo $segment_title; ?>
                                 </a>
-								<?php echo( end( $segments ) == $segment_title ? '' : ' | ' ); ?>
+				    <span class="divider"><?php echo( end( $segments ) == $segment_title ? '' : ' | ' ); ?></span>
                             </li>
 						<?php endforeach; ?>
                     </ul>
-                    <br class="clear">
                     <div class="tab-controls">
-                        <div class="tab-actions-buttons">
+                        <div class="tab-actions-buttons default-actions">
                             <span class="tab-actions-buttons__title">
                                 <strong><?php _e( 'Actions', 'woo-order-export-lite' ) ?>:</strong>
                             </span>
@@ -1381,6 +1436,20 @@ function remove_time_from_date( $datetime ) {
                             </button>
                             <button class='button-secondary add-custom'>
 								<?php _e( 'Add static field', 'woo-order-export-lite' ) ?>
+                            </button>
+                        </div>
+                        <div class="tab-actions-buttons other_items-actions-buttons">
+                            <span class="tab-actions-buttons__title">
+                                <strong><?php _e( 'Actions', 'woo-order-export-lite' ) ?>:</strong>
+                            </span>
+                            <button class='button-secondary add-fee'>
+				<?php _e( 'Add fee', 'woo-order-export-lite' ) ?>
+                            </button>
+                            <button class='button-secondary add-shipping'>
+				<?php _e( 'Add shipping', 'woo-order-export-lite' ) ?>
+                            </button>
+                            <button class='button-secondary add-tax'>
+				<?php _e( 'Add tax', 'woo-order-export-lite' ) ?>
                             </button>
                         </div>
                         <div class="tab-actions-forms">
@@ -1593,6 +1662,72 @@ function remove_time_from_date( $datetime ) {
                                     </button>
                                 </div>
                             </div>
+                            <div class='div_custom other-items-segment segment-form other-items-add-fee-form'>
+                                <label>
+				    <?php _e( 'Fee name', 'woo-order-export-lite' ) ?>:
+				</label>
+				<br/>
+                                <select id='select_fee_items'></select>
+				<br/>
+				<br/>
+				<label><?php _e( 'Column name', 'woo-order-export-lite' ) ?>:</label>
+				<input type='text' id='colname_fee_item_other_items'/>
+                                <div style="margin-top: 20px;">
+				    <?php echo print_formats_field( 'field', 'other_items', 'money',  'format_fee_item_other_items'); ?>
+                                </div>
+                                <div style="text-align: right;">
+                                    <button id='button_other_items_add_fee_field' class='button-secondary'>
+					<?php _e( 'Confirm', 'woo-order-export-lite' ) ?>
+                                    </button>
+                                    <button class='button-secondary button-cancel'>
+					<?php _e( 'Cancel', 'woo-order-export-lite' ) ?>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class='div_custom other-items-segment segment-form other-items-add-shipping-form'>
+                                <label>
+				    <?php _e( 'Shipping name', 'woo-order-export-lite' ) ?>:
+				</label>
+				<br/>
+				<select id='select_shipping_items'></select>
+				<br/>
+				<br/>
+				<label><?php _e( 'Column name', 'woo-order-export-lite' ) ?>:</label>
+				<input type='text' id='colname_shipping_item_other_items'/>
+                                <div style="margin-top: 20px;">
+				    <?php echo print_formats_field( 'field', 'other_items', 'money',  'format_shipping_item_other_items'); ?>
+                                </div>
+                                <div style="text-align: right;">
+                                    <button id='button_other_items_add_shipping_field' class='button-secondary'>
+					<?php _e( 'Confirm', 'woo-order-export-lite' ) ?>
+                                    </button>
+                                    <button class='button-secondary button-cancel'>
+					<?php _e( 'Cancel', 'woo-order-export-lite' ) ?>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class='div_custom other-items-segment segment-form other-items-add-tax-form'>
+                                <label>
+				    <?php _e( 'Tax name', 'woo-order-export-lite' ) ?>:
+				</label>
+				<br/>
+                                <select id='select_tax_items'></select>
+				<br/>
+				<br/>
+				<label><?php _e( 'Column name', 'woo-order-export-lite' ) ?>:</label>
+				<input type='text' id='colname_tax_item_other_items'/>
+                                <div style="margin-top: 20px;">
+				    <?php echo print_formats_field( 'field', 'other_items', 'money',  'format_tax_item_other_items'); ?>
+                                </div>
+                                <div style="text-align: right;">
+                                    <button id='button_other_items_add_tax_field' class='button-secondary'>
+					<?php _e( 'Confirm', 'woo-order-export-lite' ) ?>
+                                    </button>
+                                    <button class='button-secondary button-cancel'>
+					<?php _e( 'Cancel', 'woo-order-export-lite' ) ?>
+                                    </button>
+                                </div>
+                            </div>
                         </div>
                     </div>
 
@@ -1691,4 +1826,5 @@ function remove_time_from_date( $datetime ) {
     <input name="mode" type="hidden" value="<?php echo $mode ?>">
     <input name="id" type="hidden" value="<?php echo $id ?>">
     <input name="json" type="hidden">
+    <input name="woe_order_post_type" type="hidden" value="<?php echo $woe_order_post_type ?>">
 </form>

@@ -19,19 +19,18 @@ function openModal() {
 	/* Get trigger element */
 	let modalTrigger = document.getElementsByClassName( 'nv-quick-view-product' );
 
-	let clickEvent = function() {
-		let pid = this.getAttribute( 'data-pid' ),
-				modalWindow = document.querySelector( '#quick-view-modal' );
-
-		modalWindow.classList.add( 'open' );
-
-		request_modal_content( pid );
-	};
-
 	/* Set click event handler for all trigger elements */
 	for ( let i = 0; i < modalTrigger.length; i++ ) {
 		modalTrigger[i].addEventListener(
-				'click', clickEvent
+				'click', function(e) {
+					e.preventDefault();
+					let pid = this.getAttribute( 'data-pid' ),
+							modalWindow = document.querySelector( '#quick-view-modal' );
+
+					modalWindow.classList.add( 'open' );
+
+					request_modal_content( pid );
+				}
 		);
 	}
 }
@@ -79,54 +78,56 @@ function closeModal() {
  * @returns {Promise}
  */
 function request_modal_content(pid) {
-    let requestUrl = neveWooBooster.modalContentEndpoint + pid + '/';
-    let config = {
-        headers: {
-            'X-WP-Nonce': neveWooBooster.nonce,
-            'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8',
-        }
-    };
-    let modalContainer = document.querySelector('.nv-modal-inner-content');
+	let requestUrl = neveWooBooster.modalContentEndpoint + pid + '/';
+	let config = {
+		headers: {
+			'X-WP-Nonce': neveWooBooster.nonce,
+			'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8'
+		}
+	};
+	let modalContainer = document.querySelector( '.nv-modal-inner-content' );
 
-    axios.get(requestUrl, config).then(response => {
-        let data = response.data;
-        modalContainer.innerHTML = data.markup;
-        let noscriptTags = modalContainer.querySelectorAll('noscript');
-        for (let i = 0; i < noscriptTags.length; i++) {
-            noscriptTags[i].parentNode.removeChild(noscriptTags[i]);
-        }
-        tns({
-            container: '.nv-qv-gallery-wrap .nv-slider-gallery',
-            slideBy: 1,
-            arrowKeys: true,
-            loop: true,
-            autoplay: false,
-            items: 1,
-            edgePadding: 0,
-            autoplayButtonOutput: false,
-            autoplayHoverPause: true,
-            speed: 1000,
-            autoplayButton: false,
-            controls: true,
-            navPosition: 'bottom',
-            nav: false,
-            prevButton: '.nv-slider-controls .prev',
-            nextButton: '.nv-slider-controls .next'
-        });
-        document.querySelector( '.nv-modal-container' ).
-        classList.
-        remove( 'is-loading' );
-    }).catch((error) => {
-        let response = error.response.data;
-        let responseText = '<p>' + response.message + '</p>';
-        if( response.code === 'error' ){
-            responseText = response.markup;
-        }
+	axios.get( requestUrl, config ).then( response => {
+		let data = response.data;
+		modalContainer.innerHTML = data.markup;
+		let noscriptTags = modalContainer.querySelectorAll( 'noscript' );
+		for ( let i = 0; i < noscriptTags.length; i++ ) {
+			noscriptTags[i].parentNode.removeChild( noscriptTags[i] );
+		}
+		tns( {
+			container: '.nv-qv-gallery-wrap .nv-slider-gallery',
+			slideBy: 1,
+			arrowKeys: true,
+			loop: true,
+			autoplay: false,
+			items: 1,
+			edgePadding: 0,
+			autoplayButtonOutput: false,
+			autoplayHoverPause: true,
+			speed: 1000,
+			autoplayButton: false,
+			controls: true,
+			navPosition: 'bottom',
+			nav: false,
+			prevButton: '.nv-slider-controls .prev',
+			nextButton: '.nv-slider-controls .next'
+		} );
+		document.querySelector( '.nv-modal-container' ).
+				classList.
+				remove( 'is-loading' );
+	} ).catch( (error) => {
+		let response = error.response.data;
+		let responseText = '<p>' + response.message + '</p>';
+		if ( response.code === 'error' ) {
+			responseText = response.markup;
+		}
 
-        console.error( response.message );
-        modalContainer.innerHTML = responseText;
-        document.querySelector( '.nv-modal-container' ).classList.remove( 'is-loading' );
-    });
+		console.error( response.message );
+		modalContainer.innerHTML = responseText;
+		document.querySelector( '.nv-modal-container' ).
+				classList.
+				remove( 'is-loading' );
+	} );
 }
 
 export {

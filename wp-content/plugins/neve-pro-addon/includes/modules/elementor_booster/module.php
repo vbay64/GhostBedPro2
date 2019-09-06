@@ -99,10 +99,10 @@ class Module extends Abstract_Module {
 	public function add_elementor_widget_categories( $elements_manager ) {
 		$elements_manager->add_category(
 			'neve-elementor-widgets',
-			[
+			array(
 				'title' => esc_html__( 'Neve Pro Addon Widgets', 'neve' ),
 				'icon'  => 'fa fa-plug',
-			]
+			)
 		);
 	}
 

@@ -17,17 +17,11 @@ use HFG\Core\Components\Nav;
 class Wish_List extends Abstract_Shop_Product {
 
 	/**
-	 * Wish_List constructor.
+	 * Cookie id.
+	 *
+	 * @var string
 	 */
-	public function __construct() {
-		if ( ! is_user_logged_in() ) {
-			$ses = session_id();
-
-			if ( empty( $ses ) ) {
-				session_start();
-			}
-		}
-	}
+	public $cookie_id = 'nv-wishlist';
 
 	/**
 	 * Register wish list hooks.
@@ -44,33 +38,35 @@ class Wish_List extends Abstract_Shop_Product {
 		add_action( 'init', array( $this, 'add_wish_list_endpoint' ) );
 		add_filter( 'query_vars', array( $this, 'wish_list_query_vars' ), 0 );
 		add_action( 'woocommerce_account_nv-wish-list_endpoint', array( $this, 'render_wish_list_table' ) );
-		add_action( 'wp_login', array( $this, 'update_wishlist_from_session' ), 10, 2 );
+		add_action( 'wp_login', array( $this, 'update_wishlist_from_cookie' ), 10, 2 );
 	}
 
 	/**
-	 * Updates wish list from $_session var,
+	 * Updates wish list from $_COOKIE.
 	 *
 	 * @param  string   $user_login the user name.
 	 * @param \WP_User $user       user object.
 	 */
-	public function update_wishlist_from_session( $user_login, \WP_User $user ) {
-		$ses = session_id();
-		if ( empty( $ses ) ) {
-			session_start();
-		}
+	public function update_wishlist_from_cookie( $user_login, \WP_User $user ) {
+		$meta_wish_list = $this->get_meta_wishlist_array( $user->ID );
 
-		$meta_wish_list = json_decode( get_user_meta( $user->ID, 'wish_list_products', true ), true );
-
-		if ( ! $meta_wish_list ) {
+		if ( empty( $meta_wish_list ) || $meta_wish_list === null ) {
 			$meta_wish_list = array();
 		}
 
-		if ( ! isset( $_SESSION['nv-wishlist'] ) || ! is_array( $_SESSION['nv-wishlist'] ) ) {
+		if ( ! isset( $_COOKIE[ $this->cookie_id ] ) || ! is_array( $this->get_cookie_wishlist_array() ) ) {
 			return;
 		}
-		$meta_wish_list = array_replace( $meta_wish_list, $_SESSION['nv-wishlist'] );
+
+		$meta_wish_list = array_replace( $meta_wish_list, $this->get_cookie_wishlist_array() );
+
+		if ( sizeof( $meta_wish_list ) >= 50 ) {
+			$first_element = array_keys( $meta_wish_list );
+			unset( $meta_wish_list[ $first_element[0] ] );
+		}
+
 		update_user_meta( $user->ID, 'wish_list_products', json_encode( $meta_wish_list ) );
-		unset( $_SESSION['nv-wishlist'] );
+		setcookie( $this->cookie_id, null, - 1, '/' );
 	}
 
 	/**
@@ -98,23 +94,56 @@ class Wish_List extends Abstract_Shop_Product {
 	 * @return bool
 	 */
 	private function is_product_in_wishlist( $product_id ) {
-		$user_id = get_current_user_id();
+		$user_id          = get_current_user_id();
+		$cookie_wish_list = $this->get_cookie_wishlist_array();
 		if ( $user_id !== 0 ) {
-			$wish_list = json_decode( get_user_meta( $user_id, 'wish_list_products', true ), true );
+			$wish_list = $this->get_meta_wishlist_array( $user_id );
+			$wish_list = array_replace( $wish_list, $cookie_wish_list );
 
 			if ( ! empty( $wish_list ) && isset( $wish_list[ $product_id ] ) ) {
-				return true;
+				return $wish_list[ $product_id ];
 			}
 
 			return false;
 		}
 
-		if ( ! isset( $_SESSION['nv-wishlist'] ) ) {
-			return false;
+		if ( array_key_exists( $product_id, $cookie_wish_list ) ) {
+			return $cookie_wish_list[ $product_id ];
 		}
-		if ( array_key_exists( $product_id, $_SESSION['nv-wishlist'] ) ) {
-			return true;
+
+		return false;
+	}
+
+	/**
+	 * Get wish list from cookie.
+	 *
+	 * @return array
+	 */
+	private function get_cookie_wishlist_array() {
+		if ( ! isset( $_COOKIE[ $this->cookie_id ] ) ) {
+			return array();
 		}
+
+		$cookie_wishlist = json_decode( wp_unslash( $_COOKIE[ $this->cookie_id ] ), true );
+		if ( ! is_array( $cookie_wishlist ) ) {
+			return array();
+		}
+
+		return $cookie_wishlist;
+	}
+
+	/**
+	 * Get wish list from user meta.
+	 *
+	 * @return array
+	 */
+	public function get_meta_wishlist_array( $user_id ) {
+		$meta_wishlist = json_decode( get_user_meta( $user_id, 'wish_list_products', true ), true );
+		if ( ! is_array( $meta_wishlist ) ) {
+			return array();
+		}
+
+		return $meta_wishlist;
 	}
 
 	/**
@@ -153,7 +182,7 @@ class Wish_List extends Abstract_Shop_Product {
 		$default = array(
 			'search',
 		);
-		if ( class_exists( 'WooCommerce' ) ) {
+		if ( class_exists( 'WooCommerce', false ) ) {
 			array_push( $default, 'cart' );
 		}
 		$current_component = 'default';
@@ -164,7 +193,7 @@ class Wish_List extends Abstract_Shop_Product {
 
 		$last_menu_items = get_theme_mod( $last_menu_setting_slug, $default );
 		$last_menu_items = json_decode( $last_menu_items, true );
-		if ( ! in_array( 'wish_list', $last_menu_items ) ) {
+		if ( ! in_array( 'wish_list', $last_menu_items, true ) ) {
 			return $items;
 		}
 		$wl = $this->render_wish_list_icon();
@@ -254,10 +283,7 @@ class Wish_List extends Abstract_Shop_Product {
 	 */
 	public function render_wish_list_table() {
 		$user_id            = get_current_user_id();
-		$wish_list_products = get_user_meta( $user_id, 'wish_list_products', true );
-		if ( ! empty( $wish_list_products ) ) {
-			$wish_list_products = json_decode( $wish_list_products, true );
-		}
+		$wish_list_products = array_filter( array_replace( $this->get_meta_wishlist_array( $user_id ), $this->get_cookie_wishlist_array() ) );
 		if ( empty( $wish_list_products ) ) {
 			echo apply_filters( 'neve_wishlist_empty', esc_html__( 'You don\'t have any products in your wish list yet.', 'neve' ) );
 

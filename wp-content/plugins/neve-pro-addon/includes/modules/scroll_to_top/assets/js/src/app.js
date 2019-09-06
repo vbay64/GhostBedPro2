@@ -23,6 +23,6 @@ function scroll_to_top() {
 	} );
 }
 
-window.addEventListener( 'DOMContentLoaded', function() {
+window.addEventListener( 'load', function() {
 	scroll_to_top();
 } );

@@ -208,7 +208,10 @@ class WOE_Formatter_Xls extends WOE_Formatter_Plain_Format {
 							if ( empty( $this->settings['global_job_settings']['time_format'] ) ) { // must remove time!
 								$text = date( "Y-m-d", strtotime( $text ) );
 							}
-							$text = PHPExcel_Shared_Date::PHPToExcel( new DateTime( $text ) );
+							try {
+								$text = PHPExcel_Shared_Date::PHPToExcel( new DateTime( $text ) );
+							} catch (Exception $e) {}
+
 							$this->objPHPExcel->getActiveSheet()->setCellValueByColumnAndRow( $pos, $this->last_row, $text );
 						}
 					} else {
@@ -247,7 +250,7 @@ class WOE_Formatter_Xls extends WOE_Formatter_Plain_Format {
 					}
 					$rec = array_reverse( $rec );
 				}
-				if ( $num == 0 AND $this->settings['display_column_names'] ) {
+				if ( $num === 0 AND $this->settings['display_column_names'] ) {
 					fwrite( $this->handle,
 						'<tr style="font-weight:bold"><td>' . join( '</td><td>', $rec ) . "</td><tr>\n" );
 				} else {

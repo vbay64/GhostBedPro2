@@ -519,7 +519,7 @@ class Blog_Pro extends Base_Customizer {
 	 */
 	public function sanitize_read_more_style( $value ) {
 		$allowed_values = array( 'text', 'primary_button', 'secondary_button' );
-		if ( ! in_array( $value, $allowed_values ) ) {
+		if ( ! in_array( $value, $allowed_values, true ) ) {
 			return 'number';
 		}
 
@@ -563,7 +563,7 @@ class Blog_Pro extends Base_Customizer {
 
 		$content_order = get_theme_mod( 'neve_layout_single_post_elements_order', json_encode( $default_order ) );
 		$content_order = json_decode( $content_order, true );
-		if ( ! in_array( 'sharing-icons', $content_order ) ) {
+		if ( ! in_array( 'sharing-icons', $content_order, true ) ) {
 			return false;
 		}
 
@@ -587,7 +587,7 @@ class Blog_Pro extends Base_Customizer {
 
 		$content_order = get_theme_mod( 'neve_layout_single_post_elements_order', json_encode( $default_order ) );
 		$content_order = json_decode( $content_order, true );
-		if ( ! in_array( 'related-posts', $content_order ) ) {
+		if ( ! in_array( 'related-posts', $content_order, true ) ) {
 			return false;
 		}
 
@@ -611,7 +611,7 @@ class Blog_Pro extends Base_Customizer {
 
 		$content_order = get_theme_mod( 'neve_layout_single_post_elements_order', json_encode( $default_order ) );
 		$content_order = json_decode( $content_order, true );
-		if ( ! in_array( 'comments', $content_order ) ) {
+		if ( ! in_array( 'comments', $content_order, true ) ) {
 			return false;
 		}
 
@@ -628,7 +628,7 @@ class Blog_Pro extends Base_Customizer {
 	 */
 	public function sanitize_comment_section_style( $value ) {
 		$allowed_values = array( 'toggle', 'always' );
-		if ( ! in_array( $value, $allowed_values ) ) {
+		if ( ! in_array( $value, $allowed_values, true ) ) {
 			return 'always';
 		}
 
@@ -644,11 +644,11 @@ class Blog_Pro extends Base_Customizer {
 	 */
 	public function sanitize_sharing_icons_repeater( $value ) {
 		$default_value = apply_filters( 'neve_sharing_icons_default_value', $this->social_icons_default );
-		$fields        = [
+		$fields        = array(
 			'title',
 			'social_network',
 			'visibility',
-		];
+		);
 		$valid         = $this->sanitize_repeater_json( $value, $fields );
 
 		if ( $valid === false ) {
@@ -667,7 +667,7 @@ class Blog_Pro extends Base_Customizer {
 	 */
 	public function sanitize_posts_sorting( $value ) {
 		$allowed_values = array( 'date_posted_asc', 'date_posted_desc', 'date_updated' );
-		if ( ! in_array( $value, $allowed_values ) ) {
+		if ( ! in_array( $value, $allowed_values, true ) ) {
 			return 'date_posted_desc';
 		}
 
@@ -683,7 +683,7 @@ class Blog_Pro extends Base_Customizer {
 	 */
 	public function sanitize_related_posts_taxonomy( $value ) {
 		$allowed_values = array( 'category', 'post_tag' );
-		if ( ! in_array( $value, $allowed_values ) ) {
+		if ( ! in_array( $value, $allowed_values, true ) ) {
 			return 'category';
 		}
 

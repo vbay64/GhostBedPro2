@@ -24,7 +24,7 @@ class Repeater extends \WP_Customize_Control {
 	 *
 	 * @var array
 	 */
-	public $fields = [];
+	public $fields = array();
 
 	/**
 	 * Type of control.
@@ -81,7 +81,7 @@ class Repeater extends \WP_Customize_Control {
 	 * @param array  $item_values array of item values.
 	 * @param string $item_index  item index.
 	 */
-	private function render_item( $item_values = [], $item_index = '' ) {
+	private function render_item( $item_values = array(), $item_index = '' ) {
 		echo '<div class="nv-repeater--item">';
 		$this->item_header( $item_values );
 		echo '<div class="nv-repeater-item--content">';

@@ -215,7 +215,7 @@ trait WOE_Order_Export_Plain_Format {
 					unset( $row[ $key ] );
 				}
 			}
-
+			
 			foreach ( $this->labels['coupons']->to_Array() as $key => $label ) {
 				$key = 'plain_coupons_' . $key;
 				if ( isset( $row[ $key ] ) ) {

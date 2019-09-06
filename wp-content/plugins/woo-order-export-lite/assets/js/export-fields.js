@@ -506,7 +506,10 @@ function woe_activate_draggable_field( el, segment, format ) {
 			woe_moving_products_and_coupons_group_blocks_to_first_item( format );
 
 			// change static field key index to prevent fields with identical keys
-			var tmp_prefix = ['products', 'coupons'].indexOf( segment ) === - 1 ? '' : 'plain_' + segment + '_';
+            var tmp_prefix = '';
+            if ( woe_is_flat_format( format ) && ['products', 'coupons'].indexOf( segment ) > - 1 ) {
+                tmp_prefix = 'plain_' + segment + '_';
+            }
 			if ( jQuery( ui.helper[0] ).find( 'input[value*="' + tmp_prefix + 'static_field"]' ).length > 0 ) {
 				var suffix = 0;
 				jQuery( '#order_fields input[value*="' + tmp_prefix + 'static_field_"]' ).each( function () {
@@ -524,10 +527,13 @@ function woe_activate_draggable_field( el, segment, format ) {
 					}
 				} );
 
-				var field_key = tmp_prefix + 'static_field_' + (
-				                suffix + 1
-				);
-				jQuery( ui.helper[0] ).find( 'input[name="orders[][key]"]' ).first().val( field_key );
+				var field_key = tmp_prefix + 'static_field_' + (suffix + 1);
+
+                if ( ! woe_is_flat_format( format ) && ['products', 'coupons'].indexOf( segment ) > - 1 ) {
+                    jQuery( ui.helper[0] ).find( 'input[name="' + segment + '[][key]"]' ).first().val( field_key );
+                } else {
+                    jQuery( ui.helper[0] ).find( 'input[name="orders[][key]"]' ).first().val( field_key );
+                }
 			}
 			// end change static field key
 
@@ -935,9 +941,14 @@ function woe_add_custom_meta( to, index_p, format, label, colname, segment, form
 }
 
 function woe_reset_field_contorls() {
-	jQuery( '.tab-actions-forms' )
-		.find( 'input,select' )
-		.val( '' );
+
+    jQuery( '.tab-actions-forms .segment-form' ).removeClass( 'active' ).find( 'input,select' ).val( '' )
+
+    jQuery( '.tab-actions-forms .segment-form select' ).each(function () {
+	if (jQuery(this).find('option[selected]')) {
+	    jQuery(this).val(jQuery(this).find('option[selected]').attr('value'));
+	}
+    });
 }
 
 function woe_escape_str( str ) {
@@ -972,6 +983,16 @@ jQuery( document ).ready( function ( $ ) {
 
 	$( '.segment_choice' ).click( function () {
 
+		var segment = $( this ).data( 'segment' );
+
+		$('.tab-actions-buttons').hide();
+
+		if ($('.tab-actions-buttons.' + segment + '-actions-buttons').length) {
+		    $('.tab-actions-buttons.' + segment + '-actions-buttons').show();
+		} else {
+		    $('.tab-actions-buttons.default-actions').show();
+		}
+
 		$( '.segment_choice' ).removeClass( 'active' );
 		$( this ).addClass( 'active' );
 
@@ -980,11 +1001,11 @@ jQuery( document ).ready( function ( $ ) {
 
 		window.location.href = $( this ).attr( 'href' );
 
-		jQuery( '.tab-actions-forms .segment-form' ).removeClass( 'active' ).find( 'input,select' ).val( '' );
+		woe_reset_field_contorls();
 	} );
 
 	setTimeout( function () {
-		if ( summary_mode ) {
+		if ( summary_mode_by_products ) {
 			$( '.segment_choice[href="products"]' ).click()
 		} else if ( window.location.hash.indexOf( 'segment' ) !== - 1 ) {
 			$( '.segment_choice[href="' + window.location.hash + '"]' ).click()
@@ -1080,6 +1101,12 @@ jQuery( document ).ready( function ( $ ) {
 		              .removeClass( 'active' )
 		              .find( 'input,select' ).val( '' );
 
+		jQuery( this ).closest( '.segment-form' ).find( 'select' ).each(function () {
+		    if (jQuery(this).find('option[selected]')) {
+			jQuery(this).val(jQuery(this).find('option[selected]').attr('value'));
+		    }
+		});
+
 		return false;
 	} );
 
@@ -1171,6 +1198,183 @@ jQuery( document ).ready( function ( $ ) {
 
         return false;
     });
+
+	jQuery( '.tab-controls .other_items-actions-buttons .add-fee' ).on( 'click', function () {
+	    jQuery( '.tab-actions-forms .segment-form' ).removeClass( 'active' );
+	    jQuery( '.tab-actions-forms .segment-form.other-items-add-fee-form' ).addClass( 'active' );
+	    return false;
+	} );
+
+	jQuery( '.other-items-add-fee-form #button_other_items_add_fee_field' ).on( 'click', function () {
+
+	    var segment = jQuery( '.segment_choice.active' ).attr( 'data-segment' );
+
+	    var label	= jQuery( '#select_fee_items' ).val();
+	    var colname = jQuery( '#colname_fee_item_other_items' ).val();
+
+	    if ( ! label ) {
+		alert( export_messages.empty_meta_key );
+		jQuery( '#select_fee_items' ).focus();
+		return false
+	    }
+
+	    if ( ! colname ) {
+		alert( export_messages.empty_column_name );
+		jQuery( '#colname_fee_item_other_items' ).focus();
+		return false
+	    }
+
+	    var format_field = jQuery( '#format_fee_item_other_items' ).val();
+
+	    woe_add_custom_meta(jQuery("#" + segment + '_unselected_segment'), 'orders', output_format, label, colname, segment, format_field);
+
+	    jQuery( this ).siblings( '.button-cancel' ).trigger( 'click' );
+
+	    return false;
+	} );
+
+	function load_order_fee_items() {
+
+	    jQuery.post(
+		ajaxurl,
+		{
+		    action: 'order_exporter',
+		    method: 'get_used_order_fee_items',
+		    woe_nonce: settings_form.woe_nonce,
+		    tab: settings_form.woe_active_tab,
+		},
+		function ( response ) {
+		    if ( response ) {
+			var options = '';
+			jQuery.each( response, function ( index, value ) {
+				options += '<option value="' + woe_escape_str( value ) + '">' + value.replace('FEE_', '') + '</option>';
+			} );
+			jQuery( '#select_fee_items' ).html( options );
+		    }
+		},
+		'json'
+	    );
+	}
+
+	load_order_fee_items();
+
+	jQuery( '.tab-controls .other_items-actions-buttons .add-shipping' ).on( 'click', function () {
+	    jQuery( '.tab-actions-forms .segment-form' ).removeClass( 'active' );
+	    jQuery( '.tab-actions-forms .segment-form.other-items-add-shipping-form' ).addClass( 'active' );
+	    return false;
+	} );
+
+	jQuery( '.other-items-add-shipping-form #button_other_items_add_shipping_field' ).on( 'click', function () {
+
+	    var segment = jQuery( '.segment_choice.active' ).attr( 'data-segment' );
+
+	    var label	= jQuery( '#select_shipping_items' ).val();
+	    var colname = jQuery( '#colname_shipping_item_other_items' ).val();
+
+	    if ( ! label ) {
+		alert( export_messages.empty_meta_key );
+		jQuery( '#select_shipping_items' ).focus();
+		return false
+	    }
+
+	    if ( ! colname ) {
+		alert( export_messages.empty_column_name );
+		jQuery( '#colname_shipping_item_other_items' ).focus();
+		return false
+	    }
+
+	    var format_field = jQuery( '#format_shipping_item_other_items' ).val();
+
+	    woe_add_custom_meta(jQuery("#" + segment + '_unselected_segment'), 'orders', output_format, label, colname, segment, format_field);
+
+	    jQuery( this ).siblings( '.button-cancel' ).trigger( 'click' );
+
+	    return false;
+	} );
+
+	function load_order_shipping_items() {
+
+	    jQuery.post(
+		ajaxurl,
+		{
+		    action: 'order_exporter',
+		    method: 'get_used_order_shipping_items',
+		    woe_nonce: settings_form.woe_nonce,
+		    tab: settings_form.woe_active_tab,
+		},
+		function ( response ) {
+		    if ( response ) {
+			var options = '';
+			jQuery.each( response, function ( index, value ) {
+				options += '<option value="' + woe_escape_str( value ) + '">' + value.replace('SHIPPING_', '') + '</option>';
+			} );
+			jQuery( '#select_shipping_items' ).html( options );
+		    }
+		},
+		'json'
+	    );
+	}
+
+	load_order_shipping_items();
+
+	jQuery( '.tab-controls .other_items-actions-buttons .add-tax' ).on( 'click', function () {
+	    jQuery( '.tab-actions-forms .segment-form' ).removeClass( 'active' );
+	    jQuery( '.tab-actions-forms .segment-form.other-items-add-tax-form' ).addClass( 'active' );
+	    return false;
+	} );
+
+	jQuery( '.other-items-add-tax-form #button_other_items_add_tax_field' ).on( 'click', function () {
+
+	    var segment = jQuery( '.segment_choice.active' ).attr( 'data-segment' );
+
+	    var label	= jQuery( '#select_tax_items' ).val();
+	    var colname = jQuery( '#colname_tax_item_other_items' ).val();
+
+	    if ( ! label ) {
+		alert( export_messages.empty_meta_key );
+		jQuery( '#select_tax_items' ).focus();
+		return false
+	    }
+
+	    if ( ! colname ) {
+		alert( export_messages.empty_column_name );
+		jQuery( '#colname_tax_item_other_items' ).focus();
+		return false
+	    }
+
+	    var format_field = jQuery( '#format_tax_item_other_items' ).val();
+
+	    woe_add_custom_meta(jQuery("#" + segment + '_unselected_segment'), 'orders', output_format, label, colname, segment, format_field);
+
+	    jQuery( this ).siblings( '.button-cancel' ).trigger( 'click' );
+
+	    return false;
+	} );
+
+	function load_order_tax_items() {
+
+	    jQuery.post(
+		ajaxurl,
+		{
+		    action: 'order_exporter',
+		    method: 'get_used_order_tax_items',
+		    woe_nonce: settings_form.woe_nonce,
+		    tab: settings_form.woe_active_tab,
+		},
+		function ( response ) {
+		    if ( response ) {
+			var options = '';
+			jQuery.each( response, function ( index, value ) {
+				options += '<option value="' + woe_escape_str( value ) + '">' + value.replace('TAX_', '') + '</option>';
+			} );
+			jQuery( '#select_tax_items' ).html( options );
+		    }
+		},
+		'json'
+	    );
+	}
+
+	load_order_tax_items();
 
 	///*CUSTOM FIELDS BINDS
 
@@ -1331,6 +1535,8 @@ jQuery( document ).ready( function ( $ ) {
 
 		jQuery( '#manage_fields' ).toggleClass( 'summary-products-report', ! ! jQuery( this ).prop( 'checked' ) );
 
+		$('#summary_report_by_customers_checkbox').prop( 'disabled', !!jQuery( this ).prop( 'checked' ) );
+
 		$( '#unselected_fields .segment_choice' ).removeClass( 'active' );
 		$( '#unselected_fields_list .settings-segment' ).removeClass( 'active' );
 
@@ -1400,8 +1606,79 @@ jQuery( document ).ready( function ( $ ) {
 
 	} );
 
+	//logic for setup link
+	jQuery( "#summary_report_by_customers_checkbox" ).change( function ( e, action ) {
+
+		var summary_report_fields = [];
+
+		summary_report_fields.push( $( '#user_unselected_segment input[value="summary_report_total_count"]' ).parents( 'li' ) );
+		summary_report_fields.push( $( '#user_unselected_segment input[value="summary_report_total_amount"]' ).parents( 'li' ) );
+		summary_report_fields.push( $( '#user_unselected_segment input[value="summary_report_total_amount_paid"]' ).parents( 'li' ) );
+		summary_report_fields.push( $( '#user_unselected_segment input[value="summary_report_total_refund_count"]' ).parents( 'li' ) );
+		summary_report_fields.push( $( '#user_unselected_segment input[value="summary_report_total_refund_amount"]' ).parents( 'li' ) );
+
+		jQuery( '#manage_fields' ).toggleClass( 'summary-customers-report', ! ! jQuery( this ).prop( 'checked' ) );
+
+		$('#summary_report_by_products_checkbox').prop( 'disabled', !!jQuery( this ).prop( 'checked' ) );
+
+		$( '#unselected_fields .segment_choice' ).removeClass( 'active' );
+		$( '#unselected_fields_list .settings-segment' ).removeClass( 'active' );
+
+		if ( jQuery( this ).prop( 'checked' ) ) {
+
+			var segment = 'user';
+
+			if ( 'onstart' !== action ) {
+				// purge summary report fields before insert
+				$( '#order_fields .segment_user input[value="summary_report_total_count"]' ).closest( '.mapping_row' ).remove();
+				$( '#order_fields .segment_user input[value="summary_report_total_amount"]' ).closest( '.mapping_row' ).remove();
+				$( '#order_fields .segment_user input[value="summary_report_total_amount_paid"]' ).closest( '.mapping_row' ).remove();
+				$( '#order_fields .segment_user input[value="summary_report_total_refund_count"]' ).closest( '.mapping_row' ).remove();
+				$( '#order_fields .segment_user input[value="summary_report_total_refund_amount"]' ).closest( '.mapping_row' ).remove();
+
+				// insert summary report fields
+				jQuery.each( summary_report_fields, function ( i, value ) {
+					$( value ).show();
+					var $field_to_copy = $( value ).clone();
+					$field_to_copy
+						.attr( 'style', '' )
+						.addClass( 'ui-draggabled' )
+						.removeClass( 'segment_field' )
+						.find( 'input' ).prop( 'disabled', false );
+
+					jQuery( '#manage_fields #order_fields' ).append( $field_to_copy );
+				} );
+			}
+
+			$( '#unselected_fields .segment_choice[data-segment="' + segment + '"]' ).addClass( 'active' );
+			$( '#unselected_fields_list .settings-segment#' + segment + '_unselected_segment' ).addClass( 'active' );
+
+		} else {
+			var segment = window.location.hash.replace( '#segment=', '' );
+
+			// purge summary report fields
+			$( '#order_fields .segment_user input[value="summary_report_total_count"]' ).closest( '.mapping_row' ).remove();
+			$( '#order_fields .segment_user input[value="summary_report_total_amount"]' ).closest( '.mapping_row' ).remove();
+			$( '#order_fields .segment_user input[value="summary_report_total_amount_paid"]' ).closest( '.mapping_row' ).remove();
+			$( '#order_fields .segment_user input[value="summary_report_total_refund_count"]' ).closest( '.mapping_row' ).remove();
+			$( '#order_fields .segment_user input[value="summary_report_total_refund_amount"]' ).closest( '.mapping_row' ).remove();
+
+			jQuery.each( summary_report_fields, function ( i, value ) {
+				$( value ).hide();
+			} );
+		}
+
+		$( '#unselected_fields .segment_choice[data-segment="' + segment + '"]' ).addClass( 'active' );
+		$( '#unselected_fields_list .settings-segment#' + segment + '_unselected_segment' ).addClass( 'active' );
+
+	} );
+
 	setTimeout( function () {
 		jQuery( "#summary_report_by_products_checkbox" ).trigger( 'change', 'onstart' );
+	}, 1 )
+
+	setTimeout( function () {
+		jQuery( "#summary_report_by_customers_checkbox" ).trigger( 'change', 'onstart' );
 	}, 1 )
 
 } );

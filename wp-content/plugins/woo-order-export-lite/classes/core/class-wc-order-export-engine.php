@@ -147,7 +147,7 @@ class WC_Order_Export_Engine {
 		}
 
 		return array(
-			'labels'        => $labels->is_not_empty() ? $labels : false,
+			'labels'        => $labels,
 			'static_fields' => $static_fields,
 			'field_formats' => $field_formats,
 		);

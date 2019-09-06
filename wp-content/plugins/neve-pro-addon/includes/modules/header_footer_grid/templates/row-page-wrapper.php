@@ -24,11 +24,11 @@ if ( $device === 'desktop' ) {
 	$row_visibility = 'hide-on-mobile hide-on-tablet';
 }
 
-$row_classes = [
+$row_classes = array(
 	'page_header--row',
 	'page_header-' . $row_index,
 	$row_visibility,
-];
+);
 
 $row_classes[] = row_setting( Abstract_Builder::LAYOUT_SETTING );
 $row_classes   = apply_filters( 'hfg_page_header_row_classes', $row_classes, $row_index );

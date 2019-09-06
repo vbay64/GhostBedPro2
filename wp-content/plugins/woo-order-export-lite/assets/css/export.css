@@ -749,3 +749,22 @@ input.date {
 .default-html-css-label {
     display: block;
 }
+
+#manage_fields.summary-customers-report .fields-control-block,
+#manage_fields.summary-customers-report #order_fields .mapping_row,
+#manage_fields.summary-customers-report #unselected_fields .subsubsub .block-segment-choice,
+#manage_fields.summary-customers-report #unselected_fields .subsubsub .block-segment-choice[data-segment="shipping"] .divider {
+    display: none;
+}
+
+#manage_fields.summary-customers-report #order_fields .mapping_row.segment_user,
+#manage_fields.summary-customers-report #order_fields .mapping_row.segment_billing,
+#manage_fields.summary-customers-report #order_fields .mapping_row.segment_shipping {
+    display: block;
+}
+
+#manage_fields.summary-customers-report #unselected_fields .subsubsub .block-segment-choice[data-segment="user"],
+#manage_fields.summary-customers-report #unselected_fields .subsubsub .block-segment-choice[data-segment="billing"],
+#manage_fields.summary-customers-report #unselected_fields .subsubsub .block-segment-choice[data-segment="shipping"] {
+    display: inline;
+}

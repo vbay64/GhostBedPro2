@@ -151,7 +151,7 @@ class Cart_Page extends Base_Customizer {
 	public function sanitize_cart_layout( $value ) {
 		$allowed = array( 'normal', 'side-by-side' );
 
-		if ( ! in_array( $value, $allowed ) ) {
+		if ( ! in_array( $value, $allowed, true ) ) {
 			return 'normal';
 		}
 
@@ -168,7 +168,7 @@ class Cart_Page extends Base_Customizer {
 	public function sanitize_cart_style( $value ) {
 		$allowed = array( 'normal', 'boxed' );
 
-		if ( ! in_array( $value, $allowed ) ) {
+		if ( ! in_array( $value, $allowed, true ) ) {
 			return 'normal';
 		}
 

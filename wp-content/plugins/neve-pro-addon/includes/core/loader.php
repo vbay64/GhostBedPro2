@@ -97,7 +97,7 @@ class Loader {
 		$modules_to_load = apply_filters( 'neve_pro_add_pluggable_modules', $modules_to_load );
 		foreach ( $modules_to_load as $module_name ) {
 			$class_name = '\Neve_Pro\\' . $module_name;
-			if ( ! class_exists( $class_name ) || ! in_array( 'Neve_Pro\Core\Module_Interface', class_implements( $class_name ) ) ) {
+			if ( ! class_exists( $class_name ) || ! in_array( 'Neve_Pro\Core\Module_Interface', class_implements( $class_name ), true ) ) {
 				continue;
 			}
 
@@ -117,7 +117,7 @@ class Loader {
 			$module = $factory->build( $module_name );
 			if ( $module !== null ) {
 				$module->init();
-				if ( in_array( 'Neve_Pro\Core\Module_Interface', class_implements( $module ) ) ) {
+				if ( in_array( 'Neve_Pro\Core\Module_Interface', class_implements( $module ), true ) ) {
 					$this->pluggable_modules[] = $module;
 				}
 			}

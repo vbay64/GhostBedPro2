@@ -129,6 +129,82 @@ class WC_Order_Export_Data_Extractor {
 		return apply_filters( 'woe_get_product_itemmeta', $metas );
 	}
 
+	public static function get_order_shipping_items() {
+		global $wpdb;
+		$transient_key = 'woe_get_order_shipping_items_result';
+
+		$metas = false; //get_transient( $transient_key );
+		if ( $metas === false ) {
+			$total_orders = $wpdb->get_var( "SELECT COUNT(*) FROM {$wpdb->posts}  WHERE post_type = '" . self::$object_type . "'" );
+			if ( $total_orders < self::HUGE_SHOP_ORDERS ) {
+				// WP internal table, take all metas
+				$metas = $wpdb->get_col( "SELECT DISTINCT order_item_name FROM {$wpdb->prefix}woocommerce_order_items WHERE order_item_type = 'shipping' AND order_item_name <> '' " );
+				sort( $metas );
+				set_transient( $transient_key, $metas, 60 ); //valid for a minute
+
+			} else {
+				$limit = self::HUGE_SHOP_ORDERS;
+				$order_ids = $wpdb->get_col( "SELECT  ID FROM {$wpdb->posts} WHERE post_type = '" . self::$object_type . "' AND post_status IN('wc-on-hold','wc-processing','wc-completed')  ORDER BY post_date DESC LIMIT {$limit}" );
+				$order_ids   = join( ",", $order_ids );
+				$metas = $wpdb->get_col( "SELECT DISTINCT order_item_name FROM {$wpdb->prefix}woocommerce_order_items WHERE order_item_type = 'shipping' AND order_id IN ($order_ids) AND order_item_name <> '' " );
+				sort( $metas );
+				set_transient( $transient_key, $metas, 60 ); //valid for a minute
+			}
+		}
+
+		return apply_filters( 'woe_get_order_shipping_items', $metas );
+	}
+
+	public static function get_order_fee_items() {
+		global $wpdb;
+		$transient_key = 'woe_get_order_fee_items_result';
+
+		$metas = get_transient( $transient_key );
+		if ( $metas === false ) {
+			$total_orders = $wpdb->get_var( "SELECT COUNT(*) FROM {$wpdb->posts}  WHERE post_type = '" . self::$object_type . "'" );
+			if ( $total_orders < self::HUGE_SHOP_ORDERS ) {
+				// WP internal table, take all metas
+				$metas = $wpdb->get_col( "SELECT DISTINCT order_item_name FROM {$wpdb->prefix}woocommerce_order_items WHERE order_item_type = 'fee' AND order_item_name <> '' " );
+				sort( $metas );
+				set_transient( $transient_key, $metas, 60 ); //valid for a minute
+			} else {
+				$limit = self::HUGE_SHOP_ORDERS;
+				$order_ids = $wpdb->get_col( "SELECT  ID FROM {$wpdb->posts} WHERE post_type = '" . self::$object_type . "' AND post_status IN('wc-on-hold','wc-processing','wc-completed')  ORDER BY post_date DESC LIMIT {$limit}" );
+				$order_ids   = join( ",", $order_ids );
+				$metas = $wpdb->get_col( "SELECT DISTINCT order_item_name FROM {$wpdb->prefix}woocommerce_order_items WHERE order_item_type = 'fee' AND order_id IN ($order_ids) AND order_item_name <> '' " );
+				sort( $metas );
+				set_transient( $transient_key, $metas, 60 ); //valid for a minute
+			}
+		}
+
+		return apply_filters( 'woe_get_order_fee_items', $metas );
+	}
+
+	public static function get_order_tax_items() {
+		global $wpdb;
+		$transient_key = 'woe_get_order_tax_items_result';
+
+		$metas = get_transient( $transient_key );
+		if ( $metas === false ) {
+			$total_orders = $wpdb->get_var( "SELECT COUNT(*) FROM {$wpdb->posts}  WHERE post_type = '" . self::$object_type . "'" );
+			if ( $total_orders < self::HUGE_SHOP_ORDERS ) {
+				// WP internal table, take all metas
+				$metas = $wpdb->get_col( "SELECT DISTINCT order_item_name FROM {$wpdb->prefix}woocommerce_order_items WHERE order_item_type = 'tax' AND order_item_name <> '' " );
+				sort( $metas );
+				set_transient( $transient_key, $metas, 60 ); //valid for a minute
+			} else {
+				$limit = self::HUGE_SHOP_ORDERS;
+				$order_ids = $wpdb->get_col( "SELECT  ID FROM {$wpdb->posts} WHERE post_type = '" . self::$object_type . "' AND post_status IN('wc-on-hold','wc-processing','wc-completed')  ORDER BY post_date DESC LIMIT {$limit}" );
+				$order_ids   = join( ",", $order_ids );
+				$metas = $wpdb->get_col( "SELECT DISTINCT order_item_name FROM {$wpdb->prefix}woocommerce_order_items WHERE order_item_type = 'tax' AND order_id IN ($order_ids) AND order_item_name <> '' " );
+				sort( $metas );
+				set_transient( $transient_key, $metas, 60 ); //valid for a minute
+			}
+		}
+
+		return apply_filters( 'woe_get_order_tax_items', $metas );
+	}
+
 	public static function get_product_taxonomies() {
 		global $wpdb;
 
@@ -534,8 +610,17 @@ class WC_Order_Export_Data_Extractor {
 				$exact_product_where = "AND orderitemmeta_product.meta_value IN ($values)";
 			}
 		}
+
+		$exclude_product_where = '';
+		if ( $settings['exclude_products'] ) {
+			$values = self::sql_subset( $settings['exclude_products'] );
+			if ( $values ) {
+				$exclude_product_where = "AND (orderitemmeta_product.meta_key = '_product_id' AND orderitemmeta_product.meta_value NOT IN ($values))";
+			}
+		}
+
 		$product_where = join( " ",
-			array_filter( array( $taxonomy_where, $product_category_where, $exact_product_where ) ) );
+			array_filter( array( $taxonomy_where, $product_category_where, $exact_product_where, $exclude_product_where ) ) );
 
 		//skip empty values
 		if ( $product_where ) {
@@ -787,6 +872,8 @@ class WC_Order_Export_Data_Extractor {
 		}
 
 
+		$left_join_order_meta_order_id = self::$object_type === 'shop_order' ? 'ID' : 'post_parent';
+
 		// pre top
 		$left_join_order_meta = $order_meta_where = $user_meta_where = $inner_join_user_meta = array();
 		//add filter by custom fields in order
@@ -797,14 +884,14 @@ class WC_Order_Export_Data_Extractor {
 			if ( ! in_array( $settings['sort'], WC_Order_Export_Engine::get_wp_posts_fields() ) ) {
 				$pos = "sort";
 				$left_join_order_meta[] = "LEFT JOIN {$wpdb->postmeta} AS ordermeta_cf_{$pos} " .
-				                          "ON ordermeta_cf_{$pos}.post_id = orders.ID AND ordermeta_cf_{$pos}.meta_key='{$sort_field}'";
+				                          "ON ordermeta_cf_{$pos}.post_id = orders.{$left_join_order_meta_order_id} AND ordermeta_cf_{$pos}.meta_key='{$sort_field}'";
 			}
 		}
 
 		if ( $settings['export_unmarked_orders'] ) {
 			$pos                    = "export_unmarked_orders";
 			$field                  = "woe_order_exported";
-			$left_join_order_meta[] = "LEFT JOIN {$wpdb->postmeta} AS ordermeta_cf_{$pos} ON ordermeta_cf_{$pos}.post_id = orders.ID AND ordermeta_cf_{$pos}.meta_key='$field'";
+			$left_join_order_meta[] = "LEFT JOIN {$wpdb->postmeta} AS ordermeta_cf_{$pos} ON ordermeta_cf_{$pos}.post_id = orders.{$left_join_order_meta_order_id} AND ordermeta_cf_{$pos}.meta_key='$field'";
 			$order_meta_where []    = " ( ordermeta_cf_{$pos}.meta_value IS NULL ) ";
 		}
 
@@ -814,7 +901,7 @@ class WC_Order_Export_Data_Extractor {
 			foreach ( $filters as $operator => $fields ) {
 				foreach ( $fields as $field => $values ) {
 					if ( $values ) {
-						$left_join_order_meta[] = "LEFT JOIN {$wpdb->postmeta} AS ordermeta_cf_{$pos} ON ordermeta_cf_{$pos}.post_id = orders.ID AND ordermeta_cf_{$pos}.meta_key='$field'";
+						$left_join_order_meta[] = "LEFT JOIN {$wpdb->postmeta} AS ordermeta_cf_{$pos} ON ordermeta_cf_{$pos}.post_id = orders.{$left_join_order_meta_order_id} AND ordermeta_cf_{$pos}.meta_key='$field'";
 						if ( $operator == 'IN' OR $operator == 'NOT IN' ) {
 							$values              = self::sql_subset( $values );
 							$order_meta_where [] = " ( ordermeta_cf_{$pos}.meta_value $operator ($values) ) ";
@@ -871,7 +958,7 @@ class WC_Order_Export_Data_Extractor {
 				foreach ( $fields as $field => $values ) {
 					$values = self::sql_subset( $values );
 					if ( $values ) {
-						$left_join_order_meta[] = "LEFT JOIN {$wpdb->postmeta} AS ordermeta_{$field} ON ordermeta_{$field}.post_id = orders.ID";
+						$left_join_order_meta[] = "LEFT JOIN {$wpdb->postmeta} AS ordermeta_{$field} ON ordermeta_{$field}.post_id = orders.{$left_join_order_meta_order_id}";
 						$order_meta_where []    = " (ordermeta_{$field}.meta_key='_shipping_$field'  AND ordermeta_{$field}.meta_value $operator ($values)) ";
 					}
 				}
@@ -884,7 +971,7 @@ class WC_Order_Export_Data_Extractor {
 				foreach ( $fields as $field => $values ) {
 					$values = self::sql_subset( $values );
 					if ( $values ) {
-						$left_join_order_meta[] = "LEFT JOIN {$wpdb->postmeta} AS ordermeta_{$field} ON ordermeta_{$field}.post_id = orders.ID";
+						$left_join_order_meta[] = "LEFT JOIN {$wpdb->postmeta} AS ordermeta_{$field} ON ordermeta_{$field}.post_id = orders.{$left_join_order_meta_order_id}";
 						$order_meta_where []    = " (ordermeta_{$field}.meta_key='_billing_$field'  AND ordermeta_{$field}.meta_value $operator ($values)) ";
 					}
 				}
@@ -930,7 +1017,7 @@ class WC_Order_Export_Data_Extractor {
 			$field  = 'customer_user';
 			$values = self::sql_subset( $user_ids );
 			if ( $values ) {
-				$left_join_order_meta[] = "LEFT JOIN {$wpdb->postmeta} AS ordermeta_{$field} ON ordermeta_{$field}.post_id = orders.ID";
+				$left_join_order_meta[] = "LEFT JOIN {$wpdb->postmeta} AS ordermeta_{$field} ON ordermeta_{$field}.post_id = orders.{$left_join_order_meta_order_id}";
 				$order_meta_where []    = " (ordermeta_{$field}.meta_key='_customer_user'  AND ordermeta_{$field}.meta_value in ($values)) ";
 			}
 		}
@@ -940,7 +1027,7 @@ class WC_Order_Export_Data_Extractor {
 			$field  = 'payment_method';
 			$values = self::sql_subset( $settings['payment_methods'] );
 
-			$left_join_order_meta[] = "LEFT JOIN {$wpdb->postmeta} AS ordermeta_{$field} ON ordermeta_{$field}.post_id = orders.ID";
+			$left_join_order_meta[] = "LEFT JOIN {$wpdb->postmeta} AS ordermeta_{$field} ON ordermeta_{$field}.post_id = orders.{$left_join_order_meta_order_id}";
 			$order_meta_where []    = " (ordermeta_{$field}.meta_key='_{$field}'  AND ordermeta_{$field}.meta_value in ($values)) ";
 		}
 		$order_meta_where = join( " AND ",
@@ -1686,6 +1773,7 @@ class WC_Order_Export_Data_Extractor {
 		$options
 	) {
 		global $wp_roles;
+		global $wpdb;
 
 //		$extra_rows = array();
 		$row = array();
@@ -1805,6 +1893,69 @@ class WC_Order_Export_Data_Extractor {
 			if ( substr( $field, 0, 5 ) == "USER_" ) { //user field
 				$key           = substr( $field, 5 );
 				$row[ $field ] = $user ? $user->get( $key ) : '';
+			} elseif ( substr( $field, 0, 4 ) == "FEE_" ) {
+
+			    $key = substr( $field, 4 );
+
+			    $value = $wpdb->get_col( $wpdb->prepare(
+				"SELECT
+				    itemmeta.meta_value
+				FROM
+				    {$wpdb->prefix}woocommerce_order_items items
+				INNER JOIN
+				    {$wpdb->prefix}woocommerce_order_itemmeta itemmeta
+				ON
+				    items.order_item_id = itemmeta.order_item_id AND itemmeta.meta_key = '_fee_amount'
+				WHERE
+				    items.order_id = %s AND items.order_item_type = 'fee' AND items.order_item_name = %s",
+				$order_id,
+				$key
+			    ) );
+
+			    $row[ $field ] = isset($value[0]) ? $value[0] : '';
+
+			} elseif ( substr( $field, 0, 9 ) == "SHIPPING_" ) {
+
+			    $key = substr( $field, 9 );
+
+			    $value = $wpdb->get_col( $wpdb->prepare(
+				"SELECT
+				    itemmeta.meta_value
+				FROM
+				    {$wpdb->prefix}woocommerce_order_items items
+				INNER JOIN
+				    {$wpdb->prefix}woocommerce_order_itemmeta itemmeta
+				ON
+				    items.order_item_id = itemmeta.order_item_id AND itemmeta.meta_key = 'cost'
+				WHERE
+				    items.order_id = %s AND items.order_item_type = 'shipping' AND items.order_item_name = %s",
+				$order_id,
+				$key
+			    ) );
+
+			    $row[ $field ] = isset($value[0]) ? $value[0] : '';
+
+			} elseif ( substr( $field, 0, 4 ) == "TAX_" ) {
+
+			    $key = substr( $field, 4 );
+
+			    $value = $wpdb->get_col( $wpdb->prepare(
+				"SELECT
+				    itemmeta.meta_value
+				FROM
+				    {$wpdb->prefix}woocommerce_order_items items
+				INNER JOIN
+				    {$wpdb->prefix}woocommerce_order_itemmeta itemmeta
+				ON
+				    items.order_item_id = itemmeta.order_item_id AND itemmeta.meta_key = 'tax_amount'
+				WHERE
+				    items.order_id = %s AND items.order_item_type = 'tax' AND items.order_item_name = %s",
+				$order_id,
+				$key
+			    ) );
+
+			    $row[ $field ] = isset($value[0]) ? $value[0] : '';
+
 			} elseif ( $field == 'order_id' ) {
 				$row[ $field ] = $order_id;
 			} elseif ( $field == 'order_date' ) {
@@ -1882,13 +2033,13 @@ class WC_Order_Export_Data_Extractor {
 			} elseif ( $field == 'customer_total_orders' ) {
 				$row[ $field ] = ( isset( $user->ID ) ) ? wc_get_customer_order_count( $user->ID ) : 0;
 			} elseif ( $field == 'customer_first_order_date' ) {
-				$order = ( isset( $user->ID ) ) ? self::get_customer_order( $user->ID, 'first' ) : false;
-				$row[ $field ] = $order ? ( $order->get_date_created() ? gmdate( 'Y-m-d H:i:s',
-					$order->get_date_created()->getOffsetTimestamp() ) : '' ) : '';
+				$first_order = self::get_customer_order( $user, $order_meta, 'first' );
+				$row[ $field ] = $first_order ? ( $first_order->get_date_created() ? gmdate( 'Y-m-d H:i:s',
+					$first_order->get_date_created()->getOffsetTimestamp() ) : '' ) : '';
 			} elseif ( $field == 'customer_last_order_date' ) {
-				$order = ( isset( $user->ID ) ) ? self::get_customer_order( $user->ID, 'last' ) : false;
-				$row[ $field ] = $order ? ( $order->get_date_created() ? gmdate( 'Y-m-d H:i:s',
-					$order->get_date_created()->getOffsetTimestamp() ) : '' ) : '';
+				$last_order = self::get_customer_order( $user, $order_meta, 'last' );
+				$row[ $field ] = $last_order? ( $last_order->get_date_created() ? gmdate( 'Y-m-d H:i:s',
+					$last_order->get_date_created()->getOffsetTimestamp() ) : '' ) : '';
 			} elseif ( $field == 'billing_address' ) {
 				$row[ $field ] = join( ", ",
 					array_filter( array( $order_meta["_billing_address_1"], $order_meta["_billing_address_2"] ) ) );
@@ -2181,9 +2332,19 @@ class WC_Order_Export_Data_Extractor {
 		return $shipping_methods;
 	}
 
-	private static function get_customer_order( $customer_id, $first_or_last ) {
+	private static function get_customer_order( $user, $order_meta, $first_or_last ) {
 		global $wpdb;
 
+		if( isset($user->ID)) {
+			$meta_key = "_customer_user";
+			$meta_value = $user->ID;
+		} elseif( !empty($order_meta["_billing_email"]) ) {
+			$meta_key = "_billing_email";
+			$meta_value = $order_meta["_billing_email"];
+		} else {
+			return false;
+		}
+		
 		if ( 'first' === $first_or_last ) {
 			$direction = 'ASC';
 		} else if ( 'last' === $first_or_last ) {
@@ -2191,14 +2352,15 @@ class WC_Order_Export_Data_Extractor {
 		} else {
 			return false;
 		}
+		
 
 		$order = $wpdb->get_var(
 		// phpcs:disable WordPress.DB.PreparedSQL.NotPrepared
 			"SELECT posts.ID
 			FROM $wpdb->posts AS posts
 			LEFT JOIN {$wpdb->postmeta} AS meta on posts.ID = meta.post_id
-			WHERE meta.meta_key = '_customer_user'
-			AND   meta.meta_value = '" . esc_sql( $customer_id ) . "'
+			WHERE meta.meta_key = '" . $meta_key ."'
+			AND   meta.meta_value = '" . esc_sql( $meta_value ) . "'
 			AND   posts.post_type = 'shop_order'
 			AND   posts.post_status IN ( '" . implode( "','", array_map( 'esc_sql', array_keys( wc_get_order_statuses() ) ) ) . "' )
 			ORDER BY posts.ID {$direction}"
