@@ -297,6 +297,9 @@ h2.edu-score {
   .nv-single-post-wrap:not(:only-child) {
     padding-right: 0 !important;
   }
+  .row .menu-item-has-children:last-child .caret-wrap {
+      right: 1px !important;
+  }
 }
 // Product Title H1. Will need to add this class to each product page's H1.
 
