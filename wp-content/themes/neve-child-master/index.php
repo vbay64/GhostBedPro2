@@ -45,7 +45,7 @@ get_header();
 		            </div>
 		        </div>
 		        <picture>
-		            <source srcset="/dist/images/Awards2019.png" type="image/webp">
+		            <source srcset="/dist/images/Awards2019.webp" type="image/webp">
 		            <source srcset="/dist/images/Awards2019.png" type="image/png">
 		            <img src="/dist/images/Awards2019.png">
 		        </picture>
