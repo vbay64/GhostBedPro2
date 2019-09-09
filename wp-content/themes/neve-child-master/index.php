@@ -68,7 +68,7 @@ get_header();
 
 
 
-		    <div class="section" id="compare-mattresses">
+		    <div class="section homepage" id="compare-mattresses">
 		        <h2>18 Years of Sleep Technology = <b>3 Amazing Mattresses</b></h2>
 
 		        <div class="row">
