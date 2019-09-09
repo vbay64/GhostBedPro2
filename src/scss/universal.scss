@@ -33,6 +33,8 @@
   margin: 50px 0;
 }
 
+thead th {color:$gb-title-p !important;}
+
 @media (max-width:1024px){
   .hfg-item-left .site-logo {
     justify-content: center !important;
