@@ -55,7 +55,11 @@ $background_color_3: #fbfbfb;
 		.col-md-4 {
 			p {
 				&:first-of-type {
-					font-size: 18px;
+					font-size: 20px !important;
+					font-weight: 600;
+					line-height: 1.4;
+					margin-bottom: 0;
+					margin-top: 15px;
 				}
 			}
 		}
