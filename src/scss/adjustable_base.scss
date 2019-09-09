@@ -13,6 +13,17 @@
 
 /*Webp*/
 
+#w-price {
+  display: inline-block;
+  color: #898989;
+  font-size: 15px;
+  text-decoration: line-through;
+}
+#w-price-disc {
+  font-weight: 600;
+  color: $gb-green;
+}
+
 .webp .gb_adjustable_bed_page [aria-label="Page dot 1"] {
   background-image: url("/dist/images/mini-adj2.webp") !important;
 }
