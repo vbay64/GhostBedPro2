@@ -6,7 +6,7 @@ $(document).ready(function(){
                   title: "Add a Full 3-Year Extended Warranty",
                   showCloseButton: true,
                  // input: 'checkbox',
-                  html:'<p style="font-weight:400;">Every GhostBed Adjustable Power Base comes standard with full one year service repair coverage through its limited warranty (Parts, Labor & Freight).<br><br>For added protection, “<b>add an extended warranty</b>”, which provides <b><u>an additional 3 years of service</u></b> for your GhostBed Adjustable Power Base, fully covering repairing parts, labor and freight expenses.</p>',
+                  html:'<p style="font-weight:400;">Every GhostBed Adjustable Power Base comes standard with full one year service repair coverage through its limited warranty (Parts, Labor & Freight).<br><br>For added protection, “<b>add an extended warranty</b>”, which provides <b><u>an additional 3 years of service</u></b> for your GhostBed Adjustable Power Base, fully covering repairing parts, labor and freight expenses.<br>Extended warranty can only be added at the time of purchase.</p>',
                   inputPlaceholder: 'Add a Full 3-Year Extended Warranty',
                   //imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2017/10/pillow-feature-home.png',
                  // imageWidth: 400,
@@ -31,7 +31,7 @@ $(document).ready(function(){
                     title: "Add a Full 3-Year Extended Warranty",
                   showCloseButton: true,
                  // input: 'checkbox',
-                  html:'<p style="font-weight:400;">Every GhostBed Adjustable Power Base comes standard with full one year service repair coverage through its limited warranty (Parts, Labor & Freight).<br><br>For added protection, “<b>add an extended warranty</b>”, which provides <b><u>an additional 3 years of service</u></b> for your GhostBed Adjustable Power Base, fully covering repairing parts, labor and freight expenses.</p>',
+                  html:'<p style="font-weight:400;">Every GhostBed Adjustable Power Base comes standard with full one year service repair coverage through its limited warranty (Parts, Labor & Freight).<br><br>For added protection, “<b>add an extended warranty</b>”, which provides <b><u>an additional 3 years of service</u></b> for your GhostBed Adjustable Power Base, fully covering repairing parts, labor and freight expenses.<br>Extended warranty can only be added at the time of purchase.</p>',
                   inputPlaceholder: 'Add a Full 3-Year Extended Warranty',
                   //imageUrl: 'https://www.ghostbed.com/wp-content/uploads/2017/10/pillow-feature-home.png',
                  // imageWidth: 400,
@@ -119,7 +119,7 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
 
 			if ($('#warranty').is(':checked')){
 				warranty = 184 ;
-				price += 279 ;
+				price += 149 ;
 			}
 		}
 		else if (id == "177"){
@@ -128,7 +128,7 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
 
 			if ($('#warranty').is(':checked')){
 				warranty = 178 ;
-				price += 379 ;
+				price += 149 ;
 			}
 		}
 		else if (id == "2x175"){
@@ -137,7 +137,7 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
 
 			if ($('#warranty').is(':checked')){
 				warranty = 178 ;
-				price += 379 ;
+				price += 149 ;
 			}
 		}
 
