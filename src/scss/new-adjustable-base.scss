@@ -42,7 +42,6 @@ h1 {
   border-radius: 100%;
   /* max-width: 100px; */
   position: absolute;
-  display: table;
   border: 2px solid #2ad9e7; }
 
 #leading p span {
@@ -537,7 +536,7 @@ input[type=checkbox]:checked ~ .check {
   #leading p span {
     font-size: 15px; }
   #leading p {
-    padding: 7px;
+    padding: 7px !important;
     width: 100px;
     height: 100px; } }
 
