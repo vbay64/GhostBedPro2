@@ -506,7 +506,7 @@ $('#ghostbed_bundle').on("click change", function(){
 
     //choose bundle sizes
     if ($('.mattress-size-gbb').val() == 'twnmat') {
-        original_price = 1035;
+        original_price = 950;
         mattress_size = "twin size";
         included_items = "The GhostBed Twin Mattress";
         included_items_2 = "1 Cooling GhostPillows";
@@ -518,7 +518,7 @@ $('#ghostbed_bundle').on("click change", function(){
 
         coupon = "GBHARVEY1";
     } else if ($('.mattress-size-gbb').val() == 'xlmat') {
-        original_price = 1265;
+        original_price = 1180;
         mattress_size = "twin xl size";
         included_items = "The GhostBed Twin XL Mattress";
         included_items_2 = "1 Cooling GhostPillows";
@@ -528,7 +528,7 @@ $('#ghostbed_bundle').on("click change", function(){
 
         coupon = "GBHARVEY2";
     } else if ($('.mattress-size-gbb').val() == 'fllmat') {
-        original_price = 1480;
+        original_price = 1395;
         mattress_size = "full size";
         included_items = "The GhostBed Full Mattress";
         included_items_2 = "1 Cooling GhostPillows";
