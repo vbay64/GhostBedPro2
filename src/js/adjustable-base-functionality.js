@@ -112,10 +112,12 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
 		var price ;
 		var dimensions ;
 		var warranty = "";
+    var strike = 0 ;
 
 		if (id == "175"){
 			price = Number( $("#twn-price").text() ) ;
 			dimensions = "Twin Size " + $("#twn-d").text() ;
+      strike = 999 ;
 
 			if ($('#warranty').is(':checked')){
 				warranty = 184 ;
@@ -125,6 +127,7 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
 		else if (id == "177"){
 			price = Number( $("#qnn-price").text() ) ;
 			dimensions = "Queen Size " + $("#qnn-d").text() ;
+      strike = 1199 ;
 
 			if ($('#warranty').is(':checked')){
 				warranty = 178 ;
@@ -134,6 +137,7 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
 		else if (id == "2x175"){
 			price = Number( $("#kng-price").text() ) ;
 			dimensions = "Split King Size " + $("#kng-d").text() ;
+      strike = 1998 ;
 
 			if ($('#warranty').is(':checked')){
 				warranty = 178 ;
@@ -142,6 +146,7 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
 		}
 
 		$('#dprice').html('$' + price);
+    $('#dprice-linethru').html('$' + strike);
 		$('#size-dimensions').text(dimensions);
 		$("#main_add_to_cart_adj").attr("href", "/checkout/?fill_cart="+id+","+warranty);
 
