@@ -1043,7 +1043,7 @@ if ($shipping_address !== NULL && $billing_address !== NULL && $billing_address 
                  <table border='0' cellpadding='0' cellspacing='0' width='600' id='template_header' style='background-color: #71bc41; border-radius: 3px 3px 0 0 !important; color: #ffffff; border-bottom: 0; font-weight: bold; line-height: 100%; vertical-align: middle; font-family: 'Helvetica Neue', Helvetica, Roboto, Arial, sans-serif;'>
                  <tr>
                  <td id='header_wrapper' style='padding: 16px 38px; display: block;'>
-                 <img style='width:25%;background:white;border:1px solid black;height:auto;float:left;  padding:7px;'src='https://www.ghostbed.com/images/GhostBed-Black-Logo.png'/>
+                 <img style='width:25%;background:white;border:1px solid black;height:auto;float:left;  padding:7px;'src='https://www.ghostbed.com/src/images/ghostbed_text_logo_flat1.png'/>
                  <br>
                  <br>
                  <br>
