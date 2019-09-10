@@ -150,7 +150,7 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
 		$('#dprice').html('$' + price);
     $('#dprice-linethru').html('$' + strike);
 		$('#size-dimensions').text(dimensions);
-    $("#discount").html('$' + discount);
+    $("#discount").html('($' + discount + ' OFF)');
 		$("#main_add_to_cart_adj").attr("href", "/checkout/?fill_cart="+id+","+warranty);
 
 		$(".affirm-as-low-as").attr("data-amount", price+"00");
