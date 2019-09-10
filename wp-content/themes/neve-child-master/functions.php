@@ -1024,7 +1024,7 @@ if ($shipping_address !== NULL && $billing_address !== NULL && $billing_address 
 {
     	if ( $shipping_address !== $billing_address )
     	{
-        		$subject = 'Your GhostBed Order #'.$order_id. ': Proof of ID Required For Processing';
+        		$subject = 'Your GhostBed Order #'.$order->get_order_number(). ': Proof of ID Required For Processing';
         		$message = <<<HTML
 <html dir='ltr'>
     <head>
