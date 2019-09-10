@@ -521,6 +521,7 @@ form {
 @media (max-width: 998px) {
   #dprice {
     font-size: 38px !important;
+    line-height:1;
   }
 
   .rem-pad {
@@ -1171,6 +1172,7 @@ option {
   font-weight: 900;
   display: inline;
   margin-bottom: 0;
+  line-height:1;
   letter-spacing: 0.02em;
   color: #dc0101;
   margin-left: 10px;

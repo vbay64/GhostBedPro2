@@ -113,6 +113,7 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
 		var dimensions ;
 		var warranty = "";
     var strike = 0 ;
+    var discount = 200 ;
 
 		if (id == "175"){
 			price = Number( $("#twn-price").text() ) ;
@@ -138,6 +139,7 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
 			price = Number( $("#kng-price").text() ) ;
 			dimensions = "Split King Size " + $("#kng-d").text() ;
       strike = 1998 ;
+      discount = 400 ;
 
 			if ($('#warranty').is(':checked')){
 				warranty = 178 ;
@@ -148,6 +150,7 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
 		$('#dprice').html('$' + price);
     $('#dprice-linethru').html('$' + strike);
 		$('#size-dimensions').text(dimensions);
+    $("#discount").html('$' + discount);
 		$("#main_add_to_cart_adj").attr("href", "/checkout/?fill_cart="+id+","+warranty);
 
 		$(".affirm-as-low-as").attr("data-amount", price+"00");
