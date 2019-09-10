@@ -1075,7 +1075,7 @@ if ($shipping_address !== NULL && $billing_address !== NULL && $billing_address 
 
                                                 <strong>See Example:<br><br>
 
-                                                <img src="http://www.ghostbed.com/images/SampleProof.jpg" /><br><br>
+                                                <img src="http://www.ghostbed.com/src/images/SampleProof.jpg" /><br><br>
 
 												<span style='background-color: #f00; color: #FFF; padding: 3px 6px;text-align:center;display:block;width:100%'>URGENT</span><br>
                                                 <span style='font-weight:600;color:red;'>Thank you for your purchase.  Your order is currently on hold and will not ship until we can validate your billing information.  We will hold your order up to 7-days and if your billing ID is not received and if we are unable to clear your order for shipping, your order will be canceled and your account refunded.</span><br><br>
@@ -1258,5 +1258,7 @@ function payment_gateway_waterfall_manager( $available_gateways ) {
 }
 
 add_filter( 'woocommerce_available_payment_gateways', 'payment_gateway_waterfall_manager' );
+
+
 
 /* end zibby waterfall version 1 */
