@@ -630,7 +630,7 @@ label[for="payment_method_amazon_payments_advanced"] img {
     font-size: 36px;
     line-height: 1.2;
   }
-  
+
   .woocommerce form .form-row-first,
   .woocommerce form .form-row-last,
   .woocommerce-page form .form-row-first,
@@ -638,6 +638,8 @@ label[for="payment_method_amazon_payments_advanced"] img {
     width: 100%;
     margin-bottom: 0 !important;
   }
+
+  .hfg-item-left {padding:0 ;}
 
   .woocommerce-checkout #billing_address_2_field,
   .woocommerce-checkout #shipping_address_2_field {
