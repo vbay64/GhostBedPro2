@@ -25,7 +25,7 @@ $header_classes = apply_filters( 'nv_header_classes', 'header' );
 
 <meta http-equiv="Cache-Control" content="no-cache" />
 <meta http-equiv="Pragma" content="no-cache" />
-<meta http-equiv="Expires" content="0" />
+<META HTTP-EQUIV="expires" CONTENT="THU, 17 May 2019 06:00:00 GMT">
 
 <link rel="preconnect" href="//apis.google.com">
 <link rel="dns-prefetch" href="//apis.google.com">
@@ -68,8 +68,6 @@ $header_classes = apply_filters( 'nv_header_classes', 'header' );
 <link rel="dns-prefetch" href="//events.attentivemobile.com">
 <link rel="preconnect" href="//ghostbed.attn.tv">
 <link rel="dns-prefetch" href="//ghostbed.attn.tv">
-<link rel="preconnect" href="//cdnwidget.com">
-<link rel="dns-prefetch" href="//cdnwidget.com">
 <link rel="preconnect" href="//cdnbasket.net">
 <link rel="dns-prefetch" href="//cdnbasket.net">
 <link rel="preconnect" href="//gstatic.com">
