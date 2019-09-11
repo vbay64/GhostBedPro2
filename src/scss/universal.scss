@@ -15,6 +15,8 @@
   letter-spacing: -0.02em!important;
 }
 
+.hfg-item-left {padding: 0 !important;}
+
 #gb_101_rate,
 #gb_coolest,
 #gb_customer_service,
@@ -642,8 +644,6 @@ label[for="payment_method_amazon_payments_advanced"] img {
     width: 100%;
     margin-bottom: 0 !important;
   }
-
-  .hfg-item-left {padding: 0;}
 
   .woocommerce-checkout #billing_address_2_field,
   .woocommerce-checkout #shipping_address_2_field {
