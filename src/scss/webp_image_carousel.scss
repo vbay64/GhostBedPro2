@@ -10,14 +10,14 @@
   }
 
   .dot_1 {
-    background-image: url("/dist/images/ghostbed_solo.png");
+    background-image: url("/src/images/ghostbed_solo.png");
     background-size: cover;
     background-position: 54% 70%;
     background-repeat:no-repeat;
   }
 
   .dot_2 {
-    background-image: url("/dist/images/gb_fullsize.png");
+    background-image: url("/src/images/gb_fullsize.jpg");
     background-size: cover;
     background-position: 54% 70%;
     background-repeat:no-repeat;
@@ -39,7 +39,7 @@
 
   .dot_5 {
     background-image: url("/dist/images/classic-diagram-nolines.png");
-    background-size: cover;
+    background-size: 80%;
     background-position: 54% 70%;
     background-repeat:no-repeat;
   }
