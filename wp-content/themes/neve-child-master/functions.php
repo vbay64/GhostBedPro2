@@ -11,6 +11,16 @@ if ( ! function_exists( 'neve_child_load_css' ) ):
 /**
 	 * Load CSS file.
 	 */
+	 // include custom jQuery
+ function include_custom_jquery() {
+
+	//wp_deregister_script('jquery');
+	wp_enqueue_script('jquery-custom', '//ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js', array(), '', false);
+	wp_enqueue_script('jquery-ui-dialog');
+
+
+ }
+ add_action('wp_enqueue_scripts', 'include_custom_jquery');
 
 
 function _themename_assets() {
@@ -56,17 +66,6 @@ function neve_child_load_css() {
 }
 endif;
 add_action( 'wp_enqueue_scripts', 'neve_child_load_css', 10 );
-
-	 // include custom jQuery
-function include_custom_jquery() {
-
-	//wp_deregister_script('jquery');
-	wp_enqueue_script('jquery-custom', '//ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js', array(), '', false);
-	wp_enqueue_script('jquery-ui-dialog');
-
-
-}
-add_action('wp_enqueue_scripts', 'include_custom_jquery');
 
 
 function enqueue_load_fa()
