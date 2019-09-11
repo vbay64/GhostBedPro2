@@ -587,6 +587,10 @@ label[for="payment_method_amazon_payments_advanced"] img {
   transition: color 0.2s ease-out,background 0.5s ease-in;
 }
 
+.header-main-inner  .builder-item.col-2 {
+  max-width: 13.666667% !important;
+}
+
 .woocommerce-checkout h3 {
   font-size: 28px !important;
 }
