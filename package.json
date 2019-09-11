@@ -41,9 +41,12 @@
   "dependencies": {
     "acorn": "^6.1.1",
     "gulp-css-scss": "^0.1.0",
+    "gulp-less": "^4.0.1",
     "gulp-rename": "^1.4.0",
     "gulp-webp": "^4.0.1",
     "imagemin-webp": "^5.1.0",
+    "less": "^3.10.3",
+    "less-plugin-autoprefix": "^2.0.0",
     "mysql": "^2.17.1",
     "readable-stream": "^3.4.0",
     "replace-ext": "^1.0.0",

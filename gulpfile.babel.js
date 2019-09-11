@@ -26,6 +26,8 @@ var pipeline = require('readable-stream').pipeline;
 var purge = require('gulp-css-purge');
 const cssScss = require('gulp-css-scss');
 var sassbeautify = require('gulp-sassbeautify');
+var less = require('gulp-less');
+var path = require('path');
 
 //this task will minify and convert the main styles sheet down to css, and that's what will be compiled
 export const stylesMain = () => {
@@ -80,11 +82,20 @@ export const styles2 = () => {
     .pipe(dest('dist/'));
 }
 
+
+export const lessStyles = () => {
+  return src('src/less/**/*.less')
+    .pipe(sourcemaps.init())
+    .pipe(less())
+    .pipe(sourcemaps.write())
+    .pipe(dest('dist/css'));
+}
+
+
 export const images = () => {
   return src('src/images/**/*.png')
     .pipe(newer('src/images/**/*.png'))
     .pipe(gulpif(PRODUCTION, imagemin()))
-
     .pipe(dest('dist/images'));
 }
 
@@ -142,4 +153,5 @@ export const watchChanges = () => {
   watch('src/images/**/*.{jpg,jpeg,png,svg,gif}', images);
   watch(['src/**/*','!src/{images,js,scss}','!src/{images,js,scss}/**/*'], copy);
   watch('src/js/**/*.js', scripts);
+  watch('src/less/**/*.less', lessStyles);
 }
