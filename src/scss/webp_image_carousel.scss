@@ -3,27 +3,27 @@
 /*===== webp Images for Carousel ======*/
 .no-webp .page-id-307 {
   #video-div {
-    background-image: url("/src/images/GhostBed_Couple_on_Bed_Main.jpg");
+    background-image: url("/src/images/GhostBed_Couple_on_Bed_Main.jpg")!important;
   }
 
   .dot_1 {
-    background-image: url("/src/images/ghostbed_solo.png");
+    background-image: url("/src/images/ghostbed_solo.jpg")!important;
   }
 
   .dot_2 {
-    background-image: url("/src/images/gb_fullsize.png");
+    background-image: url("/src/images/gb_fullsize.jpg")!important;
   }
 
   .dot_3 {
-    background-image: url("/src/images/gb_corner.jpg");
+    background-image: url("/src/images/gb_corner.jpg")!important;
   }
 
   .dot_4 {
-    background-image: url("/src/images/couple_w_mattress.jpg");
+    background-image: url("/src/images/couple_w_mattress.jpg")!important;
   }
 
   .dot_5 {
-    background-image: url("/src/images/classic-diagram-nolines.jpg");
+    background-image: url("/src/images/classic-diagram-nolines.png")!important;
   }
   #video-div{
     background-size: cover;
@@ -57,11 +57,11 @@
   }
 
   [aria-label="Page dot 2"] {
-    background-image: url("/src/images/ghostbed_solo.png") !important;
+    background-image: url("/src/images/ghostbed_solo.jpg") !important;
   }
 
   [aria-label="Page dot 3"] {
-    background-image: url("/src/images/gb_fullsize.png") !important;
+    background-image: url("/src/images/gb_fullsize.jpg") !important;
   }
 
   [aria-label="Page dot 4"] {
@@ -73,33 +73,33 @@
   }
 
   [aria-label="Page dot 6"] {
-    background-image: url("/src/images/classic-diagram-nolines.jpg") !important;
+    background-image: url("/src/images/classic-diagram-nolines.png") !important;
   }
 }
 
 .webp .page-id-307 {
   #video-div {
-    background-image: url("/src/images/GhostBed_Couple_on_Bed_Main.webp");
+    background-image: url("/src/images/GhostBed_Couple_on_Bed_Main.webp")!important;
   }
 
   .dot_1 {
-    background-image: url("/src/images/ghostbed_solo.webp");
+    background-image: url("/src/images/ghostbed_solo.webp")!important;
   }
 
   .dot_2 {
-    background-image: url("/src/images/gb_fullsize.webp");
+    background-image: url("/src/images/gb_fullsize.webp")!important;
   }
 
   .dot_3 {
-    background-image: url("/src/images/gb_corner.webp");
+    background-image: url("/src/images/gb_corner.webp")!important;
   }
 
   .dot_4 {
-    background-image: url("/src/images/couple_w_mattress.webp");
+    background-image: url("/src/images/couple_w_mattress.webp")!important;
   }
 
   .dot_5 {
-    background-image: url("/src/images/classic-diagram-nolines.webp");
+    background-image: url("/src/images/classic-diagram-nolines.webp")!important;
   }
   #video-div{
     background-size: cover;
