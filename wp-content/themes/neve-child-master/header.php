@@ -9,11 +9,83 @@
  */
 
 $header_classes = apply_filters( 'nv_header_classes', 'header' );
-?><!DOCTYPE html>
+?>
+<?php
+  //set headers to NOT cache a page
+	header("Cache-Control: no-cache, no-store, must-revalidate"); // HTTP 1.1.
+	header("Pragma: no-cache"); // HTTP 1.0.
+	header("Expires: 0"); // Proxies.
+?>
+<!DOCTYPE html>
 <html <?php language_attributes(); ?>>
-
 <head>
-	<?php
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="HandheldFriendly" content="true"/>
+
+<meta http-equiv="Cache-Control" content="no-cache" />
+<meta http-equiv="Pragma" content="no-cache" />
+<meta http-equiv="Expires" content="0" />
+
+<link rel="preconnect" href="//apis.google.com">
+<link rel="dns-prefetch" href="//apis.google.com">
+<link rel="preconnect" href="//cdnjs.cloudflare.com">
+<link rel="dns-prefetch" href="//cdnjs.cloudflare.com">
+<link rel="preconnect" href="//www.google.com">
+<link rel="dns-prefetch" href="//www.google.com">
+<link rel="preconnect" href="//s.amazon-adsystem.com">
+<link rel="dns-prefetch" href="//s.amazon-adsystem.com">
+<link rel="preconnect" href="https://2wzy7w43us223kywo2jtmttl-wpengine.netdna-ssl.com">
+<link rel="dns-prefetch" href="https://2wzy7w43us223kywo2jtmttl-wpengine.netdna-ssl.com">
+
+<link rel="preconnect" href="//in.hotjar.com">
+<link rel="dns-prefetch" href="//in.hotjar.com">
+<link rel="preconnect" href="//www.zibby.com">
+<link rel="dns-prefetch" href="//www.zibby.com">
+<link rel="preconnect" href="//affirm.com">
+<link rel="dns-prefetch" href="//affirm.com">
+<link rel="preconnect" href="//zopim.com">
+<link rel="dns-prefetch" href="//zopim.com">
+<link rel="preconnect" href="//www.googletagmanager.com">
+<link rel="dns-prefetch" href="//www.googletagmanager.com">
+<link rel="preconnect" href="//trackcmp.net">
+<link rel="dns-prefetch" href="//trackcmp.net">
+<link rel="preconnect" href="//d3rxaij56vjege.cloudfront.net">
+<link rel="dns-prefetch" href="//d3rxaij56vjege.cloudfront.net">
+<link rel="preconnect" href="//zdassets.com">
+<link rel="dns-prefetch" href="//zdassets.com">
+<link rel="preconnect" href="//googleads.g.doubleclick.net">
+<link rel="dns-prefetch" href="//googleads.g.doubleclick.net">
+<link rel="preconnect" href="//connect.facebook.net">
+<link rel="dns-prefetch" href="//connect.facebook.net">
+<link rel="preconnect" href="//vars.hotjar.com">
+<link rel="dns-prefetch" href="//vars.hotjar.com">
+<link rel="preconnect" href="//acuityplatform.com">
+<link rel="dns-prefetch" href="//acuityplatform.com">
+<link rel="preconnect" href="//criteo.com">
+<link rel="dns-prefetch" href="//criteo.com">
+<link rel="preconnect" href="//events.attentivemobile.com">
+<link rel="dns-prefetch" href="//events.attentivemobile.com">
+<link rel="preconnect" href="//ghostbed.attn.tv">
+<link rel="dns-prefetch" href="//ghostbed.attn.tv">
+<link rel="preconnect" href="//cdnwidget.com">
+<link rel="dns-prefetch" href="//cdnwidget.com">
+<link rel="preconnect" href="//cdnbasket.net">
+<link rel="dns-prefetch" href="//cdnbasket.net">
+<link rel="preconnect" href="//gstatic.com">
+<link rel="dns-prefetch" href="//gstatic.com">
+<link rel="preconnect" href="//bouncex.net">
+<link rel="dns-prefetch" href="//bouncex.net">
+<link rel="preconnect" href="//zendesk.com">
+<link rel="dns-prefetch" href="//zendesk.com">
+<link rel="preconnect" href="//attn.tv">
+<link rel="dns-prefetch" href="//attn.tv">
+<link rel="preconnect" href="//bounceexchange.com">
+<link rel="dns-prefetch" href="//bounceexchange.com">
+<link rel="preconnect" href="//googleapis.com">
+<link rel="dns-prefetch" href="//googleapis.com">
+
+<?php
 $clickid = " ";
 if (isset($_GET['irclickid'])) {
 	$clickid = $_GET['irclickid'];
@@ -47,39 +119,22 @@ if (navigator.userAgent.toLowerCase().indexOf('firefox') !== -1) {
 }
 </script>
 
+<meta charset="<?php bloginfo( 'charset' ); ?>">
+
+<link rel="profile" href="http://gmpg.org/xfn/11">
+<?php if ( is_singular() && pings_open( get_queried_object() ) ) : ?>
+<link rel="pingback" href="<?php bloginfo( 'pingback_url' ); ?>">
+<?php endif; ?>
+<?php wp_head(); ?>
+
 <meta name="p:domain_verify" content="f94c414e7a03721ab8855407ee86f4c3"/>
 <meta name="google-site-verification" content="-64cijlEwJmIpUNkDquaHIRDAGbMQcBg5KnGImvjynk" />
-	<meta charset="<?php bloginfo( 'charset' ); ?>">
-	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
-	<link rel="profile" href="http://gmpg.org/xfn/11">
-	<?php if ( is_singular() && pings_open( get_queried_object() ) ) : ?>
-		<link rel="pingback" href="<?php bloginfo( 'pingback_url' ); ?>">
-	<?php endif; ?>
-	<?php wp_head(); ?>
-<link rel="preconnect" href="//apis.google.com">
-<link rel="preconnect" href="//cdnjs.cloudflare.com">
-<link rel="preconnect" href="//www.google.com">
-<link rel="preconnect" href="//s.amazon-adsystem.com">
-<link rel="preconnect" href="https://2wzy7w43us223kywo2jtmttl-wpengine.netdna-ssl.com">
 
-<link rel="preconnect" href="//hotjar.com">
-<link rel="preconnect" href="//www.zibby.com">
-<link rel="preconnect" href="//affirm.com">
-<link rel="preconnect" href="//zopim.com">
-<link rel="preconnect" href="//use.typekit.net">
-<link rel="preconnect" href="//www.googletagmanager.com">
-<link rel="preconnect" href="//trackcmp.net">
-<link rel="preconnect" href="//d3rxaij56vjege.cloudfront.net">
-<link rel="preconnect" href="//zdassets.com">
-<link rel="preconnect" href="//googleads.g.doubleclick.net">
-<link rel="preconnect" href="//connect.facebook.net">
-<link rel="preconnect" href="//apis.google.com">
-<link rel="preconnect" href="//vars.hotjar.com">
-<link rel="preconnect" href="//www.upsellit.com">
 </head>
 
 <body <?php body_class(); ?> <?php echo wp_kses( apply_filters( 'neve_body_data_attrs', '' ), array( '[class]' => true ) ); ?>>
 <?php wp_body_open(); ?>
+
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KVDNC3"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -135,8 +190,8 @@ ire('identify', {customerId: '', customerEmail: '<?php echo esc_html( $order->bi
 		        </button>
 		      </div>
 		      <div class="modal-body">
-		        <img id="desktop-pop" src="https://www.ghostbed.com/wp-content/uploads/2019/05/POPOVER-Double-Offer.jpg">
-				<img id="mobile-pop" src="https://www.ghostbed.com/wp-content/uploads/2019/05/POPOVER-Double-Offer.jpg">
+		        <img id="desktop-pop" src="https://www.ghostbed.com/src/images/Labor_Day_2019_PopoverB.jpg">
+				<img id="mobile-pop" src="https://www.ghostbed.com/src/images/Labor_Day_2019_PopoverB.jpg">
 		      </div>
 		      <div class="modal-footer">
 		        <a href="/mattress/the-ghostbed/" title="Shop and Save up to $200 Off + Up to 2 Free Pillows"><button type="button" class="popovercta btn btn-primary">Shop Now</button></a>
