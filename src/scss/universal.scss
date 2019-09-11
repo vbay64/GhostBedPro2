@@ -83,6 +83,7 @@ thead th {color:$gb-title-p !important;}
   font-size: 3em;
   padding-bottom: 70px;
   font-weight: 400;
+  line-height:1;
 }
 
 .gb_faqs_body .card {
@@ -132,6 +133,7 @@ thead th {color:$gb-title-p !important;}
   display: inline-block;
   letter-spacing: 0.07em;
   color: #777;
+  display:inline-block !important;
 }
 
 .gb_faqs_view_all_btn span {
@@ -164,6 +166,10 @@ thead th {color:$gb-title-p !important;}
 .gb_customer_service_caption {
   padding-left: 0;
   float: left;
+}
+
+#gb_faqs .row.max-w {
+  max-width: 900px;
 }
 
 #gb_customer_service h4 {
@@ -619,6 +625,12 @@ label[for="payment_method_amazon_payments_advanced"] img {
   .row .primary-menu-ul {padding-left:35px !important;}
 }
 @media (max-width:960px) {
+
+  .gb_faqs_title {
+    font-size: 36px;
+    line-height: 1.2;
+  }
+  
   .woocommerce form .form-row-first,
   .woocommerce form .form-row-last,
   .woocommerce-page form .form-row-first,
