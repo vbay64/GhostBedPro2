@@ -4,42 +4,42 @@
 .no-webp .page-id-307 {
   #video-div {
     background-image: url("/dist/images/GhostBed_Couple_on_Bed_Main.jpg");
-    background-size: 90%;
+    background-size: cover;
     background-position: 54% 70%;
     background-repeat:no-repeat;
   }
 
   .dot_1 {
     background-image: url("/dist/images/ghostbed_solo.png");
-    background-size: 90%;
+    background-size: cover;
     background-position: 54% 70%;
     background-repeat:no-repeat;
   }
 
   .dot_2 {
     background-image: url("/dist/images/gb_fullsize.png");
-    background-size: 90%;
+    background-size: cover;
     background-position: 54% 70%;
     background-repeat:no-repeat;
   }
 
   .dot_3 {
     background-image: url("/dist/images/gb_corner.jpg");
-    background-size: 90%;
+    background-size: cover;
     background-position: 54% 70%;
     background-repeat:no-repeat;
   }
 
   .dot_4 {
     background-image: url("/dist/images/couple_w_mattress.jpg");
-    background-size: 90%;
+    background-size: cover;
     background-position: 54% 70%;
     background-repeat:no-repeat;
   }
 
   .dot_5 {
-    background-image: url("/dist/images/classic-diagram-nolines.jpg");
-    background-size: 90%;
+    background-image: url("/dist/images/classic-diagram-nolines.png");
+    background-size: cover;
     background-position: 54% 70%;
     background-repeat:no-repeat;
   }
@@ -87,21 +87,21 @@
   }
 
   [aria-label="Page dot 6"] {
-    background-image: url("/src/images/classic-diagram-nolines.jpg") !important;
+    background-image: url("/src/images/classic-diagram-nolines.png") !important;
   }
 }
 
 .webp .page-id-307 {
   #video-div {
     background-image: url("/src/images/GhostBed_Couple_on_Bed_Main.jpg");
-    background-size: 90%;
+    background-size: cover;
     background-position: 54% 70%;
     background-repeat:no-repeat;
   }
 
   .dot_1 {
     background-image: url("/src/images/ghostbed_solo.png");
-    background-size: 90%;
+    background-size: cover;
     background-position: 54% 70%;
     background-repeat:no-repeat;
 
@@ -109,7 +109,7 @@
 
   .dot_2 {
     background-image: url("/src/images/gb_fullsize.jpg");
-    background-size: 90%;
+    background-size: cover;
     background-position: 54% 70%;
     background-repeat:no-repeat;
 
@@ -117,7 +117,7 @@
 
   .dot_3 {
     background-image: url("/src/images/gb_corner.jpg");
-    background-size: 90%;
+    background-size: cover;
     background-position: 54% 70%;
     background-repeat:no-repeat;
 
@@ -125,15 +125,15 @@
 
   .dot_4 {
     background-image: url("/src/images/couple_w_mattress.jpg");
-    background-size: 90%;
+    background-size: cover;
     background-position: 54% 70%;
     background-repeat:no-repeat;
 
   }
 
   .dot_5 {
-    background-image: url("/src/images/classic-diagram-nolines.jpg");
-    background-size: 90%;
+    background-image: url("/src/images/classic-diagram-nolines.png");
+    background-size: cover;
     background-position: 54% 70%;
     background-repeat:no-repeat;
 
