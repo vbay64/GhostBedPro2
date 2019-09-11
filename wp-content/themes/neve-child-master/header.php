@@ -60,6 +60,30 @@ $header_classes = apply_filters( 'nv_header_classes', 'header' );
 <link rel="dns-prefetch" href="//connect.facebook.net">
 <link rel="preconnect" href="//vars.hotjar.com">
 <link rel="dns-prefetch" href="//vars.hotjar.com">
+<link rel="preconnect" href="//acuityplatform.com">
+<link rel="dns-prefetch" href="//acuityplatform.com">
+<link rel="preconnect" href="//criteo.com">
+<link rel="dns-prefetch" href="//criteo.com">
+<link rel="preconnect" href="//events.attentivemobile.com">
+<link rel="dns-prefetch" href="//events.attentivemobile.com">
+<link rel="preconnect" href="//ghostbed.attn.tv">
+<link rel="dns-prefetch" href="//ghostbed.attn.tv">
+<link rel="preconnect" href="//cdnwidget.com">
+<link rel="dns-prefetch" href="//cdnwidget.com">
+<link rel="preconnect" href="//cdnbasket.net">
+<link rel="dns-prefetch" href="//cdnbasket.net">
+<link rel="preconnect" href="//gstatic.com">
+<link rel="dns-prefetch" href="//gstatic.com">
+<link rel="preconnect" href="//bouncex.net">
+<link rel="dns-prefetch" href="//bouncex.net">
+<link rel="preconnect" href="//zendesk.com">
+<link rel="dns-prefetch" href="//zendesk.com">
+<link rel="preconnect" href="//attn.tv">
+<link rel="dns-prefetch" href="//attn.tv">
+<link rel="preconnect" href="//bounceexchange.com">
+<link rel="dns-prefetch" href="//bounceexchange.com">
+<link rel="preconnect" href="//googleapis.com">
+<link rel="dns-prefetch" href="//googleapis.com">
 
 <?php
 $clickid = " ";
