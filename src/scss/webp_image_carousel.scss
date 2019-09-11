@@ -116,7 +116,7 @@
   }
 
   .dot_3 {
-    background-image: url("/src/images/gb_corner.png");
+    background-image: url("/src/images/gb_corner.jpg");
     background-size: 90%;
     background-position: 54% 70%;
     background-repeat:no-repeat;
@@ -144,11 +144,7 @@
     background-repeat:no-repeat;
     position:relative;
   }
-  .dot_1, .dot_2, .dot_3, .dot_4, .dot_5{
-     background-size: 90%;
-     background-position: 54% 70%;
-     background-repeat:no-repeat;
-  }
+
   [aria-label="Page dot 1"],
   [aria-label="Page dot 2"],
   [aria-label="Page dot 3"],
