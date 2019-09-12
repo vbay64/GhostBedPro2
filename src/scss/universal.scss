@@ -235,6 +235,10 @@ thead th {color:$gb-title-p !important;}
     line-height:1;
     display: inline-block;
   }
+  .header .hfg-item-first > div {margin-left:44px;}
+  .site-logo img {
+      max-width: 90px !important;
+  }
 }
 /*Made in the usa section end*/
 /*Marc founder section */
