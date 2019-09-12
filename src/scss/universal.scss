@@ -569,6 +569,10 @@ label[for="payment_method_amazon_payments_advanced"] img {
   }
 }
 
+.row:before, .row:after{
+     display: none !important;
+  }
+
 .custom-cart-shop {
   display: block;
   border-radius: 5px;
