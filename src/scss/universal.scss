@@ -228,6 +228,13 @@ thead th {color:$gb-title-p !important;}
     font-size: 20px !important;
   }
 }
+
+@media (max-width:727px){
+  .wwoocommerce-checkout .nv-html-content p {
+    font-size: 12px;
+    display: inline-block;
+  }
+}
 /*Made in the usa section end*/
 /*Marc founder section */
 
