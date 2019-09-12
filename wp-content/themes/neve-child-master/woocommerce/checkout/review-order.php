@@ -129,6 +129,28 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 
 <script>
+
+$(function(){
+	$('.woocommerce-remove-coupon').click(function () {
+		var url = this.href;
+		var message = $('.woocommerce-message');
+		var coupon_name = $('.woocommerce-remove-coupon').attr("data-coupon");
+		var confirmText = "The " + coupon_name + " is the BEST coupon available for this purchase. Are you sure you want to remove?\n";
+		if(confirm(confirmText)) {
+		    $.ajax({
+		        type:"POST",
+		        url:url,
+		        success:function () {
+				jQuery(document.body).trigger("update_checkout");
+				message.html("Coupon code removed successfully.");
+		        // Here goes something...
+		        },
+		    });
+		}
+		return false;
+	});
+});
+
 	$(document).ready(function(){
 
 		$(".quantity").append('<div class="inc buttonx">+</div><div class="dec buttonx">-</div>');

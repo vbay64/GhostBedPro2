@@ -785,6 +785,9 @@ html {
   font-weight: 400 !important;
 }
 @media (max-width: 991px) {
+  .iconz span {
+    padding:1px !important;
+  }
   .product-h1-title {
     font-size: 33px !important;
   }
