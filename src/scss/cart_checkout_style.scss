@@ -3,6 +3,12 @@
 // page-id-13 === cart page highest level tag
 // page-id-14 === checkout page highest level tag
 
+
+.woocommerce-checkout input[type=radio]:after,
+.woocommerce-checkout input[type=radio]:checked:after {
+  top: -4px !important;
+  left: -3px !important;
+}
 .page-id-13,
 .page-id-14 {
   .quantity {
@@ -43,12 +49,6 @@ margin: 0 !important;
   //Page specific Change
   th.product-remove {
     display: none;
-  }
-
-  .woocommerce-checkout input[type=radio]:after,
-  .woocommerce-checkout input[type=radio]:checked:after {
-    top: -4px !important;
-    left: -3px !important;
   }
 
   .quantity {

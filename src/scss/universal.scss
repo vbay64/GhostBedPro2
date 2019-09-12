@@ -190,6 +190,8 @@ thead th {color:$gb-title-p !important;}
 /*Customer Service section end*/
 /*Made in the usa section section*/
 
+.page-id-14 p#kl_newsletter_checkbox_field {display:none !important;}
+
 #gb_made_it_usa {
   background: #76bd1e;
   padding: 40px 0;
@@ -650,7 +652,17 @@ label[for="payment_method_amazon_payments_advanced"] img {
   li#menu-item-42880 {right:304px;}
   .row .primary-menu-ul {padding-left:35px !important;}
 }
+
+h3#ship-to-different-address span {
+  margin-left: 0px;
+  line-height: 1;
+  font-size: 15px;
+  font-weight: 800;
+  color: #333;
+}
+
 @media (max-width:960px) {
+
 
   .gb_faqs_title {
     font-size: 36px;
