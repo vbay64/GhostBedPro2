@@ -57,16 +57,11 @@ div.scroll-to-top {
   color: #404248; }
 
 @media (max-width: 576px) {
-  .site-logo img {
-    max-width: 120px; } }
-
-@media (min-width: 576px) {
-  .site-logo img {
-    max-width: 120px; } }
+}
 
 @media (min-width: 961px) {
   .site-logo img {
-    max-width: 140px; } }
+    max-width: 120px; } }
 
 .builder-item--primary-menu > .nv-nav-wrap > .nav-menu-primary > ul.primary-menu-ul li:not(.woocommerce-mini-cart-item) > a, .builder-item--primary-menu > .nv-nav-wrap > .nav-menu-primary > ul.primary-menu-ul li > a .caret-wrap .caret {
   color: #404248; }
