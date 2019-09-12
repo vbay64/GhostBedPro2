@@ -230,8 +230,9 @@ thead th {color:$gb-title-p !important;}
 }
 
 @media (max-width:727px){
-  .wwoocommerce-checkout .nv-html-content p {
+  .woocommerce-checkout .nv-html-content p {
     font-size: 12px;
+    line-height:1;
     display: inline-block;
   }
 }
