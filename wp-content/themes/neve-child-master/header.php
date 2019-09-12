@@ -52,8 +52,6 @@ $header_classes = apply_filters( 'nv_header_classes', 'header' );
 <link rel="dns-prefetch" href="//trackcmp.net">
 <link rel="preconnect" href="//d3rxaij56vjege.cloudfront.net">
 <link rel="dns-prefetch" href="//d3rxaij56vjege.cloudfront.net">
-<link rel="preconnect" href="//zdassets.com">
-<link rel="dns-prefetch" href="//zdassets.com">
 <link rel="preconnect" href="//googleads.g.doubleclick.net">
 <link rel="dns-prefetch" href="//googleads.g.doubleclick.net">
 <link rel="preconnect" href="//connect.facebook.net">
@@ -68,16 +66,12 @@ $header_classes = apply_filters( 'nv_header_classes', 'header' );
 <link rel="dns-prefetch" href="//events.attentivemobile.com">
 <link rel="preconnect" href="//ghostbed.attn.tv">
 <link rel="dns-prefetch" href="//ghostbed.attn.tv">
-<link rel="preconnect" href="//cdnbasket.net">
-<link rel="dns-prefetch" href="//cdnbasket.net">
 <link rel="preconnect" href="//gstatic.com">
 <link rel="dns-prefetch" href="//gstatic.com">
 <link rel="preconnect" href="//bouncex.net">
 <link rel="dns-prefetch" href="//bouncex.net">
 <link rel="preconnect" href="//zendesk.com">
 <link rel="dns-prefetch" href="//zendesk.com">
-<link rel="preconnect" href="//attn.tv">
-<link rel="dns-prefetch" href="//attn.tv">
 <link rel="preconnect" href="//bounceexchange.com">
 <link rel="dns-prefetch" href="//bounceexchange.com">
 <link rel="preconnect" href="//googleapis.com">
