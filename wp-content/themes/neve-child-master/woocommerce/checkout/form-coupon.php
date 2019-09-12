@@ -40,3 +40,9 @@ if ( ! wc_coupons_enabled() ) { // @codingStandardsIgnoreLine.
 
 	<div class="clear"></div>
 </form>
+
+<script>
+$("#show-coupon-form").on("click", function(e){
+	e.preventDefault();
+});
+</script>
