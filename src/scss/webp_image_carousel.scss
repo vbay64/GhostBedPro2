@@ -592,22 +592,27 @@
 
   .dot_1 {
     background-image: url("/dist/images/GhostBed_Foundation_Room.png") !important;
+      background-size: contain !important;
   }
 
   .dot_2 {
     background-image: url("/dist/images/Foundation_Image1.jpg") !important;
+      background-size: contain !important;
   }
 
   .dot_3 {
     background-image: url("/dist/images/Foundation_Image2.jpg") !important;
+      background-size: contain !important;
   }
 
   .dot_4 {
     background-image: url("/dist/images/Foundation_Image3.jpg") !important;
+      background-size: contain !important;
   }
 
   .dot_5 {
     background-image: url("/dist/images/foundation-page-img.png") !important;
+      background-size: contain !important;
   }
 
   [aria-label="Page dot 1"],
