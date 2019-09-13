@@ -305,13 +305,13 @@ clicky_site_ids.push(100861744);
 
 </body>
 <script>
-	if($(window).innerWidth() <= 727) {
+	if($(window).innerWidth() <= 1024) {
 		$(".menu-item-278 .sub-menu").addClass("dropdown-open");
 		$(".caret-wrap.1").addClass("dropdown-open");
 	}
 $(document).ready(function(){
 	$( window ).resize(function() {
-		if($(window).innerWidth() <= 727) {
+		if($(window).innerWidth() <= 1024) {
 			$(".menu-item-278 .sub-menu").addClass("dropdown-open");
 			$(".caret-wrap.1").addClass("dropdown-open");
 		}
