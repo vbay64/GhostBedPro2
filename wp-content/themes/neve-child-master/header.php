@@ -111,6 +111,11 @@ if (navigator.userAgent.toLowerCase().indexOf('firefox') !== -1) {
 }
 </script>
 
+<script>
+$(".nv-primary-navigation-sidebar .sub-menu").addClass("dropdown-open");
+$(".caret-wrap.1").addClass("dropdown-open");
+</script>
+
 <meta charset="<?php bloginfo( 'charset' ); ?>">
 
 <link rel="profile" href="http://gmpg.org/xfn/11">

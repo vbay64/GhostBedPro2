@@ -30,7 +30,6 @@ wp-content/mu-plugins/force-strong-passwords*
 wp-content/mu-plugins/wpengine-common*
 wp-content/mysql.sql
 
-node_modules/
 
 # large/disallowed file types
 # a CDN should be used for these
