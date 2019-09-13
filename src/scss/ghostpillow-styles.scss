@@ -467,7 +467,10 @@ p.faq-answer {
   margin-top: 3px; }
 
 .iconz img {
-  width: 20px; }
+  width: 20px;
+  position: relative;
+  top: -2px;
+  left: 1px;}
 
 .yotpo-header-element .label-with-tooltip {
   text-align: left !important; }
