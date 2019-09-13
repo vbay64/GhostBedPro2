@@ -829,6 +829,7 @@ html {
     height: 37% !important;
   }
 }
+body.menu_sidebar_slide_left.is-menu-sidebar .header-menu-sidebar-overlay {height:1500px;}
 @media (max-width: 600px) {
   .title-holder:before {
     display: none;
@@ -839,8 +840,8 @@ html {
   }
 
   .buttonTest a {
-    font-weight: 500;
-    font-size: 14px;
+    font-weight: 500 !important;
+    font-size: 14px !important;
   }
 
   .test-container {
