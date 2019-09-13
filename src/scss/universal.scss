@@ -636,6 +636,7 @@ label[for="payment_method_amazon_payments_advanced"] img {
 .woocommerce-page .woocommerce-message {
   background: $gb-green !important;
 }
+
 @media (max-width:1490px){
   .row .primary-menu-ul {padding-left:30px !important;}
 }
@@ -662,8 +663,15 @@ h3#ship-to-different-address span {
 }
 
 @media (max-width:960px) {
+  #cart-head h2 {
+    font-size: 24px !important;
+  }
 
-
+  .product_section_heading {
+    font-size: 23px !important;
+    line-height: 1.2;
+    margin-bottom: 40px;
+  }
   .gb_faqs_title {
     font-size: 36px;
     line-height: 1.2;
