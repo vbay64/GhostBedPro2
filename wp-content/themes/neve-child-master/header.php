@@ -124,7 +124,7 @@ if (navigator.userAgent.toLowerCase().indexOf('firefox') !== -1) {
 
 </head>
 
-<body <?php body_class(); ?> <?php echo wp_kses( apply_filters( 'neve_body_data_attrs', '' ), array( '[class]' => true ) ); ?>>
+<body <?php body_class(); ?> <?php echo wp_kses( apply_filters( 'neve_body_data_attrs', '' ), array( '[class]' => true ) ); ?>
 <?php wp_body_open(); ?>
 
 <!-- Google Tag Manager (noscript) -->
@@ -183,7 +183,7 @@ ire('identify', {customerId: '', customerEmail: '<?php echo esc_html( $order->bi
 		      </div>
 		      <div class="modal-body">
 		        <img id="desktop-pop" src="https://www.ghostbed.com/src/images/Labor_Day_2019_PopoverB.jpg">
-				<img id="mobile-pop" src="https://www.ghostbed.com/src/images/Labor_Day_2019_PopoverB.jpg">
+				    <img id="mobile-pop" src="https://www.ghostbed.com/src/images/Labor_Day_2019_PopoverB.jpg">
 		      </div>
 		      <div class="modal-footer">
 		        <a href="/mattress/the-ghostbed/" title="Shop and Save up to $200 Off + Up to 2 Free Pillows"><button type="button" class="popovercta btn btn-primary">Shop Now</button></a>
