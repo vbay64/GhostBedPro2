@@ -124,7 +124,7 @@ if (navigator.userAgent.toLowerCase().indexOf('firefox') !== -1) {
 
 </head>
 
-<body <?php body_class(); ?> <?php echo wp_kses( apply_filters( 'neve_body_data_attrs', '' ), array( '[class]' => true ) ); ?>
+<body <?php body_class(); ?> <?php echo wp_kses( apply_filters( 'neve_body_data_attrs', '' ), array( '[class]' => true ) ); ?>>
 <?php wp_body_open(); ?>
 
 <!-- Google Tag Manager (noscript) -->
