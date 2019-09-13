@@ -346,6 +346,12 @@ margin: 0 !important;
       height: 145px !important;
     }
 
+    dl.variation {
+    position: absolute;
+    left: -200px;
+    top: 150px;
+}
+
   }
   @media (max-width:425px) {
     .woocommerce table.shop_table_responsive tr,
@@ -403,6 +409,15 @@ margin: 0 !important;
     #cart-head .header-checkout-btn .checkout-button.button.alt.wc-forward {
       font-size: 15px !important;
     }
+    dl.variation {
+    position: absolute;
+    left: -130px;
+    top: 110px;
+}
+dd.variation- p {
+    font-size: 13px;
+
+}
   }
   @media (max-width:375px) {
     #cart-head .header-checkout-btn .checkout-button.button.alt.wc-forward {
@@ -413,6 +428,7 @@ margin: 0 !important;
   a.button.wc-backward {
     background: $gb-green !important;
   }
+
 }
 /*
 ======================
