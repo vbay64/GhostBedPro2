@@ -121,25 +121,7 @@ function wpdocs_dequeue_script() {
     }
 }
 
-//Leave this i will delete it when i don't needed it no more. i'm using it to show the name of the enque file so i can deque them
-function shapeSpace_inspect_script_style() {
 
-	global $wp_scripts, $wp_styles;
-
-	echo "\n" .'<!--'. "\n\n";
-
-	echo 'SCRIPT IDs:'. "\n";
-
-	foreach($wp_scripts->queue as $handle) echo $handle . "\n";
-
-	echo "\n" .'STYLE IDs:'. "\n";
-
-	foreach($wp_styles->queue as $handle) echo $handle . "\n";
-
-	echo "\n" .'-->'. "\n\n";
-
-}
-add_action('wp_print_scripts', 'shapeSpace_inspect_script_style');
 
 
 /* **********************************************************************************************
@@ -746,10 +728,10 @@ End for above
 /* **********************************************************************************************
 Woocomerce coupon
 added at 4:59pm on 7/18/2019 by Jean
-Modify:
+Modify: 9/13/2019 at 3:34 by  jean -- Comment out remove and add action
 ************************************************************************************************/
-remove_action( 'woocommerce_before_checkout_form', 'woocommerce_checkout_coupon_form');
-add_action( 'woocommerce_after_checkout_form', 'woocommerce_checkout_coupon_form' );
+//remove_action( 'woocommerce_before_checkout_form', 'woocommerce_checkout_coupon_form');
+//add_action( 'woocommerce_after_checkout_form', 'woocommerce_checkout_coupon_form' );
 /**
  * Need the jQuery UI library for dialogs.
  **/
