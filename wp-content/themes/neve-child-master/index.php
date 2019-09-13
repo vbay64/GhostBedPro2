@@ -10,22 +10,6 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 get_header();
 
 ?>
-<script>
-$( window ).resize(function() {
-	if($(window).innerWidth() <= 727) {
-		$(".menu-item-278 .sub-menu").addClass("dropdown-open");
-		$(".caret-wrap.1").addClass("dropdown-open");
-	}
-});
-$(document).ready(function(){
-	$( window ).resize(function() {
-		if($(window).innerWidth() <= 727) {
-			$(".menu-item-278 .sub-menu").addClass("dropdown-open");
-			$(".caret-wrap.1").addClass("dropdown-open");
-		}
-	});
-});
-</script>
 
 	<div class="<?php echo esc_attr( $container_class ); ?> archive-container">
 		<script>
