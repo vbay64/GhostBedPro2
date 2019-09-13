@@ -11,10 +11,20 @@ get_header();
 
 ?>
 <script>
-if($(window).innerWidth() <= 727) {
-	$(".menu-item-278 .sub-menu").addClass("dropdown-open");
-	$(".caret-wrap.1").addClass("dropdown-open");
-}
+$( window ).resize(function() {
+	if($(window).innerWidth() <= 727) {
+		$(".menu-item-278 .sub-menu").addClass("dropdown-open");
+		$(".caret-wrap.1").addClass("dropdown-open");
+	}
+});
+$(document).ready(function(){
+	$( window ).resize(function() {
+		if($(window).innerWidth() <= 727) {
+			$(".menu-item-278 .sub-menu").addClass("dropdown-open");
+			$(".caret-wrap.1").addClass("dropdown-open");
+		}
+	});
+});
 </script>
 
 	<div class="<?php echo esc_attr( $container_class ); ?> archive-container">
