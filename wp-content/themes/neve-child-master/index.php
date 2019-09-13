@@ -733,7 +733,7 @@ $(document).ready(function(){
 		        <div class="row">
 		            <div class="col-md-6">
 		                <picture>
-		                    <source srcset="/dist/images/truck-Copy.png" type="image/webp">
+		                    <source srcset="/dist/images/truck-Copy.webp" type="image/webp">
 		                    <source srcset="/dist/images/truck-Copy.png" type="image/png">
 		                    <img src="/dist/images/truck-Copy.png">
 		                </picture>
@@ -743,7 +743,7 @@ $(document).ready(function(){
 		            </div>
 		            <div class="col-md-6">
 		                <picture>
-		                    <source srcset="/dist/images/shipping-box-Copy.png" type="image/webp">
+		                    <source srcset="/dist/images/shipping-box-Copy.webp" type="image/webp">
 		                    <source srcset="/dist/images/shipping-box-Copy.png" type="image/png">
 		                    <img src="/dist/images/shipping-box-Copy.png">
 		                </picture>
