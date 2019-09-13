@@ -302,8 +302,10 @@ span.hide-rst {
 
 #exampleModalCenter h2.sub-heading {
   position: absolute;
-  top: 55px;
-  left: 16px;
+  top: 79px;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
   font-weight: 300;
   font-size: 14px !important;
   line-height: 16px; }
