@@ -353,7 +353,7 @@ input[type=checkbox]:checked ~ .check {
   transition: all 0.5s ease; }
 
 #how-to {
-  background: url(/dist/images/bgnd-image.jpg);
+  background: $gb-subtitle-blue;
   background-repeat: no-repeat;
   background-size: cover; }
 
