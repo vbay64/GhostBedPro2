@@ -502,21 +502,6 @@ span.hide-rst {
   border-radius: 50%;
   vertical-align: text-top; }
 
-.flickity-page-dots .dot.is-selected {
-  opacity: 1 !important;
-  border: 2px solid #00d6e1 !important;
-  filter: brightness(101%);
-  box-sizing: content-box; }
-
-@media (max-width: 650px) {
-  .flickity-page-dots .dot {
-    width: 36px !important;
-    height: 26px !important;
-    border: 0 !important; }
-  .flickity-page-dots .dot.is-selected {
-    opacity: 1 !important;
-    border: 2px solid #00d6e1 !important; } }
-
 .iframe-design {
   display: none;
   width: 100%;

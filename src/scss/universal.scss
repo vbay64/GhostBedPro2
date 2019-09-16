@@ -8,6 +8,17 @@
   letter-spacing: -0.02em!important;
 }
 
+.flickity-page-dots .dot {
+  display: inline-block;
+  width: 40px;
+  height: 30px;
+  margin: 0 8px;
+  background: #333;
+  border-radius: 0;
+  opacity: 1;
+  cursor: pointer;
+}
+
 .bundle-section-heading {
   font-size: 48px!important;
   line-height: 1.2!important;
@@ -652,6 +663,16 @@ label[for="payment_method_amazon_payments_advanced"] img {
   li#menu-item-42882 {right:258px;}
   li#menu-item-42880 {right:304px;}
   .row .primary-menu-ul {padding-left:35px !important;}
+}
+
+@media (max-width:1056px) {
+  .flickity-page-dots .dot {background-image: none !important;
+    background-color: transparent;
+    width: 15px !important;
+    height: 15px !important;
+    border-radius: 50%;
+    border: 1px solid #fff !important;}
+  .flickity-page-dots .dot.is-selected {background:#fff !important;}
 }
 
 .menu-item-nav-cart .nv-icon.nv-cart {
