@@ -64,7 +64,10 @@
   vertical-align: text-bottom; }
 
 .custom-cart-pleft {
-  width: auto !important; }
+  width: 50%;
+  vertical-align: top;
+  display: inline-block;
+  padding: 0 35px; }
 
 .custom-cart-frame {
   margin: 38px auto 0;
@@ -85,6 +88,7 @@
 .iconz span {
   font-weight: 700;
   width: 24% !important;
+  font-size:13px;
   padding: 1px 1px 1px 0px!important;
   letter-spacing: 0.04em;
   color: #164c77;
@@ -497,31 +501,6 @@ span.hide-rst {
   float: left;
   border-radius: 50%;
   vertical-align: text-top; }
-
-.flickity-page-dots .dot {
-  width: 62px !important;
-  height: 45px !important;
-  margin: 0 8px !important;
-  opacity: 0.8 !important;
-  background-size: cover !important;
-  border-radius: 0 !important;
-  border: none !important;
-  display:inline-block !important; }
-
-.flickity-page-dots .dot.is-selected {
-  opacity: 1 !important;
-  border: 2px solid #00d6e1 !important;
-  filter: brightness(101%);
-  box-sizing: content-box; }
-
-@media (max-width: 650px) {
-  .flickity-page-dots .dot {
-    width: 36px !important;
-    height: 26px !important;
-    border: 0 !important; }
-  .flickity-page-dots .dot.is-selected {
-    opacity: 1 !important;
-    border: 2px solid #00d6e1 !important; } }
 
 .iframe-design {
   display: none;

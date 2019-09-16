@@ -128,7 +128,7 @@
   color: $gb-black;
   padding-bottom: 26px; }
 
-.pillow .custom-cart-list:before {margin-left:0 !important;}
+.custom-cart-list:before {margin-left:0 !important;}
 
 #pillow-input {
   background-color: #f8f8f8;
@@ -483,9 +483,6 @@ p.faq-answer {
 .flickity-button {
   background: white !important; }
 
-.custom-cart-pleft {
-  display: inline-block; }
-
 article article, article article {
   width: 100%;
   max-width: 1000px;
@@ -588,21 +585,12 @@ article tr td:first-child, article tr td:first-child {
   .custom-cart-right .col-md-6 {
     width: 50% !important; }
   .flickity-page-dots .dot {
-    display: inline-block !important;
-    width: 10px !important;
-    height: 10px !important;
-    margin: 0 8px !important;
-    background: $gb-black !important;
-    opacity: .25;
     cursor: pointer !important; }
   .custom-cart-chat {
     text-align: center;
     display: block;
     font-size: 14px;
     line-height: 1.3; }
-  .custom-cart-pleft {
-    display: block !important;
-    padding: 0 !important; }
   .custom-cart-frame {
     margin: 0;
     width: 100%; }
@@ -630,10 +618,6 @@ article tr td:first-child, article tr td:first-child {
     padding-bottom: 0;
     width: 100%;
     max-width: 500px; }
-  .iconz span {
-    padding: 1px 1px 1px 0px!important;
-    font-size: 12px;
-    display: inline-block; }
   .custom-cart-right h1 {
     margin: 0 auto;
     text-align: center; }

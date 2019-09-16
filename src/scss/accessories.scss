@@ -185,6 +185,8 @@
 .add_to_cart_button:after {
   display: none; }
 
+.add_to_cart_button:hover {background-color:$gb-cta-orange; background:$gb-cta-orange;}
+
 #view_cart {
   display: none; }
 
