@@ -649,7 +649,7 @@ input[type=checkbox] {
   }
 }
 
-@media (min-width: 1056px) {
+@media (max-width: 1056px) {
   .custom-cart-pleft {
     width: auto !important;
   }
@@ -693,7 +693,7 @@ input[type=checkbox] {
 }
 
 .custom-cart-frame.mattress .custom-cart-pleft {
-  width: auto !important;
+  width: 50% !important;
 }
 
 h2 {
