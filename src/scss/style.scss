@@ -649,6 +649,12 @@ input[type=checkbox] {
   }
 }
 
+@media (min-width: 1056px) {
+  .custom-cart-pleft {
+    width: auto !important;
+  }
+}
+
 .row {
   margin: 0 auto !important;
   justify-content: center;

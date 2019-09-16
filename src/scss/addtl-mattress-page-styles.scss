@@ -64,7 +64,10 @@
   vertical-align: text-bottom; }
 
 .custom-cart-pleft {
-  width: auto !important; }
+  width: 50% !important;
+  vertical-align: top;
+  display: table-cell;
+  padding: 0 35px; }
 
 .custom-cart-frame {
   margin: 38px auto 0;
@@ -85,6 +88,7 @@
 .iconz span {
   font-weight: 700;
   width: 24% !important;
+  font-size:13px;
   padding: 1px 1px 1px 0px!important;
   letter-spacing: 0.04em;
   color: #164c77;
