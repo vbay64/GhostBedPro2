@@ -169,7 +169,7 @@ get_header();
 		            <div class="col-md-4 col-sm-12">
 		                <picture>
 		                    <source srcset="/dist/images/25years.webp" type="image/webp">
-		                    <source srcset="/dist/images/bundle.png" type="image/png">
+		                    <source srcset="/dist/images/25years.png" type="image/png">
 		                    <img src="/dist/images/25years.png">
 		                </picture>
 		                <p>Buy with confidence, you're covered!</p>
