@@ -1210,7 +1210,7 @@ li#menu-item-42880 {
 
 .education_gray_background img,
 .education_white_background img {
-  max-width: 500px;
+  max-width: 100%;
   margin: 0 auto;
   vertical-align: inherit;
 }
@@ -1329,9 +1329,6 @@ ul.educatelinks li {
   margin: 0 auto;
 }
 
-.page-id-42236 .nv-single-page-wrap.col {
-  margin-bottom: 0 !important;
-}
 
 .col-6.education_payment {
   border-left: 1px solid #cecece;
@@ -1339,6 +1336,23 @@ ul.educatelinks li {
 
 .col-6.education_payment:first-child {
   border-left: none !important;
+}
+.page-id-42236{
+  .nv-single-page-wrap.col {
+    margin-bottom: 0 !important;
+  }
+
+  @media (max-width: 500px){
+    .order-2 {
+        -webkit-box-ordinal-group: 1;
+        order: 1;
+    }
+    .order-1 {
+        -webkit-box-ordinal-group: 2;
+        order: 2;
+    }
+  }
+
 }
 /* education page end css*/
 /* General site heading stuff */
