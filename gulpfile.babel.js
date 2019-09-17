@@ -93,7 +93,7 @@ export const lessStyles = () => {
 
 
 export const images = () => {
-  return src('src/images/**/*.png')
+  return src('src/images/**/*.{jpg,jpeg,png,svg,gif}')
     .pipe(newer('src/images/**/*.png'))
     .pipe(gulpif(PRODUCTION, imagemin()))
     .pipe(dest('dist/images'));
