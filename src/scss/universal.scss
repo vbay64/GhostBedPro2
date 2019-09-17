@@ -18,7 +18,10 @@
   opacity: 0.7;
   cursor: pointer;
 }
+//centers the call to action button on the popover modals
+.modal-footer {margin:0 auto;}
 
+#desktop-pop {width:100%;}
 .flickity-page-dots .dot.is-selected {opacity:1; border: 2px solid white;}
 
 .bundle-section-heading {
