@@ -346,7 +346,7 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 							: sizeCategory == 7 ? <?php echo get_free_item_type($mtrx_coupon7); ?>
 							: <?php echo get_free_item_type($mtrx_coupon4); ?> ;
 					}
-					return "<b>"+<?php echo get_sale_name();?> + "</b><br>$" + value + " Off + "+ free_item_amount +" Free " + freeItem + " ($" + (value + free_item_amount_value) + " Value)" ;
+					return "<b>"+<?php echo get_sale_name();?> + "</b><br>" + "$" + (value + free_item_amount_value) + " in Savings: " + "$" + value + " Off + "+ free_item_amount +" Free " + freeItem ;
 				}
 
 				//first parameter indicates which accessory, second indicates which size
