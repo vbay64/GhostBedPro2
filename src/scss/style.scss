@@ -1210,7 +1210,6 @@ li#menu-item-42880 {
 
 .education_gray_background img,
 .education_white_background img {
-  max-width: 500px;
   margin: 0 auto;
   vertical-align: inherit;
 }
@@ -1339,6 +1338,19 @@ ul.educatelinks li {
 
 .col-6.education_payment:first-child {
   border-left: none !important;
+}
+.page-id-42236{
+  @media (max-width: 500px){
+    .order-2 {
+        -webkit-box-ordinal-group: 1;
+        order: 1;
+    }
+    .order-1 {
+        -webkit-box-ordinal-group: 2;
+        order: 2;
+    }
+  }
+
 }
 /* education page end css*/
 /* General site heading stuff */
