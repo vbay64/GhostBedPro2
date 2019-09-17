@@ -25,6 +25,7 @@ $(document).ready(function() {
             (desktop_src = "/dist/images/FALL-popovers_2a.jpg", mobile_src = "/dist/images/FALL-popovers_2a.jpg", link = "/mattress/the-ghostbed/", title = "Shop and Save up to $200 Off + Up to 2 Free Pillows!") :
             (desktop_src = "/dist/images/fall-sale-bundles.jpg", mobile_src = "/dist/images/fall-sale-bundles.jpg", link = "/bundles/", title = "Save up to $799 on a GhostBed Bundle!");
 
+
         changeSrc(desktop_src, mobile_src, link, title);
         //pass in 2 strings, one for the mobile, one for the deskop
         function changeSrc(d_src, m_src, link, title) {
