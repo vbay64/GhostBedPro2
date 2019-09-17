@@ -182,8 +182,8 @@ ire('identify', {customerId: '', customerEmail: '<?php echo esc_html( $order->bi
 		        </button>
 		      </div>
 		      <div class="modal-body">
-		        <img id="desktop-pop" src="https://www.ghostbed.com/src/images/Labor_Day_2019_PopoverB.jpg">
-				    <img id="mobile-pop" src="https://www.ghostbed.com/src/images/Labor_Day_2019_PopoverB.jpg">
+		        <img id="desktop-pop" src="/dist/images/FALL-2019-B.jpg">
+				    <img id="mobile-pop" src="/dist/images/FALL-2019-B.jpg">
 		      </div>
 		      <div class="modal-footer">
 		        <a href="/mattress/the-ghostbed/" title="Shop and Save up to $200 Off + Up to 2 Free Pillows"><button type="button" class="popovercta btn btn-primary">Shop Now</button></a>
