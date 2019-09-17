@@ -1,54 +1,55 @@
 // webp image css file
 //Ghostbed The GhostBed Page
 /*===== webp Images for Carousel ======*/
+
 .no-webp .page-id-307 {
   #video-div {
     background-image: url("/src/images/GhostBed_Couple_on_Bed_Main.jpg");
     background-size: cover;
     background-position: 54% 70%;
-    background-repeat:no-repeat;
+    background-repeat: no-repeat;
   }
 
   .dot_1 {
     background-image: url("/src/images/ghostbed_solo.png");
     background-size: cover;
     background-position: 54% 70%;
-    background-repeat:no-repeat;
+    background-repeat: no-repeat;
   }
 
   .dot_2 {
     background-image: url("/src/images/gb_fullsize.jpg");
     background-size: cover;
     background-position: 54% 70%;
-    background-repeat:no-repeat;
+    background-repeat: no-repeat;
   }
 
   .dot_3 {
     background-image: url("/dist/images/gb_corner.jpg");
     background-size: cover;
     background-position: 54% 70%;
-    background-repeat:no-repeat;
+    background-repeat: no-repeat;
   }
 
   .dot_4 {
     background-image: url("/dist/images/couple_w_mattress.jpg");
     background-size: cover;
     background-position: 54% 70%;
-    background-repeat:no-repeat;
+    background-repeat: no-repeat;
   }
 
   .dot_5 {
     background-image: url("/dist/images/classic-diagram-nolines.png");
     background-size: 60%;
     background-position: 51% 48%;
-    background-repeat:no-repeat;
+    background-repeat: no-repeat;
   }
 
-  #video-div{
+  #video-div {
     background-size: cover;
     background-position: center;
-    background-repeat:no-repeat;
-    position:relative;
+    background-repeat: no-repeat;
+    position: relative;
   }
 
   [aria-label="Page dot 1"],
@@ -96,53 +97,49 @@
     background-image: url("/src/images/GhostBed_Couple_on_Bed_Main.jpg");
     background-size: cover;
     background-position: 54% 70%;
-    background-repeat:no-repeat;
+    background-repeat: no-repeat;
   }
 
   .dot_1 {
     background-image: url("/src/images/ghostbed_solo.png");
     background-size: cover;
     background-position: 54% 70%;
-    background-repeat:no-repeat;
-
+    background-repeat: no-repeat;
   }
 
   .dot_2 {
     background-image: url("/src/images/gb_fullsize.jpg");
     background-size: cover;
     background-position: 54% 70%;
-    background-repeat:no-repeat;
-
+    background-repeat: no-repeat;
   }
 
   .dot_3 {
     background-image: url("/src/images/gb_corner.jpg");
     background-size: cover;
     background-position: 54% 70%;
-    background-repeat:no-repeat;
-
+    background-repeat: no-repeat;
   }
 
   .dot_4 {
     background-image: url("/src/images/couple_w_mattress.jpg");
     background-size: cover;
     background-position: 54% 70%;
-    background-repeat:no-repeat;
-
+    background-repeat: no-repeat;
   }
 
   .dot_5 {
     background-image: url("/src/images/classic-diagram-nolines.png");
     background-size: 80%;
     background-position: 54% 70%;
-    background-repeat:no-repeat;
-
+    background-repeat: no-repeat;
   }
-  #video-div{
+
+  #video-div {
     background-size: cover;
     background-position: center;
-    background-repeat:no-repeat;
-    position:relative;
+    background-repeat: no-repeat;
+    position: relative;
   }
 
   [aria-label="Page dot 1"],
@@ -185,25 +182,23 @@
   }
 }
 //Ghostbed Luxed Page
-
 /*===== webp Images for Carousel ======*/
-
 .no-webp .page-id-21109 {
   .dot_1,
   .dot_2,
   .dot_3,
-  .dot_4{
+  .dot_4 {
     background-repeat: no-repeat !important;
     background-size: cover;
     background-position: 39% 7%;
   }
+
   .vid_img {
     background-image: url("/dist/images/Background.jpg");
   }
 
   .dot_1 {
     background-image: url("/dist/images/2-2.jpg");
-
   }
 
   .dot_2 {
@@ -220,6 +215,15 @@
     background-repeat: no-repeat !important;
     background-position: center !important;
     transform: scale(0.7);
+  }
+
+  [aria-label="Page dot 1"],
+  [aria-label="Page dot 2"],
+  [aria-label="Page dot 3"],
+  [aria-label="Page dot 4"],
+  [aria-label="Page dot 5"] {
+    background-position: center !important;
+    background-size: cover !important;
   }
 
   [aria-label="Page dot 1"] {
@@ -247,11 +251,12 @@
   .dot_1,
   .dot_2,
   .dot_3,
-  .dot_4{
+  .dot_4 {
     background-repeat: no-repeat !important;
     background-size: cover;
     background-position: 39% 7%;
   }
+
   .vid_img {
     background-image: url("/dist/images/Background.webp");
   }
@@ -276,6 +281,15 @@
     transform: scale(0.7);
   }
 
+  [aria-label="Page dot 1"],
+  [aria-label="Page dot 2"],
+  [aria-label="Page dot 3"],
+  [aria-label="Page dot 4"],
+  [aria-label="Page dot 5"] {
+    background-position: center !important;
+    background-size: cover !important;
+  }
+
   [aria-label="Page dot 1"] {
     background-image: url("/dist/images/Background.webp") !important;
   }
@@ -298,7 +312,6 @@
 }
 //Ghostbed Flex Page
 /*===== webp Images for Carousel ======*/
-
 .no-webp .page-id-21108 {
   .vid_img {
     background-image: url("/dist/images/main-flex-image.jpg");
@@ -410,9 +423,9 @@
     background-image: url("/dist/images/flex_adjustable.webp") !important;
   }
 }
-
 //Ghostbed 3D Matrix Page
 /*===== webp Images for Carousel ======*/
+
 .no-webp .page-id-63201 {
   [aria-label="Page dot 1"],
   [aria-label="Page dot 2"],
@@ -520,6 +533,7 @@
 }
 //Ghostbed Foundation Page
 /*===== webp Images for Carousel ======*/
+
 .webp .page-id-42902 {
   .dot_1,
   .dot_2,
@@ -534,31 +548,26 @@
   .dot_1 {
     background-image: url("/dist/images/GhostBed_Foundation_Room.webp");
     background-size: contain !important;
-
   }
 
   .dot_2 {
     background-image: url("/dist/images/Foundation_Image1.webp");
     background-size: contain !important;
-
   }
 
   .dot_3 {
     background-image: url("/dist/images/Foundation_Image2.webp");
     background-size: contain !important;
-
   }
 
   .dot_4 {
     background-image: url("/dist/images/Foundation_Image3.webp");
     background-size: contain !important;
-
   }
 
   .dot_5 {
     background-image: url("/dist/images/foundation-page-img.webp");
     background-size: contain !important;
-
   }
 
   [aria-label="Page dot 1"],
@@ -605,27 +614,27 @@
 
   .dot_1 {
     background-image: url("/dist/images/GhostBed_Foundation_Room.png") !important;
-      background-size: contain !important;
+    background-size: contain !important;
   }
 
   .dot_2 {
     background-image: url("/dist/images/Foundation_Image1.jpg") !important;
-      background-size: contain !important;
+    background-size: contain !important;
   }
 
   .dot_3 {
     background-image: url("/dist/images/Foundation_Image2.jpg") !important;
-      background-size: contain !important;
+    background-size: contain !important;
   }
 
   .dot_4 {
     background-image: url("/dist/images/Foundation_Image3.jpg") !important;
-      background-size: contain !important;
+    background-size: contain !important;
   }
 
   .dot_5 {
     background-image: url("/dist/images/foundation-page-img.png") !important;
-      background-size: contain !important;
+    background-size: contain !important;
   }
 
   [aria-label="Page dot 1"],
@@ -659,6 +668,7 @@
 }
 //Ghostbed Ghostpillow Page
 /*===== webp Images for Carousel ======*/
+
 .no-webp .pillow {
   [aria-label="Page dot 1"],
   [aria-label="Page dot 2"],
@@ -732,7 +742,6 @@
 }
 //Ghostsheet set Page
 /*===== webp Images for Carousel ======*/
-
 .page-id-40754 {}
 
 .webp .page-id-40754 {
@@ -816,10 +825,11 @@
     background-image: url("/dist/images/white-sheets-room.jpg") !important;
   }
 }
-
 //Ghostprotector Page
 /*===== webp Images for Carousel ======*/
-.page-id-42143{}
+
+.page-id-42143 {}
+
 .no-webp .page-id-42143 {
   .dot_1,
   .dot_2,
@@ -855,7 +865,7 @@
   [aria-label="Page dot 2"],
   [aria-label="Page dot 3"],
   [aria-label="Page dot 4"],
-  [aria-label="Page dot 5"]{
+  [aria-label="Page dot 5"] {
     background-position: center !important;
     background-size: cover !important;
   }
@@ -879,8 +889,8 @@
   [aria-label="Page dot 5"] {
     background-image: url("/dist/images/GhostBed_Mattress_Cover_5.jpg") !important;
   }
-
 }
+
 .webp .page-id-42143 {
   .dot_1,
   .dot_2,
@@ -916,7 +926,7 @@
   [aria-label="Page dot 2"],
   [aria-label="Page dot 3"],
   [aria-label="Page dot 4"],
-  [aria-label="Page dot 5"]{
+  [aria-label="Page dot 5"] {
     background-position: center !important;
     background-size: cover !important;
   }
