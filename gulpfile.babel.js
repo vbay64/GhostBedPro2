@@ -28,6 +28,7 @@ const cssScss = require('gulp-css-scss');
 var sassbeautify = require('gulp-sassbeautify');
 var less = require('gulp-less');
 var path = require('path');
+var smushit = require('gulp-smushit');
 
 //this task will minify and convert the main styles sheet down to css, and that's what will be compiled
 export const stylesMain = () => {
@@ -95,7 +96,15 @@ export const lessStyles = () => {
 export const images = () => {
   return src('src/images/**/*.{jpg,jpeg,png,svg,gif}')
     .pipe(newer('src/images/**/*.png'))
-    .pipe(gulpif(PRODUCTION, imagemin()))
+    .pipe(gulpif(PRODUCTION, imagemin([
+          imagemin.jpegtran({progressive: true}),
+          imagemin.optipng({optimizationLevel: 9})
+    ], {
+    	verbose: true
+    })))
+    .pipe(smushit({
+      verbose: true
+    }))
     .pipe(dest('dist/images'));
 }
 
