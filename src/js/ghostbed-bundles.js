@@ -81,8 +81,8 @@ $('#adjustable_base_combo').on("click change", function(){
         mattress_size = "twin xl size";
         included_items = "GhostBed Flex Twin XL Mattress";
         included_items_2 = "A matching fully adjustable, wireless remote-controlled Bed Base ";
-        discount_amount = "$399.50";
-        discount =399;
+        discount_amount = "$399";
+        discount = 399;
         bundle_id = 255; // bundle product
 
 
