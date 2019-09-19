@@ -27,7 +27,7 @@ get_header();
 		            <div style="display: block;">
 
 		                <div class="buttonTest">
-		                    <a href="/mattress/the-ghostbed/">Shop Now</a>
+		                    <a href="/mattress/">Shop Now</a>
 		                </div>
 		                <div class="buttonTest"
 		                    style="margin-left: 17px !important;background: rgb(255, 255, 255);box-sizing: border-box; border: 3px solid #FF9800;">
