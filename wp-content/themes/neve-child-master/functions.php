@@ -16,7 +16,6 @@ if ( ! function_exists( 'neve_child_load_css' ) ):
 
 	//wp_deregister_script('jquery');
 	wp_enqueue_script('jquery-custom', '//ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js', array(), '', false);
-	wp_enqueue_script('jquery-ui-dialog');
 
 
  }
@@ -735,10 +734,11 @@ Modify: 9/13/2019 at 3:34 by  jean -- Comment out remove and add action
 /**
  * Need the jQuery UI library for dialogs.
  **/
-function gb_scripts() {
-    wp_enqueue_script('jquery-ui-dialog');
-}
-add_action('wp_enqueue_scripts', 'gb_scripts');
+ function gb_scripts() {
+ 	if(is_page('14')){
+ 				wp_enqueue_script('jquery-ui-dialog');
+ 	}
+ add_action('wp_enqueue_scripts', 'gb_scripts');
 /**
  * Processing before the checkout form to:
  * 1. Hide the existing Click here link at the top of the page.
