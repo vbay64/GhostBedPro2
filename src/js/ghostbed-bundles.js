@@ -394,6 +394,7 @@ $('#ghostbed_comfort_bundle').on("click change", function(){
         included_items = "GhostBed Twin XL Mattress";
         included_items_2 = "A fully adjustable, wireless remote-controlled bed base";
         included_items_3 = "1 Cooling GhostPillows";
+        discount_amount = "$415";
         discount = 415 ;
         bundle_id = 234;
 
@@ -405,8 +406,8 @@ $('#ghostbed_comfort_bundle').on("click change", function(){
         included_items = "GhostBed Queen Mattress";
         included_items_2 = "A fully adjustable, wireless remote-controlled bed base";
         included_items_3 = "2 Cooling GhostPillows";
-        discount_amount = "$400";
-        discount = 60 ;
+        discount_amount = "$600";
+        discount = 600 ;
         bundle_id = 236;
 
 
@@ -417,7 +418,7 @@ $('#ghostbed_comfort_bundle').on("click change", function(){
         included_items = "GhostBed King Mattress";
         included_items_2 = "A fully adjustable, wireless remote-controlled bed base";
         included_items_3 = "2 Cooling GhostPillows";
-        discount_amount = "$430";
+        discount_amount = "$830";
         discount = 830;
         bundle_id = 237;
 
@@ -429,7 +430,7 @@ $('#ghostbed_comfort_bundle').on("click change", function(){
         included_items = "2 GhostBed Twin XL Mattresses";
         included_items_2 = "2 Twin XL fully adjustable, wireless remote-controlled bed base";
         included_items_3 = "2 Cooling GhostPillows";
-        discount_amount = "$455";
+        discount_amount = "$855";
         discount = 855;
 
         bundle_id = 238;
