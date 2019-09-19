@@ -81,8 +81,8 @@ $('#adjustable_base_combo').on("click change", function(){
         mattress_size = "twin xl size";
         included_items = "GhostBed Flex Twin XL Mattress";
         included_items_2 = "A matching fully adjustable, wireless remote-controlled Bed Base ";
-        discount_amount = "$399.50";
-        discount =399.50;
+        discount_amount = "$399";
+        discount = 399;
         bundle_id = 255; // bundle product
 
 
@@ -389,48 +389,48 @@ $('#ghostbed_comfort_bundle').on("click change", function(){
     //choose bundle sizes
 
     if ($('.mattress-size-gbc').val() == 'xlmat') {
-        original_price = 1854;
+        original_price = 1969;
         mattress_size = "twin xl size";
         included_items = "GhostBed Twin XL Mattress";
         included_items_2 = "A fully adjustable, wireless remote-controlled bed base";
         included_items_3 = "1 Cooling GhostPillows";
-        discount = 215 ;
+        discount = 415 ;
         bundle_id = 234;
 
         coupon = "bundle2xl";
 
     } else if ($('.mattress-size-gbc').val() == 'qnnmat') {
-        original_price = 2349;
+        original_price = 2549;
         mattress_size = "queen size";
         included_items = "GhostBed Queen Mattress";
         included_items_2 = "A fully adjustable, wireless remote-controlled bed base";
         included_items_3 = "2 Cooling GhostPillows";
         discount_amount = "$400";
-        discount = 400 ;
+        discount = 60 ;
         bundle_id = 236;
 
 
         coupon = "bundle2qn";
     } else if ($('.mattress-size-gbc').val() == 'kngmat') {
-        original_price = 3178;
+        original_price = 3578;
         mattress_size = "king size";
         included_items = "GhostBed King Mattress";
         included_items_2 = "A fully adjustable, wireless remote-controlled bed base";
         included_items_3 = "2 Cooling GhostPillows";
         discount_amount = "$430";
-        discount = 430;
+        discount = 830;
         bundle_id = 237;
 
 
         coupon = "bundle2kg";
     } else if ($('.mattress-size-gbc').val() == 'spltking') {
-        original_price = 3493;
+        original_price = 3938;
         mattress_size = "split king size";
         included_items = "2 GhostBed Twin XL Mattresses";
         included_items_2 = "2 Twin XL fully adjustable, wireless remote-controlled bed base";
         included_items_3 = "2 Cooling GhostPillows";
         discount_amount = "$455";
-        discount = 455;
+        discount = 855;
 
         bundle_id = 238;
 
