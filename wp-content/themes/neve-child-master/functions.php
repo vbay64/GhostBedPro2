@@ -16,7 +16,6 @@ if ( ! function_exists( 'neve_child_load_css' ) ):
 
 	//wp_deregister_script('jquery');
 	wp_enqueue_script('jquery-custom', '//ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js', array(), '', false);
-	wp_enqueue_script('jquery-ui-dialog');
 
 
  }
@@ -735,10 +734,12 @@ Modify: 9/13/2019 at 3:34 by  jean -- Comment out remove and add action
 /**
  * Need the jQuery UI library for dialogs.
  **/
-function gb_scripts() {
-    wp_enqueue_script('jquery-ui-dialog');
+ function gb_scripts() {
+ 	if(is_page('14')){
+ 				wp_enqueue_script('jquery-ui-dialog');
+ 	}
 }
-add_action('wp_enqueue_scripts', 'gb_scripts');
+ add_action('wp_enqueue_scripts', 'gb_scripts');
 /**
  * Processing before the checkout form to:
  * 1. Hide the existing Click here link at the top of the page.
@@ -967,6 +968,58 @@ function cart_product_value( $other_data, $cart_item )
 
     return $other_data;
 }
+
+/************************************************************************************************
+End for above
+************************************************************************************************/
+
+/* **********************************************************************************************
+Prepend Facebook, Twitter and Pinterest social share buttons to the education page
+added at 12:15pm on 9/19/2019 by Jean
+Modify:
+************************************************************************************************/
+
+function add_share_buttons_before_content( $content ) {
+
+    global $post;
+if (is_page_template('template-education-page.php')){
+    // Get the post's URL that will be shared
+    $post_url   = urlencode( esc_url( get_permalink($post->ID) ) );
+
+    // Get the post's title
+    $post_title = urlencode( $post->post_title );
+    // Get Post Thumbnail for pinterest
+    $post_thumb = wp_get_attachment_image_src( get_post_thumbnail_id($post->ID), 'post');
+
+	 if(!empty($post_thumb)) {
+            $pinterest_link = 'https://pinterest.com/pin/create/button/?url='.$post_url.'&amp;media='.$post_thumb[0].'&amp;description='.$post_title;
+        }
+        else {
+            $pinterest_link = 'https://pinterest.com/pin/create/button/?url='.$post_url.'&amp;description='.$post_title;
+        }
+
+
+    // Compose the share links for Facebook, Twitter and Pinterest
+    $facebook_link    = sprintf( 'https://www.facebook.com/sharer/sharer.php?u=%1$s', $post_url );
+    $twitter_link     = sprintf( 'https://twitter.com/intent/tweet?text=%2$s&url=%1$s', $post_url, $post_title );
+    $pinterest_link = sprintf( 'https://pinterest.com/pin/create/button/?url=%1$s&amp;media=%2$s&amp;description=%3$s', $post_url, $post_thumb[0], $post_title );
+
+    // Wrap the buttons
+    $output = '<div id="share-buttons">';
+
+        // Add the links inside the wrapper
+        $output .= '<a target="_blank" href="' . $facebook_link . '" class="share-button facebook"><i title="Facebook" alt="Share on Facebook" class="fab fa-facebook-square"></i></a>';
+        $output .= '<a target="_blank" href="' . $twitter_link . '" class="share-button twitter"><i title="Twitter" alt="Tweet about this on Twitter" class="fab fa-twitter-square"></i></a>';
+        $output .= '<a target="_blank" href="' . $pinterest_link . '" class="share-button pinterest"><i title="Pinterest" alt="Pin on Pinterest" class="fab fa-pinterest-square"></i></a>';
+
+    $output .= '</div>';
+}
+    // Return the buttons and the original content
+    return $output . $content;
+
+}
+add_filter( 'the_content', 'add_share_buttons_before_content' );
+
 
 /************************************************************************************************
 End for above
