@@ -102,9 +102,6 @@ export const images = () => {
     ], {
     	verbose: true
     })))
-    .pipe(smushit({
-      verbose: true
-    }))
     .pipe(dest('dist/images'));
 }
 

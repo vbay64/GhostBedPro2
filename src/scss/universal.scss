@@ -19,6 +19,8 @@
   cursor: pointer;
 }
 .nv-content-wrap ul li  {line-height:1.8 !important;}
+
+.woocommerce-error li, .woocommerce-info li, .woocommerce-message li {color:#fff;}
 //centers the call to action button on the popover modals
 .modal-footer {margin:0 auto;}
 
