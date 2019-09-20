@@ -294,7 +294,7 @@ $('#head_to_toe_bundle').on("click change", function() {
     included_items = "GhostBed Flex King Mattress";
     included_items_2 = "A fully adjustable, wireless remote-controlled bed base";
     included_items_3 = "2 Cooling GhostPillows";
-    discount = 680;
+    discount = 880;
 
     bundle_id = 247; // bundle product
     //
