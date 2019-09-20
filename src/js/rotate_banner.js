@@ -23,7 +23,7 @@ $(document).ready(function() {
 
         $('#msg2').css('display') == 'none' ?
             (desktop_src = "/dist/images/FALL-popovers_2a.jpg", mobile_src = "/dist/images/FALL-popovers_2a.jpg", link = "/mattress/the-ghostbed/", title = "Shop and Save up to $200 Off + Up to 2 Free Pillows!") :
-            (desktop_src = "/dist/images/fall-sale-bundles.jpg", mobile_src = "/dist/images/fall-sale-bundles.jpg", link = "/bundles/", title = "Save up to $799 on a GhostBed Bundle!");
+            (desktop_src = "/dist/images/fall-sale-bundles.jpg", mobile_src = "/src/images/FALL-2019-POPOVER-999.jpg", link = "/bundles/", title = "Save up to $999 on a GhostBed Bundle!");
 
 
         changeSrc(desktop_src, mobile_src, link, title);
