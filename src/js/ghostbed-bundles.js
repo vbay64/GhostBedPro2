@@ -572,7 +572,7 @@ $('#ghostbed_bundle').on("click change", function() {
     included_items = "GhostBed Luxe Twin Mattress";
     included_items_2 = "1 Cooling GhostPillows";
     bundle_id = 73241;
-    discount = 245;
+    discount = 350;
 
 
     coupon = "LXBundle1";
@@ -582,7 +582,7 @@ $('#ghostbed_bundle').on("click change", function() {
     included_items = "GhostBed Luxe Twin XL Mattress";
     included_items_2 = "1 Cooling GhostPillows";
     bundle_id = 73242;
-    discount = 245;
+    discount = 375;
 
 
     coupon = "LXBundle2";
@@ -593,7 +593,7 @@ $('#ghostbed_bundle').on("click change", function() {
     included_items_2 = "1 Cooling GhostPillows";
     bundle_id = 73243;
 
-    discount = 280;
+    discount = 385;
     coupon = "LXBundle3";
   } else if ($('.mattress-size-gbb').val() == 'qnnmat-luxe') {
     original_price = 2180;
@@ -602,7 +602,7 @@ $('#ghostbed_bundle').on("click change", function() {
     included_items_2 = "2 Cooling GhostPillows";
     bundle_id = 73244;
 
-    discount = 315;
+    discount = 415;
     coupon = "LXBundle4";
   } else if ($('.mattress-size-gbb').val() == 'kngmat-luxe') {
     original_price = 2585;
@@ -611,7 +611,7 @@ $('#ghostbed_bundle').on("click change", function() {
     included_items_2 = "2 Cooling GhostPillows";
     bundle_id = 73245;
 
-    discount = 330;
+    discount = 425;
     coupon = "LXBundle5";
   } else if ($('.mattress-size-gbb').val() == 'ckgmat-luxe') {
     original_price = 2625;
@@ -620,7 +620,7 @@ $('#ghostbed_bundle').on("click change", function() {
     included_items_2 = "2 Cooling GhostPillows";
     bundle_id = 73246;
 
-    discount = 330;
+    discount = 425;
     coupon = "LXBundle6";
 
 
@@ -631,7 +631,7 @@ $('#ghostbed_bundle').on("click change", function() {
     included_items = "GhostBed Flex Twin Mattress";
     included_items_2 = "1 Cooling GhostPillows";
     bundle_id = 73247;
-    discount = 245;
+    discount = 350;
 
 
     coupon = "FXBundle1";
@@ -641,7 +641,7 @@ $('#ghostbed_bundle').on("click change", function() {
     included_items = "GhostBed Flex Twin XL Mattress";
     included_items_2 = "1 Cooling GhostPillows";
     bundle_id = 73248;
-    discount = 245;
+    discount = 375;
 
 
     coupon = "FXBundle2";
@@ -652,7 +652,7 @@ $('#ghostbed_bundle').on("click change", function() {
     included_items_2 = "1 Cooling GhostPillows";
     bundle_id = 73249;
 
-    discount = 280;
+    discount = 385;
     coupon = "FXBundle3";
   } else if ($('.mattress-size-gbb').val() == 'qnnmat-flex') {
     original_price = 2090;
@@ -661,7 +661,7 @@ $('#ghostbed_bundle').on("click change", function() {
     included_items_2 = "2 Cooling GhostPillows";
     bundle_id = 73250;
 
-    discount = 315;
+    discount = 415;
     coupon = "FXBundle4";
   } else if ($('.mattress-size-gbb').val() == 'kngmat-flex') {
     original_price = 2485;
@@ -670,7 +670,7 @@ $('#ghostbed_bundle').on("click change", function() {
     included_items_2 = "2 Cooling GhostPillows";
     bundle_id = 73252;
 
-    discount = 330;
+    discount = 425;
     coupon = "FXBundle5";
   } else if ($('.mattress-size-gbb').val() == 'ckgmat-flex') {
     original_price = 2525;
@@ -679,7 +679,7 @@ $('#ghostbed_bundle').on("click change", function() {
     included_items_2 = "2 Cooling GhostPillows";
     bundle_id = 73253;
 
-    discount = 330;
+    discount = 425;
     coupon = "FXBundle6";
   }
 
