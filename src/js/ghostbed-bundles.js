@@ -105,7 +105,7 @@ $('#adjustable_base_combo').on("click change", function() {
     $("#luxe-or-flex").attr("src", "/dist/images/Flex-Hero-Images-v3.jpg");
 
   } else if ($('.mattress-size-la').val() == 'kngmat-flex') {
-    original_price = 3483;
+    original_price = 3783;
     mattress_size = "king size";
     included_items = "GhostBed Flex King Mattress";
     included_items_2 = "A matching fully adjustable, wireless remote-controlled Bed Base ";
