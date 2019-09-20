@@ -242,7 +242,7 @@ $('#head_to_toe_bundle').on("click change", function() {
     $("#luxe-or-flex2").attr("src", "/dist/images/luxe-head-to-toe-ghostbed-bundle-1.jpg");
 
   } else if ($('.mattress-size-httb').val() == 'spltking') {
-    original_price = 5148;
+    original_price = 5103;
     mattress_size = "split king size";
     included_items = "2 GhostBed Luxe Twin XL Mattresses";
     included_items_2 = "2 Twin XL fully adjustable, wireless remote-controlled bed base";
@@ -289,7 +289,7 @@ $('#head_to_toe_bundle').on("click change", function() {
     $("#luxe-or-flex2").attr("src", "/dist/images/luxe-head-to-toe-ghostbed-bundle.jpg");
 
   } else if ($('.mattress-size-httb').val() == 'kngmat-flex') {
-    original_price = 4188;
+    original_price = 4903;
     mattress_size = "king size";
     included_items = "GhostBed Flex King Mattress";
     included_items_2 = "A fully adjustable, wireless remote-controlled bed base";
