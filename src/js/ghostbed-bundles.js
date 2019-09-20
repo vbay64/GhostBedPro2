@@ -425,7 +425,7 @@ $('#ghostbed_comfort_bundle').on("click change", function() {
 
     coupon = "bundle2kg";
   } else if ($('.mattress-size-gbc').val() == 'spltking') {
-    original_price = 3938;
+    original_price = 3893;
     mattress_size = "split king size";
     included_items = "2 GhostBed Twin XL Mattresses";
     included_items_2 = "2 Twin XL fully adjustable, wireless remote-controlled bed base";
