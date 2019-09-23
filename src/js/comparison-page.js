@@ -68,9 +68,7 @@ $(document).ready(function(){
 		$(object).find(".bed-price").html(" – $" + price);
 		//set the discount price
 		$(object).find(".bed-price-discount").html(" – $" + finalPrice);
-		$(object).find("#value").html(" ($" + m.getCouponFreeItemAmountValue(sizeNum) + " value!)");
-		var value = $(object).find("#value").html();
-		$(object).find(".freesheets").html(" + " + m.getCouponFreeItemAmount(sizeNum)  + " Free Pillow(s) " + value) ;
+		$(object).find(".freesheets").html(" + " + m.getCouponFreeItemAmount(sizeNum)  + " Free Pillow(s) " + " ($" + m.getCouponFreeItemAmountValue(sizeNum) + " value!)") ;
 		//getCouponFreeItemAmountValue();
 		return sizeNum ;
 	}
