@@ -13,34 +13,15 @@ $(document).ready(function(){
 	flex($("#flex-bed2"));
 	flex($("#flex-bed3"));
 
-	$("#main-bed").on("change", function(event) { 
+	$("#main-bed, #main-bed2, #main-bed3").on("change", function(event) {
 		main(this);
 	});
-	$("#luxe-bed").on("change", function(event) { 
+	$("#luxe-bed, #luxe-bed2, #luxe-bed3").on("change", function(event) {
 		luxe(this);
 	});
-	$("#flex-bed").on("change", function(event) { 
+	$("#flex-bed, #flex-bed2, #flex-bed3").on("change", function(event) {
 		flex(this);
 	});
-	$("#main-bed2").on("change", function(event) { 
-		main(this);
-	});
-	$("#luxe-bed2").on("change", function(event) { 
-		luxe(this);
-	});
-	$("#flex-bed2").on("change", function(event) { 
-		flex(this);
-	});	
-	$("#main-bed3").on("change", function(event) { 
-		main(this);
-	});
-	$("#luxe-bed3").on("change", function(event) { 
-		luxe(this);
-	});
-	$("#flex-bed3").on("change", function(event) { 
-		flex(this);
-	});
-
 	//the ghostbed
 	//id: mprice
 	function main(object){
@@ -58,7 +39,7 @@ $(document).ready(function(){
 	//the flex
 	//id: fprice
 	function flex(object){
-		m = new Bed(3);		
+		m = new Bed(3);
 		setInfo(m, object);
 	}
 
@@ -75,27 +56,21 @@ $(document).ready(function(){
 		var price = "";
 		var discount = "";
 		var finalPrice = "";
-
 		var sizeNum = "";
-
 		if ($(object).find("select").val() == 'twnmat' ){price = m.getTwinPrice(); discount = m.getCouponDiscount(1); sizeNum = 1;}
 		else if ($(object).find("select").val() == 'xlmat' ){price = m.getTwinXLPrice(); discount = m.getCouponDiscount(2); sizeNum = 2;}
 		else if ($(object).find("select").val() == 'fllmat' ){price = m.getFullPrice(); discount = m.getCouponDiscount(3); sizeNum = 3;}
 		else if ($(object).find("select").val() == 'qnnmat' ){price = m.getQueenPrice(); discount = m.getCouponDiscount(4); sizeNum = 4;}
 		else if ($(object).find("select").val() == 'kngmat' ){price = m.getKingPrice(); discount = m.getCouponDiscount(5); sizeNum = 5;}
 		else if ($(object).find("select").val() == 'ckgmat' ){price = m.getCalKingPrice(); discount = m.getCouponDiscount(6); sizeNum = 6;}
-
 		finalPrice = price - discount;
 		//set the price
 		$(object).find(".bed-price").html(" – $" + price);
 		//set the discount price
 		$(object).find(".bed-price-discount").html(" – $" + finalPrice);
 		$(object).find("#value").html(" ($" + m.getCouponFreeItemAmountValue(sizeNum) + " value!)");
+		$(object).find(".freesheets").html(" + " + m.getCouponFreeItemAmount(sizeNum)  + " Free Pillow(s) " + $(object).find("#value").html()) ;
 		//getCouponFreeItemAmountValue();
-
 		return sizeNum ;
 	}
-
-
 });
-
