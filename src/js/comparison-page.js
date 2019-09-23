@@ -69,7 +69,7 @@ $(document).ready(function(){
 		//set the discount price
 		$(object).find(".bed-price-discount").html(" – $" + finalPrice);
 		$(object).find("#value").html(" ($" + m.getCouponFreeItemAmountValue(sizeNum) + " value!)");
-		$(object).find(".freesheets").html(" + " + m.getCouponFreeItemAmount(sizeNum)  + " Free Pillows " + $(object).find("#value")) ;
+		$(object).find(".freesheets").html(" + " + m.getCouponFreeItemAmount(sizeNum)  + " Free Pillow(s) " + $(object).find("#value").html()) ;
 		//getCouponFreeItemAmountValue();
 		return sizeNum ;
 	}
