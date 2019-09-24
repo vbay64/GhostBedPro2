@@ -597,28 +597,12 @@ a.cta-btn {
 }
 #ribbon {
 	position: relative;
-	margin-bottom: 104px;
-	height: 100px;
-	img {
-		position: absolute;
-		left: 0;
-		right: 0;
-		width: auto;
-		margin: 0 auto;
-		top: 0;
-	}
 	h2 {
-		position: absolute;
-		color: $color_3;
+		color: $gb-subtitle-blue ;
 		font-size: 60px;
 		display: inline;
 		font-weight: 600;
 		margin: auto;
-		position: absolute;
-		top: 0;
-		left: 0;
-		bottom: 0;
-		height: 59px;
 		padding-bottom: 0;
 		right: 0;
 	}

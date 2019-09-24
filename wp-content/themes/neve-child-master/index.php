@@ -114,11 +114,6 @@ get_header();
 		    <div class="section" id="bundles">
 
 		        <div id="ribbon">
-		            <picture>
-		                <source srcset="/dist/images/banner_bg.webp" type="image/webp">
-		                <source srcset="/dist/images/banner_bg.png" type="image/png">
-		                <img src="/dist/images/banner_bg.png">
-		            </picture>
 		            <h2>Save up to $799</h2>
 		        </div>
 
