@@ -33,8 +33,6 @@ $header_classes = apply_filters( 'nv_header_classes', 'header' );
 <link rel="dns-prefetch" href="//cdnjs.cloudflare.com">
 <link rel="preconnect" href="//www.google.com">
 <link rel="dns-prefetch" href="//www.google.com">
-<link rel="preconnect" href="//s.amazon-adsystem.com">
-<link rel="dns-prefetch" href="//s.amazon-adsystem.com">
 <link rel="preconnect" href="https://2wzy7w43us223kywo2jtmttl-wpengine.netdna-ssl.com">
 <link rel="dns-prefetch" href="https://2wzy7w43us223kywo2jtmttl-wpengine.netdna-ssl.com">
 
@@ -58,8 +56,6 @@ $header_classes = apply_filters( 'nv_header_classes', 'header' );
 <link rel="dns-prefetch" href="//connect.facebook.net">
 <link rel="preconnect" href="//vars.hotjar.com">
 <link rel="dns-prefetch" href="//vars.hotjar.com">
-<link rel="preconnect" href="//acuityplatform.com">
-<link rel="dns-prefetch" href="//acuityplatform.com">
 <link rel="preconnect" href="//criteo.com">
 <link rel="dns-prefetch" href="//criteo.com">
 <link rel="preconnect" href="//events.attentivemobile.com">
