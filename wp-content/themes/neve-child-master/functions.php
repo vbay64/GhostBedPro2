@@ -1296,3 +1296,9 @@ add_filter( 'woocommerce_available_payment_gateways', 'payment_gateway_waterfall
 
 
 /* end zibby waterfall version 1 */
+
+add_filter( 'woocommerce_billing_fields', 'ts_unrequire_wc_phone_field');
+function ts_unrequire_wc_phone_field( $fields ) {
+	$fields['billing_phone']['required'] = true;
+	return $fields;
+}

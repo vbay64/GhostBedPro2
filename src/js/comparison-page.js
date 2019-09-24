@@ -65,11 +65,35 @@ $(document).ready(function(){
 		else if ($(object).find("select").val() == 'ckgmat' ){price = m.getCalKingPrice(); discount = m.getCouponDiscount(6); sizeNum = 6;}
 		finalPrice = price - discount;
 		//set the price
-		$(object).find(".bed-price").html(" – $" + price);
+		$(object).find(".bed-price").html("$" + price);
+		$(object).find("#discount").html("($" + discount + " OFF)");
 		//set the discount price
-		$(object).find(".bed-price-discount").html(" – $" + finalPrice);
+		$(object).find(".bed-price-discount").html("$" + finalPrice);
 		$(object).find(".freesheets").html(" + " + m.getCouponFreeItemAmount(sizeNum)  + " Free Pillow(s) " + " ($" + m.getCouponFreeItemAmountValue(sizeNum) + " value!)") ;
+		affirmUpdate(	$(object).find(".affirm-as-low-as") , finalPrice );
 		//getCouponFreeItemAmountValue();
 		return sizeNum ;
+	}
+
+	//# sourceURL=pen.js
+	function affirmUpdate (object, discountedPrice) {
+
+		$(object).attr("data-amount", discountedPrice+"00");
+
+		if (discountedPrice <= '1000') {
+				$(object).attr("data-promo-id","promo_set_pq_1");
+		}
+		else if (discountedPrice <= '1500') {
+				$(object).attr("data-promo-id","promo_set_pq_2");
+		}
+		else if (discountedPrice <= '2450') {
+				$(object).attr("data-promo-id","promo_set_pq_3");
+		}
+		else if (discountedPrice > '2451') {
+				$(object).attr("data-promo-id","promo_set_pq_4");
+		}
+
+		//refresh the UI
+		affirm.ui.refresh();
 	}
 });
