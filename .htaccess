@@ -1,6 +1,15 @@
 #This Apache config file was created by Duplicator Installer on 2019-07-02 15:15:54.
 #The original can be found in archived file with the name htaccess.orig
 
+# BEGIN ROBOT RULES
+Disallow: /*.pdf
+Noindex: /external/S064032-2.pdf
+
+<Files ~ "\.pdf$">
+  Header set X-Robots-Tag "noindex, nofollow"
+</Files>
+# END ROBOT RULES
+
 # BEGIN WordPress
 <IfModule mod_rewrite.c>
 RewriteEngine On
