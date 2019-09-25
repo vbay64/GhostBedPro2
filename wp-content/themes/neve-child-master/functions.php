@@ -973,6 +973,23 @@ function cart_product_value( $other_data, $cart_item )
 End for above
 ************************************************************************************************/
 
+/************************************************************************************************
+removing query strings
+added by Jean 9/25/19 at 3:14pm
+************************************************************************************************/
+
+function _remove_script_version( $src ) {
+    $parts = explode( '?ver', $src );
+    return $parts[0];
+}
+
+add_filter( 'script_loader_src', '_remove_script_version', 15, 1 );
+add_filter( 'style_loader_src', '_remove_script_version', 15, 1 );
+
+/************************************************************************************************
+End for above
+************************************************************************************************/
+
 /* **********************************************************************************************
 Prepend Facebook, Twitter and Pinterest social share buttons to the education page
 added at 12:15pm on 9/19/2019 by Jean
