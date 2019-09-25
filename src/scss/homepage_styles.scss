@@ -22,6 +22,123 @@ $background_color_3: transparent;
 $background_color_4: #ffffff;
 
 
+/*SPRITE SHEET CSS*/
+.sprite {
+    background-image: url(spritesheet.png);
+    background-repeat: no-repeat;
+    display: block;
+}
+
+.sprite-1-19 {
+    width: 128px;
+    height: 80px;
+    background-position: -5px -5px;
+}
+
+.sprite-1-2 {
+    width: 128px;
+    height: 80px;
+    background-position: -143px -5px;
+}
+
+.sprite-1-30 {
+    width: 128px;
+    height: 80px;
+    background-position: -281px -5px;
+}
+
+.sprite-1-36 {
+    width: 128px;
+    height: 80px;
+    background-position: -419px -5px;
+}
+
+.sprite-1-4 {
+    width: 128px;
+    height: 80px;
+    background-position: -5px -95px;
+}
+
+.sprite-1-50 {
+    width: 128px;
+    height: 80px;
+    background-position: -143px -95px;
+}
+
+.sprite-25years {
+    width: 111px;
+    height: 82px;
+    background-position: -281px -95px;
+}
+
+.sprite-Awards2019 {
+    width: 321px;
+    height: 91px;
+    background-position: -5px -187px;
+}
+
+.sprite-applepaylogo {
+    width: 200px;
+    height: 82px;
+    background-position: -336px -187px;
+}
+
+.sprite-badge-mattress-advisor_1a {
+    width: 150px;
+    height: 99px;
+    background-position: -336px -279px;
+}
+
+.sprite-box-logo {
+    width: 135px;
+    height: 78px;
+    background-position: -402px -95px;
+}
+
+.sprite-cal-logo {
+    width: 82px;
+    height: 73px;
+    background-position: -5px -388px;
+}
+
+.sprite-googlepaylogo {
+    width: 300px;
+    height: 124px;
+    background-position: -97px -388px;
+}
+
+.sprite-reviewlogo1 {
+    width: 135px;
+    height: 135px;
+    background-position: -407px -388px;
+}
+
+.sprite-reviewlogo3 {
+    width: 135px;
+    height: 135px;
+    background-position: -557px -5px;
+}
+
+.sprite-shipping-box-Copy {
+    width: 150px;
+    height: 150px;
+    background-position: -547px -150px;
+}
+
+.sprite-the_sleep_judge_icon {
+    width: 100px;
+    height: 100px;
+    background-position: -552px -310px;
+}
+
+.sprite-truck-Copy {
+    width: 150px;
+    height: 150px;
+    background-position: -552px -420px;
+}
+/*SPRITE SHEET CSS*/
+
+
 #call-out {
   position: absolute;
   top: 67px;
