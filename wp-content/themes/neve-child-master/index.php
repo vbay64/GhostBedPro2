@@ -44,7 +44,7 @@ get_header();
 		                </div>
 		            </div>
 		        </div>
-		            <img class="sprite sprite-Awards2019">
+		            <div class="sprite sprite-Awards2019"></div>
 		    </div>
 
 		    <style>

@@ -72,9 +72,16 @@ $background_color_4: #ffffff;
 }
 
 .sprite-Awards2019 {
-    width: 321px;
-    height: auto;
-    background-position: -5px -187px;
+  width: 327px !important;
+  height: 93px;
+  background-position: -5px -187px;
+  border: none !important;
+  position: absolute;
+  top: 35px;
+  right: 37px;
+  width: 280px;
+  -webkit-filter: contrast(120%);
+  filter: contrast(120%);
 }
 
 .sprite-applepaylogo {
