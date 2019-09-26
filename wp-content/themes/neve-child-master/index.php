@@ -689,21 +689,13 @@ get_header();
 		    <div class="section" id="bubbles">
 		        <div class="row">
 		            <div class="col-md-6">
-		                <picture>
-		                    <source srcset="/dist/images/truck-Copy.webp" type="image/webp">
-		                    <source srcset="/dist/images/truck-Copy.png" type="image/png">
-		                    <img src="/dist/images/truck-Copy.png">
-		                </picture>
+		                    <span class="sprite sprite-truck-Copy"></span>
 		                <p>Spooky-Fast Shipping</p>
 		                <p>GhostBed has 8 warehouses across the USA. That means we've got the fastest shipping time in the
 		                    industry!</p>
 		            </div>
 		            <div class="col-md-6">
-		                <picture>
-		                    <source srcset="/dist/images/shipping-box-Copy.webp" type="image/webp">
-		                    <source srcset="/dist/images/shipping-box-Copy.png" type="image/png">
-		                    <img src="/dist/images/shipping-box-Copy.png">
-		                </picture>
+										<span class="sprite sprite-shipping-box-Copy"></span>
 		                <p>Your brand new GhostBed</p>
 		                <p>will be vacuum-compressed and rolled, saving you money on shipping and makes your mattress WAY easier
 		                    to get into your bedroom.</p>
