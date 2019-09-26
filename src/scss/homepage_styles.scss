@@ -24,7 +24,7 @@ $background_color_4: #ffffff;
 
 /*SPRITE SHEET CSS*/
 .sprite {
-    background-image: url(spritesheet.png);
+    background-image: url(/dist/images/spritesheet.png);
     background-repeat: no-repeat;
     display: block;
 }
@@ -73,7 +73,7 @@ $background_color_4: #ffffff;
 
 .sprite-Awards2019 {
     width: 321px;
-    height: 91px;
+    height: auto;
     background-position: -5px -187px;
 }
 
@@ -85,19 +85,21 @@ $background_color_4: #ffffff;
 
 .sprite-badge-mattress-advisor_1a {
     width: 150px;
-    height: 99px;
+    height: auto;
     background-position: -336px -279px;
 }
 
 .sprite-box-logo {
     width: 135px;
     height: 78px;
+    margin:0 auto;
     background-position: -402px -95px;
 }
 
 .sprite-cal-logo {
     width: 82px;
     height: 73px;
+    margin: 0 auto;
     background-position: -5px -388px;
 }
 

@@ -44,11 +44,7 @@ get_header();
 		                </div>
 		            </div>
 		        </div>
-		        <picture>
-		            <source srcset="/dist/images/Awards2019.webp" type="image/webp">
-		            <source srcset="/dist/images/Awards2019.png" type="image/png">
-		            <img src="/dist/images/Awards2019.png">
-		        </picture>
+		            <img class="sprite sprite-Awards2019">
 		    </div>
 
 		    <style>
@@ -95,12 +91,7 @@ get_header();
 		                    <p>Enjoy Springy Support & Cooling Comfort</p>
 		                </div>
 		                <a class="cta-btn" href="/mattress/ghostbed-flex/">SHOP GHOSTBED FLEX</a>
-		                <picture>
-		                    <source srcset="/dist/images/badge-mattress-advisor_1a.webp" type="image/webp">
-		                    <source srcset="/dist/images/badge-mattress-advisor_1a.png" type="image/png">
-		                    <img id="call-out-homepage" alt="Brand New GhostBed Flex Mattress"
-		                        src="/dist/images/badge-mattress-advisor_1a.png">
-		                </picture>
+										<img class="sprite sprite-badge-mattress-advisor_1a" alt="Brand New GhostBed Flex Mattress" id="call-out-homepage">
 		            </div>
 
 		        </div>
@@ -136,22 +127,14 @@ get_header();
 
 		        <div style="padding-top: 50px; margin-bottom:0;" class="row">
 		            <div class="col-md-4 col-sm-12">
-		                <picture>
-		                    <source srcset="/dist/images/cal-logo.webp" type="image/webp">
-		                    <source srcset="/dist/images/cal-logo.png" type="image/png">
-		                    <img src="/dist/images/cal-logo.png">
-		                </picture>
+		                    <img class="sprite sprite-cal-logo">
 		                <p>101-Night Sleep Trial</p>
 		                <p>Sleep on it! Take 101 nights to test your GhostBed. If you don’t believe in GhostBed after your
 		                    trial, you can get your money back.</p>
 		            </div>
 
 		            <div class="col-md-4 col-sm-12">
-		                <picture>
-		                    <source srcset="/dist/images/box-logo.webp" type="image/webp">
-		                    <source srcset="/dist/images/box-logo.png" type="image/png">
-		                    <img src="/dist/images/box-logo.png">
-		                </picture>
+									<img class="sprite sprite-box-logo">
 		                <p>Blazingly Fast, Free Shipping & Hassle-Free Returns</p>
 		                <p>Your new mattress ships fast (within 24-hours) and free (since it’s made in the US!).
 		                    <br>
@@ -162,11 +145,7 @@ get_header();
 		            </div>
 
 		            <div class="col-md-4 col-sm-12">
-		                <picture>
-		                    <source srcset="/dist/images/25years.webp" type="image/webp">
-		                    <source srcset="/dist/images/25years.png" type="image/png">
-		                    <img src="/dist/images/25years.png">
-		                </picture>
+									<img class="sprite sprite-25years">
 		                <p>Buy with confidence, you're covered!</p>
 		                <p>
 		                    Every GhostBed mattress is made with the highest-quality materials, and detail-oriented workmanship.
