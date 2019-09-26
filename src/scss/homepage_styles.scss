@@ -91,9 +91,10 @@ $background_color_4: #ffffff;
 }
 
 .sprite-badge-mattress-advisor_1a {
-    width: 150px;
-    height: auto;
-    background-position: -336px -279px;
+  width: 150px;
+  height: 100px;
+  max-width: 100% !important;
+  background-position: -336px -279px;
 }
 
 .sprite-box-logo {

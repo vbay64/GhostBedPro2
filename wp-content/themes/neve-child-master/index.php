@@ -33,13 +33,12 @@ get_header();
 		                    style="margin-left: 17px !important;background: rgb(255, 255, 255);box-sizing: border-box; border: 3px solid #FF9800;">
 		                    <a data-fancybox="gallery" href="https://vimeo.com/334680709"
 		                        style="padding: 9px 12px;color: #ffa200;"><i style="
-								font-size: 13px;
-								margin-right: 6px;
-								margin-bottom: 2px;
-								font-weight: 100;
-								position: relative;
-								top: -3px;
-								" class="fas fa-play"></i>
+														font-size: 13px;
+														margin-right: 6px;
+														margin-bottom: 2px;
+														font-weight: 100;
+														position: relative;
+														top: -3px;" class="fas fa-play"></i>
 		                        Watch Video</a>
 		                </div>
 		            </div>
@@ -127,14 +126,14 @@ get_header();
 
 		        <div style="padding-top: 50px; margin-bottom:0;" class="row">
 		            <div class="col-md-4 col-sm-12">
-		                    <img class="sprite sprite-cal-logo">
+		                    <span class="sprite sprite-cal-logo"></span>
 		                <p>101-Night Sleep Trial</p>
 		                <p>Sleep on it! Take 101 nights to test your GhostBed. If you don’t believe in GhostBed after your
 		                    trial, you can get your money back.</p>
 		            </div>
 
 		            <div class="col-md-4 col-sm-12">
-									<img class="sprite sprite-box-logo">
+									<span class="sprite sprite-box-logo"></span>
 		                <p>Blazingly Fast, Free Shipping & Hassle-Free Returns</p>
 		                <p>Your new mattress ships fast (within 24-hours) and free (since it’s made in the US!).
 		                    <br>
@@ -145,7 +144,7 @@ get_header();
 		            </div>
 
 		            <div class="col-md-4 col-sm-12">
-									<img class="sprite sprite-25years">
+									<span class="sprite sprite-25years"></span>
 		                <p>Buy with confidence, you're covered!</p>
 		                <p>
 		                    Every GhostBed mattress is made with the highest-quality materials, and detail-oriented workmanship.
