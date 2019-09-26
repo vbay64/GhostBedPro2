@@ -90,7 +90,7 @@ get_header();
 		                    <p>Enjoy Springy Support & Cooling Comfort</p>
 		                </div>
 		                <a class="cta-btn" href="/mattress/ghostbed-flex/">SHOP GHOSTBED FLEX</a>
-										<img class="sprite sprite-badge-mattress-advisor_1a" alt="Brand New GhostBed Flex Mattress" id="call-out-homepage">
+										<span class="sprite sprite-badge-mattress-advisor_1a" id="call-out-homepage"></span>
 		            </div>
 
 		        </div>
