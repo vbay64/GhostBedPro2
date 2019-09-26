@@ -104,7 +104,7 @@ get_header();
 		    <div class="section" id="bundles">
 
 		        <div id="ribbon">
-		            <h2>Save up to $799</h2>
+		            <h2>Save up to $999</h2>
 		        </div>
 
 		        <h3>When you snag a GhostBed Bundle!</h3>
