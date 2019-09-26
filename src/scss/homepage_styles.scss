@@ -66,8 +66,8 @@ $background_color_4: #ffffff;
 }
 
 .sprite-25years {
-    width: 111px;
-    height: 82px;
+    width: 111px !important;
+    height: 82px !important;
     background-position: -281px -95px;
 }
 
@@ -98,14 +98,15 @@ $background_color_4: #ffffff;
 }
 
 .sprite-box-logo {
-    width: 135px;
-    height: 78px;
+    width: 135px !important;
+    height: 78px !important;
     margin:0 auto;
     background-position: -402px -95px;
 }
 
 .sprite-cal-logo {
-    width: 82px;
+  width: 82px !important;
+    height: 73px !important;
     height: 73px;
     margin: 0 auto;
     background-position: -5px -388px;
