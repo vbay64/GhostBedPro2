@@ -17,7 +17,7 @@ if ( ! function_exists( 'neve_child_load_css' ) ):
 	//wp_deregister_script('jquery');
 	//wp_enqueue_script('jquery-custom', '//ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js', array(), '', false);
 		wp_deregister_script('jquery');
-	  wp_register_script('jquery', "http" . ($_SERVER['SERVER_PORT'] == 443 ? "s" : "") . "://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js", false, null);
+    wp_enqueue_script('jquery', '//ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js', array(), '', false);
 	  wp_enqueue_script('jquery');
 
  }
