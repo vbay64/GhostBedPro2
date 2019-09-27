@@ -23,6 +23,7 @@ $background_color_4: #ffffff;
 
 
 /*SPRITE SHEET CSS*/
+/* general sprites */
 .sprite {
     background-image: url(/dist/images/homepage_spritesheet.png);
     background-repeat: no-repeat;
@@ -150,7 +151,36 @@ $background_color_4: #ffffff;
     margin:0 auto;
     background-position: -552px -420px;
 }
-/*SPRITE SHEET CSS*/
+
+/* sheet for comparison section underneath hp hero header */
+.sprite-comp {
+    background-image: url(spritesheet.png);
+    background-repeat: no-repeat;
+    display: block;
+}
+
+.sprite-classic {
+    width: 600px;
+    height: 472px;
+    background-position: -5px -5px;
+}
+
+.sprite-flex {
+    width: 600px;
+    height: 472px;
+    background-position: -5px -487px;
+}
+
+.sprite-luxe {
+    width: 600px;
+    height: 472px;
+    background-position: -615px -5px;
+}
+
+
+
+
+/*SPRITE SHEET CSS END*/
 
 
 #call-out {
