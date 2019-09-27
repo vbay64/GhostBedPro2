@@ -68,7 +68,7 @@ get_header();
 
 		        <div class="row">
 
-		            <div class="col-md-4 col-sm-12 the_ghostbed_bg">
+		            <div class="col-md-4 col-sm-12 sprite-comp sprite-classic">
 		                <div>
 		                    <h3>Discover The GhostBed</h3>
 		                    <p>Our Original Latex + Gel Memory Foam Mattress</p>
@@ -76,7 +76,7 @@ get_header();
 		                <a class="cta-btn" href="/mattress/the-ghostbed/">SHOP THE GHOSTBED</a>
 		            </div>
 
-		            <div class="col-md-4 col-sm-12 luxe_bg">
+		            <div class="col-md-4 col-sm-12 sprite-comp sprite-luxe">
 		                <div>
 		                    <h3>Discover GhostBed Luxe</h3>
 		                    <p>The Coolest Bed in the World<b style="font-weight: 400; color:#606060;">&#x2122;&#xfe0f;</b></p>
@@ -84,7 +84,7 @@ get_header();
 		                <a class="cta-btn" href="/mattress/ghostbed-luxe/">SHOP GHOSTBED LUXE</a>
 		            </div>
 
-		            <div class="col-md-4 col-sm-12 flex_bg">
+		            <div class="col-md-4 col-sm-12 sprite-comp sprite-flex">
 		                <div>
 		                    <h3>Discover GhostBed Flex</h3>
 		                    <p>Enjoy Springy Support & Cooling Comfort</p>
