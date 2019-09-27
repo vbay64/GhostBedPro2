@@ -575,7 +575,7 @@ $('#ghostbed_bundle').on("click change", function() {
     discount = 350;
 
 
-    coupon = "LXBundle1";
+    coupon = "LXMATSET1";
   } else if ($('.mattress-size-gbb').val() == 'xlmat-luxe') {
     original_price = 1785;
     mattress_size = "twin xl size";
@@ -585,7 +585,7 @@ $('#ghostbed_bundle').on("click change", function() {
     discount = 375;
 
 
-    coupon = "LXBundle2";
+    coupon = "LXMATSET2";
   } else if ($('.mattress-size-gbb').val() == 'fllmat-luxe') {
     original_price = 1945;
     mattress_size = "full size";
@@ -594,7 +594,7 @@ $('#ghostbed_bundle').on("click change", function() {
     bundle_id = 73243;
 
     discount = 385;
-    coupon = "LXBundle3";
+    coupon = "LXMATSET3";
   } else if ($('.mattress-size-gbb').val() == 'qnnmat-luxe') {
     original_price = 2180;
     mattress_size = "queen size";
@@ -602,8 +602,8 @@ $('#ghostbed_bundle').on("click change", function() {
     included_items_2 = "2 Cooling GhostPillows";
     bundle_id = 73244;
 
-    discount = 415;
-    coupon = "LXBundle4";
+    discount = 450;
+    coupon = "LXMATSET4";
   } else if ($('.mattress-size-gbb').val() == 'kngmat-luxe') {
     original_price = 2585;
     mattress_size = "king size";
@@ -611,8 +611,8 @@ $('#ghostbed_bundle').on("click change", function() {
     included_items_2 = "2 Cooling GhostPillows";
     bundle_id = 73245;
 
-    discount = 425;
-    coupon = "LXBundle5";
+    discount = 485;
+    coupon = "LXMATSET5";
   } else if ($('.mattress-size-gbb').val() == 'ckgmat-luxe') {
     original_price = 2625;
     mattress_size = "cal king size";
@@ -620,8 +620,8 @@ $('#ghostbed_bundle').on("click change", function() {
     included_items_2 = "2 Cooling GhostPillows";
     bundle_id = 73246;
 
-    discount = 425;
-    coupon = "LXBundle6";
+    discount = 485;
+    coupon = "LXMATSET6";
 
 
     //Flex Bundle starts bellow
@@ -634,7 +634,7 @@ $('#ghostbed_bundle').on("click change", function() {
     discount = 350;
 
 
-    coupon = "FXBundle1";
+    coupon = "FXMATSET1";
   } else if ($('.mattress-size-gbb').val() == 'xlmat-flex') {
     original_price = 1685;
     mattress_size = "twin xl size";
@@ -644,7 +644,7 @@ $('#ghostbed_bundle').on("click change", function() {
     discount = 375;
 
 
-    coupon = "FXBundle2";
+    coupon = "FXMATSET2";
   } else if ($('.mattress-size-gbb').val() == 'fllmat-flex') {
     original_price = 1850;
     mattress_size = "full size";
@@ -653,7 +653,7 @@ $('#ghostbed_bundle').on("click change", function() {
     bundle_id = 73249;
 
     discount = 385;
-    coupon = "FXBundle3";
+    coupon = "FXMATSET3";
   } else if ($('.mattress-size-gbb').val() == 'qnnmat-flex') {
     original_price = 2090;
     mattress_size = "queen size";
@@ -661,8 +661,8 @@ $('#ghostbed_bundle').on("click change", function() {
     included_items_2 = "2 Cooling GhostPillows";
     bundle_id = 73250;
 
-    discount = 415;
-    coupon = "FXBundle4";
+    discount = 450;
+    coupon = "FXMATSET4";
   } else if ($('.mattress-size-gbb').val() == 'kngmat-flex') {
     original_price = 2485;
     mattress_size = "king size";
@@ -670,8 +670,8 @@ $('#ghostbed_bundle').on("click change", function() {
     included_items_2 = "2 Cooling GhostPillows";
     bundle_id = 73252;
 
-    discount = 425;
-    coupon = "FXBundle5";
+    discount = 485;
+    coupon = "FXMATSET5";
   } else if ($('.mattress-size-gbb').val() == 'ckgmat-flex') {
     original_price = 2525;
     mattress_size = "cal king size";
@@ -679,8 +679,8 @@ $('#ghostbed_bundle').on("click change", function() {
     included_items_2 = "2 Cooling GhostPillows";
     bundle_id = 73253;
 
-    discount = 425;
-    coupon = "FXBundle6";
+    discount = 485;
+    coupon = "FXMATSET6";
   }
 
   new_price = original_price - discount;
