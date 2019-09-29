@@ -297,8 +297,6 @@ clicky_site_ids.push(100861744);
 })();
 </script><noscript><p><img alt="Clicky" width="1" height="1" src="//in.getclicky.com/100861744ns.gif" class="nodisplay" /></p></noscript>
 
-<!-- NSG Seal -->
-<script type="text/javascript" src="//nsg.symantec.com/Web/Seal/gjs.aspx?SN=964884959"></script>
 </div>
 <!--/.wrapper-->
 <?php wp_footer(); ?>
