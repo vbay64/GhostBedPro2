@@ -356,7 +356,8 @@ $(document).ready(function(){
           salenum = 1;
 
           adjustAdjustableRow(false);
-          sizeDimensions = "Twin Size Dimensions - 38” x 75” 58 lbs";
+          if (m.bedType == 4){sizeDimensions = "Twin Size Dimensions - 38” x 75” 81 lbs";}
+          else{sizeDimensions = "Twin Size Dimensions - 38” x 75” 58 lbs";}
           setAccessories(1);
         }
         else if($('.mattress-size').val() == 'xlmat' ){
@@ -367,7 +368,8 @@ $(document).ready(function(){
 
           salenum = 1;
           adjustAdjustableRow(true);
-          sizeDimensions = "Twin XL Size Dimensions - 38” x 80” 58 lbs";
+          if (m.bedType == 4){sizeDimensions = "Twin XL Size Dimensions - 38” x 80” 81 lbs";}
+          else{sizeDimensions = "Twin XL Size Dimensions - 38” x 80” 58 lbs";}
           setAccessories(2);
         }
         else if($('.mattress-size').val() == 'fllmat' ){
@@ -390,7 +392,8 @@ $(document).ready(function(){
 
           salenum = 2;
           adjustAdjustableRow(true);
-          sizeDimensions = "Queen Size Dimensions - 60” x 80” 58 lbs";
+          if (m.bedType == 4){sizeDimensions = "Queen Size Dimensions - 60” x 80” 122 lbs";}
+          else{sizeDimensions = "Queen Size Dimensions - 60” x 80” 58 lbs";}
           setAccessories(4);
         }
         else if($('.mattress-size').val() == 'kngmat' ){
@@ -402,7 +405,8 @@ $(document).ready(function(){
 
           salenum = 2;
           adjustAdjustableRow(true);
-          sizeDimensions = "King Size Dimensions - 76” x 80” 112 lbs";
+          if (m.bedType == 4){sizeDimensions = "King Size Dimensions - 76” x 80” 150 lbs";}
+          else{sizeDimensions = "King Size Dimensions - 76” x 80” 112 lbs";}
           setAccessories(5);
         }
         else if($('.mattress-size').val() == 'ckgmat' ){
@@ -412,7 +416,8 @@ $(document).ready(function(){
           mattressID = m.getProductID(6);
 
           salenum = 2;
-          sizeDimensions = "Cal King Size Dimensions - 72” x 84” 112 lbs";
+          if (m.bedType == 4){sizeDimensions = "Cal King Size Dimensions - 72” x 84” 149 lbs";}
+          else{sizeDimensions = "Cal King Size Dimensions - 72” x 84” 112 lbs";}
           setAccessories(6);
           adjustAdjustableRow(false);
         }
