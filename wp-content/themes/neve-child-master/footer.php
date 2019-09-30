@@ -271,8 +271,24 @@ if ((strpos($url,'zibby') !== false)) {
             </div>
         </div>
     </div>
+    <div class="footer-end">
+      <div class="row">
+          <div class="col-12">
+            <p>
+				<span> © 2019 GhostBed<sup>®</sup>
+    <a href="http://maps.google.com/maps?q=7143%20West%20Broward%20Blvd.%20Plantation%2C%20FL%2033317#">7143 West Broward Blvd. Plantation, FL 33317</a> </span><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a>
+			  </p>
+          </div>
+      </div>
+    </div>
 </footer>
-
+<style>
+.footer-end { background-color: #76bd1d;}
+.footer-end p{ font-size: 14px;  margin: 20px 0;}
+.footer-end p a { margin: 0 5px;}
+.footer-end p a, .footer-end p span {  color: #ffffff;}
+.footer-end a:hover { color: #fff !important;}
+</style>
 <!--/end of Ghostbed Original Footer-->
 
 <?php
