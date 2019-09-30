@@ -1891,6 +1891,20 @@ div#contentpage-intro .content-category {
 /* Press page end */
 /*Footer copyright */
 
+.footer-end {
+    background-color: #76bd1d;
+}
+.footer-end p{
+  font-size: 14px;
+  margin: 20px 0;
+}
+.footer-end p a {
+    margin: 0 5px;
+}
+.footer-end p a, .footer-end p span {
+    color: #ffffff;
+}
+
 .item--inner.builder-item--footer_copyright p {
   font-size: 14px;
 }
