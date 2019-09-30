@@ -305,7 +305,7 @@ class WC_Affirm_Loader {
 			return false;
 		}
 
-		$order_id = version_compare( WC_VERSION, '3.0', '<' ) ? $order->id : $order->get_order_number();
+		$order_id = version_compare( WC_VERSION, '3.0', '<' ) ? $order->id : $order->get_id();
 
 		return $this->get_gateway()->process_refund( $order_id, null, __( 'Order is cancelled', 'woocommerce-gateway-affirm' ) );
 	}
@@ -670,7 +670,7 @@ class WC_Affirm_Loader {
         }
         $order = new WC_Order($order_id);
         $total = floor(100 * $order->get_total());
-        $order_id = trim(str_replace('#', '', $order->get_order_number()));
+        $order_id = trim(str_replace('#', '', $order->get_id()));
         $payment_type = $order->get_payment_method();
         foreach ($order->get_items() as $item_id => $item) {
             $product = $item->get_product();
