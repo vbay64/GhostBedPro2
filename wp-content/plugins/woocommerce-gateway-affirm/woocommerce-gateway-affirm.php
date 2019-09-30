@@ -305,7 +305,7 @@ class WC_Affirm_Loader {
 			return false;
 		}
 
-		$order_id = version_compare( WC_VERSION, '3.0', '<' ) ? $order->id : $order->get_id();
+		$order_id = version_compare( WC_VERSION, '3.0', '<' ) ? $order->id : $order->get_order_number();
 
 		return $this->get_gateway()->process_refund( $order_id, null, __( 'Order is cancelled', 'woocommerce-gateway-affirm' ) );
 	}
@@ -743,4 +743,3 @@ class WC_Affirm_Loader {
 }
 
 $GLOBALS['wc_affirm_loader'] = WC_Affirm_Loader::get_instance();
-

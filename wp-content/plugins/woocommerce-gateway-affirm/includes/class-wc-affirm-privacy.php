@@ -71,11 +71,11 @@ class WC_Affirm_Privacy extends WC_Abstract_Privacy {
 				$data_to_export[] = array(
 					'group_id'    => 'woocommerce_orders',
 					'group_label' => __( 'Orders', 'woocommerce-gateway-affirm' ),
-					'item_id'     => 'order-' . $order->get_id(),
+					'item_id'     => 'order-' . $order->get_order_number(),
 					'data'        => array(
 						array(
 							'name'  => __( 'Affirm charge ID', 'woocommerce-gateway-affirm' ),
-							'value' => get_post_meta( $order->get_id(), '_wc_gateway_affirm_charge_id', true ),
+							'value' => get_post_meta( $order->get_order_number(), '_wc_gateway_affirm_charge_id', true ),
 						),
 					),
 				);
@@ -105,7 +105,7 @@ class WC_Affirm_Privacy extends WC_Abstract_Privacy {
 		$messages       = array();
 
 		foreach ( (array) $orders as $order ) {
-			$order = wc_get_order( $order->get_id() );
+			$order = wc_get_order( $order->get_order_number() );
 
 			list( $removed, $retained, $msgs ) = $this->maybe_handle_order( $order );
 			$items_removed  |= $removed;
@@ -131,7 +131,7 @@ class WC_Affirm_Privacy extends WC_Abstract_Privacy {
 	 * @return array
 	 */
 	protected function maybe_handle_order( $order ) {
-		$order_id  = $order->get_id();
+		$order_id  = $order->get_order_number();
 		$charge_id = get_post_meta( $order_id, '_wc_gateway_affirm_charge_id', true );
 
 		if ( empty( $charge_id ) ) {
