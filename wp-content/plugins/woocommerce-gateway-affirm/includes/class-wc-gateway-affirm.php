@@ -240,7 +240,7 @@ class WC_Gateway_Affirm extends WC_Payment_Gateway {
 
 		$this->clear_order_auth_only_flag( $order );
 
-		$order_id = version_compare( WC_VERSION, '3.0', '<' ) ? $order->id : $order->get_order_number();
+		$order_id = version_compare( WC_VERSION, '3.0', '<' ) ? $order->id : $order->get_id();
 
 		require_once( 'class-wc-gateway-affirm-charge-api.php' );
 		$charge_api = new WC_Gateway_Affirm_Charge_API( $this, $order_id );
@@ -282,7 +282,7 @@ class WC_Gateway_Affirm extends WC_Payment_Gateway {
 			$order = wc_get_order( $order );
 		}
 
-		$order_id = version_compare( WC_VERSION, '3.0', '<' ) ? $order->id : $order->get_order_number();
+		$order_id = version_compare( WC_VERSION, '3.0', '<' ) ? $order->id : $order->get_id();
 
 		require_once( 'class-wc-gateway-affirm-charge-api.php' );
 		$charge_api = new WC_Gateway_Affirm_Charge_API( $this, $order_id );
@@ -598,7 +598,7 @@ class WC_Gateway_Affirm extends WC_Payment_Gateway {
 			return false;
 		}
 
-		$order_id = version_compare(WC_VERSION, '3.0', '<') ? $order->id : $order->get_order_number();
+		$order_id = version_compare(WC_VERSION, '3.0', '<') ? $order->id : $order->get_id();
         if ($this->get_order_meta($order_id, 'provider_id')) {
             if ($this->get_order_meta($order_id, 'provider_id') !== '1') {
                 return '#';
@@ -858,7 +858,7 @@ class WC_Gateway_Affirm extends WC_Payment_Gateway {
 		// We made it this far, let's fire up affirm and embed the order data in an affirm friendly way
 		wp_enqueue_script( 'woocommerce_affirm', plugins_url( 'assets/js/affirm-checkout.js', dirname( __FILE__ ) ), array( 'jquery', 'jquery-blockui' ), WC_GATEWAY_AFFIRM_VERSION, true );
 
-		$order_id = version_compare( WC_VERSION, '3.0', '<' ) ? $order->id : $order->get_order_number();
+		$order_id = version_compare( WC_VERSION, '3.0', '<' ) ? $order->id : $order->get_id();
 		$order_key = version_compare( WC_VERSION, '3.0', '<' ) ? $order->order_key : $order->get_order_key();
 
 		$confirmation_url = add_query_arg(
@@ -1055,17 +1055,17 @@ class WC_Gateway_Affirm extends WC_Payment_Gateway {
 	 * Helper methods to manage order auth flags
 	 */
 	public function isset_order_auth_only_flag( $order ) {
-		$order_id = version_compare( WC_VERSION, '3.0', '<' ) ? $order->id : $order->get_order_number();
+		$order_id = version_compare( WC_VERSION, '3.0', '<' ) ? $order->id : $order->get_id();
 		return $this->get_order_meta( $order_id, 'authorized_only' );
 	}
 
 	public function set_order_auth_only_flag( $order ) {
-		$order_id = version_compare( WC_VERSION, '3.0', '<' ) ? $order->id : $order->get_order_number();
+		$order_id = version_compare( WC_VERSION, '3.0', '<' ) ? $order->id : $order->get_id();
 		return $this->update_order_meta( $order_id, 'authorized_only', true );
 	}
 
 	public function clear_order_auth_only_flag( $order ) {
-		$order_id = version_compare( WC_VERSION, '3.0', '<' ) ? $order->id : $order->get_order_number();
+		$order_id = version_compare( WC_VERSION, '3.0', '<' ) ? $order->id : $order->get_id();
 		return $this->delete_order_meta( $order_id, 'authorized_only' );
 	}
 
@@ -1107,7 +1107,7 @@ class WC_Gateway_Affirm extends WC_Payment_Gateway {
             if (isset($post)){
                 $order = wc_get_order($post->ID);
                 if ($order) {
-                    $order_id = version_compare(WC_VERSION, '3.0', '<') ? $order->id : $order->get_order_number();
+                    $order_id = version_compare(WC_VERSION, '3.0', '<') ? $order->id : $order->get_id();
                     if ($this->get_order_meta($order_id, 'provider_id')) {
                         if ($this->get_order_meta($order_id, 'provider_id') !== '1') {
                             $gateway_title = $this->get_order_meta($order_id, 'provider_name') . " Presented by Affirm";
@@ -1121,7 +1121,7 @@ class WC_Gateway_Affirm extends WC_Payment_Gateway {
 
     public function thankyou_gateway_title($gateway_title, $order){
         if (strpos(strtolower($gateway_title), 'affirm') !== false) {
-            $order_id = version_compare(WC_VERSION, '3.0', '<') ? $order->id : $order->get_order_number();
+            $order_id = version_compare(WC_VERSION, '3.0', '<') ? $order->id : $order->get_id();
             if ($this->get_order_meta($order_id, 'provider_id')) {
                 if ($this->get_order_meta($order_id, 'provider_id') !== '1') {
                     $gateway_title = $this->get_order_meta($order_id, 'provider_name') . " Presented by Affirm";
