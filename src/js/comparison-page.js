@@ -1,6 +1,6 @@
 var m ;
 
-$(window).load(function(){
+$(window).on('load',function(){
 	main($("#main-bed"));
 	main($("#main-bed2"));
 	main($("#main-bed3"));
