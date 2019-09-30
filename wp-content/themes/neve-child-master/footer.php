@@ -283,10 +283,11 @@ if ((strpos($url,'zibby') !== false)) {
     </div>
 </footer>
 <style>
-.footer-end {    background-color: #76bd1d;}
-.footer-end p{  font-size: 14px;  margin: 20px 0;}
-.footer-end p a {    margin: 0 5px;}
-.footer-end p a, .footer-end p span {    color: #ffffff;}
+.footer-end { background-color: #76bd1d;}
+.footer-end p{ font-size: 14px;  margin: 20px 0;}
+.footer-end p a { margin: 0 5px;}
+.footer-end p a, .footer-end p span {  color: #ffffff;}
+.footer-end a:hover { color: #fff;}
 </style>
 <!--/end of Ghostbed Original Footer-->
 
