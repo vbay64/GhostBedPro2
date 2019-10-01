@@ -1983,14 +1983,14 @@ End for above
 /************************************************************************************************
 Make certain shipping address fields required at checkout
 *********************************************************************************************** */
-
+/*
 add_filter( 'woocommerce_shipping_fields', 'require_shipping_fields');
 function require_shipping_fields( $fields ) {
 	$fields['shipping_phone']['required'] = true;
 	$fields['shipping_city']['required'] = true;
 	$fields['shipping_postcode']['required'] = true;
 	return $fields;
-}
+}*/
 
 /************************************************************************************************
 End for above
