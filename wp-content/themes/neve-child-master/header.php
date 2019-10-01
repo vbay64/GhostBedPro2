@@ -189,5 +189,18 @@ ire('identify', {customerId: '', customerEmail: '<?php echo esc_html( $order->bi
 		</div>
 		<!-- End Modal -->
 
+		<script>
+		$(window).resize(function() {
+		    if ($(window).width() > 991) {
+		        $('#gtm_img').css("display", "none");
+		    }
+		});
+		</script>
+
+<!--google trusted stores image pixel-->
+		<a id="gtm_img" style="width: auto;position: fixed;bottom: 0;left: 0; z-index: 99999999999999999999999999999999999999;" href=" https://www.google.com/shopping/ratings/account/metrics?q=ghostbed.com&c=US&v=4&hl=en_US">
+			<img src="https://www.ghostbed.com/src/images/google_trusted_reviews.jpg">
+		</a>
+
 <?php
 do_action( 'neve_after_primary_start' );
