@@ -201,7 +201,7 @@ ire('identify', {customerId: '', customerEmail: '<?php echo esc_html( $order->bi
 		</script>
 
 <!--google trusted stores image pixel-->
-		<a id="gtm_img" style="width: auto;position: fixed;bottom: 0;left: 0; z-index: 99999999999999999999999999999999999999;" href=" https://www.google.com/shopping/ratings/account/metrics?q=ghostbed.com&c=US&v=4&hl=en_US">
+		<a id="gtm_img" style="width: auto;position: fixed;bottom: 0;left: 0; z-index: 99999999999999999999999999999999999999; box-shadow: -4px 5px 6px 5px rgba(0, 0, 0, 0.23);" href=" https://www.google.com/shopping/ratings/account/metrics?q=ghostbed.com&c=US&v=4&hl=en_US">
 			<img src="https://www.ghostbed.com/src/images/google_trusted_reviews.jpg">
 		</a>
 
