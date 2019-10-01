@@ -191,9 +191,12 @@ ire('identify', {customerId: '', customerEmail: '<?php echo esc_html( $order->bi
 
 		<script>
 		$(window).resize(function() {
-		    if ($(window).width() > 991) {
+		    if ($(window).width() <= 991) {
 		        $('#gtm_img').css("display", "none");
 		    }
+				else if ($(window).width() >= 991) {
+						$('#gtm_img').css("display", "inline-block");
+				}
 		});
 		</script>
 
