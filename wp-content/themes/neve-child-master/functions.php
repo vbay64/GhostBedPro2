@@ -1840,3 +1840,44 @@ function require_shipping_fields( $fields ) {
 /************************************************************************************************
 End for above
 *********************************************************************************************** */
+
+
+/************************************************************************************************
+validate checkout fields, PREVENT PO BOX ADDRESSES
+*********************************************************************************************** */
+
+add_action('woocommerce_after_checkout_validation', 'bbloomer_disallow_pobox_shipping');
+
+function bbloomer_disallow_pobox_shipping( $posted ) {
+ global $woocommerce;
+ $address  = ( isset( $posted['shipping_address_1'] ) ) ? $posted['shipping_address_1'] : $posted['billing_address_1'];
+ $address2  = ( isset( $posted['shipping_address_2'] ) ) ? $posted['shipping_address_2'] : $posted['billing_address_2'];
+ $postcode = ( isset( $posted['shipping_postcode'] ) ) ? $posted['shipping_postcode'] : $posted['billing_postcode'];
+ $city = ( isset( $posted['shipping_city'] ) ) ? $posted['shipping_city'] : $posted['billing_city'];
+ $replace  = array(" ", ".", ",");
+ $address  = strtolower( str_replace( $replace, '', $address ) );
+ $address2 = strtolower( str_replace( $replace, '', $address2 ) );
+ $postcode = strtolower( str_replace( $replace, '', $postcode ) );
+ $city = strtolower( str_replace( $replace, '', $city ) );
+
+/*	if ( strlen ($_POST['billing_phone']) < 12 && $_POST['billing_phone'] !== NULL ) {
+	 wc_add_notice( 'Invalid phone number. Please input a valid 10-digit phone number.', 'error');
+	} */
+
+	if ( strstr( $address, 'pobox' ) || strstr( $address2, 'pobox' ) || strstr( $postcode, 'pobox' ) ) {
+	 wc_add_notice( 'Sorry, we do not ship to PO BOX addresses.', 'error');
+	}
+else if ( strstr( $address, 'pscbox' ) || strstr( $address2, 'pscbox' ) || strstr( $postcode, 'pscbox' ) ) {
+	 wc_add_notice( 'Sorry, we do not ship to PSC BOX addresses.', 'error');
+	}
+
+if ( strstr( $city, 'fpo' )) {
+	 wc_add_notice( 'Sorry, we are unable to ship to military bases.', 'error' );
+	}
+}
+
+
+
+/************************************************************************************************
+End for above
+*********************************************************************************************** */
