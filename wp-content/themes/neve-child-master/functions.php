@@ -1271,544 +1271,398 @@ if ($shipping_address !== NULL && $billing_address !== NULL && $billing_address 
 								}
 						</style>
 
-						</head>
-						<body style="margin:0;padding:0;background-color:#E6E6E6">
+					</head>
+<body style="margin:0;padding:0;background-color:#E6E6E6">
 
-						<div style="display:none !important;visibility:hidden;mso-hide:all;font-size:1px;color:#ffffff;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden;">get it? bundle up????</div>
-						<div style="display:none !important;visibility:hidden;mso-hide:all;font-size:1px;color:#ffffff;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden;"> ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌</div>
-						<center>
-						<table align="center" border="0" cellpadding="0" cellspacing="0" id="bodyTable" width="100%" data-upload-file-url="/ajax/email-editor/file/upload" data-upload-files-url="/ajax/email-editor/files/upload" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:auto;padding:0;background-color:#E6E6E6;height:100%;margin:0;width:100%">
-						<tbody>
-						<tr>
-						<td align="center" id="bodyCell" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:auto;padding-top:50px;padding-left:20px;padding-bottom:20px;padding-right:20px;border-top:0;height:100%;margin:0;width:100%">
-						<!--[if !mso]><!-->
-						<div class="templateContainer" style="border:0 none #aaa;background-color:#fff;border-radius:0;display: table; width:600px">
-						<div class="templateContainerInner" style="padding:0">
-						<!--<![endif]-->
-						<!--[if mso]>
-						              <table border="0" cellpadding="0" cellspacing="0" class="templateContainer"  width="600" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;">
-						              <tbody>
-						                <tr>
-						                  <td class="templateContainerInner" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;">
-						            <![endif]-->
-						<table border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tr>
-						<td align="center" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<table border="0" cellpadding="0" cellspacing="0" class="templateRow" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tbody>
-						<tr>
-						<td class="rowContainer kmFloatLeft" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<table border="0" cellpadding="0" cellspacing="0" class="kmImageBlock" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;min-width:100%">
-						<tbody class="kmImageBlockOuter">
-						<tr>
-						<td class="kmImageBlockInner" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding:0px;padding-top:25px;padding-right:9;background-color:#5D5D5D;padding-left:9;padding-bottom:25px;" valign="top">
-						<table align="left" border="0" cellpadding="0" cellspacing="0" class="kmImageContentContainer" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;min-width:100%">
-						<tbody>
-						<tr>
-						<td class="kmImageContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding:0;font-size:0;padding:0;text-align: center;">
-						<img align="center" alt="" class="kmImage" src="https://d3k81ch9hvuctc.cloudfront.net/company/K8eYQ2/images/c6d23812-feaf-49c8-b661-2d2d48bb9bcd.png" width=" 200 " style="border:0;height:auto;line-height:100%;outline:none;text-decoration:none;max-width:100%;padding-bottom:0;display:inline;vertical-align:top;font-size:12px;width:100%;max-width:200px;padding:0;border-width:0;">
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						</td>
-						</tr>
-						</tbody>
-						</table>
+<div style="display:none !important;visibility:hidden;mso-hide:all;font-size:1px;color:#ffffff;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden;">get it? bundle up????</div>
+<div style="display:none !important;visibility:hidden;mso-hide:all;font-size:1px;color:#ffffff;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden;"> ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌</div>
+<center>
+<table align="center" border="0" cellpadding="0" cellspacing="0" id="bodyTable" width="100%" data-upload-file-url="/ajax/email-editor/file/upload" data-upload-files-url="/ajax/email-editor/files/upload" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:auto;padding:0;background-color:#E6E6E6;height:100%;margin:0;width:100%">
+<tbody>
+<tr>
+<td align="center" id="bodyCell" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:auto;padding-top:50px;padding-left:20px;padding-bottom:20px;padding-right:20px;border-top:0;height:100%;margin:0;width:100%">
+<!--[if !mso]><!-->
+<div class="templateContainer" style="border:0 none #aaa;background-color:#fff;border-radius:0;display: table; width:600px">
+<div class="templateContainerInner" style="padding:0">
+<!--<![endif]-->
+<!--[if mso]>
+              <table border="0" cellpadding="0" cellspacing="0" class="templateContainer"  width="600" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;">
+              <tbody>
+                <tr>
+                  <td class="templateContainerInner" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;">
+            <![endif]-->
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<tr>
+<td align="center" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<table border="0" cellpadding="0" cellspacing="0" class="templateRow" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<tbody>
+<tr>
+<td class="rowContainer kmFloatLeft" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<table border="0" cellpadding="0" cellspacing="0" class="kmImageBlock" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;min-width:100%">
+<tbody class="kmImageBlockOuter">
+<tr>
+<td class="kmImageBlockInner" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding:0px;padding-top:25px;padding-right:9;background-color:#5D5D5D;padding-left:9;padding-bottom:25px;" valign="top">
+<table align="left" border="0" cellpadding="0" cellspacing="0" class="kmImageContentContainer" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;min-width:100%">
+<tbody>
+<tr>
+<td class="kmImageContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding:0;font-size:0;padding:0;text-align: center;">
+<img align="center" alt="" class="kmImage" src="https://d3k81ch9hvuctc.cloudfront.net/company/K8eYQ2/images/c6d23812-feaf-49c8-b661-2d2d48bb9bcd.png" width=" 200 " style="border:0;height:auto;line-height:100%;outline:none;text-decoration:none;max-width:100%;padding-bottom:0;display:inline;vertical-align:top;font-size:12px;width:100%;max-width:200px;padding:0;border-width:0;">
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
 
-						<table border="0" cellpadding="0" cellspacing="0" class="kmTextBlock" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tbody class="kmTextBlockOuter">
-						<tr>
-						<td class="kmTextBlockInner" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding-top:15px;">
-						<table align="left" border="0" cellpadding="0" cellspacing="0" class="kmTextContentContainer" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tbody>
-						<tr>
-						<td class="kmTextContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;padding-top:9px;padding-bottom:9px;padding-left:18px;padding-right:18px;">
-						  <h1 style='color: #333; font-size: 25px; font-weight: 300; line-height: 150%; margin: 0; text-align: center;  -webkit-font-smoothing: antialiased;'>
+<table border="0" cellpadding="0" cellspacing="0" class="kmTextBlock" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<tbody class="kmTextBlockOuter">
+<tr>
+<td class="kmTextBlockInner" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding-top:15px;">
+<table align="left" border="0" cellpadding="0" cellspacing="0" class="kmTextContentContainer" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<tbody>
+<tr>
+<td class="kmTextContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;padding-top:9px;padding-bottom:9px;padding-left:18px;padding-right:18px;">
+  <h1 style='color: #333; font-size: 25px; font-weight: 300; line-height: 150%; margin: 0; text-align: center;  -webkit-font-smoothing: antialiased;'>
 
-						  Billing / Shipping Address Mismatch
-						  </h1>
+  Billing / Shipping Address Mismatch
+  </h1>
 
-						  <br><br>
+  <br><br>
 
-						  <p style='margin: 0 0 16px;'>Hello, <br><br>
+  <p style='margin: 0 0 16px;'>Hello, <br><br>
 
 
 
-						     We apologize for this delay in processing your order. Internet fraud has been rising at an alarming rate and we are committed to doing what we can to protect our customers. Due to the shipping address on your order being different from the billing address for your credit card, we feel it necessary to request further proof of identity before shipping your order. <br> <br>
+     We apologize for this delay in processing your order. Internet fraud has been rising at an alarming rate and we are committed to doing what we can to protect our customers. Due to the shipping address on your order being different from the billing address for your credit card, we feel it necessary to request further proof of identity before shipping your order. <br> <br>
 
-						     We need a picture of your Driver’s License or State ID, credit card used for this purchase and the customer service phone number from the back of the card. Please ensure the last 4 digits of the credit card are visible. Some will need to show the back of the card for this.  Please cover the rest of the card number with your ID.<br><br>
+     We need a picture of your Driver’s License or State ID, credit card used for this purchase and the customer service phone number from the back of the card. Please ensure the last 4 digits of the credit card are visible. Some will need to show the back of the card for this.  Please cover the rest of the card number with your ID.<br><br>
 
-						     <strong>See Example:<br><br>
+     <strong>See Example:<br><br>
 
-						     <img src="http://www.ghostbed.com/src/images/SampleProof.jpg" /><br><br>
+     <img src="http://www.ghostbed.com/src/images/SampleProof.jpg" /><br><br>
 
-						<span style='background-color: #f00; color: #FFF; padding: 3px 6px;text-align:center;display:block;width:100%'>URGENT</span><br>
-						     <span style='font-weight:600;color:red;'>Thank you for your purchase.  Your order is currently on hold and will not ship until we can validate your billing information.  We will hold your order up to 7-days and if your billing ID is not received and if we are unable to clear your order for shipping, your order will be canceled and your account refunded.</span><br><br>
+<span style='background-color: #f00; color: #FFF; padding: 3px 6px;text-align:center;display:block;width:100%'>URGENT</span><br>
+     <span style='font-weight:600;color:red;'>Thank you for your purchase.  Your order is currently on hold and will not ship until we can validate your billing information.  We will hold your order up to 7-days and if your billing ID is not received and if we are unable to clear your order for shipping, your order will be canceled and your account refunded.</span><br><br>
 
-						     Simply reply to this e-mail with your proof attached or <br>
-						     Text to <b>954-371-2004</b> (please include your order#) or <br>
-						     E-mail to <b>Customerservice@Ghostbed.com</b><br><br>
+     Simply reply to this e-mail with your proof attached or <br>
+     Text to <b>954-371-2004</b> (please include your order#) or <br>
+     E-mail to <b>Customerservice@Ghostbed.com</b><br><br>
 
-						     Thank you for your immediate attention to this issue.
-						 </p>
+     Thank you for your immediate attention to this issue.
+ </p>
 
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						</td>
-						</tr>
-						</tbody>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
 
-						<table border="0" cellpadding="0" cellspacing="0" width="100%" class="kmDividerBlock" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tbody class="kmDividerBlockOuter">
-						<tr>
-						<td class="kmDividerBlockInner" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding-top:18px;padding-bottom:18px;padding-left:18px;padding-right:18px;">
-						<table class="kmDividerContent" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;border-top-width:1px;border-top-style:solid;border-top-color:#ccc;">
-						<tbody>
-						<tr><td style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed"><span></span></td></tr>
-						</tbody>
-						</table>
-						</td>
-						</tr>
-						</tbody>
-						</table>
 
-						<table border="0" cellpadding="0" cellspacing="0" class="kmTextBlock" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tbody class="kmTextBlockOuter">
-						<tr>
-						<td class="kmTextBlockInner" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;">
-						<table align="left" border="0" cellpadding="0" cellspacing="0" class="kmTextContentContainer" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tbody>
-						<tr>
-						<td class="kmTextContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;padding-top:9px;padding-bottom:9px;padding-left:18px;padding-right:18px;">
-						<h3 style="color:#101010;display:block;font-family:Arial;font-size:20px;font-style:normal;font-weight:normal;line-height:1.1;letter-spacing:0;margin:0;margin-bottom:12px;text-align:left;text-align: center;"><span style="font-family:helvetica,sans-serifhelvetica neue;"><span style="font-size:24px;">All GhostBed mattresses are shipped within 24 hours<span style="font-size:14px;"> </span>blazingly fast and <strong>free</strong> from our 8 warehouses across the USA</span></span></h3>
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						<table border="0" cellpadding="0" cellspacing="0" width="100%" class="kmDividerBlock" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tbody class="kmDividerBlockOuter">
-						<tr>
-						<td class="kmDividerBlockInner" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding-top:18px;padding-bottom:18px;padding-left:18px;padding-right:18px;">
-						<table class="kmDividerContent" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;border-top-width:1px;border-top-style:solid;border-top-color:#ccc;">
-						<tbody>
-						<tr><td style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed"><span></span></td></tr>
-						</tbody>
-						</table>
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						<table border="0" cellpadding="0" cellspacing="0" class="kmTextBlock" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tbody class="kmTextBlockOuter">
-						<tr>
-						<td class="kmTextBlockInner" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;">
-						<table align="left" border="0" cellpadding="0" cellspacing="0" class="kmTextContentContainer" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tbody>
-						<tr>
-						<td class="kmTextContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;padding-top:9px;padding-bottom:9px;padding-left:18px;padding-right:18px;">
-						<h1 style="color:#101010;display:block;font-family:Arial;font-size:32px;font-style:normal;font-weight:lighter;line-height:1.3;letter-spacing:1px;margin:0;margin-bottom:15px;text-align:center;text-align: center;"><span style="font-family:helvetica,sans-serifhelvetica neue;">Let's be friends</span></h1>
-						<p style="margin:0;padding-bottom:0;text-align: center;"><span style="font-family:helvetica,sans-serifhelvetica neue;"><span style="font-size:20px;">Follow @<a href="http://www.instagram.com/ghostbed" style="word-wrap:break-word;max-width:100%;color:#34D1DC;font-weight:normal;text-decoration:none">ghostbed</a> on Instagram </span></span></p>
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						<table border="0" cellpadding="0" cellspacing="0" width="100%" class="kmDividerBlock" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tbody class="kmDividerBlockOuter">
-						<tr>
-						<td class="kmDividerBlockInner" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding-top:20px;">
-						<table class="kmDividerContent" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tbody>
-						<tr><td style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed"><span></span></td></tr>
-						</tbody>
-						</table>
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						</td>
-						</tr>
-						<tr>
-						<td align="center" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<table border="0" cellpadding="0" cellspacing="0" class="templateRow" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tbody>
-						<tr>
-						<td class="rowContainer kmFloatLeft" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<table border="0" cellpadding="0" cellspacing="0" width="100%" class="kmDividerBlock" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;background-color:#565656">
-						<tbody class="kmDividerBlockOuter">
-						<tr>
-						<td class="kmDividerBlockInner" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding-top:3px;">
-						<table class="kmDividerContent" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tbody>
-						<tr><td style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed"><span></span></td></tr>
-						</tbody>
-						</table>
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						<table border="0" cellpadding="0" cellspacing="0" class="kmTableBlock kmTableMobile" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tbody class="kmTableBlockOuter">
-						<tr>
-						<td class="kmTableBlockInner" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding-top:8px;padding-bottom:10px;background-color:#FFFFFF;padding-left:50px;padding-right:50px;">
-						<table align="left" border="0" cellpadding="0" cellspacing="0" class="kmTable" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;">
-						<thead>
-						<tr>
-						<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:center;padding-top:4px;font-weight:bold;padding-right:0px;padding-left:0px;padding-bottom:4px;">
-						</th>
-						<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:center;padding-top:4px;font-weight:bold;padding-right:0px;padding-left:0px;padding-bottom:4px;">
-						</th>
-						<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:center;padding-top:4px;font-weight:bold;padding-right:0px;padding-left:0px;padding-bottom:4px;">
-						</th>
-						<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:center;padding-top:4px;font-weight:bold;padding-right:0px;padding-left:0px;padding-bottom:4px;">
-						</th>
-						</tr>
-						</thead>
-						<tbody>
-						<tr class="kmTableRow">
-						<td valign="middle" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-bottom:none;text-align:center;;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-width:0px;">
-						<p style="margin:0;padding-bottom:0"><a href="https://www.ghostbed.com/mattress" style="word-wrap:break-word;max-width:100%;color:#34D1DC;font-weight:normal;text-decoration:none;color: #101010;"><strong>Mattress</strong></a></p>
-						</td>
-						<td valign="middle" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-bottom:none;text-align:center;;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-width:0px;">
-						<p style="margin:0;padding-bottom:0"><a href="https://www.ghostbed.com/frame/adjustable-base/" style="word-wrap:break-word;max-width:100%;color:#34D1DC;font-weight:normal;text-decoration:none;color: #101010;"><strong>Bedframes</strong></a></p>
-						</td>
-						<td valign="middle" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-bottom:none;text-align:center;;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-width:0px;">
-						<p style="margin:0;padding-bottom:0"><a href="https://www.ghostbed.com/bedding" style="word-wrap:break-word;max-width:100%;color:#34D1DC;font-weight:normal;text-decoration:none;color: #101010;"><strong>Bedding</strong></a></p>
-						</td>
-						<td valign="middle" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-right:none;border-bottom:none;text-align:center;;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-width:0px;">
-						<p style="margin:0;padding-bottom:0"><a href="https://www.ghostbed.com/bundles" style="word-wrap:break-word;max-width:100%;color:#34D1DC;font-weight:normal;text-decoration:none;color: #101010;"><strong>Bundles</strong></a></p>
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						<table border="0" cellpadding="0" cellspacing="0" width="100%" class="kmDividerBlock" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;background-color:#565656">
-						<tbody class="kmDividerBlockOuter">
-						<tr>
-						<td class="kmDividerBlockInner" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding-top:3px;">
-						<table class="kmDividerContent" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tbody>
-						<tr><td style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed"><span></span></td></tr>
-						</tbody>
-						</table>
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						<table border="0" cellpadding="0" cellspacing="0" class="kmTableBlock kmTableMobile" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tbody class="kmTableBlockOuter">
-						<tr>
-						<td class="kmTableBlockInner" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding-top:20px;padding-bottom:20px;background-color:#FFFFFF;padding-left:50px;padding-right:50px;">
-						<table align="left" border="0" cellpadding="0" cellspacing="0" class="kmTable" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;">
-						<thead>
-						<tr>
-						<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:center;padding-top:4px;font-weight:bold;padding-bottom:4px;padding-left:0px;padding-right:0px;">
-						</th>
-						<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:center;padding-top:4px;font-weight:bold;padding-bottom:4px;padding-left:0px;padding-right:0px;">
-						</th>
-						<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:center;padding-top:4px;font-weight:bold;padding-bottom:4px;padding-left:0px;padding-right:0px;">
-						</th>
-						</tr>
-						</thead>
-						<tbody>
-						<tr class="kmTableRow">
-						<td valign="top" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-bottom:none;text-align:center;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-width:0px;">
-						<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tr>
-						<td class="kmImageContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding:0;font-size:0;padding-top:0px;padding-bottom:0;padding-left:9px;padding-right:9px;">
-						<a href="www.ghostbed.com/101-night-sleep-trial/?bxid=" target="_self" style="word-wrap:break-word;max-width:100%;color:#34D1DC;font-weight:normal;text-decoration:none">
-						<img align="left" alt="101 Night Sleep Trial" class="kmImage" src="https://d3k81ch9hvuctc.cloudfront.net/company/K8eYQ2/images/8944b495-abeb-44d6-aef2-a11250d50987.png" width="316" style="border:0;height:auto;line-height:100%;outline:none;text-decoration:none;max-width:100%;padding-bottom:0;display:inline;vertical-align:top;font-size:12px;width:100%;margin-right:0;max-width:316px;">
-						</a>
-						</td>
-						</tr>
-						</table>
-						</td>
-						<td valign="top" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-bottom:none;text-align:center;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-width:0px;">
-						<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tr>
-						<td class="kmImageContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding:0;font-size:0;padding-top:0px;padding-bottom:0;padding-left:9px;padding-right:9px;">
-						<a href="www.ghostbed.com/warranty?bxid=" target="_self" style="word-wrap:break-word;max-width:100%;color:#34D1DC;font-weight:normal;text-decoration:none">
-						<img align="left" alt="25 - Year Warranty" class="kmImage" src="https://d3k81ch9hvuctc.cloudfront.net/company/K8eYQ2/images/d4ccc393-390e-4a2c-a874-d9f71aa3f322.png" width="315" style="border:0;height:auto;line-height:100%;outline:none;text-decoration:none;max-width:100%;padding-bottom:0;display:inline;vertical-align:top;font-size:12px;width:100%;margin-right:0;max-width:315px;">
-						</a>
-						</td>
-						</tr>
-						</table>
-						</td>
-						<td valign="top" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-right:none;border-bottom:none;text-align:center;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-width:0px;">
-						<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tr>
-						<td class="kmImageContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding:0;font-size:0;padding-top:0px;padding-bottom:0;padding-left:9px;padding-right:9px;">
-						<a href="www.ghostbed.com/shipping-and-returns/?bxid=" target="_self" style="word-wrap:break-word;max-width:100%;color:#34D1DC;font-weight:normal;text-decoration:none">
-						<img align="left" alt="Free Shipping" class="kmImage" src="https://d3k81ch9hvuctc.cloudfront.net/company/K8eYQ2/images/3b68116b-6fe2-4164-93ef-a2a27a30c4fc.png" width="315" style="border:0;height:auto;line-height:100%;outline:none;text-decoration:none;max-width:100%;padding-bottom:0;display:inline;vertical-align:top;font-size:12px;width:100%;margin-right:0;max-width:315px;">
-						</a>
-						</td>
-						</tr>
-						</table>
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						<table border="0" cellpadding="0" cellspacing="0" width="100%" class="kmDividerBlock" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;background-color:#78C83C">
-						<tbody class="kmDividerBlockOuter">
-						<tr>
-						<td class="kmDividerBlockInner" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding-top:5px;">
-						<table class="kmDividerContent" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tbody>
-						<tr><td style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed"><span></span></td></tr>
-						</tbody>
-						</table>
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						<table border="0" cellpadding="0" cellspacing="0" class="kmTextBlock" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tbody class="kmTextBlockOuter">
-						<tr>
-						<td class="kmTextBlockInner" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;background-color:#5D5D5D;">
-						<table align="left" border="0" cellpadding="0" cellspacing="0" class="kmTextContentContainer" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tbody>
-						<tr>
-						<td class="kmTextContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;color:#FFFFFF;padding-bottom:0px;text-align:center;padding-right:18px;padding-left:18px;padding-top:15px;">
-						<p style="margin:0;padding-bottom:0;text-align: center;"><span style="color:#ffffff;">Contact us</span></p>
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						<table border="0" cellpadding="0" cellspacing="0" class="kmTableBlock kmTableMobile" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tbody class="kmTableBlockOuter">
-						<tr>
-						<td class="kmTableBlockInner" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding-top:0px;padding-bottom:10px;background-color:#5D5D5D;padding-left:65px;padding-right:65px;">
-						<table align="left" border="0" cellpadding="0" cellspacing="0" class="kmTable" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;">
-						<thead>
-						<tr>
-						<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:center;padding-top:4px;font-weight:bold;padding-right:0px;padding-left:0px;padding-bottom:4px;">
-						</th>
-						<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:center;padding-top:4px;font-weight:bold;padding-right:0px;padding-left:0px;padding-bottom:4px;">
-						</th>
-						<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:center;padding-top:4px;font-weight:bold;padding-right:0px;padding-left:0px;padding-bottom:4px;">
-						</th>
-						</tr>
-						</thead>
-						<tbody>
-						<tr class="kmTableRow">
-						<td valign="top" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-bottom:none;text-align:center;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-width:0px;">
-						<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tr>
-						<td class="kmImageContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding:0;font-size:0;padding-top:0px;padding-bottom:0;padding-left:9px;padding-right:9px;text-align: center;">
-						<a href="www.ghostbed.com/contact-us/?bxid=" target="_self" style="word-wrap:break-word;max-width:100%;color:#34D1DC;font-weight:normal;text-decoration:none">
-						<img align="center" alt="CHAT WITH US" class="kmImage" src="https://d3k81ch9hvuctc.cloudfront.net/company/K8eYQ2/images/2fcdc52d-0809-4f38-8a9b-13ef9b0acb8b.png" width="288" style="border:0;height:auto;line-height:100%;outline:none;text-decoration:none;max-width:100%;padding-bottom:0;display:inline;vertical-align:top;font-size:12px;width:100%;max-width:288px;">
-						</a>
-						</td>
-						</tr>
-						</table>
-						</td>
-						<td valign="top" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-bottom:none;text-align:center;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-width:0px;">
-						<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tr>
-						<td class="kmImageContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding:0;font-size:0;padding-top:0px;padding-bottom:0;padding-left:9px;padding-right:9px;text-align: center;">
-						<a href="tel:1-855-855-4499" target="_self" style="word-wrap:break-word;max-width:100%;color:#34D1DC;font-weight:normal;text-decoration:none">
-						<img align="center" alt="" class="kmImage" src="https://d3k81ch9hvuctc.cloudfront.net/company/K8eYQ2/images/a2b9ebba-6c18-4132-bcce-7ba41b334fcf.png" width="286" style="border:0;height:auto;line-height:100%;outline:none;text-decoration:none;max-width:100%;padding-bottom:0;display:inline;vertical-align:top;font-size:12px;width:100%;max-width:286px;">
-						</a>
-						</td>
-						</tr>
-						</table>
-						</td>
-						<td valign="top" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-right:none;border-bottom:none;text-align:center;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-width:0px;">
-						<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tr>
-						<td class="kmImageContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding:0;font-size:0;padding-top:0px;padding-bottom:0;padding-left:9px;padding-right:9px;text-align: center;">
-						<a href="mailto:%20sleep@ghostbed.com" target="_self" style="word-wrap:break-word;max-width:100%;color:#34D1DC;font-weight:normal;text-decoration:none">
-						<img align="center" alt="" class="kmImage" src="https://d3k81ch9hvuctc.cloudfront.net/company/K8eYQ2/images/04168848-1460-4aea-9e21-4223714d0b57.png" width="288" style="border:0;height:auto;line-height:100%;outline:none;text-decoration:none;max-width:100%;padding-bottom:0;display:inline;vertical-align:top;font-size:12px;width:100%;max-width:288px;">
-						</a>
-						</td>
-						</tr>
-						</table>
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						<table border="0" cellpadding="0" cellspacing="0" class="kmTableBlock kmTableMobile" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tbody class="kmTableBlockOuter">
-						<tr>
-						<td class="kmTableBlockInner" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding-top:0px;padding-bottom:5px;background-color:#5D5D5D;padding-left:190px;padding-right:190px;">
-						<table align="left" border="0" cellpadding="0" cellspacing="0" class="kmTable" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#FFFFFF;">
-						<thead>
-						<tr>
-						<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:left;width:25%;padding-top:4px;font-weight:bold;padding-right:0px;padding-left:0px;padding-bottom:4px;">
-						</th>
-						<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:center;padding-top:4px;font-weight:bold;padding-right:0px;padding-left:0px;padding-bottom:4px;">
-						</th>
-						<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:center;padding-top:4px;font-weight:bold;padding-right:0px;padding-left:0px;padding-bottom:4px;">
-						</th>
-						<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:left;padding-top:4px;font-weight:bold;padding-right:0px;padding-left:0px;padding-bottom:4px;">
-						</th>
-						<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:center;padding-top:4px;font-weight:bold;padding-right:0px;padding-left:0px;padding-bottom:4px;">
-						</th>
-						<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:center;padding-top:4px;font-weight:bold;padding-right:0px;padding-left:0px;padding-bottom:4px;">
-						</th>
-						<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:left;width:25%;padding-top:4px;font-weight:bold;padding-right:0px;padding-left:0px;padding-bottom:4px;">
-						</th>
-						</tr>
-						</thead>
-						<tbody>
-						<tr class="kmTableRow">
-						<td valign="middle" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-bottom:none;text-align:left;width:25%;color:#FFFFFF;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-color:#d9d9d9;border-top-width:0px;">
-						</td>
-						<td valign="middle" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-bottom:none;text-align:center;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-color:#d9d9d9;border-top-width:0px;">
-						<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tr>
-						<td class="kmImageContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding:0;font-size:0;padding:0;text-align: center;">
-						<a href="https://www.facebook.com/ghostbed" target="_self" style="word-wrap:break-word;max-width:100%;color:#34D1DC;font-weight:normal;text-decoration:none">
-						<img align="center" alt="Facebook" class="kmImage" src="https://d3k81ch9hvuctc.cloudfront.net/company/K8eYQ2/images/3a0c68a5-b289-4a09-a569-d3043b0d2668.png" width=" 20 " style="border:0;height:auto;line-height:100%;outline:none;text-decoration:none;max-width:100%;padding-bottom:0;display:inline;vertical-align:top;font-size:12px;width:100%;max-width:20px;">
-						</a>
-						</td>
-						</tr>
-						</table>
-						</td>
-						<td valign="middle" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-bottom:none;text-align:center;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-color:#d9d9d9;border-top-width:0px;">
-						<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tr>
-						<td class="kmImageContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding:0;font-size:0;padding:0;text-align: center;">
-						<a href="https://twitter.com/theghostbed" target="_self" style="word-wrap:break-word;max-width:100%;color:#34D1DC;font-weight:normal;text-decoration:none">
-						<img align="center" alt="Twitter" class="kmImage" src="https://d3k81ch9hvuctc.cloudfront.net/company/K8eYQ2/images/b5112562-81c0-4ec1-b3d2-12e45a30bce8.png" width=" 20 " style="border:0;height:auto;line-height:100%;outline:none;text-decoration:none;max-width:100%;padding-bottom:0;display:inline;vertical-align:top;font-size:12px;width:100%;max-width:20px;">
-						</a>
-						</td>
-						</tr>
-						</table>
-						</td>
-						<td valign="middle" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-bottom:none;text-align:left;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-color:#d9d9d9;border-top-width:0px;">
-						<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tr>
-						<td class="kmImageContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding:0;font-size:0;padding:0;text-align: center;">
-						<a href="https://www.youtube.com/channel/UC7on-v_n2tVXCyj3dgpehxA" target="_self" style="word-wrap:break-word;max-width:100%;color:#34D1DC;font-weight:normal;text-decoration:none">
-						<img align="center" alt="YouTube" class="kmImage" src="https://d3k81ch9hvuctc.cloudfront.net/company/K8eYQ2/images/2468a3fe-13c5-4a03-9217-8b3719bcf5c4.png" width=" 20 " style="border:0;height:auto;line-height:100%;outline:none;text-decoration:none;max-width:100%;padding-bottom:0;display:inline;vertical-align:top;font-size:12px;width:100%;max-width:20px;">
-						</a>
-						</td>
-						</tr>
-						</table>
-						</td>
-						<td valign="middle" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-bottom:none;text-align:center;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-color:#d9d9d9;border-top-width:0px;">
-						<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tr>
-						<td class="kmImageContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding:0;font-size:0;padding:0;text-align: center;">
-						<a href="https://www.instagram.com/ghostbed/" target="_self" style="word-wrap:break-word;max-width:100%;color:#34D1DC;font-weight:normal;text-decoration:none">
-						<img align="center" alt="Instagram" class="kmImage" src="https://d3k81ch9hvuctc.cloudfront.net/company/K8eYQ2/images/993b2268-c6d8-4538-b2e2-b087be2ff4cf.png" width=" 20 " style="border:0;height:auto;line-height:100%;outline:none;text-decoration:none;max-width:100%;padding-bottom:0;display:inline;vertical-align:top;font-size:12px;width:100%;max-width:20px;">
-						</a>
-						</td>
-						</tr>
-						</table>
-						</td>
-						<td valign="middle" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-bottom:none;text-align:center;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-color:#d9d9d9;border-top-width:0px;">
-						<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tr>
-						<td class="kmImageContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding:0;font-size:0;padding:0;text-align: center;">
-						<a href="https://www.pinterest.com/ghostbed/" target="_self" style="word-wrap:break-word;max-width:100%;color:#34D1DC;font-weight:normal;text-decoration:none">
-						<img align="center" alt="Pinterest" class="kmImage" src="https://d3k81ch9hvuctc.cloudfront.net/company/K8eYQ2/images/8747b814-a09d-41b4-96cf-e05630975cec.png" width=" 20 " style="border:0;height:auto;line-height:100%;outline:none;text-decoration:none;max-width:100%;padding-bottom:0;display:inline;vertical-align:top;font-size:12px;width:100%;max-width:20px;">
-						</a>
-						</td>
-						</tr>
-						</table>
-						</td>
-						<td valign="middle" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-right:none;border-bottom:none;text-align:left;width:25%;color:#FFFFFF;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-color:#d9d9d9;border-top-width:0px;">
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						<table border="0" cellpadding="0" cellspacing="0" class="kmTableBlock kmTableMobile" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tbody class="kmTableBlockOuter">
-						<tr>
-						<td class="kmTableBlockInner" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding-top:0px;padding-bottom:5px;background-color:#5D5D5D;padding-left:190px;padding-right:190px;">
-						<table align="left" border="0" cellpadding="0" cellspacing="0" class="kmTable" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#FFFFFF;">
-						<thead>
-						<tr>
-						<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:center;padding-top:4px;font-weight:bold;padding-bottom:4px;padding-left:0px;padding-right:0px;">
-						</th>
-						<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:center;padding-top:4px;font-weight:bold;padding-bottom:4px;padding-left:0px;padding-right:0px;">
-						</th>
-						</tr>
-						</thead>
-						<tbody>
-						<tr class="kmTableRow">
-						<td valign="middle" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-bottom:none;text-align:center;color:#FFFFFF;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-color:#d9d9d9;border-top-width:0px;">
-						<span style="color:#E0E0E0;"><span style="font-size:9px;"><u><a class="unsubscribe-link" style="color:#34D1DC;font-weight:normal;text-decoration:none;" href="http://manage.kmail-lists.com/subscriptions/placeholder">View in Your Browser</a></u></span></span>
-						</td>
-						<td valign="middle" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-right:none;border-bottom:none;text-align:center;color:#FFFFFF;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-color:#d9d9d9;border-top-width:0px;">
-						<span style="color:#E0E0E0;"><span style="font-size:9px;"><u><a class="unsubscribe-link" style="color:#34D1DC;font-weight:normal;text-decoration:none;" href="http://manage.kmail-lists.com/subscriptions/placeholder">Unsubscribe</a></u></span></span>
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						<table border="0" cellpadding="0" cellspacing="0" class="kmTextBlock" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tbody class="kmTextBlockOuter">
-						<tr>
-						<td class="kmTextBlockInner" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;background-color:#5D5D5D;">
-						<table align="left" border="0" cellpadding="0" cellspacing="0" class="kmTextContentContainer" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
-						<tbody>
-						<tr>
-						<td class="kmTextContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;padding-top:15px;padding-bottom:9px;padding-left:18px;padding-right:18px;">
-						<p style="margin:0;padding-bottom:0;text-align: center;"><span style="color:#E0E0E0;"><span style="font-size:9px;">GhostBed, 7143 West Broward Blvd, Plantation, FL 33317, United States</span></span></p>
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						</td>
-						</tr>
-						</table>
-						</div>
-						</div>
+<table border="0" cellpadding="0" cellspacing="0" width="100%" class="kmDividerBlock" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<tbody class="kmDividerBlockOuter">
+<tr>
+<td class="kmDividerBlockInner" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding-top:20px;">
+<table class="kmDividerContent" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<tbody>
+<tr><td style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed"><span></span></td></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<table border="0" cellpadding="0" cellspacing="0" class="templateRow" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<tbody>
+<tr>
+<td class="rowContainer kmFloatLeft" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<table border="0" cellpadding="0" cellspacing="0" width="100%" class="kmDividerBlock" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;background-color:#565656">
+<tbody class="kmDividerBlockOuter">
+<tr>
+<td class="kmDividerBlockInner" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding-top:3px;">
+<table class="kmDividerContent" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<tbody>
+<tr><td style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed"><span></span></td></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
 
-						</td>
-						</tr>
-						</tbody>
-						</table>
-						</center>
-						</body>
-						</html>
+<table border="0" cellpadding="0" cellspacing="0" width="100%" class="kmDividerBlock" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;background-color:#565656">
+<tbody class="kmDividerBlockOuter">
+<tr>
+<td class="kmDividerBlockInner" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding-top:3px;">
+<table class="kmDividerContent" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<tbody>
+<tr><td style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed"><span></span></td></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%" class="kmDividerBlock" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;background-color:#78C83C">
+<tbody class="kmDividerBlockOuter">
+<tr>
+<td class="kmDividerBlockInner" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding-top:5px;">
+<table class="kmDividerContent" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<tbody>
+<tr><td style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed"><span></span></td></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="kmTextBlock" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<tbody class="kmTextBlockOuter">
+<tr>
+<td class="kmTextBlockInner" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;background-color:#5D5D5D;">
+<table align="left" border="0" cellpadding="0" cellspacing="0" class="kmTextContentContainer" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<tbody>
+<tr>
+<td class="kmTextContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;color:#FFFFFF;padding-bottom:0px;text-align:center;padding-right:18px;padding-left:18px;padding-top:15px;">
+<p style="margin:0;padding-bottom:0;text-align: center;"><span style="color:#ffffff;">Contact us</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="kmTableBlock kmTableMobile" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<tbody class="kmTableBlockOuter">
+<tr>
+<td class="kmTableBlockInner" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding-top:0px;padding-bottom:10px;background-color:#5D5D5D;padding-left:65px;padding-right:65px;">
+<table align="left" border="0" cellpadding="0" cellspacing="0" class="kmTable" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;">
+<thead>
+<tr>
+<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:center;padding-top:4px;font-weight:bold;padding-right:0px;padding-left:0px;padding-bottom:4px;">
+</th>
+<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:center;padding-top:4px;font-weight:bold;padding-right:0px;padding-left:0px;padding-bottom:4px;">
+</th>
+<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:center;padding-top:4px;font-weight:bold;padding-right:0px;padding-left:0px;padding-bottom:4px;">
+</th>
+</tr>
+</thead>
+<tbody>
+<tr class="kmTableRow">
+<td valign="top" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-bottom:none;text-align:center;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-width:0px;">
+<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<tr>
+<td class="kmImageContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding:0;font-size:0;padding-top:0px;padding-bottom:0;padding-left:9px;padding-right:9px;text-align: center;">
+<a href="www.ghostbed.com/contact-us/?bxid=" target="_self" style="word-wrap:break-word;max-width:100%;color:#34D1DC;font-weight:normal;text-decoration:none">
+<img align="center" alt="CHAT WITH US" class="kmImage" src="https://d3k81ch9hvuctc.cloudfront.net/company/K8eYQ2/images/2fcdc52d-0809-4f38-8a9b-13ef9b0acb8b.png" width="288" style="border:0;height:auto;line-height:100%;outline:none;text-decoration:none;max-width:100%;padding-bottom:0;display:inline;vertical-align:top;font-size:12px;width:100%;max-width:288px;">
+</a>
+</td>
+</tr>
+</table>
+</td>
+<td valign="top" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-bottom:none;text-align:center;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-width:0px;">
+<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<tr>
+<td class="kmImageContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding:0;font-size:0;padding-top:0px;padding-bottom:0;padding-left:9px;padding-right:9px;text-align: center;">
+<a href="tel:1-855-855-4499" target="_self" style="word-wrap:break-word;max-width:100%;color:#34D1DC;font-weight:normal;text-decoration:none">
+<img align="center" alt="" class="kmImage" src="https://d3k81ch9hvuctc.cloudfront.net/company/K8eYQ2/images/a2b9ebba-6c18-4132-bcce-7ba41b334fcf.png" width="286" style="border:0;height:auto;line-height:100%;outline:none;text-decoration:none;max-width:100%;padding-bottom:0;display:inline;vertical-align:top;font-size:12px;width:100%;max-width:286px;">
+</a>
+</td>
+</tr>
+</table>
+</td>
+<td valign="top" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-right:none;border-bottom:none;text-align:center;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-width:0px;">
+<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<tr>
+<td class="kmImageContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding:0;font-size:0;padding-top:0px;padding-bottom:0;padding-left:9px;padding-right:9px;text-align: center;">
+<a href="mailto:%20sleep@ghostbed.com" target="_self" style="word-wrap:break-word;max-width:100%;color:#34D1DC;font-weight:normal;text-decoration:none">
+<img align="center" alt="" class="kmImage" src="https://d3k81ch9hvuctc.cloudfront.net/company/K8eYQ2/images/04168848-1460-4aea-9e21-4223714d0b57.png" width="288" style="border:0;height:auto;line-height:100%;outline:none;text-decoration:none;max-width:100%;padding-bottom:0;display:inline;vertical-align:top;font-size:12px;width:100%;max-width:288px;">
+</a>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="kmTableBlock kmTableMobile" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<tbody class="kmTableBlockOuter">
+<tr>
+<td class="kmTableBlockInner" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding-top:0px;padding-bottom:5px;background-color:#5D5D5D;padding-left:190px;padding-right:190px;">
+<table align="left" border="0" cellpadding="0" cellspacing="0" class="kmTable" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#FFFFFF;">
+<thead>
+<tr>
+<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:left;width:25%;padding-top:4px;font-weight:bold;padding-right:0px;padding-left:0px;padding-bottom:4px;">
+</th>
+<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:center;padding-top:4px;font-weight:bold;padding-right:0px;padding-left:0px;padding-bottom:4px;">
+</th>
+<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:center;padding-top:4px;font-weight:bold;padding-right:0px;padding-left:0px;padding-bottom:4px;">
+</th>
+<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:left;padding-top:4px;font-weight:bold;padding-right:0px;padding-left:0px;padding-bottom:4px;">
+</th>
+<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:center;padding-top:4px;font-weight:bold;padding-right:0px;padding-left:0px;padding-bottom:4px;">
+</th>
+<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:center;padding-top:4px;font-weight:bold;padding-right:0px;padding-left:0px;padding-bottom:4px;">
+</th>
+<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:left;width:25%;padding-top:4px;font-weight:bold;padding-right:0px;padding-left:0px;padding-bottom:4px;">
+</th>
+</tr>
+</thead>
+<tbody>
+<tr class="kmTableRow">
+<td valign="middle" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-bottom:none;text-align:left;width:25%;color:#FFFFFF;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-color:#d9d9d9;border-top-width:0px;">
+</td>
+<td valign="middle" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-bottom:none;text-align:center;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-color:#d9d9d9;border-top-width:0px;">
+<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<tr>
+<td class="kmImageContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding:0;font-size:0;padding:0;text-align: center;">
+<a href="https://www.facebook.com/ghostbed" target="_self" style="word-wrap:break-word;max-width:100%;color:#34D1DC;font-weight:normal;text-decoration:none">
+<img align="center" alt="Facebook" class="kmImage" src="https://d3k81ch9hvuctc.cloudfront.net/company/K8eYQ2/images/3a0c68a5-b289-4a09-a569-d3043b0d2668.png" width=" 20 " style="border:0;height:auto;line-height:100%;outline:none;text-decoration:none;max-width:100%;padding-bottom:0;display:inline;vertical-align:top;font-size:12px;width:100%;max-width:20px;">
+</a>
+</td>
+</tr>
+</table>
+</td>
+<td valign="middle" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-bottom:none;text-align:center;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-color:#d9d9d9;border-top-width:0px;">
+<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<tr>
+<td class="kmImageContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding:0;font-size:0;padding:0;text-align: center;">
+<a href="https://twitter.com/theghostbed" target="_self" style="word-wrap:break-word;max-width:100%;color:#34D1DC;font-weight:normal;text-decoration:none">
+<img align="center" alt="Twitter" class="kmImage" src="https://d3k81ch9hvuctc.cloudfront.net/company/K8eYQ2/images/b5112562-81c0-4ec1-b3d2-12e45a30bce8.png" width=" 20 " style="border:0;height:auto;line-height:100%;outline:none;text-decoration:none;max-width:100%;padding-bottom:0;display:inline;vertical-align:top;font-size:12px;width:100%;max-width:20px;">
+</a>
+</td>
+</tr>
+</table>
+</td>
+<td valign="middle" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-bottom:none;text-align:left;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-color:#d9d9d9;border-top-width:0px;">
+<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<tr>
+<td class="kmImageContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding:0;font-size:0;padding:0;text-align: center;">
+<a href="https://www.youtube.com/channel/UC7on-v_n2tVXCyj3dgpehxA" target="_self" style="word-wrap:break-word;max-width:100%;color:#34D1DC;font-weight:normal;text-decoration:none">
+<img align="center" alt="YouTube" class="kmImage" src="https://d3k81ch9hvuctc.cloudfront.net/company/K8eYQ2/images/2468a3fe-13c5-4a03-9217-8b3719bcf5c4.png" width=" 20 " style="border:0;height:auto;line-height:100%;outline:none;text-decoration:none;max-width:100%;padding-bottom:0;display:inline;vertical-align:top;font-size:12px;width:100%;max-width:20px;">
+</a>
+</td>
+</tr>
+</table>
+</td>
+<td valign="middle" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-bottom:none;text-align:center;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-color:#d9d9d9;border-top-width:0px;">
+<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<tr>
+<td class="kmImageContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding:0;font-size:0;padding:0;text-align: center;">
+<a href="https://www.instagram.com/ghostbed/" target="_self" style="word-wrap:break-word;max-width:100%;color:#34D1DC;font-weight:normal;text-decoration:none">
+<img align="center" alt="Instagram" class="kmImage" src="https://d3k81ch9hvuctc.cloudfront.net/company/K8eYQ2/images/993b2268-c6d8-4538-b2e2-b087be2ff4cf.png" width=" 20 " style="border:0;height:auto;line-height:100%;outline:none;text-decoration:none;max-width:100%;padding-bottom:0;display:inline;vertical-align:top;font-size:12px;width:100%;max-width:20px;">
+</a>
+</td>
+</tr>
+</table>
+</td>
+<td valign="middle" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-bottom:none;text-align:center;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-color:#d9d9d9;border-top-width:0px;">
+<table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<tr>
+<td class="kmImageContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding:0;font-size:0;padding:0;text-align: center;">
+<a href="https://www.pinterest.com/ghostbed/" target="_self" style="word-wrap:break-word;max-width:100%;color:#34D1DC;font-weight:normal;text-decoration:none">
+<img align="center" alt="Pinterest" class="kmImage" src="https://d3k81ch9hvuctc.cloudfront.net/company/K8eYQ2/images/8747b814-a09d-41b4-96cf-e05630975cec.png" width=" 20 " style="border:0;height:auto;line-height:100%;outline:none;text-decoration:none;max-width:100%;padding-bottom:0;display:inline;vertical-align:top;font-size:12px;width:100%;max-width:20px;">
+</a>
+</td>
+</tr>
+</table>
+</td>
+<td valign="middle" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-right:none;border-bottom:none;text-align:left;width:25%;color:#FFFFFF;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-color:#d9d9d9;border-top-width:0px;">
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="kmTableBlock kmTableMobile" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<tbody class="kmTableBlockOuter">
+<tr>
+<td class="kmTableBlockInner" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;padding-top:0px;padding-bottom:5px;background-color:#5D5D5D;padding-left:190px;padding-right:190px;">
+<table align="left" border="0" cellpadding="0" cellspacing="0" class="kmTable" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#FFFFFF;">
+<thead>
+<tr>
+<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:center;padding-top:4px;font-weight:bold;padding-bottom:4px;padding-left:0px;padding-right:0px;">
+</th>
+<th valign="top" class="kmTextContent" style="color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;text-align:center;padding-top:4px;font-weight:bold;padding-bottom:4px;padding-left:0px;padding-right:0px;">
+</th>
+</tr>
+</thead>
+<tbody>
+<tr class="kmTableRow">
+<td valign="middle" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-bottom:none;text-align:center;color:#FFFFFF;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-color:#d9d9d9;border-top-width:0px;">
+<span style="color:#E0E0E0;"><span style="font-size:9px;"><u><a class="unsubscribe-link" style="color:#34D1DC;font-weight:normal;text-decoration:none;" href="http://manage.kmail-lists.com/subscriptions/placeholder">View in Your Browser</a></u></span></span>
+</td>
+<td valign="middle" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-right:none;border-bottom:none;text-align:center;color:#FFFFFF;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-color:#d9d9d9;border-top-width:0px;">
+<span style="color:#E0E0E0;"><span style="font-size:9px;"><u><a class="unsubscribe-link" style="color:#34D1DC;font-weight:normal;text-decoration:none;" href="http://manage.kmail-lists.com/subscriptions/placeholder">Unsubscribe</a></u></span></span>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="kmTextBlock" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<tbody class="kmTextBlockOuter">
+<tr>
+<td class="kmTextBlockInner" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;background-color:#5D5D5D;">
+<table align="left" border="0" cellpadding="0" cellspacing="0" class="kmTextContentContainer" width="100%" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed">
+<tbody>
+<tr>
+<td class="kmTextContent" valign="top" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;padding-top:15px;padding-bottom:9px;padding-left:18px;padding-right:18px;">
+<p style="margin:0;padding-bottom:0;text-align: center;"><span style="color:#E0E0E0;"><span style="font-size:9px;">GhostBed, 7143 West Broward Blvd, Plantation, FL 33317, United States</span></span></p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</table>
+<!--[if !mso]><!-->
+</div>
+</div>
+<!--<![endif]-->
+<!--[if mso]>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            <![endif]-->
+</td>
+</tr>
+</tbody>
+</table>
+</center>
+</body>
+</html>
 HTML;
 			wp_mail($to, $subject, $message, $headers);
 			$order->add_order_note( "Fraud email has been sent to customer." );
