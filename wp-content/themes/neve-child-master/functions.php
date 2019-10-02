@@ -1607,16 +1607,7 @@ if ($shipping_address !== NULL && $billing_address !== NULL && $billing_address 
 </th>
 </tr>
 </thead>
-<tbody>
-<tr class="kmTableRow">
-<td valign="middle" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-bottom:none;text-align:center;color:#FFFFFF;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-color:#d9d9d9;border-top-width:0px;">
-<span style="color:#E0E0E0;"><span style="font-size:9px;"><u><a class="unsubscribe-link" style="color:#34D1DC;font-weight:normal;text-decoration:none;" href="http://manage.kmail-lists.com/subscriptions/placeholder">View in Your Browser</a></u></span></span>
-</td>
-<td valign="middle" class="kmTextContent" style="border-collapse:collapse;mso-table-lspace:0;mso-table-rspace:0;table-layout:fixed;color:#101010;font-family:Arial;font-size:16px;line-height:1.3;letter-spacing:0;text-align:left;max-width:100%;word-wrap:break-word;border-right:none;border-bottom:none;text-align:center;color:#FFFFFF;border-top-style:none;padding-bottom:4px;padding-right:0px;padding-left:0px;padding-top:4px;border-top-color:#d9d9d9;border-top-width:0px;">
-<span style="color:#E0E0E0;"><span style="font-size:9px;"><u><a class="unsubscribe-link" style="color:#34D1DC;font-weight:normal;text-decoration:none;" href="http://manage.kmail-lists.com/subscriptions/placeholder">Unsubscribe</a></u></span></span>
-</td>
-</tr>
-</tbody>
+
 </table>
 </td>
 </tr>
