@@ -1871,9 +1871,9 @@ else if ( strstr( $address, 'pscbox' ) || strstr( $address2, 'pscbox' ) || strst
 	 wc_add_notice( 'Sorry, we do not ship to PSC BOX addresses.', 'error');
 	}
 
-if ( strstr( $city, 'fpo' )) {
+/*if ( strstr( $city, 'fpo' )) {
 	 wc_add_notice( 'Sorry, we are unable to ship to military bases.', 'error' );
-	}
+ }*/
 }
 
 
