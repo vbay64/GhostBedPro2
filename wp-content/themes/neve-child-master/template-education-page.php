@@ -359,6 +359,9 @@ var gb_author = $('.tag-name a').html();
 var gb_url = $("meta[property='og:url']").attr("content");
 var gb_description = $("meta[property='og:description']").attr("content");
 var gb_image_url = $("meta[property='og:image']").attr("content");
+var gb_content_tag = $('.edu-tag').map(function() {
+                 return $(this).text();
+              }).get();
 
   var _learnq = _learnq || [];
 
@@ -370,7 +373,7 @@ var gb_image_url = $("meta[property='og:image']").attr("content");
     'author' : gb_author,
     'description' : gb_description,
     'category' : "Education",
-    'tags' : ['GhostBed', 'Education', 'Tips', 'Mattress']
+    'tags' : gb_content_tag
   }]);
 
 </script>
