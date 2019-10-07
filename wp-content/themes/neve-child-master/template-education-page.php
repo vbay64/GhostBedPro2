@@ -353,6 +353,17 @@ Order ships within 24 hours<br />
 }
 .education-intro {padding: 10px 0;}
 </style>
+<?php
+$posttags = get_the_tags();
+if ($posttags) {
+		  foreach($posttags as $tag) {
+
+	        echo '<span style="display: none;" class="edu-tag">';
+			echo $tag->name;
+		    echo '</span>';
+		  }
+}
+?>
 <script>
 var gb_title = $('.education-head').html();
 var gb_author = $('.tag-name a').html();
