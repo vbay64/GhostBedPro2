@@ -353,6 +353,7 @@ Order ships within 24 hours<br />
 }
 .education-intro {padding: 10px 0;}
 </style>
+<!-- Start Code to Display Tags on Education Pages for Klaviyo -->
 <?php
 $posttags = get_the_tags();
 if ($posttags) {
@@ -365,8 +366,8 @@ if ($posttags) {
 }
 ?>
 <script>
-var gb_title = $('.education-head').html();
-var gb_author = $('.tag-name a').html();
+var gb_title = $('.nv-page-title h1').html();
+var gb_author = $('.education_author_name a').html();
 var gb_url = $("meta[property='og:url']").attr("content");
 var gb_description = $("meta[property='og:description']").attr("content");
 var gb_image_url = $("meta[property='og:image']").attr("content");
@@ -388,4 +389,5 @@ var gb_content_tag = $('.edu-tag').map(function() {
   }]);
 
 </script>
+<!-- End Code to Display Tags on Education Pages for Klaviyo -->
 <?php get_footer(); ?>
