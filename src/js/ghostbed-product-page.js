@@ -432,9 +432,9 @@ $(document).ready(function(){
 
           salenum = 2;
           if (m.bedType == 1){sizeDimensions = "Cal King Size Dimensions - 72” x 84” 112 lbs";}
-          if (m.bedType == 2){sizeDimensions = "Cal King Size Dimensions - 72” x 84” 149 lbs";}
-          if (m.bedType == 3){sizeDimensions = "Cal King Size Dimensions - 72” x 84” 141 lbs";}
-          if (m.bedType == 4){sizeDimensions = "Cal King Size Dimensions - 72” x 84” 149 lbs";}
+          else if (m.bedType == 2){sizeDimensions = "Cal King Size Dimensions - 72” x 84” 149 lbs";}
+          else if (m.bedType == 3){sizeDimensions = "Cal King Size Dimensions - 72” x 84” 141 lbs";}
+          else if (m.bedType == 4){sizeDimensions = "Cal King Size Dimensions - 72” x 84” 149 lbs";}
           else{sizeDimensions = "Cal King Size Dimensions - 72” x 84” 112 lbs";}
           setAccessories(6);
           adjustAdjustableRow(false);
@@ -448,9 +448,9 @@ $(document).ready(function(){
 
           salenum = 2;
           if (m.bedType == 1){sizeDimensions = "Split King Size Dimensions - 76” x 80” 162 lbs";}
-          if (m.bedType == 2){sizeDimensions = "Split King Size Dimensions - 76” x 80” 162 lbs";}
-          if (m.bedType == 3){sizeDimensions = "Split King Size Dimensions - 76” x 80” 162 lbs";}
-          sizeDimensions = "Split King Size Dimensions - 76” x 80” 162 lbs";
+          else if (m.bedType == 2){sizeDimensions = "Split King Size Dimensions - 76” x 80” 162 lbs";}
+          else if (m.bedType == 3){sizeDimensions = "Split King Size Dimensions - 76” x 80” 162 lbs";}
+          else {sizeDimensions = "Split King Size Dimensions - 76” x 80” 162 lbs";}
           setAccessories(7);
           adjustAdjustableRow(true);
         }
