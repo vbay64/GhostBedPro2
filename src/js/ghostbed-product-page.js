@@ -429,7 +429,7 @@ $(document).ready(function(){
           mattressID = "2x"+m.getProductID(2);
 
           salenum = 2;
-          sizeDimensions = "Split King Size Dimensions - 72” x 84” 112 lbs";
+          sizeDimensions = "Split King Size Dimensions - 76” x 80” 162 lbs";
           setAccessories(7);
           adjustAdjustableRow(true);
         }

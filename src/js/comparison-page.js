@@ -81,16 +81,16 @@ $(window).on('load',function(){
 		$(object).attr("data-amount", discountedPrice+"00");
 
 		if (discountedPrice <= '1000') {
-				$(object).attr("data-promo-id","promo_set_pq_1");
+				$(object).attr("data-promo-id", "promo_set_pq_1");
 		}
 		else if (discountedPrice <= '1500') {
-				$(object).attr("data-promo-id","promo_set_pq_2");
+				$(object).attr("data-promo-id", "promo_set_pq_2");
 		}
 		else if (discountedPrice <= '2450') {
-				$(object).attr("data-promo-id","promo_set_pq_3");
+				$(object).attr("data-promo-id", "promo_set_pq_3");
 		}
 		else if (discountedPrice > '2451') {
-				$(object).attr("data-promo-id","promo_set_pq_4");
+				$(object).attr("data-promo-id", "promo_set_pq_4");
 		}
 
 		//refresh the UI
