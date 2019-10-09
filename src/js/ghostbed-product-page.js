@@ -356,7 +356,10 @@ $(document).ready(function(){
           salenum = 1;
 
           adjustAdjustableRow(false);
-          if (m.bedType == 4){sizeDimensions = "Twin Size Dimensions - 38” x 75” 81 lbs";}
+          if (m.bedType == 1){sizeDimensions = "Twin Size Dimensions - 39” x 75” 58 lbs";}
+          else if (m.bedType == 2){sizeDimensions = "Twin Size Dimensions - 38” x 75” 76 lbs";}
+          else if (m.bedType == 3){sizeDimensions = "Twin Size Dimensions - 38” x 75” 76 lbs";}
+          else if (m.bedType == 4){sizeDimensions = "Twin Size Dimensions - 38” x 75” 81 lbs";}
           else{sizeDimensions = "Twin Size Dimensions - 38” x 75” 58 lbs";}
           setAccessories(1);
         }
@@ -368,7 +371,10 @@ $(document).ready(function(){
 
           salenum = 1;
           adjustAdjustableRow(true);
-          if (m.bedType == 4){sizeDimensions = "Twin XL Size Dimensions - 38” x 80” 81 lbs";}
+          if (m.bedType == 1){sizeDimensions = "Twin XL Size Dimensions - 38” x 80” 62 lbs";}
+          else if (m.bedType == 2){sizeDimensions = "Twin XL Size Dimensions - 38” x 80” 81 lbs";}
+          else if (m.bedType == 3){sizeDimensions = "Twin XL Size Dimensions - 38” x 80” 81 lbs";}
+          else if (m.bedType == 4){sizeDimensions = "Twin XL Size Dimensions - 38” x 80” 81 lbs";}
           else{sizeDimensions = "Twin XL Size Dimensions - 38” x 80” 58 lbs";}
           setAccessories(2);
         }
@@ -380,7 +386,10 @@ $(document).ready(function(){
 
           salenum = 1;
           adjustAdjustableRow(false);
-          sizeDimensions = "Full Size Dimensions - 54” x 75” 58 lbs";
+          if (m.bedType == 1){sizeDimensions = "Full Size Dimensions - 54” x 75” 78 lbs";}
+          else if (m.bedType == 2){sizeDimensions = "Full Size Dimensions - 54” x 75” 100 lbs";}
+          else if (m.bedType == 3){sizeDimensions = "Full Size Dimensions - 54” x 75” 100 lbs";}
+          else {sizeDimensions = "Full Size Dimensions - 54” x 75” 58 lbs";}
           setAccessories(3);
         }
         else if($('.mattress-size').val() == 'qnnmat' ){
@@ -392,8 +401,11 @@ $(document).ready(function(){
 
           salenum = 2;
           adjustAdjustableRow(true);
-          if (m.bedType == 4){sizeDimensions = "Queen Size Dimensions - 60” x 80” 122 lbs";}
-          else{sizeDimensions = "Queen Size Dimensions - 60” x 80” 58 lbs";}
+          if (m.bedType == 1){sizeDimensions = "Queen Size Dimensions - 60” x 80” 89 lbs";}
+          else if (m.bedType == 2){sizeDimensions = "Queen Size Dimensions - 60” x 80” 122 lbs";}
+          else if (m.bedType == 3){sizeDimensions = "Queen Size Dimensions - 60” x 80” 122 lbs";}
+          else if (m.bedType == 4){sizeDimensions = "Queen Size Dimensions - 60” x 80” 122 lbs";}
+          else{sizeDimensions = "Queen Size Dimensions - 60” x 80” 89 lbs";}
           setAccessories(4);
         }
         else if($('.mattress-size').val() == 'kngmat' ){
@@ -405,7 +417,10 @@ $(document).ready(function(){
 
           salenum = 2;
           adjustAdjustableRow(true);
-          if (m.bedType == 4){sizeDimensions = "King Size Dimensions - 76” x 80” 150 lbs";}
+          if (m.bedType == 1){sizeDimensions = "King Size Dimensions - 76” x 80” 112 lbs";}
+          else if (m.bedType == 2){sizeDimensions = "King Size Dimensions - 76” x 80” 150 lbs";}
+          else if (m.bedType == 3){sizeDimensions = "King Size Dimensions - 76” x 80” 150 lbs";}
+          else if (m.bedType == 4){sizeDimensions = "King Size Dimensions - 76” x 80” 150 lbs";}
           else{sizeDimensions = "King Size Dimensions - 76” x 80” 112 lbs";}
           setAccessories(5);
         }
@@ -416,6 +431,9 @@ $(document).ready(function(){
           mattressID = m.getProductID(6);
 
           salenum = 2;
+          if (m.bedType == 1){sizeDimensions = "Cal King Size Dimensions - 72” x 84” 112 lbs";}
+          if (m.bedType == 2){sizeDimensions = "Cal King Size Dimensions - 72” x 84” 149 lbs";}
+          if (m.bedType == 3){sizeDimensions = "Cal King Size Dimensions - 72” x 84” 141 lbs";}
           if (m.bedType == 4){sizeDimensions = "Cal King Size Dimensions - 72” x 84” 149 lbs";}
           else{sizeDimensions = "Cal King Size Dimensions - 72” x 84” 112 lbs";}
           setAccessories(6);
@@ -429,6 +447,9 @@ $(document).ready(function(){
           mattressID = "2x"+m.getProductID(2);
 
           salenum = 2;
+          if (m.bedType == 1){sizeDimensions = "Split King Size Dimensions - 76” x 80” 162 lbs";}
+          if (m.bedType == 2){sizeDimensions = "Split King Size Dimensions - 76” x 80” 162 lbs";}
+          if (m.bedType == 3){sizeDimensions = "Split King Size Dimensions - 76” x 80” 162 lbs";}
           sizeDimensions = "Split King Size Dimensions - 76” x 80” 162 lbs";
           setAccessories(7);
           adjustAdjustableRow(true);
