@@ -89,6 +89,7 @@ $("form#shirts-section, form#shirts-section .custom-radios").on("click ready", f
        	$('.wht-shirt').attr("style", "display:block;");
        	$('.blk-shirt').attr("style", "display:none;");
   		  $("#shirt-size option[value='xsmall']").hide();
+        $("#shirt-size option[value='xlarge']").hide();
     		var ncolor = "White";
     		var newtag = "";
     		var ndescription = "Comfortable-fitting unisex shirt, available in small, medium, large, and extra-large.";
@@ -101,6 +102,8 @@ $("form#shirts-section, form#shirts-section .custom-radios").on("click ready", f
        	$('.wht-shirt').attr("style", "display:none;");
     		$("#shirt-size option[value='xsmall']").show();
     		$("select option[value*='xsmall']").prop('disabled',false);
+        $("#shirt-size option[value='xlarge']").show();
+        $("select option[value*='xlarge']").prop('disabled',false);
     		var ncolor = "Black";
     		var newtag = "NEW";
     		var ndescription = "<strong style='font-size: inherit;'>Premium soft cotton</strong> and comfortable-fitting unisex shirt, available in extra-small, small, medium, large, and extra-large.";
