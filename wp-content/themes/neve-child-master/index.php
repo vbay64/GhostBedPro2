@@ -43,7 +43,7 @@ get_header();
 		                </div>
 		            </div>
 		        </div>
-		            <div class="sprite sprite-Awards2019"></div>
+		            <img src="https://www.ghostbed.com/dist/images/Awards2019.png">
 		    </div>
 
 		    <style>
