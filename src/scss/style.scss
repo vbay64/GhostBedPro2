@@ -2073,7 +2073,11 @@ a.gb_war_button {
   background-image: linear-gradient(rgba(0, 0, 0, .5), rgba(2, 2, 2, .5), rgba(0, 0, 0, 0.53)), url("/src/images/FlyingWhiteSheet_3-18_2568.jpg");
 }
 // Return & register page
-
+.page-id-21109 {
+  #call-out {
+    width: 160px !important;
+  }
+}
 .page-id-43035 {
   .wpcf7-form p {
     color: $gb-black !important;
