@@ -567,7 +567,7 @@ function get_free_item_type ( $code ){
 
 function get_sale_name (){
 	//edit this every time we change the sale, this gets passed to the master file when updating the promo title line on the product pages
-	return json_encode('FALL SALE!');
+	return json_encode('HALLOWEEN SALE!');
 }
 
 //get the numerical amount of the free products that are offered with the given coupon

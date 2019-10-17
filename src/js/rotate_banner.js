@@ -1,7 +1,7 @@
 $(document).ready(function() {
     $('#laborblue').attr('href', '#');
     $('#laborblue').attr('data-toggle', 'modal');
-    $('#laborblue').attr('data-target', '#LaborDayBundlePopover18');
+    $('#laborblue').attr('data-target', '#HalloweenBundlePopover18');
 
     var myVar = setInterval(function(e) {
         if ($('#msg2').css('display') == 'none') {
@@ -22,17 +22,17 @@ $(document).ready(function() {
         var title;
 
         $('#msg2').css('display') == 'none' ?
-            (desktop_src = "/dist/images/FALL-popovers_2a.jpg", mobile_src = "/dist/images/FALL-popovers_2a.jpg", link = "/mattress/the-ghostbed/", title = "Shop and Save up to $200 Off + Up to 2 Free Pillows!") :
-            (desktop_src = "/src/images/FALL-2019-POPOVER-999.jpg", mobile_src = "/src/images/FALL-2019-POPOVER-999.jpg", link = "/bundles/", title = "Save up to $999 on a GhostBed Bundle!");
+            (desktop_src = "/src/images/Halloween-2019-POPOVER_1a.jpg", mobile_src = "/src/images/Halloween-2019-POPOVER_1a.jpg", link = "/mattress/the-ghostbed/", title = "Shop and Save up to $200 Off + Up to 2 Free Pillows!") :
+            (desktop_src = "/src/images/Halloween-2019-999.jpg", mobile_src = "/src/images/Halloween-2019-999.jpg", link = "/bundles/", title = "Save up to $999 on a GhostBed Bundle!");
 
 
         changeSrc(desktop_src, mobile_src, link, title);
         //pass in 2 strings, one for the mobile, one for the deskop
         function changeSrc(d_src, m_src, link, title) {
-            $('#LaborDayBundlePopover18').find('#desktop-pop').attr('src', d_src);
-            $('#LaborDayBundlePopover18').find('#mobile-pop').attr('src', m_src);
-            $("#LaborDayBundlePopover18 .modal-footer a").attr("href", link);
-            $("#LaborDayBundlePopover18 .modal-footer a").attr("title", title);
+            $('#HalloweenBundlePopover18').find('#desktop-pop').attr('src', d_src);
+            $('#HalloweenBundlePopover18').find('#mobile-pop').attr('src', m_src);
+            $("#HalloweenBundlePopover18 .modal-footer a").attr("href", link);
+            $("#HalloweenBundlePopover18 .modal-footer a").attr("title", title);
         }
     });
 });
