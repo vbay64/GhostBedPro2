@@ -1,7 +1,7 @@
 $(document).ready(function() {
     $('#laborblue').attr('href', '#');
     $('#laborblue').attr('data-toggle', 'modal');
-    $('#laborblue').attr('data-target', '#HalloweenBundlePopover18');
+    $('#laborblue').attr('data-target', '#LaborDayBundlePopover18');
 
     var myVar = setInterval(function(e) {
         if ($('#msg2').css('display') == 'none') {
@@ -29,10 +29,10 @@ $(document).ready(function() {
         changeSrc(desktop_src, mobile_src, link, title);
         //pass in 2 strings, one for the mobile, one for the deskop
         function changeSrc(d_src, m_src, link, title) {
-            $('#HalloweenBundlePopover18').find('#desktop-pop').attr('src', d_src);
-            $('#HalloweenBundlePopover18').find('#mobile-pop').attr('src', m_src);
-            $("#HalloweenBundlePopover18 .modal-footer a").attr("href", link);
-            $("#HalloweenBundlePopover18 .modal-footer a").attr("title", title);
+            $('#LaborDayBundlePopover18').find('#desktop-pop').attr('src', d_src);
+            $('#LaborDayBundlePopover18').find('#mobile-pop').attr('src', m_src);
+            $("#LaborDayBundlePopover18 .modal-footer a").attr("href", link);
+            $("#LaborDayBundlePopover18 .modal-footer a").attr("title", title);
         }
     });
 });
