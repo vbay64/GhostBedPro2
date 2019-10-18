@@ -15,7 +15,7 @@ if ( ! function_exists( 'neve_child_load_css' ) ):
  function include_custom_jquery() {
 
 	//wp_deregister_script('jquery');
-	wp_enqueue_script('jquery-custom', '//ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js', array(), '', false);
+	wp_enqueue_script('jquery-custom', '//ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js', array('jquery'), '', false);
 		//wp_deregister_script('jquery');
     //wp_enqueue_script('jquery', '//ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js', array(), '', false);
 	  //wp_enqueue_script('jquery');
@@ -33,16 +33,16 @@ function _themename_assets() {
 	//enqueue slick for the review carousels
 	wp_enqueue_style( 'slick-css', '//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css', array() );
 	wp_enqueue_style( 'slick-theme-css', '//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css', array() );
-	wp_enqueue_script( 'slick-js','//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js', array(),'', true );
+	wp_enqueue_script( 'slick-js','//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js', array('jquery'),'', true );
 
 	//enqueue slick for the bootstrap4
 	wp_enqueue_style('bootstrap4', '//stackpath.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css');
 	wp_enqueue_script( 'boot2','//cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js', array( 'jquery' ),'',true );
-	wp_enqueue_script( 'boot3','//stackpath.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js', array(),'' ,true );
+	wp_enqueue_script( 'boot3','//stackpath.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js', array('jquery'),'' ,true );
 
 	//enqueue slick for the fancybox
 	wp_enqueue_style('fancybox', '//cdnjs.cloudflare.com/ajax/libs/fancybox/3.2.5/jquery.fancybox.min.css');
-	wp_enqueue_script( 'fancybox-js','//cdnjs.cloudflare.com/ajax/libs/fancybox/3.2.5/jquery.fancybox.min.js', array(),'', true );
+	wp_enqueue_script( 'fancybox-js','//cdnjs.cloudflare.com/ajax/libs/fancybox/3.2.5/jquery.fancybox.min.js', array('jquery'),'', true );
 
 	//enqueue slick for the Lightbox
 	wp_enqueue_style('lightbox', '/dist/css/flickity.min.css');
