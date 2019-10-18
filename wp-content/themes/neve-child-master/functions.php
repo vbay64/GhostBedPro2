@@ -1825,6 +1825,34 @@ End for above
 *********************************************************************************************** */
 
 
+// Add your custom order status action button (for orders with "processing" status)
+add_filter( 'woocommerce_admin_order_actions', 'add_custom_order_status_actions_button', 100, 2 );
+function add_custom_order_status_actions_button( $actions, $order ) {
+    // Display the button for all orders that have a 'processing' status
+    if ( $order->has_status( array( 'pending' ) ) ) {
+
+        // The key slug defined for your action button
+        $action_slug = 'cancel';
+
+        // Set the action button
+        $actions[$action_slug] = array(
+            'url'       => wp_nonce_url( admin_url( 'admin-ajax.php?action=woocommerce_mark_order_status&status=cancelled&order_id=' . $order->get_id() ), 'woocommerce-mark-order-status' ),
+            'name'      => __( 'Cancel', 'woocommerce' ),
+            'action'    => $action_slug,
+        );
+    }
+    return $actions;
+}
+
+// Set Here the WooCommerce icon for your action button
+add_action( 'admin_head', 'add_custom_order_status_actions_button_css' );
+function add_custom_order_status_actions_button_css() {
+    $action_slug = "cancel"; // The key slug defined for your action button
+
+    echo '<style>.wc-action-button-'.$action_slug.'::after { font-family: woocommerce !important; content: "×" !important; }</style>';
+}
+
+
 /************************************************************************************************
 Make certain shipping address fields required at checkout
 *********************************************************************************************** */
