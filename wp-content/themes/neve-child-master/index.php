@@ -21,7 +21,7 @@ get_header();
 		<script src="/dist/js/homepage_scripts.js"></script>
 		    <div id="homepage-hero" class="test-container">
 		        <div class="title-holder">
-		            <h1>Amazing Price, Quality & Cooling Comfort<br><b>Shop <b style="font-weight: 400; font-size:inherit;">Fall Sale Deals</b> Now!</b></h1><br>
+		            <h1>Amazing Price, Quality & Cooling Comfort<br><b>Shop <b style="font-weight: 400; font-size:inherit;">Halloween Deals</b> Now!</b></h1><br>
 		            <p>Award Winning Mattress with<br>25,000+ Positive Reviews</p><br>
 
 		            <div style="display: block;">
