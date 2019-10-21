@@ -243,6 +243,22 @@ ire('trackConversion', 17052, {
 </script>
 <!-- End Impact -->
 
+<script type="text/javascript">
+  window.rrSpace = (
+    rrSettingsConversion = {
+      debug: "false",
+      parameters: {
+        firstname: "<?php echo $order->billing_first_name; ?>",
+        lastname: "<?php echo $order->billing_last_name; ?>",
+        email: "<?php echo $order->billing_email; ?>",
+        externalidentifier: "<?php echo $order->get_order_number(); ?>",
+        amount: "<?php echo $order->get_total(); ?>"
+      }
+    }
+  );
+  (function (f, r, n, d, b, y) { b = f.createElement(r), y = f.getElementsByTagName(r)[0]; b.async = 1; b.src = n; b.id = 'RR_DIVID'; y.parentNode.insertBefore(b, y); })(document, 'script', '//ghostbed.referralrock.com/webpixel/beta/universalv03.js');
+</script>
+
 <style>
 .woocommerce-order { padding-top: 50px; }
 
