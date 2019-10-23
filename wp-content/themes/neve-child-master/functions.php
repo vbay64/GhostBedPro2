@@ -1909,3 +1909,201 @@ if ( strstr( $city, 'fpo ' )) {
 /************************************************************************************************
 End for above
 *********************************************************************************************** */
+
+/************************************************************************************************
+White Glove for product
+added at 11:00 AM on 10/23/2019 by Jean
+Modify:
+************************************************************************************************/
+
+function woo_in_cart($product_id) {
+    global $woocommerce;
+
+    foreach($woocommerce->cart->get_cart() as $key => $val ) {
+        $_product = $val['data'];
+
+        if($product_id == $_product->id ) {
+            return true;
+        }
+
+    }
+
+    return false;
+}
+
+// Add a custom checkbox fields after billing fields
+add_action( 'woocommerce_review_order_before_payment', 'add_custom_checkout_checkbox', 20 );
+function add_custom_checkout_checkbox(){
+echo '<div class="row white-g-box">';
+    // Add a custom checkbox field
+    if(woo_in_cart(90) || woo_in_cart(93) || woo_in_cart(118) || woo_in_cart(146) ||
+         woo_in_cart(132) || woo_in_cart(104) || woo_in_cart(168) || woo_in_cart(170) ||
+         woo_in_cart(171) || woo_in_cart(172) || woo_in_cart(173) || woo_in_cart(174) ||
+         woo_in_cart(220) || woo_in_cart(222) || woo_in_cart(223) || woo_in_cart(224) ||
+         woo_in_cart(225) || woo_in_cart(226) || woo_in_cart(175) || woo_in_cart(177) ||
+		 woo_in_cart(249) || woo_in_cart(251) || woo_in_cart(253) || woo_in_cart(254) ||
+		 woo_in_cart(255) || woo_in_cart(257) || woo_in_cart(258) || woo_in_cart(259) ||
+         woo_in_cart(241) || woo_in_cart(242) || woo_in_cart(243) || woo_in_cart(244) ||
+		 woo_in_cart(246) || woo_in_cart(247) || woo_in_cart(248) || woo_in_cart(234) ||
+         woo_in_cart(236) || woo_in_cart(237) || woo_in_cart(238) || woo_in_cart(227) ||
+		 woo_in_cart(229) || woo_in_cart(230) || woo_in_cart(232) || woo_in_cart(233) ||
+	     woo_in_cart( 73241) || woo_in_cart( 73242) || woo_in_cart( 73243) || woo_in_cart( 73244) ||
+	     woo_in_cart( 73245) || woo_in_cart( 73246) || woo_in_cart( 73247) || woo_in_cart( 73248) ||
+	     woo_in_cart( 73249) || woo_in_cart( 73250) || woo_in_cart( 73252) || woo_in_cart( 73253)) {
+    woocommerce_form_field( 'installment_fee', array(
+        'type'  => 'checkbox',
+        'label' => __(' White Glove Delivery, Removal & Set-Up'),
+        'class' => array( 'form-row-wide col-12' ),
+    ), '' );
+
+    echo '<p class="col-12">
+ <a class="wgsl" data-toggle="modal" data-target="#exampleModalCenter">
+  Learn More
+</a></p>';
+    echo '<div class="modal fade" id="exampleModalCenter" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLongTitle">White Glove Service</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p> Let us handle the heavy lifting by setting up your new mattress, adjustable base and/or foundation.<br>
+Once your order is placed, GhostBed will ship your “White Glove” items to the service delivery team. Please allow 3-5 business days to be contacted about your “White Glove Service” delivery. Once you are contacted, they will schedule a time for delivery/setup and email you a tracking confirmation number.</p>
+		<ul><b>Your in-home setup includes:</b>
+		   <li>Professional delivery and friendly service </li>
+		   <li>unboxing/setup of your GhostBed mattress, adjustable base and/or foundation </li>
+		   <li>Removal of your old mattress (if needed) and packaging materials by our shipping partners </li>
+		</ul>
+		<ul><b>Cost of White Glove Delivery:</b>
+		<li>$199 for 1-2 items (e.g. one mattress + one foundation)</li>
+		<li>$299 for 3+ items (e.g. King mattress + 2 TXL adjustable bases)</li>
+		</ul>
+		<p>
+		<b>Please note:</b> <br>
+White Glove Delivery is only available for our GhostBed line of Mattresses (The GhostBed, GhostBed Luxe, GhostBed Luxe, GhostBed 3D Matrix), Adjustable Base & Foundation.
+ <br>
+If you ordered our other products (Pillows, Sheets, Protectors), they will be shipped separately via FedEx
+		</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Continue to checkout</button>
+      </div>
+    </div>
+  </div>
+</div>';
+	echo '</div>';
+}
+}
+
+
+// jQuery - Ajax script
+add_action( 'wp_footer', 'checkout_fee_script' );
+function checkout_fee_script() {
+    // Only on Checkout
+    if( is_checkout() && ! is_wc_endpoint_url() ) :
+
+    if( WC()->session->__isset('enable_fee') )
+        WC()->session->__unset('enable_fee')
+    ?>
+    <script type="text/javascript">
+    jQuery( function($){
+        if (typeof wc_checkout_params === 'undefined')
+            return false;
+
+        $('form.checkout').on('change', 'input[name=installment_fee]', function(e){
+            var fee = $(this).prop('checked') === true ? '1' : '';
+
+            $.ajax({
+                type: 'POST',
+                url: wc_checkout_params.ajax_url,
+                data: {
+                    'action': 'enable_fee',
+                    'enable_fee': fee,
+                },
+                success: function (result) {
+                    $('body').trigger('update_checkout');
+                },
+            });
+        });
+    });
+    </script>
+    <?php
+    endif;
+}
+
+// Get Ajax request and saving to WC session
+add_action( 'wp_ajax_enable_fee', 'get_enable_fee' );
+add_action( 'wp_ajax_nopriv_enable_fee', 'get_enable_fee' );
+function get_enable_fee() {
+    if ( isset($_POST['enable_fee']) ) {
+        WC()->session->set('enable_fee', ($_POST['enable_fee'] ? true : false) );
+
+    }
+    die();
+}
+
+// Add a custom dynamic 199-299 fee
+add_action( 'woocommerce_cart_calculate_fees', 'custom_percetage_fee', 20, 1 );
+function custom_percetage_fee( $cart ) {
+global $woocommerce;
+global $woocommerce_bundles;
+
+
+  if ( is_admin() && ! defined( 'DOING_AJAX' ) ) return;
+  $hasmat = FALSE ;
+  $qty = 0 ;
+  foreach( $woocommerce->cart->get_cart() as $cart_item )
+  {
+      //$product_id = $cart_item['product_id'];
+      if($cart_item['product_id'] == 90 || $cart_item['product_id'] == 93 || $cart_item['product_id'] == 118 || $cart_item['product_id'] == 146 ||
+         $cart_item['product_id'] == 132 || $cart_item['product_id'] == 104 || $cart_item['product_id'] == 168 || $cart_item['product_id'] == 170 ||
+         $cart_item['product_id'] == 171 || $cart_item['product_id'] == 172 || $cart_item['product_id'] == 173 || $cart_item['product_id'] == 174 ||
+         $cart_item['product_id'] == 220 || $cart_item['product_id'] == 222 || $cart_item['product_id'] == 223 || $cart_item['product_id'] == 224 ||
+         $cart_item['product_id'] == 225 || $cart_item['product_id'] == 226 || $cart_item['product_id'] == 175 || $cart_item['product_id'] == 177 ||
+		 $cart_item['product_id'] == 249 || $cart_item['product_id'] == 251 || $cart_item['product_id'] == 253 || $cart_item['product_id'] == 254 ||
+		 $cart_item['product_id'] == 255 || $cart_item['product_id'] == 257 || $cart_item['product_id'] == 258 || $cart_item['product_id'] == 259 ||
+         $cart_item['product_id'] == 241 || $cart_item['product_id'] == 242 || $cart_item['product_id'] == 243 || $cart_item['product_id'] == 244 ||
+		 $cart_item['product_id'] == 246 || $cart_item['product_id'] == 247 || $cart_item['product_id'] == 248 || $cart_item['product_id'] == 234 ||
+         $cart_item['product_id'] == 236 || $cart_item['product_id'] == 237 || $cart_item['product_id'] == 238 || $cart_item['product_id'] == 227 ||
+		 $cart_item['product_id'] == 229 || $cart_item['product_id'] == 230 || $cart_item['product_id'] == 232 || $cart_item['product_id'] == 233 ||
+		 $cart_item['product_id'] == 73241 || $cart_item['product_id'] == 73242|| $cart_item['product_id'] == 73243 || $cart_item['product_id'] == 73244 ||        $cart_item['product_id'] == 73245 || $cart_item['product_id'] == 73246|| $cart_item['product_id'] == 73247 || $cart_item['product_id'] == 73248
+|| $cart_item['product_id'] == 73249 || $cart_item['product_id'] == 73250|| $cart_item['product_id'] == 73252 || $cart_item['product_id'] == 73253)
+      {
+          $hasmat = TRUE ;
+          $qty = $qty + $cart_item['quantity'];
+          //break;
+      }
+  }
+
+
+  if ($hasmat == TRUE)
+  {
+      if (WC()->session->get('enable_fee') && $qty >= 3) {
+          $fee_amount = 299.99;
+          WC()->cart->add_fee( __('White Glove Service', 'woocommerce'), $fee_amount, false, 'standard' );
+        }
+      else if (WC()->session->get('enable_fee') && $qty <= 2) {
+          $fee_amount = 199.99;
+        WC()->cart->add_fee( __('White Glove Service', 'woocommerce'), $fee_amount, false, 'standard' );
+      }
+  }
+}
+
+add_filter( 'woocommerce_form_field' , 'remove_order_comments_optional_fields_label', 10, 4 );
+function remove_order_comments_optional_fields_label( $field, $key, $args, $value ) {
+    // Only on checkout page for Order notes field
+    if( 'installment_fee' === $key && is_checkout() ) {
+        $optional = '&nbsp;<span class="optional">(' . esc_html__( 'optional', 'woocommerce' ) . ')</span>';
+		$price = '<span class="price2">' . esc_html__( '$199-$299', 'woocommerce' ) . '</span>'.'<span class="price">' . esc_html__( 'Delivered in 7-10 days', 'woocommerce' ) . '</span>';
+        $field = str_replace( $optional,$price, $field );
+    }
+    return $field;
+}
+
+
+/************************************************************************************************
+End for above
+***********************************************************************************************/
