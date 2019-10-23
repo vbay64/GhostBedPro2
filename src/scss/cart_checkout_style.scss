@@ -753,3 +753,46 @@ p.checkoutStatus {
   background: transparent !important;
 }
 /*Express checkout section on checkout end*/
+
+/*White Glove section section on checkout*/
+#exampleModalCenter .modal-dialog {
+    width: 100%;
+}
+#exampleModalCenter .modal-body p {
+    font-size: 14px;
+}
+#exampleModalCenter .modal-body li {
+    font-size: 13px;
+}
+.white-g-box {
+    border: solid 1px #ddd;
+    background: #fafafa;
+	padding: 10px;
+}
+label.checkbox {
+    font-size: 15px;
+    vertical-align: text-top;
+}
+.woocommerce form .form-row .input-checkbox {
+    margin: -5px 8px 0 0;
+}
+.woocommerce-checkout .white-g-box .wgsl {
+    margin-left: 12px;
+    font-size: 13px;
+    text-decoration: underline !important;
+    color: #78be20;
+}
+span.price2 {
+    float: right;
+}
+span.price {
+    display: block;
+    margin-top: -5px;
+    margin-left: 24px;
+    font-size: 13px;
+}
+
+
+
+
+/*White Glove section section on checkout*/
