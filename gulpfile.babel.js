@@ -29,6 +29,7 @@ var sassbeautify = require('gulp-sassbeautify');
 var less = require('gulp-less');
 var path = require('path');
 var smushit = require('gulp-smushit');
+const minify = require('gulp-minify');
 
 //this task will minify and convert the main styles sheet down to css, and that's what will be compiled
 export const stylesMain = () => {
@@ -147,6 +148,10 @@ export const scripts = () => {
       jquery: 'jQuery'
     },
   }))
+  .pipe(minify({
+    ext:{
+        min:'.js'
+    }}))
   .pipe(dest('dist/js'));
 }
 //command gulp watchChanges will auto update minified css files whenever we change the corresponding .scss file
