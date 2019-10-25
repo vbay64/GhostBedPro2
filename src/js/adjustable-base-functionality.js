@@ -87,7 +87,7 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
 	$('#watch-video-icon').css('cursor', 'auto');
 	$("#play-button-luxe").fadeOut();
 	$("#video-close").fadeIn();
-        $("#the-iframe").attr( "src", $("#the-iframe").attr("src").concat("?autoplay=1") );
+        $("#the-iframe").attr( "src", $("#the-iframe").attr("data-src").concat("?autoplay=1") );
 	$("#call-out").fadeOut();
 	$(".iframe-design").fadeIn();
 	ev.preventDefault();
