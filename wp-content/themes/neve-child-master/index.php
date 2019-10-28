@@ -43,7 +43,7 @@ get_header();
 		                </div>
 		            </div>
 		        </div>
-		            <img src="https://www.ghostbed.com/dist/images/Awards2019.png">
+		            <img src="https://ghostbed.imgix.net/ghostbed/Awards2019.png">
 		    </div>
 
 		    <style>
@@ -111,11 +111,7 @@ get_header();
 
 		        <p>Save now and bundle up with a GhostBed + Foundation or Adjustable Base + GhostSheet Set + 2 GhostPillows</p>
 
-		        <picture>
-		            <source srcset="/dist/images/bundle.webp" type="image/webp">
-		            <source srcset="/dist/images/bundle.png" type="image/png">
-		            <img style="margin:0 auto; display:block;" src="/dist/images/bundle.png">
-		        </picture>
+		           		            <img style="margin:0 auto; display:block;" src="https://ghostbed.imgix.net/ghostbed/bundle.png">
 
 		        <a class="cta-btn" href="/bundles/">shop bundles</a>
 		    </div>
@@ -168,23 +164,20 @@ get_header();
 						<div class="row">
 						<div class="col-md-4 col-sm-4"><a data-fancybox="gallery" href="https://vimeo.com/339146291">
 							<picture>
-									<source srcset="/dist/images/Mc-Jouney-2.webp" type="image/webp">
-									<source srcset="/dist/images/Mc-Jouney-2.png" type="image/png">
-									<img src="/dist/images/Mc-Jouney-2.png">
+
+									<img src="https://ghostbed.imgix.net/ghostbed/Mc-Jouney-2.png">
 							</picture>
 							</a><p class="cap-tion-mc">Marc Werner's Journey to Starting GhostBed</p></div>
 						<div class="col-md-4 col-sm-4"><a data-fancybox="gallery" href="https://vimeo.com/339148047">
 							<picture>
-									<source srcset="/dist/images/Mc-Jouney-3.webp" type="image/webp">
-									<source srcset="/dist/images/Mc-Jouney-3.png" type="image/png">
-									<img src="/dist/images/Mc-Jouney-3.png">
+
+									<img src="https://ghostbed.imgix.net/ghostbed/Mc-Jouney-3.png">
 							</picture>
 							</a><p class="cap-tion-mc"> Why is GhostBed Different than the Competition</p></div>
 						<div class="col-md-4 col-sm-4"><a data-fancybox="gallery" href="https://vimeo.com/339147278">
 							<picture>
-									<source srcset="/dist/images/Mc-Jouney-1.webp" type="image/webp">
-									<source srcset="/dist/images/Mc-Jouney-1.png" type="image/png">
-									<img src="/dist/images/Mc-Jouney-1.png">
+
+									<img src="https://ghostbed.imgix.net/ghostbed/Mc-Jouney-1.png">
 							</picture>
 							</a><p class="cap-tion-mc">Marc Werner walks you through The GhostBed</p></div>
 						</div>
@@ -251,25 +244,22 @@ get_header();
 		                    <a data-fancybox="gallery" class="reviewpreview"
 		                        href="https://www.youtube.com/embed/sK-bEK_hk64">
 		                        <picture>
-		                            <source srcset="/dist/images/playbutton.webp" type="image/webp">
-		                            <source srcset="/dist/images/playbutton.png" type="image/png">
-		                            <img src="/dist/images/playbutton.png">
+
+		                            <img src="https://ghostbed.imgix.net/ghostbed/playbutton.png">
 		                        </picture>
 		                    </a>
 		                    <div>
 		                        <picture>
-		                            <source srcset="/dist/images/the_sleep_judge_icon.webp" type="image/webp">
-		                            <source srcset="/dist/images/the_sleep_judge_icon.png" type="image/png">
-		                            <img src="/dist/images/the_sleep_judge_icon.png">
+
+		                            <img src="https://ghostbed.imgix.net/ghostbed/the_sleep_judge_icon.png">
 		                        </picture>
 		                        <p>GhostBed made it their goal to provide a quality mattress at a reasonable cost, and I think
 		                            they did a good job in succeeding in that goal.</p>
 		                    </div>
 												<div class="critic-stars">
 													<picture>
-															<source srcset="/dist/images/critic-stars.webp" type="image/webp">
-															<source srcset="/dist/images/critic-stars.jpg" type="image/jpg">
-															<img class="critic-star-image" src="/dist/images/critic-stars.jpg">
+
+															<img class="critic-star-image" src="https://ghostbed.imgix.net/ghostbed/critic-stars.jpg">
 													</picture>
 													</div>
 		                </div>
@@ -281,25 +271,20 @@ get_header();
 		                    <a data-fancybox="gallery" class="reviewpreview1"
 		                        href="https://www.youtube.com/embed/05bL2zC7Dzs">
 		                        <picture>
-		                            <source srcset="/dist/images/playbutton.webp" type="image/webp">
-		                            <source srcset="/dist/images/playbutton.png" type="image/png">
-		                            <img src="/dist/images/playbutton.png">
+		                            <img src="https://ghostbed.imgix.net/ghostbed/playbutton.png">
 		                        </picture>
 		                    </a>
 		                    <div>
 		                        <picture>
-		                            <source srcset="/dist/images/reviewlogo3.webp" type="image/webp">
-		                            <source srcset="/dist/images/reviewlogo3.png" type="image/png">
-		                            <img src="/dist/images/reviewlogo3.png">
+		                          		                            <img src="https://ghostbed.imgix.net/ghostbed/reviewlogo3.png">
 		                        </picture>
 		                        <p>The GhostBed mattress has proved to be quite impressive. By offering a level of firmness that
 		                            softens up during sleep, the... GhostBed is able to meet the needs of a large number of
 		                            sleepers.</p>
 		                    </div>
 												<div class="critic-stars"><picture>
-														<source srcset="/dist/images/critic-stars.webp" type="image/webp">
-														<source srcset="/dist/images/critic-stars.jpg" type="image/jpg">
-														<img class="critic-star-image" src="/dist/images/critic-stars.jpg">
+
+														<img class="critic-star-image" src="https://ghostbed.imgix.net/ghostbed/critic-stars.jpg">
 												</picture></div>
 		                </div>
 		            </div>
@@ -310,24 +295,21 @@ get_header();
 		                    <a data-fancybox="gallery" class="reviewpreview2"
 		                        href="https://www.youtube.com/embed/QRxLtZZUelw">
 		                        <picture>
-		                            <source srcset="/dist/images/playbutton.webp" type="image/webp">
-		                            <source srcset="/dist/images/playbutton.png" type="image/png">
-		                            <img src="/dist/images/playbutton.png">
+
+		                            <img src="https://ghostbed.imgix.net/ghostbed/playbutton.png">
 		                        </picture>
 		                    </a>
 		                    <div>
 		                        <picture>
-		                            <source srcset="/dist/images/reviewlogo1.webp" type="image/webp">
-		                            <source srcset="/dist/images/reviewlogo1.png" type="image/png">
-		                            <img src="/dist/images/reviewlogo1.png">
+
+		                            <img src="https://ghostbed.imgix.net/ghostbed/reviewlogo1.png">
 		                        </picture>
 		                        <p>Bottom line, if you are a hot sleeper the GhostBed Luxe is one of the best options
 		                            available. </p>
 		                    </div>
 												<div class="critic-stars"><picture>
-														<source srcset="/dist/images/critic-stars.webp" type="image/webp">
-														<source srcset="/dist/images/critic-stars.jpg" type="image/jpg">
-														<img class="critic-star-image" src="/dist/images/critic-stars.jpg">
+
+														<img class="critic-star-image" src="https://ghostbed.imgix.net/ghostbed/critic-stars.jpg">
 												</picture></div>
 		                </div>
 		            </div>
@@ -379,19 +361,16 @@ get_header();
 		                        <div>
 		                            <span class="socialpic1"></span>
 																<picture>
-				                            <source srcset="/dist/images/instagram-icon.webp" type="image/webp">
-				                            <source srcset="/dist/images/instagram-icon.png" type="image/png">
-				                            <img class="social_ig_icon" src="/dist/images/instagram-icon.png">
+
+				                            <img class="social_ig_icon" src="https://ghostbed.imgix.net/ghostbed/instagram-icon.png">
 				                        </picture>
 		                            <p>Yes Boy.
 		                                I Love You So Much.
 		                                <b>#daddy #dadsofinstagram #baby #babiesofinstagram #picoftheday</b></p>
 		                            <div>
 		                                <picture>
-		                                    <source srcset="/dist/images/igpic1.webp" type="image/webp">
-		                                    <source srcset="/dist/images/igpic1.png"
-		                                        type="image/png">
-		                                    <img  src="/dist/images/igpic1.png">
+
+		                                    <img  src="https://ghostbed.imgix.net/ghostbed/igpic1.png">
 		                                </picture>
 		                                <p>Justin Thomas Servais<br><b>@justinservais</b></p>
 		                            </div>
@@ -406,19 +385,16 @@ get_header();
 		                        <div>
 		                            <span class="socialpic2"></span>
 																<picture>
-																		<source srcset="/dist/images/instagram-icon.webp" type="image/webp">
-																		<source srcset="/dist/images/instagram-icon.png" type="image/png">
-																		<img class="social_ig_icon" src="/dist/images/instagram-icon.png">
+
+																		<img class="social_ig_icon" src="https://ghostbed.imgix.net/ghostbed/instagram-icon.png">
 																</picture>
 																 <p>If you have bad insomnia like me, you will definitely love this product! It’s literally
 		                                the softest pillow I’ve ever laid on. And I went to sleep maybe 5 min after laying on
 		                                it.</p>
 		                            <div>
 		                                <picture>
-		                                    <source srcset="/dist/images/igpic2.webp" type="image/webp">
-		                                    <source srcset="/dist/images/igpic2.png"
-		                                        type="image/png">
-		                                    <img src="/dist/images/igpic2.png">
+
+		                                    <img src="https://ghostbed.imgix.net/ghostbed/igpic2.png">
 		                                </picture>
 		                                <p>Paris Chanel<br><b>@therebirthofparisc</b></p>
 		                            </div>
@@ -432,17 +408,14 @@ get_header();
 		                        <div>
 		                            <span class="socialpic3"></span>
 																<picture>
-																		<source srcset="/dist/images/instagram-icon.webp" type="image/webp">
-																		<source srcset="/dist/images/instagram-icon.png" type="image/png">
-																		<img class="social_ig_icon" src="/dist/images/instagram-icon.png">
+
+																		<img class="social_ig_icon" src="https://ghostbed.imgix.net/ghostbed/instagram-icon.png">
 																</picture>
 																<p>We got the GhostBed mattress and adjustable base and couldn’t love it more</p>
 		                            <div>
 		                                <picture>
-		                                    <source srcset="/dist/images/igpic3.webp" type="image/webp">
-		                                    <source srcset="/dist/images/igpic3.png"
-		                                        type="image/png">
-		                                    <img src="/dist/images/igpic3.png">
+
+		                                    <img src="https://ghostbed.imgix.net/ghostbed/igpic3.png">
 		                                </picture>
 		                                <p>Lauren<br><b>@theentirelp</b></p>
 		                            </div>
@@ -456,17 +429,14 @@ get_header();
 		                        <div>
 		                                <span class="socialpic4"></span>
 																		<picture>
-																				<source srcset="/dist/images/instagram-icon.webp" type="image/webp">
-																				<source srcset="/dist/images/instagram-icon.png" type="image/png">
-																				<img class="social_ig_icon" src="/dist/images/instagram-icon.png">
+
+																				<img class="social_ig_icon" src="https://ghostbed.imgix.net/ghostbed/instagram-icon.png">
 																		</picture>
 																		 <p>Someone is loving her new bed! &#x2764;&#xfe0f;<b>#ghostbed</b></p>
 		                            <div>
 		                                <picture>
-		                                    <source srcset="/dist/images/igpic4.webp" type="image/webp">
-		                                    <source srcset="/dist/images/igpic4.png"
-		                                        type="image/png">
-		                                    <img src="/dist/images/igpic4.png">
+
+		                                    <img src="https://ghostbed.imgix.net/ghostbed/igpic4.png">
 		                                </picture>
 		                                <p>Danielle Vasquez<br><b>@donellax3</b></p>
 		                            </div>
@@ -480,18 +450,15 @@ get_header();
 		                        <div>
 		                                <span class="socialpic5"></span>
 																		<picture>
-																				<source srcset="/dist/images/instagram-icon.webp" type="image/webp">
-																				<source srcset="/dist/images/instagram-icon.png" type="image/png">
-																				<img src="/dist/images/instagram-icon.png">
+
+																				<img src="https://ghostbed.imgix.net/ghostbed/instagram-icon.png">
 																		</picture>
 																		<p>Speaking of naps our new <b>#ghostbed</b> is on fleek. Highly recommended @ghostbed
 		                                thanks for the good z"s <b>#bernesepuppy #bernerlife</b></p>
 		                            <div>
 		                                <picture>
-		                                    <source srcset="/dist/images/igpic5.webp" type="image/webp">
-		                                    <source srcset="/dist/images/igpic5.png"
-		                                        type="image/png">
-		                                    <img src="/dist/images/igpic5.png">
+
+		                                    <img src="https://ghostbed.imgix.net/ghostbed/igpic5.png">
 		                                </picture>
 		                                <p>Dave<br><b>@bernese_mountain_dave</b></p>
 		                            </div>
@@ -505,18 +472,15 @@ get_header();
 		                        <div>
 		                            <span class="socialpic6"></span>
 																<picture>
-																		<source srcset="/dist/images/instagram-icon.webp" type="image/webp">
-																		<source srcset="/dist/images/instagram-icon.png" type="image/png">
-																		<img class="social_ig_icon" src="/dist/images/instagram-icon.png">
+
+																		<img class="social_ig_icon" src="https://ghostbed.imgix.net/ghostbed/instagram-icon.png">
 																</picture>
 																<p>When you find one of the most comfortable beds and don't want to move!! <b>#Tourlife
 		                                    #roadie #Slay #ghostbed</b></p>
 		                            <div>
 		                                <picture>
-		                                    <source srcset="/dist/images/igpic6.webp" type="image/webp">
-		                                    <source srcset="/dist/images/igpic6.png"
-		                                        type="image/png">
-		                                    <img src="/dist/images/igpic6.png">
+
+		                                    <img src="https://ghostbed.imgix.net/ghostbed/igpic6.png">
 		                                </picture>
 		                                <p>Rico Acosta<br><b>@realricoacosta</b></p>
 		                            </div>
@@ -538,9 +502,8 @@ get_header();
 		            <div class="col-md-6 col-sm-12">
 		                <figure>
 		                    <picture>
-		                        <source srcset="/dist/images/gb_team_update-768x350.webp" type="image/webp">
-		                        <source srcset="/dist/images/gb_team_update-768x350.jpg" type="image/jpg">
-		                        <img style="border-radius: 17px;" src="/dist/images/gb_team_update-768x350.jpg">
+
+		                        <img style="border-radius: 17px;" src="https://ghostbed.imgix.net/ghostbed/gb_team_update-768x350.jpg">
 		                    </picture>
 		                    <figcaption style="color:#333;font-size:22px;padding-top:10px;" class="figure-caption">GhostBed Team
 		                    </figcaption>
@@ -569,7 +532,7 @@ get_header();
 		                <source srcset="/dist/images/STARS-copy.webp" type="image/webp">
 		                <source srcset="/dist/images/STARS-copy.png" type="image/png">
 		                <img style="position: relative;vertical-align: bottom; width: 140px;"
-		                    src="/dist/images/STARS-copy.png"></a>
+		                    src="https://ghostbed.imgix.net/ghostbed/STARS-copy.png"></a>
 		            </picture>
 		        </span>
 		    </div> -->
@@ -584,8 +547,7 @@ get_header();
 						            super easy and we received the pillows and bed in a few days.</p>
 				            <p class="gb_testimonial_name">GhostBed Owner – Joshua E., 5-star review
 				                <picture>
-				                    <source srcset="/src/images/testimonial_stars.webp" type="image/webp">
-				                    <source srcset="/src/images/testimonial_stars.png" type="image/png">
+
 				                    <img src="/src/images/testimonial_stars.png" title="GhostBed rated 5 Stars"
 				                        alt="GhostBed rated 5 Stars">
 				                </picture>
@@ -605,9 +567,8 @@ get_header();
 		                    href="https://www.menshealth.com/technology-gear/a23335798/ghostbed-luxe-mattress-review/"
 		                    rel="noopener noreferrer">
 		                    <picture>
-		                        <source srcset="/dist/images/menshealth.webp" type="image/webp">
-		                        <source srcset="/dist/images/menshealth.png" type="image/png">
-		                        <img src="/dist/images/menshealth.png">
+
+		                        <img src="https://ghostbed.imgix.net/ghostbed/menshealth.png">
 		                    </picture>
 		                </a>
 		                <p>“After some coaxing, out went the Serta and in came the GhostBed.Thanks to the GhostBed, the ice
@@ -618,9 +579,8 @@ get_header();
 		                <a target="_blank" href="https://cbsaustin.com/features/we-are-austin/ghostbed-11-21-2016"
 		                    rel="noopener noreferrer">
 		                    <picture>
-		                        <source srcset="/dist/images/cbs.webp" type="image/webp">
-		                        <source srcset="/dist/images/cbs.png" type="image/png">
-		                        <img src="/dist/images/cbs.png">
+
+		                        <img src="https://ghostbed.imgix.net/ghostbed/cbs.png">
 		                    </picture>
 		                </a>
 		                <p>This mattress company is thinking outside the box by fitting a bed into one. Michael Garfield is
@@ -632,9 +592,8 @@ get_header();
 		                <a target="_blank" href="https://www.inc.com/nina-ojeda/2-key-ways-to-stay-competitive-online.html"
 		                    rel="noopener noreferrer">
 		                    <picture>
-		                        <source srcset="/dist/images/inc.webp" type="image/webp">
-		                        <source srcset="/dist/images/inc.png" type="image/png">
-		                        <img src="/dist/images/inc.png">
+
+		                        <img src="https://ghostbed.imgix.net/ghostbed/inc.png">
 		                    </picture>
 		                </a>
 		                <p>After 15 years as owner and CEO of Nature's Sleep, an industry leader in manufacturing high quality
@@ -644,9 +603,8 @@ get_header();
 		            <span>
 		                <a target="_blank" href="https://www.entrepreneur.com/article/281629" rel="noopener noreferrer">
 		                    <picture>
-		                        <source srcset="/dist/images/entre.webp" type="image/webp">
-		                        <source srcset="/dist/images/entre.png" type="image/png">
-		                        <img src="/dist/images/entre.png">
+
+		                        <img src="https://ghostbed.imgix.net/ghostbed/entre.png">
 		                    </picture>
 		                </a>
 		                <p>The GhostMattress and GhostPillow is one of the first sleeping solutions that keeps the sleeping
@@ -659,9 +617,8 @@ get_header();
 		                    href="https://www.forbes.com/sites/steveolenski/2016/11/16/why-brands-must-never-lose-sight-of-quality/#37970fd66147"
 		                    rel="noopener noreferrer">
 		                    <picture>
-		                        <source srcset="/dist/images/forbes.webp" type="image/webp">
-		                        <source srcset="/dist/images/forbes.png" type="image/png">
-		                        <img src="/dist/images/forbes.png">
+
+		                        <img src="https://ghostbed.imgix.net/ghostbed/forbes.png">
 		                    </picture>
 		                </a>
 		                <p>For Marc L. Werner, CEO & Founder of Nature’s Sleep (parent company to GhostBed) - Quality now is a
@@ -721,11 +678,7 @@ get_header();
 		                                                    <span class="reviewheader1" ></span>
 
 		                                                <picture>
-		                                                    <source srcset="/dist/images/stars.webp"
-		                                                        type="image/webp">
-		                                                    <source srcset="/dist/images/stars.png"
-		                                                        type="image/png">
-		                                                    <img src="/dist/images/stars.png">
+		                               		                                                    <img src="https://ghostbed.imgix.net/ghostbed/stars.png">
 		                                                </picture>
 		                                                <p><b>Jessie R.</b> Verified Buyer</p>
 		                                                <p><b>Awesome bed!</b><br>
@@ -745,11 +698,8 @@ get_header();
 		                                                    <span class="reviewheader2" ></span>
 
 		                                                <picture>
-		                                                    <source srcset="/dist/images/stars.webp"
-		                                                        type="image/webp">
-		                                                    <source srcset="/dist/images/stars.png"
-		                                                        type="image/png">
-		                                                    <img src="/dist/images/stars.png">
+
+		                                                    <img src="https://ghostbed.imgix.net/ghostbed/stars.png">
 		                                                </picture>
 		                                                <p><b>Adam Z.</b> Verified Buyer</p>
 		                                                <p><b>Best Mattress I've Ever Owned</b><br>
@@ -767,11 +717,8 @@ get_header();
 		                                            <div>
 		                                                    <span class="reviewheader3" ></span>
 		                                                <picture>
-		                                                    <source srcset="/dist/images/stars.webp"
-		                                                        type="image/webp">
-		                                                    <source srcset="/dist/images/stars.png"
-		                                                        type="image/png">
-		                                                    <img src="/dist/images/stars.png">
+
+		                                                    <img src="https://ghostbed.imgix.net/ghostbed/stars.png">
 		                                                </picture>
 		                                                <p><b>Devetria R.</b> Verified Buyer</p>
 		                                                <p><b>AMAZING</b><br>
@@ -793,11 +740,8 @@ get_header();
 		                                                    <span class="reviewheader1" ></span>
 
 		                                                <picture>
-		                                                    <source srcset="/dist/images/stars.webp"
-		                                                        type="image/webp">
-		                                                    <source srcset="/dist/images/stars.png"
-		                                                        type="image/png">
-		                                                    <img src="/dist/images/stars.png">
+
+		                                                    <img src="https://ghostbed.imgix.net/ghostbed/stars.png">
 		                                                </picture>
 		                                                <p><b>Logan W.</b> Verified Buyer</p>
 		                                                <p><b>Bye bye pain!</b><br>
@@ -817,11 +761,8 @@ get_header();
 		                                                    <span class="reviewheader2" ></span>
 
 		                                                <picture>
-		                                                    <source srcset="/dist/images/stars.webp"
-		                                                        type="image/webp">
-		                                                    <source srcset="/dist/images/stars.png"
-		                                                        type="image/png">
-		                                                    <img src="/dist/images/stars.png">
+
+		                                                    <img src="https://ghostbed.imgix.net/ghostbed/stars.png">
 		                                                </picture>
 		                                                <p><b>William T.</b> Verified Buyer</p>
 		                                                <p><b>Can't believe it helped this much</b><br>
@@ -855,66 +796,55 @@ get_header();
 		            <li>Pay over time, on your terms</li>
 		        </ul>
 
-		        <picture>
-		            <source srcset="/dist/images/Affirm_Logo_Full_medium.webp" type="image/webp">
-		            <source srcset="/dist/images/Affirm_Logo_Full_medium.png" type="image/png">
+
 		            <img class="affirm-site-modal essbis_reset" data-promo-id="promo_set_pq_2" href="#"
 		                style="cursor: pointer;margin:0 auto;max-width: 235px;display:block;margin-bottom: 20px;"
-		                src="/dist/images/Affirm_Logo_Full_medium.png">
-		        </picture>
+		                src="https://ghostbed.imgix.net/ghostbed/Affirm_Logo_Full_medium.png">
 
 		        <p>Also Available:</p>
 
 		        <div id="payments-container">
 		            <picture>
-		                <source srcset="/dist/images/1-2.webp" type="image/webp">
-		                <source srcset="/dist/images/1-2.png" type="image/png">
+
 		                <img data-toggle="tooltip" data-placement="top" data-container="body" title="Amazon PaymentsYou can easily pay with Amazon Payments when placing an order on our website.
 		We offer the ability for Amazon Users to pay at checkout with their Amazon Account Information."
-		                    src="/dist/images/1-2.png">
+		                    src="https://ghostbed.imgix.net/ghostbed/1-2.png">
 		            </picture>
 		            <picture>
-		                <source srcset="/dist/images/1-36.webp" type="image/webp">
-		                <source srcset="/dist/images/1-36.png" type="image/png">
+
 		                <img data-toggle="tooltip" data-placement="top" data-container="body"
 		                    title="You can easily pay with Paypal at checkout when placing an order on our website. At checkout, select “Paypal” as the payment method, which will then redirect you to PayPal to make payment. You can pay with your credit card if you don’t have a Paypal account."
-		                    src="/dist/images/1-36.png">
+		                    src="https://ghostbed.imgix.net/ghostbed/1-36.png">
 		            </picture>
 		            <picture>
-		                <source srcset="/dist/images/applepaylogo.webp" type="image/webp">
-		                <source srcset="/dist/images/applepaylogo.png" type="image/png">
+
 		                <img style="background: white;padding: 17px 17px !important;width: 75px;border-radius: 3px;"
 		                    data-toggle="tooltip" data-placement="top" data-container="body"
 		                    title="You can easily pay with Apple Pay at checkout when placing an order on our website. Apple Pay offers an easy, secure, and private way to pay on iPhone, iPad, Apple Watch, and Mac."
-		                    src="/dist/images/applepaylogo.png">
+		                    src="https://ghostbed.imgix.net/ghostbed/applepaylogo.png">
 		            </picture>
 		            <picture>
-		                <source srcset="/dist/images/googlepaylogo.webp" type="image/webp">
-		                <source srcset="/dist/images/googlepaylogo.png" type="image/png">
+
 		                <img style="background: white;padding:9px 0 !important;width: 75px;border-radius: 3px;"
 		                    data-toggle="tooltip" data-placement="top" data-container="body"
 		                    title="You can easily pay with Google/Chrome Pay at checkout when placing an order on our website."
-		                    src="/dist/images/googlepaylogo.png">
+		                    src="https://ghostbed.imgix.net/ghostbed/googlepaylogo.png">
 		            </picture>
 		            <picture>
-		                <source srcset="/dist/images/1-50.webp" type="image/webp">
-		                <source srcset="/dist/images/1-50.png" type="image/png">
-		                <img src="/dist/images/1-50.png">
+
+		                <img src="https://ghostbed.imgix.net/ghostbed/1-50.png">
 		            </picture>
 		            <picture>
-		                <source srcset="/dist/images/1-30.webp" type="image/webp">
-		                <source srcset="/dist/images/1-30.png" type="image/png">
-		                <img src="/dist/images/1-30.png">
+
+		                <img src="https://ghostbed.imgix.net/ghostbed/1-30.png">
 		            </picture>
 		            <picture>
-		                <source srcset="/dist/images/1-4.webp" type="image/webp">
-		                <source srcset="/dist/images/1-4.png" type="image/png">
-		                <img src="/dist/images/1-4.png">
+
+		                <img src="https://ghostbed.imgix.net/ghostbed/1-4.png">
 		            </picture>
 		            <picture>
-		                <source srcset="/dist/images/1-19.webp" type="image/webp">
-		                <source srcset="/dist/images/1-19.png" type="image/png">
-		                <img src="/dist/images/1-19.png">
+
+		                <img src="https://ghostbed.imgix.net/ghostbed/1-19.png">
 		            </picture>
 		        </div>
 		    </div>
