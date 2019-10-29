@@ -1674,13 +1674,11 @@ label {
   background-position: 10% 31%;
 }
 
-.no-webp #picture-frame-2 {
-  background-image: url("/dist/images/couple-on-bed-smaller-image.jpg");
+#picture-frame-2 {
+  background-image: url(https://ghostbed.imgix.net/ghostbed/ZzhtKKqx-couple-on-bed-smaller-image.png?auto=compress%2Cformat&w=650);
 }
 
-.webp #picture-frame-2 {
-  background-image: url("/dist/images/couple-on-bed-smaller-image.jpg");
-}
+
 
 #picture-frame-2 {
   width: 650px;
