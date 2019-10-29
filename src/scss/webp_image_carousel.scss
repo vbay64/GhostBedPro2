@@ -2,44 +2,44 @@
 //Ghostbed The GhostBed Page
 /*===== webp Images for Carousel ======*/
 
-.no-webp .page-id-307 {
+.page-id-307 {
   #video-div {
-    background-image: url("/dist/images/the-ghostbed-mattress-lead.jpg");
+    background-image: url("https://ghostbed.imgix.net/ghostbed/the-ghostbed-mattress-lead.jpg?auto=compress%2Cformat&w=40");
     background-size: cover;
     background-position: 54% 70%;
     background-repeat: no-repeat;
   }
 
   .dot_1 {
-    background-image: url("/dist/images/the-ghostbed-mattress.jpg");
+    background-image: url("https://ghostbed.imgix.net/ghostbed/the-ghostbed-mattress.jpg?auto=compress%2Cformat&w=40");
     background-size: cover;
     background-position: 54% 70%;
     background-repeat: no-repeat;
   }
 
   .dot_2 {
-    background-image: url("/dist/images/the-ghostbed-room-shot.jpg");
+    background-image: url("https://ghostbed.imgix.net/ghostbed/the-ghostbed-room-shot.jpg?auto=compress%2Cformat&w=40");
     background-size: cover;
     background-position: 54% 70%;
     background-repeat: no-repeat;
   }
 
   .dot_3 {
-    background-image: url("/dist/images/the-ghost-bed-corner.jpg");
+    background-image: url("https://ghostbed.imgix.net/ghostbed/the-ghost-bed-corner.jpg?auto=compress%2Cformat&w=40");
     background-size: cover;
     background-position: 54% 70%;
     background-repeat: no-repeat;
   }
 
   .dot_4 {
-    background-image: url("/dist/images/couple_w_mattress.jpg");
+    background-image: url("https://ghostbed.imgix.net/ghostbed/couple_w_mattress.jpg?auto=compress%2Cformat&w=40");
     background-size: cover;
     background-position: 54% 70%;
     background-repeat: no-repeat;
   }
 
   .dot_5 {
-    background-image: url("/dist/images/classic-diagram-nolines.png");
+    background-image: url("https://ghostbed.imgix.net/ghostbed/classic-diagram-nolines.png?auto=compress%2Cformat&w=40");
     background-size: 60%;
     background-position: 51% 48%;
     background-repeat: no-repeat;
@@ -68,119 +68,31 @@
   }
 
   [aria-label="Page dot 1"] {
-    background-image: url("/dist/images/the-ghostbed-mattress-lead.jpg") !important;
+    background-image: url("https://ghostbed.imgix.net/ghostbed/the-ghostbed-mattress-lead.jpg?auto=compress%2Cformat&h=600") !important;
   }
 
   [aria-label="Page dot 2"] {
-    background-image: url("/dist/images/the-ghostbed-mattress.jpg") !important;
+    background-image: url("https://ghostbed.imgix.net/ghostbed/the-ghostbed-mattress.jpg?auto=compress%2Cformat&h=600") !important;
   }
 
   [aria-label="Page dot 3"] {
-    background-image: url("/dist/images/the-ghostbed-room-shot.jpg") !important;
+    background-image: url("https://ghostbed.imgix.net/ghostbed/the-ghostbed-room-shot.jpg?auto=compress%2Cformat&h=600") !important;
   }
 
   [aria-label="Page dot 4"] {
-    background-image: url("/dist/images/the-ghost-bed-corner.jpg") !important;
+    background-image: url("https://ghostbed.imgix.net/ghostbed/the-ghost-bed-corner.jpg?auto=compress%2Cformat&h=600") !important;
   }
 
   [aria-label="Page dot 5"] {
-    background-image: url("/src/images/couple_w_mattress.jpg") !important;
+    background-image: url("https://ghostbed.imgix.net/ghostbed/couple_w_mattress.jpg?auto=compress%2Cformat&h=600") !important;
   }
 
   [aria-label="Page dot 6"] {
-    background-image: url("/src/images/classic-diagram-nolines.png") !important;
+    background-image: url("https://ghostbed.imgix.net/ghostbed/classic-diagram-nolines.png?auto=compress%2Cformat&h=600") !important;
   }
 }
 
-.webp .page-id-307 {
-  #video-div {
-    background-image: url("/dist/images/the-ghostbed-mattress-lead.jpg");
-    background-size: cover;
-    background-position: 54% 70%;
-    background-repeat: no-repeat;
-  }
 
-  .dot_1 {
-    background-image: url("/dist/images/the-ghostbed-mattress.jpg");
-    background-size: cover;
-    background-position: 54% 70%;
-    background-repeat: no-repeat;
-  }
-
-  .dot_2 {
-    background-image: url("/dist/images/the-ghostbed-room-shot.jpg");
-    background-size: cover;
-    background-position: 54% 70%;
-    background-repeat: no-repeat;
-  }
-
-  .dot_3 {
-    background-image: url("/dist/images/the-ghost-bed-corner.jpg");
-    background-size: cover;
-    background-position: 54% 70%;
-    background-repeat: no-repeat;
-  }
-
-  .dot_4 {
-    background-image: url("/src/images/couple_w_mattress.jpg");
-    background-size: cover;
-    background-position: 54% 70%;
-    background-repeat: no-repeat;
-  }
-
-  .dot_5 {
-    background-image: url("/src/images/classic-diagram-nolines.png");
-    background-size: 43%;
-    background-position: 54% 70%;
-    background-repeat: no-repeat;
-  }
-
-  #video-div {
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    position: relative;
-  }
-
-  [aria-label="Page dot 1"],
-  [aria-label="Page dot 2"],
-  [aria-label="Page dot 3"],
-  [aria-label="Page dot 4"],
-  [aria-label="Page dot 5"] {
-    background-position: center !important;
-    background-size: cover !important;
-  }
-
-  [aria-label="Page dot 6"] {
-    background-size: cover !important;
-    background-position: center !important;
-    background-repeat: no-repeat!important;
-  }
-
-  [aria-label="Page dot 1"] {
-    background-image: url("/dist/images/the-ghostbed-mattress-lead.jpg") !important;
-  }
-
-  [aria-label="Page dot 2"] {
-    background-image: url("/dist/images/the-ghostbed-mattress.jpg") !important;
-  }
-
-  [aria-label="Page dot 3"] {
-    background-image: url("/dist/images/the-ghostbed-room-shot.jpg") !important;
-  }
-
-  [aria-label="Page dot 4"] {
-    background-image: url("/dist/images/the-ghost-bed-corner.jpg") !important;
-  }
-
-  [aria-label="Page dot 5"] {
-    background-image: url("/src/images/couple_w_mattress.jpg") !important;
-  }
-
-  [aria-label="Page dot 6"] {
-    background-image: url("/src/images/classic-diagram-nolines.png") !important;
-  }
-}
 //Ghostbed Luxed Page
 /*===== webp Images for Carousel ======*/
 .no-webp .page-id-21109 {
