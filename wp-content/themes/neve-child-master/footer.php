@@ -210,6 +210,9 @@ if ((strpos($url,'zibby') !== false)) {
                                 <a href="/shipping-and-returns/" title="Shipping & Returns">Shipping & Returns</a>
                             </li>
                             <li>
+                                <a href="/white-glove-mattress-delivery/ " title="White Glove Delivery">White Glove Delivery</a>
+                            </li>
+                            <li>
                                 <a href="/contact-us/" title="Contact Us">Contact Us</a>
                             </li>
                         </ul>
