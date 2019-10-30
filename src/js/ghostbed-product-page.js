@@ -476,21 +476,7 @@ $(document).ready(function(){
 
     //# sourceURL=pen.js
     function affirmUpdate (obj) {
-
     	$(".affirm-as-low-as").attr("data-amount", discountedPrice+"00");
-
-    	if (discountedPrice <= '1000') {
-    	    $(".affirm-as-low-as").attr("data-promo-id","promo_set_pq_1");
-    	}
-    	else if (discountedPrice <= '1500') {
-    	    $(".affirm-as-low-as").attr("data-promo-id","promo_set_pq_2");
-    	}
-    	else if (discountedPrice <= '2450') {
-    	    $(".affirm-as-low-as").attr("data-promo-id","promo_set_pq_3");
-    	}
-    	else if (discountedPrice > '2451') {
-    	    $(".affirm-as-low-as").attr("data-promo-id","promo_set_pq_4");
-    	}
 
       //refresh the UI
       affirm.ui.refresh();
