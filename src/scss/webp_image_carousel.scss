@@ -95,7 +95,7 @@
 
 //Ghostbed Luxed Page
 /*===== webp Images for Carousel ======*/
-.no-webp .page-id-21109 {
+.page-id-21109 {
   .dot_1,
   .dot_2,
   .dot_3,
@@ -106,23 +106,23 @@
   }
 
   .vid_img {
-    background-image: url("/dist/images/Background.jpg")!important;
+    background-image: url("https://ghostbed.imgix.net/ghostbed/Background.jpg?auto=compress%2C%20format")!important;
   }
 
   .dot_1 {
-    background-image: url("/dist/images/2-2.jpg")!important;
+    background-image: url("https://ghostbed.imgix.net/ghostbed/2-2.jpg?auto=compress%2C%20format")!important;
   }
 
   .dot_2 {
-    background-image: url("/dist/images/4-4.jpg")!important;
+    background-image: url("https://ghostbed.imgix.net/ghostbed/4-4.jpg?auto=compress%2C%20format")!important;
   }
 
   .dot_3 {
-    background-image: url("/dist/images/5.jpg")!important;
+    background-image: url("https://ghostbed.imgix.net/ghostbed/5.jpg?auto=compress%2C%20format")!important;
   }
 
   .dot_4 {
-    background-image: url("/dist/images/3.jpg")!important;
+    background-image: url("https://ghostbed.imgix.net/ghostbed/3.jpg?auto=compress%2C%20format")!important;
     background-size: contain !important;
     background-repeat: no-repeat !important;
     background-position: center !important;
@@ -139,89 +139,27 @@
   }
 
   [aria-label="Page dot 1"] {
-    background-image: url("/dist/images/Background.jpg") !important;
+    background-image: url("https://ghostbed.imgix.net/ghostbed/Background.jpg?auto=compress%2C%20format") !important;
   }
 
   [aria-label="Page dot 2"] {
-    background-image: url("/dist/images/2-2.jpg") !important;
+    background-image: url("https://ghostbed.imgix.net/ghostbed/2-2.jpg?auto=compress%2C%20format") !important;
   }
 
   [aria-label="Page dot 3"] {
-    background-image: url("/dist/images/4-4.jpg") !important;
+    background-image: url("https://ghostbed.imgix.net/ghostbed/4-4.jpg?auto=compress%2C%20format") !important;
   }
 
   [aria-label="Page dot 4"] {
-    background-image: url("/dist/images/5.jpg") !important;
+    background-image: url("https://ghostbed.imgix.net/ghostbed/5.jpg?auto=compress%2C%20format") !important;
   }
 
   [aria-label="Page dot 5"] {
-    background-image: url("/dist/images/3.jpg") !important;
+    background-image: url("https://ghostbed.imgix.net/ghostbed/3.jpg?auto=compress%2C%20format") !important;
   }
 }
 
-.webp .page-id-21109 {
-  .dot_1,
-  .dot_2,
-  .dot_3,
-  .dot_4 {
-    background-repeat: no-repeat !important;
-    background-size: cover;
-    background-position: 39% 7%;
-  }
 
-  .vid_img {
-    background-image: url("/dist/images/Background.webp")!important;
-  }
-
-  .dot_1 {
-    background-image: url("/dist/images/2-2.webp")!important;
-  }
-
-  .dot_2 {
-    background-image: url("/dist/images/4-4.webp")!important;
-  }
-
-  .dot_3 {
-    background-image: url("/dist/images/5.webp")!important;
-  }
-
-  .dot_4 {
-    background-image: url("/dist/images/3.webp")!important;
-    background-size: contain !important;
-    background-repeat: no-repeat !important;
-    background-position: center !important;
-    transform: scale(0.7);
-  }
-
-  [aria-label="Page dot 1"],
-  [aria-label="Page dot 2"],
-  [aria-label="Page dot 3"],
-  [aria-label="Page dot 4"],
-  [aria-label="Page dot 5"] {
-    background-position: center !important;
-    background-size: cover !important;
-  }
-
-  [aria-label="Page dot 1"] {
-    background-image: url("/dist/images/Background.webp") !important;
-  }
-
-  [aria-label="Page dot 2"] {
-    background-image: url("/dist/images/2-2.webp") !important;
-  }
-
-  [aria-label="Page dot 3"] {
-    background-image: url("/dist/images/4-4.webp") !important;
-  }
-
-  [aria-label="Page dot 4"] {
-    background-image: url("/dist/images/5.webp") !important;
-  }
-
-  [aria-label="Page dot 5"] {
-    background-image: url("/dist/images/3.webp") !important;
-  }
-}
 //Ghostbed Flex Page
 /*===== webp Images for Carousel ======*/
 .no-webp .page-id-21108 {
