@@ -63,34 +63,55 @@ get_header();
 
 
 
-		    <div class="section homepage" id="compare-mattresses">
-		        <h2>18 Years of Sleep Technology = <b>3 Amazing Mattresses</b></h2>
+				<div class="section homepage" id="compare-mattresses">
+		        <h2>18 Years of Sleep Technology = <b>4 Amazing Mattresses</b></h2>
 
-		        <div class="row">
+		    <div class="row" style="
+	    max-width: 1500px;
+	">
 
-		            <div class="col-md-4 col-sm-12 sprite-comp sprite-classic">
+		            <div class="col-md-6 col-12 sprite-comp sprite-classic" style="
+	    background-image: url(https://ghostbed.imgix.net/ghostbed/GhostBed8-2.jpg?fm=pjpg&amp;ixlib=php-1.2.1)!important;
+	">
 		                <div>
 		                    <h3>Discover The GhostBed</h3>
 		                    <p>Our Original Latex + Gel Memory Foam Mattress</p>
 		                </div>
-		                <a class="cta-btn" href="/mattress/the-ghostbed/">SHOP THE GHOSTBED</a>
+		                <a class="cta-btn" href="/mattress/the-ghostbed/">SHOP NOW</a>
 		            </div>
 
-		            <div class="col-md-4 col-sm-12 sprite-comp sprite-luxe">
+		            <div class="col-md-6 col-12 sprite-comp sprite-luxe" style="
+	    background-image: url(https://ghostbed.imgix.net/ghostbed/GhostBedLuxeMain-2.jpg?fm=pjpg&amp;ixlib=php-1.2.1) !important;
+	">
 		                <div>
 		                    <h3>Discover GhostBed Luxe</h3>
-		                    <p>The Coolest Bed in the World<b style="font-weight: 400; color:#606060;">&#x2122;&#xfe0f;</b></p>
+		                    <p>The Coolest Bed in the World<b style="font-weight: 400; color:#606060;">™️</b></p>
 		                </div>
-		                <a class="cta-btn" href="/mattress/ghostbed-luxe/">SHOP GHOSTBED LUXE</a>
+		                <a class="cta-btn" href="/mattress/ghostbed-luxe/">SHOP NOW</a>
 		            </div>
 
-		            <div class="col-md-4 col-sm-12 sprite-comp sprite-flex">
+		        </div><div class="row" style="
+	    max-width: 1500px;
+	">
+
+		            <div class="col-md-6 col-12 sprite-comp sprite-classic" style="
+	    background-image: url(https://ghostbed.imgix.net/ghostbed/main-flex-image-4.jpg?fm=pjpg&ixlib=php-1.2.1)!important;
+	">
 		                <div>
-		                    <h3>Discover GhostBed Flex</h3>
+		                    <h3>Discover The GhostBed Flex</h3>
 		                    <p>Enjoy Springy Support & Cooling Comfort</p>
 		                </div>
-		                <a class="cta-btn" href="/mattress/ghostbed-flex/">SHOP GHOSTBED FLEX</a>
-										<span class="sprite sprite-badge-mattress-advisor_1a" id="call-out-homepage"></span>
+		                <a class="cta-btn" href="/mattress/ghostbed-flex/">SHOP NOW</a>
+		            </div>
+
+		            <div class="col-md-6 col-12 sprite-comp sprite-luxe" style="
+	    background-image: url(https://ghostbed.imgix.net/ghostbed/rDjQDmp1-top-image.jpg?fm=pjpg&ixlib=php-1.2.1) !important;
+	">
+		                <div>
+		                    <h3>Discover GhostBed 3D Matrix</h3>
+		                    <p>Experience 3 dimensions of comfort<b style="font-weight: 400; color:#606060;">™️</b></p>
+		                </div>
+		                <a class="cta-btn" href="/mattress/ghostbed-3d-matrix/">SHOP NOW</a>
 		            </div>
 
 		        </div>
@@ -98,6 +119,47 @@ get_header();
 		        <a style="background-color: #7bc30b;" class="cta-btn" href="/mattress/">COMPARE OUR MATTRESSES</a>
 
 		    </div>
+
+	<style>
+	#compare-mattresses .col-md-6 {
+	    height: 600px;
+	    border: 25px solid #fff !important;
+	    border-right: 25px solid #fff !important;
+	    position: relative;
+	    min-height: 400px !important;
+	    background-size: cover !important;
+	    background-position: 45% 10%;
+	}
+
+	#compare-mattresses .col-md-6:first-child {
+	    border-right: 25px solid #fff !important;
+	}
+	#compare-mattresses .col-md-6>div {
+	    position: absolute;
+	    margin: 0 auto;
+	    right: 0;
+	    left: 0;
+	    top: 0;
+	    background: -webkit-gradient(linear,left top,left bottom,from(#fff),to(rgba(255,255,255,0)));
+	    background: linear-gradient(#fff,rgba(255,255,255,0));
+	    height: 200px;
+	}
+	#compare-mattresses .col-md-6 a {
+	    position: absolute;
+	    bottom: 16px;
+	    left: 0;
+	    right: 0;
+	    margin: 0 auto;
+	    width: auto;
+	    display: inline-block;
+	    width: auto;
+	    padding: 10px;
+	    max-width: 200px;
+	    padding: 10px;
+	    font-size: 15px;
+	    font-weight: 600;
+	}
+	</style>
 
 
 
