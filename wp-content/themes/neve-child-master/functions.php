@@ -1335,7 +1335,7 @@ if ($shipping_address !== NULL && $billing_address !== NULL && $billing_address 
 
 						We apologize for this delay in processing your order. Internet fraud has been rising at an alarming rate and we are committed to doing what we can to protect our customers. Due to the shipping address on your order being different from the billing address for your credit card, we feel it necessary to request further proof of identity before shipping your order. <br> <br>
 
-						We need a picture of your Driver’s License or State ID, credit card used for this purchase and the customer service phone number from the back of the card. Please ensure the last 4 digits of the credit card are visible. Some will need to show the back of the card for this.  Please cover the rest of the card number with your ID.<br><br>
+						We need a picture of your Driver’s License or State ID, credit card used for this purchase and the customer service phone number from the back of the card. Please ensure the last 4 digits of the credit card, name on the credit card and expiration date are visible. Some will need to show the back of the card for this.  Please cover the rest of the card number with your ID.<br><br>
 
 						<strong>See Example:<br><br>
 
