@@ -2053,37 +2053,23 @@ global $woocommerce_bundles;
 
 
   if ( is_admin() && ! defined( 'DOING_AJAX' ) ) return;
-  $hasmat = FALSE ;
-  $qty = 0 ;
-  foreach( $woocommerce->cart->get_cart() as $cart_item )
-  {
-      //$product_id = $cart_item['product_id'];
-      if($cart_item['product_id'] == 90 || $cart_item['product_id'] == 93 || $cart_item['product_id'] == 118 || $cart_item['product_id'] == 146 ||
-         $cart_item['product_id'] == 132 || $cart_item['product_id'] == 104 || $cart_item['product_id'] == 168 || $cart_item['product_id'] == 170 ||
-         $cart_item['product_id'] == 171 || $cart_item['product_id'] == 172 || $cart_item['product_id'] == 173 || $cart_item['product_id'] == 174 ||
-         $cart_item['product_id'] == 220 || $cart_item['product_id'] == 222 || $cart_item['product_id'] == 223 || $cart_item['product_id'] == 224 ||
-         $cart_item['product_id'] == 225 || $cart_item['product_id'] == 226 || $cart_item['product_id'] == 175 || $cart_item['product_id'] == 177 ||
-		 $cart_item['product_id'] == 249 || $cart_item['product_id'] == 251 || $cart_item['product_id'] == 253 || $cart_item['product_id'] == 254 ||
-		 $cart_item['product_id'] == 255 || $cart_item['product_id'] == 257 || $cart_item['product_id'] == 258 || $cart_item['product_id'] == 259 ||
-         $cart_item['product_id'] == 241 || $cart_item['product_id'] == 242 || $cart_item['product_id'] == 243 || $cart_item['product_id'] == 244 ||
-		 $cart_item['product_id'] == 246 || $cart_item['product_id'] == 247 || $cart_item['product_id'] == 248 || $cart_item['product_id'] == 234 ||
-         $cart_item['product_id'] == 236 || $cart_item['product_id'] == 237 || $cart_item['product_id'] == 238 || $cart_item['product_id'] == 227 ||
-		 $cart_item['product_id'] == 229 || $cart_item['product_id'] == 230 || $cart_item['product_id'] == 232 || $cart_item['product_id'] == 233 ||
-		 $cart_item['product_id'] == 73241 || $cart_item['product_id'] == 73242|| $cart_item['product_id'] == 73243 || $cart_item['product_id'] == 73244 ||
-		  $cart_item['product_id'] == 73245 || $cart_item['product_id'] == 73246|| $cart_item['product_id'] == 73247 || $cart_item['product_id'] == 73248
-|| $cart_item['product_id'] == 73249 || $cart_item['product_id'] == 73250|| $cart_item['product_id'] == 73252 || $cart_item['product_id'] == 73253 || $cart_item['product_id'] == 73079  || $cart_item['product_id'] == 73078
-|| $cart_item['product_id'] == 269 || $cart_item['product_id'] == 270 || $cart_item['product_id'] == 271 || $cart_item['product_id'] == 267 )
-      {
-          $hasmat = TRUE ;
-          $qty = $qty + $cart_item['quantity'];
-          //break;
-      }
-  }
+	$qty = 0 ;
+  $categories = array('mattress', 'foundation', 'adjustable');
+    $found = false; // Initializing
 
+    // Loop through cart items
+    foreach ( WC()->cart->get_cart() as $cart_item ) {
+        // If product categories is found
+        if ( has_term( $categories, 'product_cat', $cart_item['product_id'] ) ) {
+            $found = true; // Set to true
+			          $qty = $qty + $cart_item['quantity'];
+            //break; // Stop the loop
+        }
+    }
 
-  if ($hasmat == TRUE)
+  if ($found)
   {
-      if (WC()->session->get('enable_fee') && $qty >= 3) {
+       if (WC()->session->get('enable_fee') && $qty >= 3) {
           $fee_amount = 299.99;
           WC()->cart->add_fee( __('White Glove Service', 'woocommerce'), $fee_amount, false, 'standard' );
         }
