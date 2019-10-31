@@ -1948,7 +1948,8 @@ echo '<div class="row white-g-box">';
 		 woo_in_cart(229) || woo_in_cart(230) || woo_in_cart(232) || woo_in_cart(233) ||
 	     woo_in_cart( 73241) || woo_in_cart( 73242) || woo_in_cart( 73243) || woo_in_cart( 73244) ||
 	     woo_in_cart( 73245) || woo_in_cart( 73246) || woo_in_cart( 73247) || woo_in_cart( 73248) ||
-	     woo_in_cart( 73249) || woo_in_cart( 73250) || woo_in_cart( 73252) || woo_in_cart( 73253) || woo_in_cart( 73078 ) || woo_in_cart( 73079 )) {
+	     woo_in_cart( 73249) || woo_in_cart( 73250) || woo_in_cart( 73252) || woo_in_cart( 73253) || woo_in_cart( 73078 ) || woo_in_cart( 73079 )
+		 || woo_in_cart( 267 ) || woo_in_cart( 270 ) || woo_in_cart( 269 ) || woo_in_cart( 271 )) {
     woocommerce_form_field( 'installment_fee', array(
         'type'  => 'checkbox',
         'label' => __(' White Glove Delivery, Removal & Set-Up'),
@@ -2068,8 +2069,10 @@ global $woocommerce_bundles;
 		 $cart_item['product_id'] == 246 || $cart_item['product_id'] == 247 || $cart_item['product_id'] == 248 || $cart_item['product_id'] == 234 ||
          $cart_item['product_id'] == 236 || $cart_item['product_id'] == 237 || $cart_item['product_id'] == 238 || $cart_item['product_id'] == 227 ||
 		 $cart_item['product_id'] == 229 || $cart_item['product_id'] == 230 || $cart_item['product_id'] == 232 || $cart_item['product_id'] == 233 ||
-		 $cart_item['product_id'] == 73241 || $cart_item['product_id'] == 73242|| $cart_item['product_id'] == 73243 || $cart_item['product_id'] == 73244 ||        $cart_item['product_id'] == 73245 || $cart_item['product_id'] == 73246|| $cart_item['product_id'] == 73247 || $cart_item['product_id'] == 73248
-|| $cart_item['product_id'] == 73249 || $cart_item['product_id'] == 73250|| $cart_item['product_id'] == 73252 || $cart_item['product_id'] == 73253 || $cart_item['product_id'] == 73079  || $cart_item['product_id'] == 73078 )
+		 $cart_item['product_id'] == 73241 || $cart_item['product_id'] == 73242|| $cart_item['product_id'] == 73243 || $cart_item['product_id'] == 73244 ||
+		  $cart_item['product_id'] == 73245 || $cart_item['product_id'] == 73246|| $cart_item['product_id'] == 73247 || $cart_item['product_id'] == 73248
+|| $cart_item['product_id'] == 73249 || $cart_item['product_id'] == 73250|| $cart_item['product_id'] == 73252 || $cart_item['product_id'] == 73253 || $cart_item['product_id'] == 73079  || $cart_item['product_id'] == 73078
+|| $cart_item['product_id'] == 269 || $cart_item['product_id'] == 270 || $cart_item['product_id'] == 271 || $cart_item['product_id'] == 267 )
       {
           $hasmat = TRUE ;
           $qty = $qty + $cart_item['quantity'];
