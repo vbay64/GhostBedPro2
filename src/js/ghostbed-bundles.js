@@ -168,15 +168,6 @@ function affirmUpdate1() {
 
   $("#affirm-as-low-as-1").attr("data-amount", totalPrice1 + "00");
 
-  if (totalPrice1 <= '1000') {
-    $("#affirm-as-low-as-1").attr("data-promo-id", "promo_set_pq_1");
-  } else if (totalPrice1 <= '1500') {
-    $("#affirm-as-low-as-1").attr("data-promo-id", "promo_set_pq_2");
-  } else if (totalPrice1 <= '2450') {
-    $("#affirm-as-low-as-1").attr("data-promo-id", "promo_set_pq_3");
-  } else if (totalPrice1 > '2451') {
-    $("#affirm-as-low-as-1").attr("data-promo-id", "promo_set_pq_4");
-  }
   affirm.ui.refresh();
 }
 
@@ -355,18 +346,7 @@ $('#head_to_toe_bundle').on("click change", function() {
 });
 //# sourceURL=pen.js
 function affirmUpdate2() {
-
   $("#affirm-as-low-as-2").attr("data-amount", totalPrice2 + "00");
-
-  if (totalPrice2 <= '1000') {
-    $("#affirm-as-low-as-2").attr("data-promo-id", "promo_set_pq_1");
-  } else if (totalPrice2 <= '1500') {
-    $("#affirm-as-low-as-2").attr("data-promo-id", "promo_set_pq_2");
-  } else if (totalPrice2 <= '2450') {
-    $("#affirm-as-low-as-2").attr("data-promo-id", "promo_set_pq_3");
-  } else if (totalPrice2 > '2451') {
-    $("#affirm-as-low-as-2").attr("data-promo-id", "promo_set_pq_4");
-  }
   affirm.ui.refresh();
 }
 
@@ -476,15 +456,6 @@ $('#ghostbed_comfort_bundle').on("click change", function() {
 function affirmUpdate3() {
   $("#affirm-as-low-as-3").attr("data-amount", totalPrice3 + "00");
 
-  if (totalPrice3 <= '1000') {
-    $("#affirm-as-low-as-3").attr("data-promo-id", "promo_set_pq_1");
-  } else if (totalPrice3 <= '1500') {
-    $("#affirm-as-low-as-3").attr("data-promo-id", "promo_set_pq_2");
-  } else if (totalPrice3 <= '2450') {
-    $("#affirm-as-low-as-3").attr("data-promo-id", "promo_set_pq_3");
-  } else if (totalPrice3 > '2451') {
-    $("#affirm-as-low-as-3").attr("data-promo-id", "promo_set_pq_4");
-  }
   affirm.ui.refresh();
 }
 
@@ -711,14 +682,5 @@ function affirmUpdate4() {
 
   $("#affirm-as-low-as-4").attr("data-amount", totalPrice4 + "00");
 
-  if (totalPrice4 <= '1000') {
-    $("#affirm-as-low-as-4").attr("data-promo-id", "promo_set_pq_1");
-  } else if (totalPrice4 <= '1500') {
-    $("#affirm-as-low-as-4").attr("data-promo-id", "promo_set_pq_2");
-  } else if (totalPrice4 <= '2450') {
-    $("#affirm-as-low-as-4").attr("data-promo-id", "promo_set_pq_3");
-  } else if (totalPrice4 > '2451') {
-    $("#affirm-as-low-as-4").attr("data-promo-id", "promo_set_pq_4");
-  }
   affirm.ui.refresh();
 }
