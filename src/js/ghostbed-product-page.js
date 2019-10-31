@@ -477,7 +477,6 @@ $(document).ready(function(){
     //# sourceURL=pen.js
     function affirmUpdate (obj) {
     	$(".affirm-as-low-as").attr("data-amount", discountedPrice+"00");
-
       //refresh the UI
       affirm.ui.refresh();
     }
