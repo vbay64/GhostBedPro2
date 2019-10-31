@@ -99,21 +99,17 @@ Css from the page
   float: right;
 }
 
-.no-webp #white-check {
-  background-image: url("/dist/images/white-sheets-background.png");
+#white-check {
+  background-image: url("https://ghostbed.imgix.net/ghostbed/white-sheets-background.png?auto=compress%2C%20format");
 }
 
-.webp #white-check {
-  background-image: url("/dist/images/white-sheets-background.webp");
+
+
+#grey-check {
+  background-image: url("https://ghostbed.imgix.net/ghostbed/grey-sheets-background.png?auto=compress%2C%20format");
 }
 
-.no-webp #grey-check {
-  background-image: url("/dist/images/grey-sheets-background.png");
-}
 
-.webp #grey-check {
-  background-image: url("/dist/images/grey-sheets-background.webp");
-}
 
 #shop-button-section {
   padding: 0 2px;
@@ -1485,13 +1481,11 @@ label {
   width: 888px;
 }
 
-.no-webp .buffer {
-  background-image: url("/dist/images/ghostbed-asset-no-text.png");
+.buffer {
+  background-image: url("https://ghostbed.imgix.net/ghostbed/ghostbed-asset-no-text.png?auto=compress%2C%20format");
 }
 
-.webp .buffer {
-  background-image: url("/dist/images/ghostbed-asset-no-text.webp");
-}
+
 
 .buffer {
   background-repeat: no-repeat;
@@ -1656,13 +1650,11 @@ label {
   padding-top: 10px;
 }
 
-.no-webp #picture-frame {
-  background-image: url("/dist/images/another-asset.png");
+#picture-frame {
+  background-image: url("https://ghostbed.imgix.net/ghostbed/another-asset.png?auto=compress%2C%20format");
 }
 
-.webp #picture-frame {
-  background-image: url("/dist/images/another-asset.webp");
-}
+
 
 #picture-frame {
   width: 650px;
@@ -1675,7 +1667,7 @@ label {
 }
 
 #picture-frame-2 {
-  background-image: url(https://ghostbed.imgix.net/ghostbed/ZzhtKKqx-couple-on-bed-smaller-image.png?auto=compress%2Cformat&w=650);
+  background-image: url(https://ghostbed.imgix.net/ghostbed/ZzhtKKqx-couple-on-bed-smaller-image.png?auto=compress%2C%20format?auto=compress%2Cformat&w=650);
 }
 
 
@@ -5441,13 +5433,11 @@ label.vhbutton {
   padding-top: 0;
 }
 
-.no-webp .popup > div {
-  background: url("/dist/images/Twin.png");
+.popup > div {
+  background: url("https://ghostbed.imgix.net/ghostbed/Twin.png?auto=compress%2C%20format");
 }
 
-.webp .popup > div {
-  background: url("/dist/images/Twin.png");
-}
+
 
 .popup > div {
   transform: translate(-50%, -50%);

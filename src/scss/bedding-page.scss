@@ -18,7 +18,7 @@
       letter-spacing: -0.03em;
   }
   .top-header {
-  	background-image: url(/dist/images/bedding_hub_hero.jpg) !important;
+  	background-image: url(https://ghostbed.imgix.net/ghostbed/bedding_hub_hero.jpg) !important;
   	background-size:cover;
       height: 385px;
       background-position: 10% 61%;
@@ -142,15 +142,15 @@
   }
   /* pillow */
   .review-row:first-of-type {
-  	background-image: url(/dist/images/bedding-hub-pillow-review.jpg);
+  	background-image: url(https://ghostbed.imgix.net/ghostbed/bedding-hub-pillow-review.jpg);
   }
   /* sheets */
   .review-row:nth-of-type(2) {
-  	background-image: url(/dist/images/bedding-hub-sheets-review.jpg);
+  	background-image: url(https://ghostbed.imgix.net/ghostbed/bedding-hub-sheets-review.jpg);
   }
   /* protector */
   .review-row:nth-of-type(3) {
-  	background-image: url(/dist/images/bedding-hub-protector-review.jpg);
+  	background-image: url(https://ghostbed.imgix.net/ghostbed/bedding-hub-protector-review.jpg);
   }
   .review-row {
       position: relative;

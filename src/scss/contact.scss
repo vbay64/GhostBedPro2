@@ -31,15 +31,9 @@ a.gb_main_bc_info_btn:hover {
 }
 /*Colors end*/
 
-.webp #gb_main_header_contact {
-  background: url("/dist/images/Video-gallery-background.webp");
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center;
-}
 
-.no-webp #gb_main_header_contact {
-  background: url("/dist/images/Video-gallery-background.jpg");
+#gb_main_header_contact {
+  background: url("https://ghostbed.imgix.net/ghostbed/Video-gallery-background.jpg");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;

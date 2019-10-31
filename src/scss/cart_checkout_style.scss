@@ -738,12 +738,12 @@ p.checkoutStatus {
 }
 
 .woocommerce #checkout_paypal_message #paypal_box_button img {
-  content: url("/dist/images/paypal-button.png");
+  content: url("https://ghostbed.imgix.net/ghostbed/paypal-button.png");
   width: 250px !important;
 }
 
 #pay_with_amazon img {
-  content: url("/dist/images/amazong-button.png");
+  content: url("https://ghostbed.imgix.net/ghostbed/amazong-button.png");
   border-radius: 5px;
   width: 250px !important;
   max-height: none !important;

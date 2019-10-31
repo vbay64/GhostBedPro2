@@ -79,15 +79,9 @@ h2#dLabel {
 
 #gb_vl_main_header .col-md-6.col-md-pull-6 {
   text-align: left; }
-.no-webp #gb_vl_main_header{
-  background-image:: url(/dist/images/Video-gallery-background.jpg);
 
-}
-.webp #gb_vl_main_header {
-  background-image: url(/dist/images/Video-gallery-background.webp);
-
-}
 #gb_vl_main_header {
+  background-image:: url(https://ghostbed.imgix.net/ghostbed/Video-gallery-background.jpg?auto=compress%2C%20format);
   text-align: left;
   padding: 30px 0;
   background-repeat: no-repeat;
