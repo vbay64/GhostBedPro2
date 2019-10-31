@@ -71,7 +71,7 @@ get_header();
 	">
 
 		            <div class="col-md-6 col-12 sprite-comp sprite-classic" style="
-	    background-image: url(https://ghostbed.imgix.net/ghostbed/GhostBed8-2.jpg?fm=pjpg&amp;ixlib=php-1.2.1)!important;
+	    background-image: url(https://ghostbed.imgix.net/ghostbed/GhostBed8-2.jpg?auto=compress%2C%20format)!important;
 	">
 		                <div>
 		                    <h3>Discover The GhostBed</h3>
@@ -81,7 +81,7 @@ get_header();
 		            </div>
 
 		            <div class="col-md-6 col-12 sprite-comp sprite-luxe" style="
-	    background-image: url(https://ghostbed.imgix.net/ghostbed/GhostBedLuxeMain-2.jpg?fm=pjpg&amp;ixlib=php-1.2.1) !important;
+	    background-image: url(https://ghostbed.imgix.net/ghostbed/GhostBedLuxeMain-2.jpg?auto=compress%2C%20format) !important;
 	">
 		                <div>
 		                    <h3>Discover GhostBed Luxe</h3>
@@ -95,7 +95,7 @@ get_header();
 	">
 
 		            <div class="col-md-6 col-12 sprite-comp sprite-classic" style="
-	    background-image: url(https://ghostbed.imgix.net/ghostbed/main-flex-image-4.jpg?fm=pjpg&ixlib=php-1.2.1)!important;
+	    background-image: url(https://ghostbed.imgix.net/ghostbed/main-flex-image-4.jpg?auto=compress%2C%20format)!important;
 	">
 		                <div>
 		                    <h3>Discover The GhostBed Flex</h3>
@@ -105,7 +105,7 @@ get_header();
 		            </div>
 
 		            <div class="col-md-6 col-12 sprite-comp sprite-luxe" style="
-	    background-image: url(https://ghostbed.imgix.net/ghostbed/rDjQDmp1-top-image.jpg?fm=pjpg&ixlib=php-1.2.1) !important;
+	    background-image: url(https://ghostbed.imgix.net/ghostbed/rDjQDmp1-top-image.jpg?auto=compress%2C%20format) !important;
 	">
 		                <div>
 		                    <h3>Discover GhostBed 3D Matrix</h3>
