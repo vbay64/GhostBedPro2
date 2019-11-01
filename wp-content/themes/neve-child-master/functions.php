@@ -1912,7 +1912,11 @@ End for above
 /************************************************************************************************
 White Glove for product
 added at 11:00 AM on 10/23/2019 by Jean
-Modify:
+Modify: 11/1/2019 at 9:15am
+Changes: I change the code to check if the items are in cart.
+instead of using id's it uses category it a lot easier to manage versus remembering or
+seeing if you miss a id
+Check category before making changes to the code. 1: item is in or in the right category *****
 ************************************************************************************************/
 
 function woo_in_cart($product_id) {
