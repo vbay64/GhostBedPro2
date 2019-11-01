@@ -1933,23 +1933,17 @@ function woo_in_cart($product_id) {
 // Add a custom checkbox fields after billing fields
 add_action( 'woocommerce_review_order_before_payment', 'add_custom_checkout_checkbox', 20 );
 function add_custom_checkout_checkbox(){
+$categories = array('mattress', 'foundation', 'adjustable');
+$found = false; // Initializing
+foreach ( WC()->cart->get_cart() as $cart_item ) {
+			 // If product categories is found
+			 if ( has_term( $categories, 'product_cat', $cart_item['product_id'] ) ) {
+					 $found = true; // Set to true
+			 }
+	 }
 echo '<div class="row white-g-box">';
     // Add a custom checkbox field
-    if(woo_in_cart(90) || woo_in_cart(93) || woo_in_cart(118) || woo_in_cart(146) ||
-         woo_in_cart(132) || woo_in_cart(104) || woo_in_cart(168) || woo_in_cart(170) ||
-         woo_in_cart(171) || woo_in_cart(172) || woo_in_cart(173) || woo_in_cart(174) ||
-         woo_in_cart(220) || woo_in_cart(222) || woo_in_cart(223) || woo_in_cart(224) ||
-         woo_in_cart(225) || woo_in_cart(226) || woo_in_cart(175) || woo_in_cart(177) ||
-		 woo_in_cart(249) || woo_in_cart(251) || woo_in_cart(253) || woo_in_cart(254) ||
-		 woo_in_cart(255) || woo_in_cart(257) || woo_in_cart(258) || woo_in_cart(259) ||
-         woo_in_cart(241) || woo_in_cart(242) || woo_in_cart(243) || woo_in_cart(244) ||
-		 woo_in_cart(246) || woo_in_cart(247) || woo_in_cart(248) || woo_in_cart(234) ||
-         woo_in_cart(236) || woo_in_cart(237) || woo_in_cart(238) || woo_in_cart(227) ||
-		 woo_in_cart(229) || woo_in_cart(230) || woo_in_cart(232) || woo_in_cart(233) ||
-	     woo_in_cart( 73241) || woo_in_cart( 73242) || woo_in_cart( 73243) || woo_in_cart( 73244) ||
-	     woo_in_cart( 73245) || woo_in_cart( 73246) || woo_in_cart( 73247) || woo_in_cart( 73248) ||
-	     woo_in_cart( 73249) || woo_in_cart( 73250) || woo_in_cart( 73252) || woo_in_cart( 73253) || woo_in_cart( 73078 ) || woo_in_cart( 73079 )
-		 || woo_in_cart( 267 ) || woo_in_cart( 270 ) || woo_in_cart( 269 ) || woo_in_cart( 271 )) {
+    if($found) {
     woocommerce_form_field( 'installment_fee', array(
         'type'  => 'checkbox',
         'label' => __(' White Glove Delivery, Removal & Set-Up'),
