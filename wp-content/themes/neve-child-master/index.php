@@ -43,7 +43,7 @@ get_header();
 		                </div>
 		            </div>
 		        </div>
-		            <img src="https://ghostbed.imgix.net/ghostbed/Awards2019.png?auto=compress%2Cformat&w=?auto=compress%2Cformat&w=200">
+		            <img src="https://ghostbed.imgix.net/ghostbed/Awards2019.png?auto=compress%2Cformat&w=200">
 		    </div>
 
 		    <style>
@@ -71,7 +71,7 @@ get_header();
 	">
 
 		            <div class="col-md-6 col-12 sprite-comp sprite-classic" style="
-	    background-image: url(https://ghostbed.imgix.net/ghostbed/GhostBed8-2.jpg?auto=compress%2C%20format)!important;
+	    background-image: url(https://ghostbed.imgix.net/ghostbed/GhostBed8-2.jpg?auto=compress%2C%20format&h=600)!important;
 	">
 		                <div>
 		                    <h3>Discover The GhostBed</h3>
@@ -81,7 +81,7 @@ get_header();
 		            </div>
 
 		            <div class="col-md-6 col-12 sprite-comp sprite-luxe" style="
-	    background-image: url(https://ghostbed.imgix.net/ghostbed/GhostBedLuxeMain-2.jpg?auto=compress%2C%20format) !important;
+	    background-image: url(https://ghostbed.imgix.net/ghostbed/GhostBedLuxeMain-2.jpg?auto=compress%2C%20format&h=600) !important;
 	">
 		                <div>
 		                    <h3>Discover GhostBed Luxe</h3>
@@ -95,7 +95,7 @@ get_header();
 	">
 
 		            <div class="col-md-6 col-12 sprite-comp sprite-classic" style="
-	    background-image: url(https://ghostbed.imgix.net/ghostbed/main-flex-image-4.jpg?auto=compress%2C%20format)!important;
+	    background-image: url(https://ghostbed.imgix.net/ghostbed/main-flex-image-4.jpg?auto=compress%2C%20format&h=600)!important;
 	">
 		                <div>
 		                    <h3>Discover The GhostBed Flex</h3>
@@ -105,7 +105,7 @@ get_header();
 		            </div>
 
 		            <div class="col-md-6 col-12 sprite-comp sprite-luxe" style="
-	    background-image: url(https://ghostbed.imgix.net/ghostbed/rDjQDmp1-top-image.jpg?auto=compress%2C%20format) !important;
+	    background-image: url(https://ghostbed.imgix.net/ghostbed/rDjQDmp1-top-image.jpg?auto=compress%2C%20format&h=600) !important;
 	">
 		                <div>
 		                    <h3>Discover GhostBed 3D Matrix</h3>
@@ -227,13 +227,13 @@ get_header();
 						<div class="col-md-4 col-sm-4"><a data-fancybox="gallery" href="https://vimeo.com/339146291">
 
 
-									<img src="https://ghostbed.imgix.net/ghostbed/Mc-Jouney-2.png?auto=compress%2Cformat&w=?auto=compress%2Cformat&w=300">
+									<img src="https://ghostbed.imgix.net/ghostbed/Mc-Jouney-2.png?auto=compress%2Cformat&w=300">
 
 							</a><p class="cap-tion-mc">Marc Werner's Journey to Starting GhostBed</p></div>
 						<div class="col-md-4 col-sm-4"><a data-fancybox="gallery" href="https://vimeo.com/339148047">
 
 
-									<img src="https://ghostbed.imgix.net/ghostbed/Mc-Jouney-3.png?auto=compress%2Cformat&w=?auto=compress%2Cformat&w=300">
+									<img src="https://ghostbed.imgix.net/ghostbed/Mc-Jouney-3.png?auto=compress%2Cformat&w=300">
 
 							</a><p class="cap-tion-mc"> Why is GhostBed Different than the Competition</p></div>
 						<div class="col-md-4 col-sm-4"><a data-fancybox="gallery" href="https://vimeo.com/339147278">
@@ -249,7 +249,7 @@ get_header();
 			</div>
 		<style>
 			#marc-journey{
-				background-image: url(https://ghostbed.imgix.net/ghostbed/Marc-journey-bg-l.jpg?auto=compress%2Cformat&w=?auto=compress%2Cformat&w=1200);
+				background-image: url(https://ghostbed.imgix.net/ghostbed/Marc-journey-bg-l.jpg?auto=compress%2Cformat&w=1200);
 		    background-repeat: no-repeat;
 		    background-size: cover;
 		    background-position: center;
@@ -301,13 +301,13 @@ get_header();
 		                        href="https://www.youtube.com/embed/sK-bEK_hk64">
 
 
-		                            <img src="https://ghostbed.imgix.net/ghostbed/playbutton.png?auto=compress%2Cformat&w=60">
+		                            <img src="https://ghostbed.imgix.net/ghostbed/playbutton.png?auto=compress%2Cformat&w=59">
 
 		                    </a>
 		                    <div>
 
 
-		                            <img src="https://ghostbed.imgix.net/ghostbed/the_sleep_judge_icon.png?auto=compress%2Cformat&w=70">
+		                            <img src="https://ghostbed.imgix.net/ghostbed/the_sleep_judge_icon.png?auto=compress%2Cformat&w=69">
 
 		                        <p>GhostBed made it their goal to provide a quality mattress at a reasonable cost, and I think
 		                            they did a good job in succeeding in that goal.</p>
@@ -327,12 +327,12 @@ get_header();
 		                    <a data-fancybox="gallery" class="reviewpreview1"
 		                        href="https://www.youtube.com/embed/05bL2zC7Dzs">
 
-		                            <img src="https://ghostbed.imgix.net/ghostbed/playbutton.png?auto=compress%2Cformat&w=60">
+		                            <img src="https://ghostbed.imgix.net/ghostbed/playbutton.png?auto=compress%2Cformat&w=59">
 
 		                    </a>
 		                    <div>
 
-		                          		                            <img src="https://ghostbed.imgix.net/ghostbed/reviewlogo3.png?auto=compress%2Cformat&w=70">
+		                          		                            <img src="https://ghostbed.imgix.net/ghostbed/reviewlogo3.png?auto=compress%2Cformat&w=69">
 
 		                        <p>The GhostBed mattress has proved to be quite impressive. By offering a level of firmness that
 		                            softens up during sleep, the... GhostBed is able to meet the needs of a large number of
@@ -352,13 +352,13 @@ get_header();
 		                        href="https://www.youtube.com/embed/QRxLtZZUelw">
 
 
-		                            <img src="https://ghostbed.imgix.net/ghostbed/playbutton.png?auto=compress%2Cformat&w=60">
+		                            <img src="https://ghostbed.imgix.net/ghostbed/playbutton.png?auto=compress%2Cformat&w=59">
 
 		                    </a>
 		                    <div>
 
 
-		                            <img src="https://ghostbed.imgix.net/ghostbed/reviewlogo1.png?auto=compress%2Cformat&w=70">
+		                            <img src="https://ghostbed.imgix.net/ghostbed/reviewlogo1.png?auto=compress%2Cformat&w=69">
 
 		                        <p>Bottom line, if you are a hot sleeper the GhostBed Luxe is one of the best options
 		                            available. </p>
@@ -426,7 +426,7 @@ get_header();
 		                            <div>
 
 
-		                                    <img  src="https://ghostbed.imgix.net/ghostbed/igpic1.png?auto=compress%2Cformat&w=60">
+		                                    <img  src="https://ghostbed.imgix.net/ghostbed/igpic1.png?auto=compress%2Cformat&w=58">
 
 		                                <p>Justin Thomas Servais<br><b>@justinservais</b></p>
 		                            </div>
@@ -450,7 +450,7 @@ get_header();
 		                            <div>
 
 
-		                                    <img src="https://ghostbed.imgix.net/ghostbed/igpic2.png?auto=compress%2Cformat&w=60">
+		                                    <img src="https://ghostbed.imgix.net/ghostbed/igpic2.png?auto=compress%2Cformat&w=58">
 
 		                                <p>Paris Chanel<br><b>@therebirthofparisc</b></p>
 		                            </div>
@@ -471,7 +471,7 @@ get_header();
 		                            <div>
 
 
-		                                    <img src="https://ghostbed.imgix.net/ghostbed/igpic3.png?auto=compress%2Cformat&w=60">
+		                                    <img src="https://ghostbed.imgix.net/ghostbed/igpic3.png?auto=compress%2Cformat&w=58">
 
 		                                <p>Lauren<br><b>@theentirelp</b></p>
 		                            </div>
@@ -492,7 +492,7 @@ get_header();
 		                            <div>
 
 
-		                                    <img src="https://ghostbed.imgix.net/ghostbed/igpic4.png?auto=compress%2Cformat&w=60">
+		                                    <img src="https://ghostbed.imgix.net/ghostbed/igpic4.png?auto=compress%2Cformat&w=58">
 
 		                                <p>Danielle Vasquez<br><b>@donellax3</b></p>
 		                            </div>
@@ -514,7 +514,7 @@ get_header();
 		                            <div>
 
 
-		                                    <img src="https://ghostbed.imgix.net/ghostbed/igpic5.png?auto=compress%2Cformat&w=60">
+		                                    <img src="https://ghostbed.imgix.net/ghostbed/igpic5.png?auto=compress%2Cformat&w=58">
 
 		                                <p>Dave<br><b>@bernese_mountain_dave</b></p>
 		                            </div>
@@ -536,7 +536,7 @@ get_header();
 		                            <div>
 
 
-		                                    <img src="https://ghostbed.imgix.net/ghostbed/igpic6.png?auto=compress%2Cformat&w=60">
+		                                    <img src="https://ghostbed.imgix.net/ghostbed/igpic6.png?auto=compress%2Cformat&w=58">
 
 		                                <p>Rico Acosta<br><b>@realricoacosta</b></p>
 		                            </div>
@@ -559,7 +559,7 @@ get_header();
 		                <figure>
 
 
-		                        <img style="border-radius: 17px;" src="https://ghostbed.imgix.net/ghostbed/gb_team_update-768x350.jpg?auto=compress%2Cformat&w=700">
+		                        <img style="border-radius: 17px;" src="https://ghostbed.imgix.net/ghostbed/gb_team_update-768x350.jpg?auto=compress%2Cformat&w=720">
 
 		                    <figcaption style="color:#333;font-size:22px;padding-top:10px;" class="figure-caption">GhostBed Team
 		                    </figcaption>
@@ -864,43 +864,43 @@ get_header();
 
 		                <img data-toggle="tooltip" data-placement="top" data-container="body" title="Amazon PaymentsYou can easily pay with Amazon Payments when placing an order on our website.
 		We offer the ability for Amazon Users to pay at checkout with their Amazon Account Information."
-		                    src="https://ghostbed.imgix.net/ghostbed/1-2.png?auto=compress%2Cformat&w=100">
+		                    src="https://ghostbed.imgix.net/ghostbed/1-2.png?auto=compress%2Cformat&w=90">
 
 
 
 		                <img data-toggle="tooltip" data-placement="top" data-container="body"
 		                    title="You can easily pay with Paypal at checkout when placing an order on our website. At checkout, select “Paypal” as the payment method, which will then redirect you to PayPal to make payment. You can pay with your credit card if you don’t have a Paypal account."
-		                    src="https://ghostbed.imgix.net/ghostbed/1-36.png?auto=compress%2Cformat&w=100">
+		                    src="https://ghostbed.imgix.net/ghostbed/1-36.png?auto=compress%2Cformat&w=90">
 
 
 
 		                <img style="background: white;padding: 17px 17px !important;width: 75px;border-radius: 3px;"
 		                    data-toggle="tooltip" data-placement="top" data-container="body"
 		                    title="You can easily pay with Apple Pay at checkout when placing an order on our website. Apple Pay offers an easy, secure, and private way to pay on iPhone, iPad, Apple Watch, and Mac."
-		                    src="https://ghostbed.imgix.net/ghostbed/applepaylogo.png?auto=compress%2Cformat&w=100">
+		                    src="https://ghostbed.imgix.net/ghostbed/applepaylogo.png?auto=compress%2Cformat&w=56">
 
 
 
 		                <img style="background: white;padding:9px 0 !important;width: 75px;border-radius: 3px;"
 		                    data-toggle="tooltip" data-placement="top" data-container="body"
 		                    title="You can easily pay with Google/Chrome Pay at checkout when placing an order on our website."
-		                    src="https://ghostbed.imgix.net/ghostbed/googlepaylogo.png?auto=compress%2Cformat&w=100">
+		                    src="https://ghostbed.imgix.net/ghostbed/googlepaylogo.png?auto=compress%2Cformat&w=90">
 
 
 
-		                <img src="https://ghostbed.imgix.net/ghostbed/1-50.png?auto=compress%2Cformat&w=100">
+		                <img src="https://ghostbed.imgix.net/ghostbed/1-50.png?auto=compress%2Cformat&w=90">
 
 
 
-		                <img src="https://ghostbed.imgix.net/ghostbed/1-30.png?auto=compress%2Cformat&w=100">
+		                <img src="https://ghostbed.imgix.net/ghostbed/1-30.png?auto=compress%2Cformat&w=90">
 
 
 
-		                <img src="https://ghostbed.imgix.net/ghostbed/1-4.png?auto=compress%2Cformat&w=100">
+		                <img src="https://ghostbed.imgix.net/ghostbed/1-4.png?auto=compress%2Cformat&w=90">
 
 
 
-		                <img src="https://ghostbed.imgix.net/ghostbed/1-19.png?auto=compress%2Cformat&w=100">
+		                <img src="https://ghostbed.imgix.net/ghostbed/1-19.png?auto=compress%2Cformat&w=90">
 
 		        </div>
 		    </div>
