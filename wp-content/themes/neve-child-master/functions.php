@@ -1691,7 +1691,7 @@ function getBilling ($order) {
 		 * Add custom fee to cart automatically
 		 * Based on the state, apply the appropriate recycling state fee
 		 *
-		 *
+		 * Modif at 10:59pm - 11/1/2019 added the check by category if you want to add old code back read comment posted next to categories, foreach and if statement
 		 */
 		function woo_add_cart_fee($order_id) {
 			global $woocommerce;
@@ -1705,8 +1705,10 @@ function getBilling ($order) {
 			//
 			$hasmat = FALSE ;
 			$qty = 0 ;
+			$categories = array('mattress', 'foundation', 'adjustable');// Added a array for products -- comment me out to bring back old code
 			$chosen_payment_method = WC()->session->get('chosen_payment_method');
-			foreach( $woocommerce->cart->get_cart() as $cart_item )
+			// uncomment out foreach
+			/*foreach( $woocommerce->cart->get_cart() as $cart_item )
 			{
     			//$product_id = $cart_item['product_id'];
 				if($cart_item['product_id'] == 90 || $cart_item['product_id'] == 83 || $cart_item['product_id'] == 118 || $cart_item['product_id'] == 146 ||
@@ -1722,13 +1724,21 @@ function getBilling ($order) {
 					$qty = $qty + $cart_item['quantity'];
 					//break;
 				}
-			}
-
+			}*/
+			// Loop through cart items -- comment out the foreach
+		    foreach ( WC()->cart->get_cart() as $cart_item ) {
+		        // If product categories is found
+		        if ( has_term( $categories, 'product_cat', $cart_item['product_id'] ) ) {
+		            $hasmat = true; // Set to true
+					          $qty = $qty + $cart_item['quantity'];
+		            //break; // Stop the loop
+		        }
+		    }
 			$state = $woocommerce->customer->get_shipping_state();
 
 			$html = htmlspecialchars('?');
-
-			if ($hasmat == TRUE && $qty > 0 && $chosen_payment_method!='zibby')
+			// add this back to the if statement -- $hasmat == TRUE
+			if ($hasmat && $qty > 0 && $chosen_payment_method!='zibby')
 			{
 				if ($state == 'CA') {
 					$woocommerce->cart->add_fee( __($state . ' Recycle Fee', 'woocommerce'), ($qty)*10.50 );
