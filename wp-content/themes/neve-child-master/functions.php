@@ -264,107 +264,107 @@ function get_coupon_value ( $id ){
 	switch ($id) {
 			//twin
 		case "90":
-			$coupon = new WC_Coupon( 'LABORCLSAVE' );
+			$coupon = new WC_Coupon( 'BFRIDAYCLSAVE' );
 			return $coupon->get_amount();
 
 			//twin xl
 		case "83":
-			$coupon = new WC_Coupon( 'LABORCLSAVE' );
+			$coupon = new WC_Coupon( 'BFRIDAYCLSAVE' );
 			return $coupon->get_amount();
 
 			//full
 		case "118":
-			$coupon = new WC_Coupon( 'LABORCLSAVE' );
+			$coupon = new WC_Coupon( 'BFRIDAYCLSAVE' );
 			return $coupon->get_amount();
 
 			//queen
 		case "146":
-			$coupon = new WC_Coupon( 'LABORCLSALE' );
+			$coupon = new WC_Coupon( 'BFRIDAYCLSALE' );
 			return $coupon->get_amount();
 
 			//king
 		case "132":
-			$coupon = new WC_Coupon( 'LABORCLSALE' );
+			$coupon = new WC_Coupon( 'BFRIDAYCLSALE' );
 			return $coupon->get_amount();
 
 			//california king
 		case "104":
-			$coupon = new WC_Coupon( 'LABORCLSALE' );
+			$coupon = new WC_Coupon( 'BFRIDAYCLSALE' );
 			return $coupon->get_amount();
 
 			//split king
 		case "2x83":
-			$coupon = new WC_Coupon( 'LABORCLSPLIT' );
+			$coupon = new WC_Coupon( 'BFRIDAYCLSPLIT' );
 			return $coupon->get_amount();
 
 			//twin LUXE
 		case "168":
-			$coupon = new WC_Coupon( 'LABORLXSAVE' );
+			$coupon = new WC_Coupon( 'BFRIDAYLXSAVE' );
 			return $coupon->get_amount();
 
 			//twin xl LUXE
 		case "170":
-			$coupon = new WC_Coupon( 'LABORLXSAVE' );
+			$coupon = new WC_Coupon( 'BFRIDAYLXSAVE' );
 			return $coupon->get_amount();
 
 			//full LUXE
 		case "171":
-			$coupon = new WC_Coupon( 'LABORLXSAVE' );
+			$coupon = new WC_Coupon( 'BFRIDAYLXSAVE' );
 			return $coupon->get_amount();
 
 			//queen LUXE
 		case "172":
-			$coupon = new WC_Coupon( 'LABORLXSALE' );
+			$coupon = new WC_Coupon( 'BFRIDAYLXSALE' );
 			return $coupon->get_amount();
 
 			//king LUXE
 		case "173":
-			$coupon = new WC_Coupon( 'LABORLXSALE' );
+			$coupon = new WC_Coupon( 'BFRIDAYLXSALE' );
 			return $coupon->get_amount();
 
 			//california king LUXE
 		case "174":
-			$coupon = new WC_Coupon( 'LABORLXSALE' );
+			$coupon = new WC_Coupon( 'BFRIDAYLXSALE' );
 			return $coupon->get_amount();
 
 			//split king LUXE
 		case "2x170":
-			$coupon = new WC_Coupon( 'LABORLXSPLIT' );
+			$coupon = new WC_Coupon( 'BFRIDAYLXSPLIT' );
 			return $coupon->get_amount();
 
 			//twin FLEX
 		case "220":
-			$coupon = new WC_Coupon( 'LABORFXSAVE' );
+			$coupon = new WC_Coupon( 'BFRIDAYFXSAVE' );
 			return $coupon->get_amount();
 
 			//twin xl FLEX
 		case "222":
-			$coupon = new WC_Coupon( 'LABORFXSAVE' );
+			$coupon = new WC_Coupon( 'BFRIDAYFXSAVE' );
 			return $coupon->get_amount();
 
 			//full FLEX
 		case "223":
-			$coupon = new WC_Coupon( 'LABORFXSAVE' );
+			$coupon = new WC_Coupon( 'BFRIDAYFXSAVE' );
 			return $coupon->get_amount();
 
 			//queen FLEX
 		case "224":
-			$coupon = new WC_Coupon( 'LABORFXSALE' );
+			$coupon = new WC_Coupon( 'BFRIDAYFXSALE' );
 			return $coupon->get_amount();
 
 			//king FLEX
 		case "225":
-			$coupon = new WC_Coupon( 'LABORFXSALE' );
+			$coupon = new WC_Coupon( 'BFRIDAYFXSALE' );
 			return $coupon->get_amount();
 
 			//california king FLEX
 		case "226":
-			$coupon = new WC_Coupon( 'LABORFXSALE' );
+			$coupon = new WC_Coupon( 'BFRIDAYFXSALE' );
 			return $coupon->get_amount();
 
 			//split king FLEX
 		case "2x222":
-			$coupon = new WC_Coupon( 'LABORFXSPLIT' );
+			$coupon = new WC_Coupon( 'BFRIDAYFXSPLIT' );
 			return $coupon->get_amount();
 
 			//twin MATRIX
@@ -412,87 +412,87 @@ function get_coupon_code ( $id ){
 	switch ($id) {
 			//twin
 		case "90":
-			return 'LABORCLSAVE' ;
+			return 'BFRIDAYCLSAVE' ;
 
 			//twin xl
 		case "83":
-			return 'LABORCLSAVE' ;
+			return 'BFRIDAYCLSAVE' ;
 
 			//full
 		case "118":
-			return 'LABORCLSAVE' ;
+			return 'BFRIDAYCLSAVE' ;
 
 			//queen
 		case "146":
-			return 'LABORCLSALE';
+			return 'BFRIDAYCLSALE';
 
 			//king
 		case "132":
-			return 'LABORCLSALE';
+			return 'BFRIDAYCLSALE';
 
 			//california king
 		case "104":
-			return 'LABORCLSALE';
+			return 'BFRIDAYCLSALE';
 
 			//split king
 		case "2x83":
-			return 'LABORCLSPLIT';
+			return 'BFRIDAYCLSPLIT';
 
 			//twin LUXE
 		case "168":
-			return 'LABORLXSAVE';
+			return 'BFRIDAYLXSAVE';
 
 			//twin xl LUXE
 		case "170":
-			return 'LABORLXSAVE';
+			return 'BFRIDAYLXSAVE';
 
 			//full LUXE
 		case "171":
-			return 'LABORLXSAVE';
+			return 'BFRIDAYLXSAVE';
 
 			//queen LUXE
 		case "172":
-			return 'LABORLXSALE';
+			return 'BFRIDAYLXSALE';
 
 			//king LUXE
 		case "173":
-			return 'LABORLXSALE';
+			return 'BFRIDAYLXSALE';
 
 			//california king LUXE
 		case "174":
-			return 'LABORLXSALE';
+			return 'BFRIDAYLXSALE';
 
 			//split king LUXE
 		case "2x170":
-			return 'LABORLXSPLIT';
+			return 'BFRIDAYLXSPLIT';
 
 			//twin FLEX
 		case "220":
-			return 'LABORFXSAVE';
+			return 'BFRIDAYFXSAVE';
 
 			//twin xl FLEX
 		case "222":
-			return 'LABORFXSAVE';
+			return 'BFRIDAYFXSAVE';
 
 			//full FLEX
 		case "223":
-			return 'LABORFXSAVE';
+			return 'BFRIDAYFXSAVE';
 
 			//queen FLEX
 		case "224":
-			return 'LABORFXSALE';
+			return 'BFRIDAYFXSALE';
 
 			//king FLEX
 		case "225":
-			return 'LABORFXSALE';
+			return 'BFRIDAYFXSALE';
 
 			//california king FLEX
 		case "226":
-			return 'LABORFXSALE';
+			return 'BFRIDAYFXSALE';
 
 			//split king FLEX
 		case "2x222":
-			return 'LABORFXSPLIT';
+			return 'BFRIDAYFXSPLIT';
 
 			//twin MATRIX
 		case "266":
@@ -567,7 +567,7 @@ function get_free_item_type ( $code ){
 
 function get_sale_name (){
 	//edit this every time we change the sale, this gets passed to the master file when updating the promo title line on the product pages
-	return json_encode('HALLOWEEN SALE!');
+	return json_encode('BLACK FRIDAY SALE!');
 }
 
 //get the numerical amount of the free products that are offered with the given coupon
