@@ -178,11 +178,11 @@ ire('identify', {customerId: '', customerEmail: '<?php echo esc_html( $order->bi
 		        </button>
 		      </div>
 		      <div class="modal-body">
-		        <img id="desktop-pop" src="/src/images/Halloween-2019-POPOVER_1a.jpg">
-				    <img id="mobile-pop" src="/src/images/Halloween-2019-POPOVER_1a.jpg">
+		        <img id="desktop-pop" src="https://ghostbed.imgix.net/ghostbed/BlackFridayPopoverMattressv2.jpg">
+				    <img id="mobile-pop" src="https://ghostbed.imgix.net/ghostbed/BlackFridayPopoverMattressv2.jpg">
 		      </div>
 		      <div class="modal-footer">
-		        <a href="/mattress/the-ghostbed/" title="Shop and Save up to $200 Off + Up to 2 Free Pillows"><button type="button" class="popovercta btn btn-primary">Shop Now</button></a>
+		        <a href="/mattress/the-ghostbed/" title="Shop and Save up to $540 Off + Up to 4 Free Pillows"><button type="button" class="popovercta btn btn-primary">Shop Now</button></a>
 		      </div>
 		    </div>
 		  </div>
