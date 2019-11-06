@@ -575,8 +575,8 @@ function get_coupon_free_item_amount ( $code ){
 	$free_product_ids = WJECF_API()->get_coupon_free_product_ids( $code ) ;
 
 	$c = new WC_Coupon($code);
-	if ( WJECF_Wrap( $c )->get_meta( '_wjecf_double_free_products' ) === 'yes' ){return 2;}
-
+	if ( WJECF_Wrap( $c )->get_meta( '_wjecf_double_free_products' ) === 'yes' ){return 4;}
+  else { return 2; }
 	return count($free_product_ids);
 }
 
