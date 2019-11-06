@@ -302,7 +302,7 @@ if ( apply_filters( 'neve_filter_toggle_content_parts', true, 'footer' ) === tru
 }
 ?>
 
-<script src="https://www.ghostbed.com/src/js/rotate_banner.js"></script>
+<script src="/src/js/rotate_banner.js"></script>
 <script src="/dist/js/global_js.js"></script>
 <script type="text/javascript">
 var clicky_site_ids = clicky_site_ids || [];
