@@ -466,12 +466,6 @@ $(document).ready(function(){
 
 
 		    $("#sale-sign").html( m.getPromoMessage(sizeNumber, discount, m.getCouponFreeItemAmount(sizeNumber), m.getCouponFreeItemAmountValue(sizeNumber)) );
-
-		//testing only: show which coupon is being applied
-	//	console.log("product id is this: "+mattressID) ;
-	//	console.log("selected coupon test::::   "+coupon);
-	//	console.log("selected coupon discount test::::   "+discount);
-
     }
 
     //# sourceURL=pen.js
