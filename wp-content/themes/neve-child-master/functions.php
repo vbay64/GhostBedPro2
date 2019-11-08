@@ -369,37 +369,37 @@ function get_coupon_value ( $id ){
 
 			//twin MATRIX
 		case "266":
-			$coupon = new WC_Coupon( 'JULY4GBFSAVE' );
+			$coupon = new WC_Coupon( 'BFRIDAYMXSAVE' );
 			return $coupon->get_amount();
 
 			//twin xl MATRIX
 		case "267":
-			$coupon = new WC_Coupon( 'JULY4GBFSAVE' );
+			$coupon = new WC_Coupon( 'BFRIDAYMXSAVE' );
 			return $coupon->get_amount();
 
 			//full MATRIX
 		case "268":
-			$coupon = new WC_Coupon( 'JULY4GBFSAVE' );
+			$coupon = new WC_Coupon( 'BFRIDAYMXSAVE' );
 			return $coupon->get_amount();
 
 			//queen MATRIX
 		case "269":
-			$coupon = new WC_Coupon( 'JULY4GBFSALE' );
+			$coupon = new WC_Coupon( 'BFRIDAYMXSALE' );
 			return $coupon->get_amount();
 
 			//king MATRIX
 		case "270":
-			$coupon = new WC_Coupon( 'JULY4GBFSALE' );
+			$coupon = new WC_Coupon( 'BFRIDAYMXSALE' );
 			return $coupon->get_amount();
 
 			//california king MATRIX
 		case "271":
-			$coupon = new WC_Coupon( 'JULY4GBFSALE' );
+			$coupon = new WC_Coupon( 'BFRIDAYMXSALE' );
 			return $coupon->get_amount();
 
 			//split king MATRIX
 		case "2x267":
-			$coupon = new WC_Coupon( 'JULY4GBFSPLIT' );
+			$coupon = new WC_Coupon( 'BFRIDAYMXSPLIT' );
 			return $coupon->get_amount();
 
 		default:
@@ -496,31 +496,31 @@ function get_coupon_code ( $id ){
 
 			//twin MATRIX
 		case "266":
-			return 'JULY4GBFSAVE';
+			return 'BFRIDAYMXSAVE';
 
 			//twin xl MATRIX
 		case "267":
-			return 'JULY4GBFSAVE';
+			return 'BFRIDAYMXSAVE';
 
 			//full MATRIX
 		case "268":
-			return 'JULY4GBFSAVE';
+			return 'BFRIDAYMXSAVE';
 
 			//queen MATRIX
 		case "269":
-			return 'JULY4GBFSALE';
+			return 'BFRIDAYMXSALE';
 
 			//king MATRIX
 		case "270":
-			return 'JULY4GBFSALE';
+			return 'BFRIDAYMXSALE';
 
 			//california king MATRIX
 		case "271":
-			return 'JULY4GBFSALE';
+			return 'BFRIDAYMXSALE';
 
 			//split king MATRIX
 		case "2x267":
-			return 'JULY4GBFSPLIT';
+			return 'BFRIDAYMXSPLIT';
 
 
 		default:
