@@ -522,7 +522,6 @@ function get_coupon_code ( $id ){
 		case "2x267":
 			return 'BFRIDAYMXSPLIT';
 
-
 		default:
 			return 0 ;
 	}

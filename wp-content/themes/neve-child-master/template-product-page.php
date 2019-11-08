@@ -98,13 +98,13 @@ Template Name: GB Product
 		$flex_coupon_value6 = get_coupon_value('226');
 		$flex_coupon_value7 = get_coupon_value('2x222');
 
-		$mtrx_coupon_value1 = get_coupon_value( '266' );
-		$mtrx_coupon_value2 = get_coupon_value( '267' );
-		$mtrx_coupon_value3 = get_coupon_value( '268' );
-		$mtrx_coupon_value4 = get_coupon_value( '269' );
-		$mtrx_coupon_value5 = get_coupon_value( '270' );
-		$mtrx_coupon_value6 = get_coupon_value( '271' );
-		$mtrx_coupon_value7 = get_coupon_value( '2x267' );
+		$mtrx_coupon_value1 = get_coupon_value('266');
+		$mtrx_coupon_value2 = get_coupon_value('267');
+		$mtrx_coupon_value3 = get_coupon_value('268');
+		$mtrx_coupon_value4 = get_coupon_value('269');
+		$mtrx_coupon_value5 = get_coupon_value('270');
+		$mtrx_coupon_value6 = get_coupon_value('271');
+		$mtrx_coupon_value7 = get_coupon_value('2x267');
 
 		//coupon free item amount
 		$main_coupon_free_item_amount_1 = get_coupon_free_item_amount((string)$main_coupon1);
