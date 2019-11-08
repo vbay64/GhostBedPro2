@@ -137,6 +137,18 @@ $(document).ready(function(){
     generateLinks($(".desktop-form, .add-ons form"));
     affirmUpdate($(".desktop-form, .add-ons form"));
     }
+    /*for the ghostbed MATRIX page */
+    else if ($(location).attr('href').indexOf('/mattress/ghostbed-3d-matrix-test/') > 1) {
+      m = new Bed(4); //linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + m.getProductID(4) + "," + "&apply_coupon=" + m.getCouponCode(3) +"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
+      //REMOVED ONCHANGE FROM HTML, DEFINING IT HERE INSTEAD
+      $(".desktop-form, .add-ons form").on("change", function(event) {
+           generateLinks(this);
+           affirmUpdate(this);
+      });
+    //prep the page on load with data from master file
+    generateLinks($(".desktop-form, .add-ons form"));
+    affirmUpdate($(".desktop-form, .add-ons form"));
+    }
     //for individual product pages
     else {
     	m = new Bed(1);
