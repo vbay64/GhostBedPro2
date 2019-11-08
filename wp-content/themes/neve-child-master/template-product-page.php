@@ -706,7 +706,7 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 	  || strstr($actual_link, '/mattress/full') || strstr($actual_link, '/mattress/ghostbed-3d-matrix') || strstr($actual_link, '/mattress/king') || strstr($actual_link, '/mattress/california-king'))
 	{
 		//include necessary scripts here instead of redundantly including them on every page
-		echo '<script type="text/javascript" src="/dist/js/ghostbed-product-page.js?v=3"></script>' ;
+		echo '<script type="text/javascript" src="/dist/js/ghostbed-product-page.js?v=4"></script>' ;
 	}
 ?>
 	<div class="row">
