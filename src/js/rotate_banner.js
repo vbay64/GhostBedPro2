@@ -22,7 +22,7 @@ $(document).ready(function() {
         var title;
 
         $('#msg2').css('display') == 'none' ?
-            (desktop_src = "https://ghostbed.imgix.net/ghostbed/BlackFridayPopoverMattressv2.jpg", mobile_src = "https://ghostbed.imgix.net/ghostbed/BlackFridayPopoverMattressv2.jpg", link = "/mattress/the-ghostbed/", title = "Shop and Save up to $540 Off + Up to 4 Free Pillows!") :
+            (desktop_src = "https://ghostbed.imgix.net/ghostbed/popover-Black-Friday-2019_up_to.jpg", mobile_src = "https://ghostbed.imgix.net/ghostbed/popover-Black-Friday-2019_up_to.jpg", link = "/mattress/the-ghostbed/", title = "Shop and Save up to $540 Off + Up to 4 Free Pillows!") :
             (desktop_src = "https://ghostbed.imgix.net/ghostbed/BlackFridayPopoverBundlev2.jpg", mobile_src = "https://ghostbed.imgix.net/ghostbed/BlackFridayPopoverBundlev2.jpg", link = "/bundles/", title = "Save up to $999 on a GhostBed Bundle!");
 
 
