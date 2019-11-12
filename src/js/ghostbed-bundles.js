@@ -354,7 +354,7 @@ $('#head_to_toe_bundle').on("click change", function() {
   }
   //Matrix options
   else if ($('.mattress-size-httb').val() == 'xlmat-matrix') {
-    original_price = 27974; // original price
+    original_price = 2974; // original price
     mattress_size = "twin xl size";
     included_items = "GhostBed 3D Matrix Twin XL Mattress";
     included_items_2 = "A fully adjustable, wireless remote-controlled bed base";
