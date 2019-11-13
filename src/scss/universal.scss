@@ -769,10 +769,13 @@ h3#ship-to-different-address span {
 #why-shredded {
   max-width: 1500px;
   .col-md-4 div {
-    height: 200px;
+    height: 230px;
     width: 100%;
-    background-repeat: no-repeat;
-    background-position: 42% 10%;
+    background-position: 42% 10% !important;
+    background-repeat: no-repeat !important;
+    margin: 0 auto;
+    background-size: cover !important;
+    max-width: 300px;
   }
   .co-md-4 h4 {
     text-transform: uppercase;
