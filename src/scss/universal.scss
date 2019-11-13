@@ -766,3 +766,19 @@ h3#ship-to-different-address span {
 	margin: 19px auto;
 	line-height: 1.7em;
 }
+#why-shredded {
+  max-width: 1500px;
+  .col-md-4 div {
+    height: 200px;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-position: 42% 10%;
+  }
+  .co-md-4 h4 {
+    text-transform: uppercase;
+    font-weight: 400;
+    display: block;
+    text-align: left;
+    border-bottom: 1px solid #e3e3e3;
+  }
+}
