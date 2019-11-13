@@ -619,19 +619,6 @@ get_header();
 		        <div>
 
 		            <span>
-		                <a target="_blank"
-		                    href="https://www.menshealth.com/technology-gear/a23335798/ghostbed-luxe-mattress-review/"
-		                    rel="noopener noreferrer">
-
-
-		                        <img src="https://ghostbed.imgix.net/ghostbed/menshealth.png?auto=compress%2Cformat&w=140">
-
-		                </a>
-		                <p>“After some coaxing, out went the Serta and in came the GhostBed.Thanks to the GhostBed, the ice
-		                    woman and I have both enjoyed great sleep since its arrival.”</p>
-		            </span>
-
-		            <span>
 		                <a target="_blank" href="https://cbsaustin.com/features/we-are-austin/ghostbed-11-21-2016"
 		                    rel="noopener noreferrer">
 
