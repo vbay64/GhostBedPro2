@@ -810,15 +810,15 @@ h3#ship-to-different-address span {
 
 @media (max-width: 647px)
 {
-.shredded#faux-down #wrinkle-free>div h3 {
-      position: relative;
-      bottom: inherit;
-      left: inherit;
-      font-size: 18px;
-      text-align: center;
-      padding-top: 16px;
-      font-weight: 400;
-      max-width: unset;
-      width: 100%;
-  }
+  .shredded#faux-down #wrinkle-free>div h3 {
+        position: relative;
+        bottom: inherit;
+        left: inherit;
+        font-size: 18px;
+        text-align: center;
+        padding-top: 16px;
+        font-weight: 400;
+        max-width: unset;
+        width: 100%;
+    }
 }
