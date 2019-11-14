@@ -772,9 +772,19 @@ h3#ship-to-different-address span {
     div {
       height: 230px;
       width: 100%;
-      background-position: 42% 10% !important;
+      background-position: 42% 39%!important;
       margin: 0 auto;
       max-width: 300px;
+      position:relative;
+      i {
+        position: absolute;
+        left: 0;
+        width: 100p;
+        top: 5px;
+        font-size: 50px;
+        border-radius: 50%;
+        background: #ffffff;
+      }
     }
     h4 {
       text-transform: uppercase;
