@@ -790,7 +790,9 @@ h3#ship-to-different-address span {
       text-transform: uppercase;
       font-weight: 400;
       display: block;
+      max-width: 300px;
       text-align: left;
+      margin: 17px auto;
       border-bottom: 1px solid #e3e3e3;
     }
   }
