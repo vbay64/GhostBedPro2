@@ -559,6 +559,18 @@ $(document).ready(function(){
           setAccessories_mini(6);
           //adjustAdjustableRow(false);
           }
+          ///mattress/cal-king
+          else if(path == "/mattress/split-king/"){
+          sizeNumber = 7;
+          nsize = m.getNSize(sizeNumber) ;
+          mattressPrice = m.getCalKingPrice();
+
+          salenum = 1;
+          sizeDimensions = "Split King Size Dimensions - 72” x 84” 112 lbs";
+          setAccessories_mini(7);
+          //adjustAdjustableRow(false);
+          }
+
 
           mattressID = m.getProductID(sizeNumber);
           coupon = m.getCouponCode(sizeNumber) ;
@@ -569,6 +581,7 @@ $(document).ready(function(){
           updateUI();
 
             $("#sale-sign").html( m.getPromoMessage(sizeNumber, discount, m.getCouponFreeItemAmount(sizeNumber), m.getCouponFreeItemAmountValue(sizeNumber)) );
+
            // checkBedType();
              //set unchecked items to -1
             negateAmounts();
