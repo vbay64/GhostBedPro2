@@ -501,6 +501,7 @@ $(document).ready(function(){
           			sizeDimensions = "Twin XL Size Dimensions - 38” x 75” 58 lbs";
 
           setAccessories_mini(1);
+          mattressID = m.getProductID(sizeNumber);
           }
           ///mattress/twin-xl page
           else if(path == "/mattress/twin-xl/"){
@@ -513,6 +514,7 @@ $(document).ready(function(){
           //adjustAdjustableRow(true);
           sizeDimensions = "Twin XL Size Dimensions - 38” x 80” 58 lbs";
           setAccessories_mini(2);
+          mattressID = m.getProductID(sizeNumber);
           }
           ///mattress/full page
           else if(path == "/mattress/full/"){
@@ -524,6 +526,7 @@ $(document).ready(function(){
           //adjustAdjustableRow(false);
           sizeDimensions = "Full Size Dimensions - 54” x 75” 58 lbs";
           setAccessories_mini(3);
+          mattressID = m.getProductID(sizeNumber);
           }
           ///mattress/queen page
           else if(path == "/mattress/queen/"){
@@ -536,6 +539,7 @@ $(document).ready(function(){
           //adjustAdjustableRow(true);
           sizeDimensions = "Queen Size Dimensions - 60” x 80” 58 lbs";
           setAccessories_mini(4);
+          mattressID = m.getProductID(sizeNumber);
           }
           ///mattress/king page
           else if(path == "/mattress/king/"){
@@ -547,6 +551,7 @@ $(document).ready(function(){
           //adjustAdjustableRow(true);
           sizeDimensions = "King Size Dimensions - 76” x 80” 112 lbs";
           setAccessories_mini(5);
+          mattressID = m.getProductID(sizeNumber);
           }
           ///mattress/cal-king
           else if(path == "/mattress/california-king/"){
@@ -557,22 +562,26 @@ $(document).ready(function(){
           salenum = 1;
           sizeDimensions = "Cal King Size Dimensions - 72” x 84” 112 lbs";
           setAccessories_mini(6);
+          mattressID = m.getProductID(sizeNumber);
           //adjustAdjustableRow(false);
           }
           ///mattress/cal-king
           else if(path == "/mattress/split-king/"){
-          sizeNumber = 7;
-          nsize = m.getNSize(sizeNumber) ;
-          mattressPrice = m.getCalKingPrice();
+            sizeNumber = 7;
+            nsize = m.getNSize(sizeNumber) ;
+            mattressPrice = 2*m.getTwinXLPrice();
+            //2 twinxl ids
+            mattressID = "2x"+m.getProductID(2);
 
-          salenum = 1;
-          sizeDimensions = "Split King Size Dimensions - 72” x 84” 112 lbs";
-          setAccessories_mini(7);
-          //adjustAdjustableRow(false);
+            salenum = 2;
+            if (m.bedType == 1){sizeDimensions = "Split King Size Dimensions - 76” x 80” 162 lbs";}
+            else if (m.bedType == 2){sizeDimensions = "Split King Size Dimensions - 76” x 80” 162 lbs";}
+            else if (m.bedType == 3){sizeDimensions = "Split King Size Dimensions - 76” x 80” 162 lbs";}
+            else {sizeDimensions = "Split King Size Dimensions - 76” x 80” 162 lbs";}
+            setAccessories_mini(7);
+            adjustAdjustableRow(true);
           }
 
-
-          mattressID = m.getProductID(sizeNumber);
           coupon = m.getCouponCode(sizeNumber) ;
           discount = m.getCouponDiscount(sizeNumber);
 
