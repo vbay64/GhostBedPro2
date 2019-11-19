@@ -149,6 +149,7 @@ ire('identify', {customerId: '', customerEmail: '<?php echo esc_html( $order->bi
 
 	<main id="content" class="neve-main" role="main">
 	<style>
+@media (max-width:1024px){
 	.caret-wrap {
 		width: 100%;
 		border: 0 !important;
@@ -157,6 +158,7 @@ ire('identify', {customerId: '', customerEmail: '<?php echo esc_html( $order->bi
 		float: right !important;
     margin-top: 18px !important;;
 	}
+}
 	#desktop-pop {display:block;}
 	#mobile-pop {display:none;}
 	@media (max-width:667px){
