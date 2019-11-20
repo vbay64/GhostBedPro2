@@ -566,9 +566,8 @@ $(document).ready(function(){
           //adjustAdjustableRow(false);
 
           }
-          negateAmounts();
           ///mattress/cal-king
-          if(path == "/mattress/split-king/"){
+          else if(path == "/mattress/split-king/"){
             sizeNumber = 7;
             nsize = m.getNSize(sizeNumber) ;
             mattressPrice = 2*m.getTwinXLPrice();
@@ -581,37 +580,17 @@ $(document).ready(function(){
             else if (m.bedType == 3){sizeDimensions = "Split King Size Dimensions - 76” x 80” 162 lbs";}
             else {sizeDimensions = "Split King Size Dimensions - 76” x 80” 162 lbs";}
             //adding the adjustable base
-            if($('#addadjustable').is(':checked')){
-              adjustableID = m.getAccessoryID(5, sizeIndex);
-              adjustablePrice = m.getAccessoryPrice(5, sizeIndex);
-              adjustableAmount = 1;
-            }
-            else {
-              adjustableID = "";
-              adjustablePrice = 0;
-              adjustableAmount = -1;
-            }
             adjustAdjustableRow(true);
           }
 
           coupon = m.getCouponCode(sizeNumber) ;
           discount = m.getCouponDiscount(sizeNumber);
 
-
+          negateAmounts();
           calculateTotal();
           updateUI();
 
             $("#sale-sign").html( m.getPromoMessage(sizeNumber, discount, m.getCouponFreeItemAmount(sizeNumber), m.getCouponFreeItemAmountValue(sizeNumber)) );
-
-          //saletext = "$"+discount+" Off";
-          //dynamically set the sale text
-          //$("#twofree b").text(salenum);
-          //update the rest of the prices on the ui based on the
-        //  pillow_price.innerHTML = "$"+m.getAccessoryPrice(1, 0);
-        //  sheets_price.innerHTML = "$"+m.getAccessoryPrice(3, sizeNumber);
-        //  protector_price.innerHTML = "$"+m.getAccessoryPrice(4, sizeNumber);
-          adjustable_price.innerHTML = "$"+m.getAccessoryPrice(5, sizeNumber);
-        //  foundation_price.innerHTML = "$"+m.getAccessoryPrice(6, sizeNumber);
 
           //set price dynamically on page
           var dprice = document.getElementById('dprice-linethru');
