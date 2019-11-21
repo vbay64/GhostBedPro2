@@ -484,6 +484,7 @@ $(document).ready(function(){
           if($('.mattress-type').val() == 'gb_main' ){m = new Bed(1); $(".gpillow-title2 b").html("The GhostBed");}
           else if($('.mattress-type').val() == 'gb_luxe' ){m = new Bed(2); $(".gpillow-title2 b").html("GhostBed Luxe");}
           else if($('.mattress-type').val() == 'gb_flex' ){m = new Bed(3); $(".gpillow-title2 b").html("GhostBed Flex");}
+          else if($('.mattress-type').val() == 'gb_matrix' ){m = new Bed(4); $(".gpillow-title2 b").html("GhostBed 3D Matrix");}
 
 
           ///mattress/twin page
