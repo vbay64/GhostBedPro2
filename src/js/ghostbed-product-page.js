@@ -580,6 +580,7 @@ $(document).ready(function(){
             else if (m.bedType == 3){sizeDimensions = "Split King Size Dimensions - 76” x 80” 162 lbs";}
             else {sizeDimensions = "Split King Size Dimensions - 76” x 80” 162 lbs";}
             //adding the adjustable base
+            setAccessories_mini(7);
             adjustAdjustableRow(true);
           }
 
