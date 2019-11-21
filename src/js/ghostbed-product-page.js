@@ -481,8 +481,8 @@ $(document).ready(function(){
           var bedID = '';
           var couponNum = 0;
 
-          if($('.mattress-type').val() == 'gb_main' ){m = new Bed(1); $(".gpillow-title2 b").html("The GhostBed");}
-          else if($('.mattress-type').val() == 'gb_luxe' ){m = new Bed(2); $(".gpillow-title2 b").html("GhostBed Luxe");}
+          if($('.mattress-type').val() == 'gb_main' ){m = new Bed(1); $(".gpillow-title2 b").html("The GhostBed"); $("#video-div").css("background", "url(https://ghostbed.imgix.net/ghostbed/ghostbed-mattress-split-king-main-1.jpg?fm=pjpg&ixlib=php-1.2.1)");}
+          else if($('.mattress-type').val() == 'gb_luxe' ){m = new Bed(2); $(".gpillow-title2 b").html("GhostBed Luxe"); $("#video-div").css("background", "url(https://ghostbed.imgix.net/ghostbed/ghostbed-luxe-split-king-main-image-1.jpg?fm=pjpg&ixlib=php-1.2.1)")}
           else if($('.mattress-type').val() == 'gb_flex' ){m = new Bed(3); $(".gpillow-title2 b").html("GhostBed Flex");}
           else if($('.mattress-type').val() == 'gb_matrix' ){m = new Bed(4); $(".gpillow-title2 b").html("GhostBed 3D Matrix");}
 
