@@ -482,10 +482,9 @@ $(document).ready(function(){
           var couponNum = 0;
 
           if($('.mattress-type').val() == 'gb_main' ){m = new Bed(1); $(".gpillow-title2 b").html("The GhostBed"); $("#video-div").css("background", "url(https://ghostbed.imgix.net/ghostbed/cSDRenIr-ghostbed-mattress-split-king-main-1.jpg?fm=pjpg&ixlib=php-1.2.1)");}
-          else if($('.mattress-type').val() == 'gb_luxe' ){m = new Bed(2); $(".gpillow-title2 b").html("GhostBed Luxe"); $("#video-div").css("background", "url(https://ghostbed.imgix.net/ghostbed/SJo2wyIN-ghostbed-luxe-split-king-main-image-1.jpg?fm=pjpg&ixlib=php-1.2.1)")}
+          else if($('.mattress-type').val() == 'gb_luxe' ){m = new Bed(2); $(".gpillow-title2 b").html("GhostBed Luxe"); $("#video-div").css("background", "url(https://ghostbed.imgix.net/ghostbed/hWJ6IxQL-ghostbed-luxe-split-king-main-image-1.jpg?fm=pjpg&ixlib=php-1.2.1)")}
           else if($('.mattress-type').val() == 'gb_flex' ){m = new Bed(3); $(".gpillow-title2 b").html("GhostBed Flex");}
           else if($('.mattress-type').val() == 'gb_matrix' ){m = new Bed(4); $(".gpillow-title2 b").html("GhostBed 3D Matrix");}
-
 
           ///mattress/twin page
           if(path == "/mattress/twin/"){
@@ -576,8 +575,8 @@ $(document).ready(function(){
             mattressID = "2x"+m.getProductID(2);
 
             salenum = 2;
-            if (m.bedType == 1){sizeDimensions = "Split King Size Dimensions - 2 x 76” x 80” 162 lbs";}
-            else if (m.bedType == 2){sizeDimensions = "Split King Size Dimensions - 2 x 76” x 80” 162 lbs";}
+            if (m.bedType == 1){sizeDimensions = "Dimensions – 76” x 80” x 11”, 144 lbs (2: 38” x 80” x 11” , 62 lbs)";}
+            else if (m.bedType == 2){sizeDimensions = "Dimensions - 76” x 80” x 13”, 162 lbs (2: 38” x 80” x 13” , 81 lbs)";}
             else if (m.bedType == 3){sizeDimensions = "Split King Size Dimensions - 2 x 76” x 80” 162 lbs";}
             else {sizeDimensions = "Split King Size Dimensions - 2 x 76” x 80” 162 lbs";}
             //adding the adjustable base
