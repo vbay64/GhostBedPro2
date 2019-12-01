@@ -219,7 +219,7 @@ if ((strpos($url,'zibby') !== false)) {
                                 <a href="/contact-us/" title="Contact Us">Contact Us</a>
                             </li>
                             <li>
-                                <a href="/latest-coupons/black-friday-deals/ " title="Black Friday Mattress Sale">Black Friday Mattress Sale</a>
+                                <a href="/latest-coupons/cyber-monday-deals/ " title="Cyber Monday Mattress Sale">Cyber Monday Mattress Sale</a>
                             </li>
                         </ul>
                     </div>
