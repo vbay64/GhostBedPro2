@@ -1525,9 +1525,10 @@ a.cta-btn {
 			margin: 0 auto !important;
 			width: 185px !important;
 		}
-		height: 566px !important;
-		background-position: 71% 4px !important;
-		margin-top: 68px !important;
+    height: 570px!important;
+    background-position: 51% 8px!important;
+    margin-top: 68px!important;
+    background-repeat: no-repeat !important;
 	}
 	.hoverProd {
 		span {
@@ -1548,7 +1549,7 @@ a.cta-btn {
 		padding: 20px 0 !important;
 	}
 	.title-holder {
-    background: rgba(45, 45, 45, 0.5098039215686274)!important;
+    background: none !important;
 		h1 {
 			font-size: 34px !important;
 			line-height: 39px !important;
