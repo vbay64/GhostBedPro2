@@ -8,6 +8,10 @@
   height: 555px;
   background-size: cover;
   background-repeat: no-repeat;
+  position:relative !important;
+  h1 {
+
+  }
 }
 
 .no-webp .page-id-34453 .test-container {
@@ -44,6 +48,9 @@
     right: 0;
     left: 7%;
     top: 19%;
+    position:relative;
+    text-align:left;
+    h1 {text-align:left;}
   }
 
   .section h2 {

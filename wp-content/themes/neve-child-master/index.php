@@ -53,9 +53,6 @@ get_header();
 		        }
 						#bubbles img {width:auto !important;}
 						#homepage-hero {background-position: 10% 36%;}
-						.title-holder {
-							    top: 17%;
-						}
 						.test-container img {top: 35px;}
 						#positive-reviews .item {height:auto !important;}
 						/* #compare-mattresses .col-md-4:first-child, #compare-mattresses .col-md-4:nth-child(2) {border:none !important;} */
