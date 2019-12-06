@@ -58,8 +58,6 @@ get_header();
 						/* #compare-mattresses .col-md-4:first-child, #compare-mattresses .col-md-4:nth-child(2) {border:none !important;} */
 		    </style>
 
-
-
 				<div class="section homepage" id="compare-mattresses">
 		        <h2>18 Years of Sleep Technology = <b>4 Amazing Mattresses</b></h2>
 
