@@ -22,8 +22,8 @@ $(document).ready(function() {
         var title;
 
         $('#msg2').css('display') == 'none' ?
-            (desktop_src = "https://ghostbed.imgix.net/ghostbed/popover-Cyber-Monday-2019v2.jpg", mobile_src = "https://ghostbed.imgix.net/ghostbed/popover-Cyber-Monday-2019v2.jpg", link = "/mattress/the-ghostbed/", title = "Shop and Save up to $540 Off + Up to 4 Free Pillows!") :
-            (desktop_src = "https://ghostbed.imgix.net/ghostbed/popover-Cyber-Monday-2019-50off.jpg", mobile_src = "https://ghostbed.imgix.net/ghostbed/popover-Cyber-Monday-2019-50off.jpg", link = "/bundles/", title = "Save up to 50% off an Adjustable Base!");
+            (desktop_src = "https://ghostbed.imgix.net/ghostbed/HolidaySale_MattressPopoverv2.jpg", mobile_src = "https://ghostbed.imgix.net/ghostbed/HolidaySale_MattressPopoverv2.jpg", link = "/mattress/", title = "Shop and Save up to $370 Off + Up to 2 Free Pillows!") :
+            (desktop_src = "https://ghostbed.imgix.net/ghostbed/HolidaySale_BundlePopover.jpg", mobile_src = "https://ghostbed.imgix.net/ghostbed/HolidaySale_BundlePopover.jpg", link = "/bundles/", title = "Save up to 50% off an Adjustable Base!");
 
 
         changeSrc(desktop_src, mobile_src, link, title);

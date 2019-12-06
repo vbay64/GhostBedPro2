@@ -21,7 +21,7 @@ get_header();
 		<script src="/dist/js/homepage_scripts.js"></script>
 		    <div id="homepage-hero" class="test-container">
 		        <div class="title-holder">
-		            <h1 style="font-size: 65px !important;">Best. Offer. Ever. <br><b>Shop <b style="font-weight: 400; font-size:inherit;">Cyber Monday Sales</b></b></h1>
+		            <h1>Give the Gift of Sleep<br><b>Shop <b style="font-weight: 400; font-size:inherit;">Holiday Sales</b></b></h1>
 		            <p>Award Winning Mattress with<br>25,000+ Positive Reviews</p><br>
 
 		            <div style="display: block;">
@@ -31,7 +31,7 @@ get_header();
 		                </div>
 		                <div class="buttonTest"
 		                    style="margin-left: 17px !important;background: rgb(255, 255, 255);box-sizing: border-box; border: 3px solid #FF9800;">
-		                    <a data-fancybox="gallery" href="https://vimeo.com/376470997"
+		                    <a data-fancybox="gallery" href="https://vimeo.com/334680709"
 		                        style="padding: 9px 12px;color: #ffa200;"><i style="
 														font-size: 13px;
 														margin-right: 6px;
