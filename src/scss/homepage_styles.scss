@@ -266,8 +266,9 @@ $background_color_4: #ffffff;
 }
 .test-container {
   background-image: url("https://ghostbed.imgix.net/ghostbed/Holiday-Hero_1b.jpg");
-  background-position: 10% 10% !important;
+background-position: 50% 0!important;
     background-size: cover !important;
+    background-repeat:no-repeat !important;
     height: 800px;
 }
 
@@ -1526,9 +1527,7 @@ a.cta-btn {
 			width: 185px !important;
 		}
     height: 570px!important;
-background-position: 50% 0!important;
     margin-top: 68px!important;
-    background-repeat: no-repeat !important;
 	}
 	.hoverProd {
 		span {

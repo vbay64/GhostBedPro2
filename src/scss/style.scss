@@ -862,7 +862,7 @@ body.menu_sidebar_slide_left.is-menu-sidebar .header-menu-sidebar-overlay {heigh
     position: absolute;
     color: #333;
     background: 0 0;
-    width: 650px;
+    width: auto !important;
     right: 0;
     left: 0;
     top: 10%;
