@@ -31,7 +31,7 @@ get_header();
 		                </div>
 		                <div class="buttonTest"
 		                    style="margin-left: 17px !important;background: rgb(255, 255, 255);box-sizing: border-box; border: 3px solid #FF9800;">
-		                    <a data-fancybox="gallery" href="https://vimeo.com/376470997"
+		                    <a data-fancybox="gallery" href="https://vimeo.com/334680709"
 		                        style="padding: 9px 12px;color: #ffa200;"><i style="
 														font-size: 13px;
 														margin-right: 6px;
