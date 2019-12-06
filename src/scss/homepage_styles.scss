@@ -265,6 +265,9 @@ $background_color_4: #ffffff;
 }
 .test-container {
   background-image: url("https://ghostbed.imgix.net/ghostbed/Holiday-Hero_1b.jpg");
+  background-position: 10% 10% !important;
+    background-size: cover;
+    height: 800px;
 }
 
 .buttonTest {
