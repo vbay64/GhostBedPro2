@@ -144,6 +144,9 @@ if ((strpos($url,'zibby') !== false)) {
                                 <a href="/frame/adjustable-base/" title="GhostBed Adjustable Base">Adjustable Base</a>
                             </li>
                             <li>
+                                <a href="/mattress/split-king/" title="GhostBed Split King">Split King</a>
+                            </li>
+                            <li>
                                 <a href="/frame/boxspring/" title="GhostBed Box Spring">Box Spring</a>
                             </li>
                             <li>
