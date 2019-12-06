@@ -22,7 +22,7 @@ get_header();
 		    <div id="homepage-hero" class="test-container">
 		        <div class="title-holder">
 		            <h1>Give the Gift of Sleep<br><b>Shop <b style="font-weight: 400; font-size:inherit;">Holiday Sales</b></b></h1>
-		            <p>Award Winning Mattress with<br>25,000+ Positive Reviews</p><br>
+		            <p style="text-align:center !important;">Award Winning Mattress with<br>25,000+ Positive Reviews</p><br>
 
 		            <div style="display: block;">
 
