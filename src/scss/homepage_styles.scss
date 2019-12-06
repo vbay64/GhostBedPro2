@@ -1520,11 +1520,14 @@ a.cta-btn {
 	}
 	.test-container {
 		img {
-			top: 20px !important;
-			right: 0 !important;
-			left: 0 !important;
-			margin: 0 auto !important;
-			width: 185px !important;
+      top: 31px!important;
+          right: 3!important;
+          left: auto !important;
+          /* position: absolute; */
+          display: block;
+          margin: 0 auto;
+          text-align: center;
+          width: 144px!important;
 		}
     height: 570px!important;
     margin-top: 68px!important;
@@ -1550,7 +1553,7 @@ a.cta-btn {
 	.title-holder {
     background: none !important;
     width: auto !important;
-    top:22%;
+    top:25%;
 		h1 {
 			font-size: 34px !important;
 			line-height: 39px !important;
