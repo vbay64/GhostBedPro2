@@ -202,27 +202,6 @@ $background_color_4: #ffffff;
 		margin: 0 auto;
 	}
 }
-.test-container {
-	img {
-		position: absolute;
-		top: 65px;
-		right: 37px;
-		width: 170px;
-		filter: contrast(120%);
-	}
-	background: url("https://ghostbed.imgix.net/ghostbed/topheaderfinal_update.webp");
-	background-repeat: no-repeat;
-	background-size: cover;
-	height: 679px;
-	display: flex;
-	justify-content: center;
-	align-items: center;
-	align-content: center;
-	flex-wrap: wrap;
-	margin: 0 auto;
-	position: relative;
-	background-position: 0 0;
-}
 #bgimage {
 	&:before {
 		content: '';
@@ -285,7 +264,7 @@ $background_color_4: #ffffff;
 }
 }
 .test-container {
-  background-image: url("https://ghostbed.imgix.net/ghostbed/topheaderfinal_update.jpg?auto=compress%2Cformat&w=2000");
+  background-image: url("https://ghostbed.imgix.net/ghostbed/Holiday-Hero_1b.jpg");
 }
 
 .buttonTest {
