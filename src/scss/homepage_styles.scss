@@ -253,7 +253,7 @@ $background_color_4: #ffffff;
 		font-size: 54px;
 		line-height: 1.15;
 		display: block;
-		text-align: left;
+		text-align: center;
 		b {
 			font-size: 38px;
 			font-weight: 100;
@@ -267,7 +267,7 @@ $background_color_4: #ffffff;
 .test-container {
   background-image: url("https://ghostbed.imgix.net/ghostbed/Holiday-Hero_1b.jpg");
   background-position: 10% 10% !important;
-    background-size: cover;
+    background-size: cover !important;
     height: 800px;
 }
 
