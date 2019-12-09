@@ -142,6 +142,7 @@ $('#adjustable_base_combo').on("click change", function() {
     discount = 499;
     bundle_id = 96409; // bundle product
     coupon = "LTMATWINXL"; // coupon code
+    $("#luxe-or-flex").attr("src", "https://ghostbed.imgix.net/ghostbed/3d-matrix-on-adjustable__with-blue-bg.jpg?fm=pjpg&ixlib=php-1.2.1");
 
   } else if ($('.mattress-size-la').val() == 'qnnmat-matrix') {
     original_price = 3694; // original price
@@ -152,7 +153,7 @@ $('#adjustable_base_combo').on("click change", function() {
     discount = 600;
     bundle_id = 96413; // bundle product
     coupon = "LTMAQUEEN"; // coupon code
-
+    $("#luxe-or-flex").attr("src", "https://ghostbed.imgix.net/ghostbed/3d-matrix-on-adjustable__with-blue-bg.jpg?fm=pjpg&ixlib=php-1.2.1");
   } else if ($('.mattress-size-la').val() == 'kngmat-matrix') {
     original_price = 4993;
     mattress_size = "king size";
@@ -162,6 +163,7 @@ $('#adjustable_base_combo').on("click change", function() {
     discount = 999;
     bundle_id = 96414; // bundle product
     coupon = "LTMAKING"; // coupon code
+    $("#luxe-or-flex").attr("src", "https://ghostbed.imgix.net/ghostbed/3d-matrix-on-adjustable__with-blue-bg.jpg?fm=pjpg&ixlib=php-1.2.1");
 
   } else if ($('.mattress-size-la').val() == 'spltking-matrix') {
     original_price = 5498;
@@ -173,6 +175,7 @@ $('#adjustable_base_combo').on("click change", function() {
     bundle_id = 96415; // bundle product
     coupon = "LTMASPLITKING"; // coupon code
 
+    $("#luxe-or-flex").attr("src", "https://ghostbed.imgix.net/ghostbed/3d-matrix-on-adjustable__with-blue-bg.jpg?fm=pjpg&ixlib=php-1.2.1");
   }
 
   new_price = original_price - discount;
@@ -365,8 +368,7 @@ $('#head_to_toe_bundle').on("click change", function() {
     //
 
     coupon = "MATRIXBUNDLEXL"; // coupon code
-    $("#luxe-or-flex2s").attr("srcset", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle.jpg?w=1000&auto=format%2Ccompress");
-    $("#luxe-or-flex2").attr("src", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle.jpg?w=1000&auto=format%2Ccompress");
+    $("#luxe-or-flex2").attr("src", "https://ghostbed.imgix.net/ghostbed/3d-matrix-on-adjustable__with-blue-bg.jpg?fm=pjpg&ixlib=php-1.2.1");
 
   } else if ($('.mattress-size-httb').val() == 'qnnmat-matrix') {
     original_price = 4049; // original price
@@ -380,8 +382,7 @@ $('#head_to_toe_bundle').on("click change", function() {
     //
 
     coupon = "MATRIXBUNDLEQN"; // coupon code
-    $("#luxe-or-flex2s").attr("srcset", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle.jpg?w=1000&auto=format%2Ccompress");
-    $("#luxe-or-flex2").attr("src", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle.jpg?w=1000&auto=format%2Ccompress");
+    $("#luxe-or-flex2").attr("src", "https://ghostbed.imgix.net/ghostbed/3d-matrix-on-adjustable__with-blue-bg.jpg?fm=pjpg&ixlib=php-1.2.1");
 
   } else if ($('.mattress-size-httb').val() == 'kngmat-matrix') {
     original_price = 5398;
@@ -395,8 +396,7 @@ $('#head_to_toe_bundle').on("click change", function() {
     //
 
     coupon = "MATRIXBUNDLEKG"; // coupon code
-    $("#luxe-or-flex2s").attr("srcset", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle.jpg?w=1000&auto=format%2Ccompress");
-    $("#luxe-or-flex2").attr("src", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle.jpg?w=1000&auto=format%2Ccompress");
+    $("#luxe-or-flex2").attr("src", "https://ghostbed.imgix.net/ghostbed/3d-matrix-on-adjustable__with-blue-bg.jpg?fm=pjpg&ixlib=php-1.2.1");
 
   } else if ($('.mattress-size-httb').val() == 'spltking-matrix') {
     discount = 930;
@@ -410,8 +410,7 @@ $('#head_to_toe_bundle').on("click change", function() {
     //
 
     coupon = "MATRIXBUNDLESK"; // coupon code
-    $("#luxe-or-flex2s").attr("srcset", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle.jpg?w=1000&auto=format%2Ccompress");
-    $("#luxe-or-flex2").attr("src", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle.jpg?w=1000&auto=format%2Ccompress");
+    $("#luxe-or-flex2").attr("src", "https://ghostbed.imgix.net/ghostbed/3d-matrix-on-adjustable__with-blue-bg.jpg?fm=pjpg&ixlib=php-1.2.1");
 
   }
   new_price = original_price - discount;
