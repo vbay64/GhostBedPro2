@@ -26,7 +26,7 @@ defined( 'ABSPATH' ) || exit;
 <?php do_action( 'woocommerce_cart_is_empty' ); ?>
 	 </div>
  <div class="col-12">
-	 <h2>18 years of sleep technology = 3 amazing mattresses</h2>
+	 <h2>18 years of sleep technology = 4 amazing mattresses</h2>
    	<p class="return-to-shop">
    		<a class="button wc-backward" href="<?php echo esc_url( apply_filters( 'woocommerce_return_to_shop_redirect', wc_get_page_permalink( 'home' ) ) ); ?>">
    			<?php esc_html_e( 'Shop Products', 'woocommerce' ); ?>
