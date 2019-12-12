@@ -248,7 +248,7 @@ $(document).ready(function(){
 
 		      //change value for discount amount on page
 		      var total_discount = document.getElementById('discount');
-		      total_discount.innerHTML = "($"+discount+" OFF)";
+		      total_discount.innerHTML = "(" + discount+ "%" + " OFF)";
 
 		      //set the size dimensions for the selected sized
 		      var sizeline = document.getElementById('size-dimensions');
@@ -280,7 +280,7 @@ $(document).ready(function(){
       discountDigit = discount * 0.01 ; //yields 0.25
 
       discountedPrice = totalPrice - (totalPrice*discountDigit) ;
-      discountedPrice = Math.round(discountedPrice);
+      discountedPrice = Math.round(discountedPrice) ;
 		}
 
     function setAccessories_mini(sizeIndex){
