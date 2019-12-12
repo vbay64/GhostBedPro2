@@ -264,142 +264,142 @@ function get_coupon_value ( $id ){
 	switch ($id) {
 			//twin
 		case "90":
-			$coupon = new WC_Coupon( 'HOLIDAYCLSAVE' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 			//twin xl
 		case "83":
-			$coupon = new WC_Coupon( 'HOLIDAYCLSAVE' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 			//full
 		case "118":
-			$coupon = new WC_Coupon( 'HOLIDAYCLSAVE' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 			//queen
 		case "146":
-			$coupon = new WC_Coupon( 'HOLIDAYCLSALE' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 			//king
 		case "132":
-			$coupon = new WC_Coupon( 'HOLIDAYCLSALE' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 			//california king
 		case "104":
-			$coupon = new WC_Coupon( 'HOLIDAYCLSALE' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 			//split king
 		case "2x83":
-			$coupon = new WC_Coupon( 'HOLIDAYCLSPLIT' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 			//twin LUXE
 		case "168":
-			$coupon = new WC_Coupon( 'HOLIDAYLXSAVE' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 			//twin xl LUXE
 		case "170":
-			$coupon = new WC_Coupon( 'HOLIDAYLXSAVE' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 			//full LUXE
 		case "171":
-			$coupon = new WC_Coupon( 'HOLIDAYLXSAVE' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 			//queen LUXE
 		case "172":
-			$coupon = new WC_Coupon( 'HOLIDAYLXSALE' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 			//king LUXE
 		case "173":
-			$coupon = new WC_Coupon( 'HOLIDAYLXSALE' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 			//california king LUXE
 		case "174":
-			$coupon = new WC_Coupon( 'HOLIDAYLXSALE' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 			//split king LUXE
 		case "2x170":
-			$coupon = new WC_Coupon( 'HOLIDAYLXSPLIT' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 			//twin FLEX
 		case "220":
-			$coupon = new WC_Coupon( 'HOLIDAYFXSAVE' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 			//twin xl FLEX
 		case "222":
-			$coupon = new WC_Coupon( 'HOLIDAYFXSAVE' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 			//full FLEX
 		case "223":
-			$coupon = new WC_Coupon( 'HOLIDAYFXSAVE' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 			//queen FLEX
 		case "224":
-			$coupon = new WC_Coupon( 'HOLIDAYFXSALE' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 			//king FLEX
 		case "225":
-			$coupon = new WC_Coupon( 'HOLIDAYFXSALE' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 			//california king FLEX
 		case "226":
-			$coupon = new WC_Coupon( 'HOLIDAYFXSALE' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 			//split king FLEX
 		case "2x222":
-			$coupon = new WC_Coupon( 'HOLIDAYFXSPLIT' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 			//twin MATRIX
 		case "266":
-			$coupon = new WC_Coupon( 'HOLIDAYMXSAVE' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 			//twin xl MATRIX
 		case "267":
-			$coupon = new WC_Coupon( 'HOLIDAYMXSAVE' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 			//full MATRIX
 		case "268":
-			$coupon = new WC_Coupon( 'HOLIDAYMXSAVE' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 			//queen MATRIX
 		case "269":
-			$coupon = new WC_Coupon( 'HOLIDAYMXSALE' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 			//king MATRIX
 		case "270":
-			$coupon = new WC_Coupon( 'HOLIDAYMXSALE' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 			//california king MATRIX
 		case "271":
-			$coupon = new WC_Coupon( 'HOLIDAYMXSALE' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 			//split king MATRIX
 		case "2x267":
-			$coupon = new WC_Coupon( 'HOLIDAYMXSPLIT' );
+			$coupon = new WC_Coupon( 'FLASH25' );
 			return $coupon->get_amount();
 
 		default:
@@ -412,115 +412,115 @@ function get_coupon_code ( $id ){
 	switch ($id) {
 			//twin
 		case "90":
-			return 'HOLIDAYCLSAVE' ;
+			return 'FLASH25' ;
 
 			//twin xl
 		case "83":
-			return 'HOLIDAYCLSAVE' ;
+			return 'FLASH25' ;
 
 			//full
 		case "118":
-			return 'HOLIDAYCLSAVE' ;
+			return 'FLASH25' ;
 
 			//queen
 		case "146":
-			return 'HOLIDAYCLSALE';
+			return 'FLASH25';
 
 			//king
 		case "132":
-			return 'HOLIDAYCLSALE';
+			return 'FLASH25';
 
 			//california king
 		case "104":
-			return 'HOLIDAYCLSALE';
+			return 'FLASH25';
 
 			//split king
 		case "2x83":
-			return 'HOLIDAYCLSPLIT';
+			return 'FLASH25';
 
 			//twin LUXE
 		case "168":
-			return 'HOLIDAYLXSAVE';
+			return 'FLASH25';
 
 			//twin xl LUXE
 		case "170":
-			return 'HOLIDAYLXSAVE';
+			return 'FLASH25';
 
 			//full LUXE
 		case "171":
-			return 'HOLIDAYLXSAVE';
+			return 'FLASH25';
 
 			//queen LUXE
 		case "172":
-			return 'HOLIDAYLXSALE';
+			return 'FLASH25';
 
 			//king LUXE
 		case "173":
-			return 'HOLIDAYLXSALE';
+			return 'FLASH25';
 
 			//california king LUXE
 		case "174":
-			return 'HOLIDAYLXSALE';
+			return 'FLASH25';
 
 			//split king LUXE
 		case "2x170":
-			return 'HOLIDAYLXSPLIT';
+			return 'FLASH25';
 
 			//twin FLEX
 		case "220":
-			return 'HOLIDAYFXSAVE';
+			return 'FLASH25';
 
 			//twin xl FLEX
 		case "222":
-			return 'HOLIDAYFXSAVE';
+			return 'FLASH25';
 
 			//full FLEX
 		case "223":
-			return 'HOLIDAYFXSAVE';
+			return 'FLASH25';
 
 			//queen FLEX
 		case "224":
-			return 'HOLIDAYFXSALE';
+			return 'FLASH25';
 
 			//king FLEX
 		case "225":
-			return 'HOLIDAYFXSALE';
+			return 'FLASH25';
 
 			//california king FLEX
 		case "226":
-			return 'HOLIDAYFXSALE';
+			return 'FLASH25';
 
 			//split king FLEX
 		case "2x222":
-			return 'HOLIDAYFXSPLIT';
+			return 'FLASH25';
 
 			//twin MATRIX
 		case "266":
-			return 'HOLIDAYMXSAVE';
+			return 'FLASH25';
 
 			//twin xl MATRIX
 		case "267":
-			return 'HOLIDAYMXSAVE';
+			return 'FLASH25';
 
 			//full MATRIX
 		case "268":
-			return 'HOLIDAYMXSAVE';
+			return 'FLASH25';
 
 			//queen MATRIX
 		case "269":
-			return 'HOLIDAYMXSALE';
+			return 'FLASH25';
 
 			//king MATRIX
 		case "270":
-			return 'HOLIDAYMXSALE';
+			return 'FLASH25';
 
 			//california king MATRIX
 		case "271":
-			return 'HOLIDAYMXSALE';
+			return 'FLASH25';
 
 			//split king MATRIX
 		case "2x267":
-			return 'HOLIDAYMXSPLIT';
+			return 'FLASH25';
 
 		default:
 			return 0 ;
@@ -566,7 +566,7 @@ function get_free_item_type ( $code ){
 
 function get_sale_name (){
 	//edit this every time we change the sale, this gets passed to the master file when updating the promo title line on the product pages
-	return json_encode('HOLIDAY SALE!');
+	return json_encode('FLASH SALE!');
 }
 
 //get the numerical amount of the free products that are offered with the given coupon
