@@ -530,7 +530,7 @@ input[type=checkbox]:checked ~ .check {
   display: block !important;
   max-width: 370px;
  }
- .remote-mobile img {display:block;}
+ .remote-mobile img {display:block !important;}
  }
 
 @media (max-width: 650px) {

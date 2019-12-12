@@ -288,7 +288,7 @@ if ((strpos($url,'zibby') !== false)) {
           <div class="col-12">
             <p>
 				<span> © 2019 GhostBed<sup>®</sup>
-    <a href="http://maps.google.com/maps?q=7143%20West%20Broward%20Blvd.%20Plantation%2C%20FL%2033317#">7143 West Broward Blvd. Plantation, FL 33317</a> </span><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a>
+    <a href="http://maps.google.com/maps?q=7143%20West%20Broward%20Blvd.%20Plantation%2C%20FL%2033317#">7143 West Broward Blvd. Plantation, FL 33317</a> </span><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/accessibility/">Accessibility</a>
 			  </p>
           </div>
       </div>
