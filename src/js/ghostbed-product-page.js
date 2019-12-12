@@ -228,7 +228,7 @@ $(document).ready(function(){
 
 
 		 function updateUI (){
-		      saletext = "$"+discount+" Off";
+		      saletext = discount+"%"+" OFF";
 		      //dynamically set the sale text
 		      //$("#twofree b").text(salenum);
 		      //update the rest of the prices on the ui based on the
@@ -276,7 +276,10 @@ $(document).ready(function(){
 		function calculateTotal (){
 		  totalPrice = mattressPrice + (pillowPrice * pillowAmount) + foundationPrice + (sheetsPrice * sheetsAmount) + (protectorPrice * protectorAmount) + (adjustablePrice * adjustableAmount);
 
-      discountedPrice = totalPrice - discount ;
+      //discount is now a percentage number, translate from percentage to digit
+      discountDigit = discount * 0.01 ; //yields 0.25
+
+      discountedPrice = totalPrice - (totalPrice*discountDigit) ;
 		}
 
     function setAccessories_mini(sizeIndex){
@@ -603,7 +606,7 @@ $(document).ready(function(){
 
           //change value for discount amount on page
           var total_discount = document.getElementById('discount');
-          total_discount.innerHTML = "$"+discount+" OFF";
+          total_discount.innerHTML = discount+"%"+" OFF";
 
           //set the size dimensions for the selected sized
           var sizeline = document.getElementById('size-dimensions');
