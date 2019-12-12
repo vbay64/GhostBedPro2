@@ -208,7 +208,56 @@ ire('identify', {customerId: '', customerEmail: '<?php echo esc_html( $order->bi
 						$('#gtm_img').css("display", "inline-block");
 				}
 		});
+
+		function getTimeRemaining(endtime) {
+  var t = Date.parse(endtime) - Date.parse(new Date());
+  var seconds = Math.floor((t / 1000) % 60);
+  var minutes = Math.floor((t / 1000 / 60) % 60);
+  var hours = Math.floor((t / (1000 * 60 * 60)) % 24);
+  if (hours >= 23) {
+    hours = 0;
+    minutes = 0;
+    seconds = 0;
+  }
+  return {
+    'total': t,
+    'hours': hours,
+    'minutes': minutes,
+    'seconds': seconds
+  };
+}
+
+function initializeClock(id, endtime) {
+  var clock = document.getElementById(id);
+  var hoursSpan = clock.querySelector('.hours');
+  var minutesSpan = clock.querySelector('.minutes');
+  var secondsSpan = clock.querySelector('.seconds');
+
+  function updateClock() {
+    var t = getTimeRemaining(endtime);
+
+    hoursSpan.innerHTML = ('0' + t.hours).slice(-2);
+    minutesSpan.innerHTML = ('0' + t.minutes).slice(-2);
+    secondsSpan.innerHTML = ('0' + t.seconds).slice(-2);
+
+    if (t.total <= 0) {
+      clearInterval(timeinterval);
+    }
+  }
+
+  updateClock();
+  var timeinterval = setInterval(updateClock, 1000);
+}
+
+var deadline = new Date();
+deadline.setHours(24,0,0,0);
+initializeClock('clockdiv', deadline);
+
 		</script>
+
+		<style>
+			.smalltext, .minutes, .hours, .seconds {display:inline; color:#ffffff;}
+		</style>
 
 <!--google trusted stores image pixel-->
 		<a id="gtm_img" style="width: auto;position: fixed;bottom: 0;left: 0; z-index: 99999999999999999999999999999999999999; box-shadow: -4px 5px 6px 5px rgba(0, 0, 0, 0.23);" href=" https://www.google.com/shopping/ratings/account/metrics?q=ghostbed.com&c=US&v=4&hl=en_US">
