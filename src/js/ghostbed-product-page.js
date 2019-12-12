@@ -280,6 +280,7 @@ $(document).ready(function(){
       discountDigit = discount * 0.01 ; //yields 0.25
 
       discountedPrice = totalPrice - (totalPrice*discountDigit) ;
+      discountedPrice = Math.round(discountedPrice);
 		}
 
     function setAccessories_mini(sizeIndex){
