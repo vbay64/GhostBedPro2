@@ -523,9 +523,9 @@ input[type=checkbox]:checked ~ .check {
     display: block; } }
 
 @media (max-width: 700px) {
-  #remote-content img:first-of-type {
+.remote-desktop {
     display: none !important; }
-  #remote-content img:nth-of-type(2) {
+  .remote-mobile {
     display: block !important;
     max-width: 370px; } }
 
