@@ -3,7 +3,7 @@ $(document).ready(function() {
     $('#laborblue').attr('data-toggle', 'modal');
     $('#laborblue').attr('data-target', '#LaborDayBundlePopover18');
 
-    var myVar = setInterval(function(e) {
+  /*  var myVar = setInterval(function(e) {
         if ($('#msg2').css('display') == 'none') {
             $("#msg1").slideToggle("fast", function() {
                 $("#msg2").slideToggle("fast");
@@ -13,9 +13,9 @@ $(document).ready(function() {
                 $("#msg1").slideToggle("fast");
             });
         }
-    }, 6000);
+    }, 6000);*/
 
-    $('.banner-promo-scroll').on('click', function() {
+    /*$('.banner-promo-scroll').on('click', function() {
         var desktop_src;
         var mobile_src;
         var link;
@@ -34,5 +34,5 @@ $(document).ready(function() {
             $("#LaborDayBundlePopover18 .modal-footer a").attr("href", link);
             $("#LaborDayBundlePopover18 .modal-footer a").attr("title", title);
         }
-    });
+    });*/
 });
