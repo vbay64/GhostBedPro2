@@ -104,6 +104,12 @@ font-weight: 700;
     background-position: 29% 17%;
     background-repeat: no-repeat;
 }
+#flash-sale_tagline {
+	font-size: 20px;
+padding: 6px 11px;
+font-weight: 200;
+line-height: 1.2;
+}
 }
 
 @media (max-width:600px){
@@ -121,7 +127,7 @@ h1#flash-sale_title {
 		<div class="flash-bottom pt-5 pb-5">
 		<div class="flash-top text-center pt-4 pb-4">
 		  <h1 id="flash-sale_title">Flash Sale: 25% Off of <i><u>Everything!</u></i></h1>
-			<p style="font-size: 25px;padding: 6px 0;font-weight: 200;">Premium quality mattresses <i style="font-weight: 600;">priced lower</i> than any major competitor</p>
+			<p id="flash-sale_tagline" style="font-size: 25px;padding: 6px 0;font-weight: 200;">Premium quality mattresses <i style="font-weight: 600;">priced lower</i> than any major competitor</p>
 		</div>
 		  <div class="container">
 		    <div style="max-width:1200px" class="row text-center">
