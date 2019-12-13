@@ -139,11 +139,11 @@ span.marc-bio-box-name {
 <div id="secondary" class="widget-area" role="complementary" style="text-align:left;">
 	<div style="text-align:center; background-color: #f7f8fa;" class="textwidget">
     <div id="hide-this" style="margin-top:50px; color:#FFF;">
-      <img src="https://ghostbed.imgix.net/ghostbed/FB-1080-Flash-Sale-1a.jpg?w=400" title="Flash Sale 25% Off Everything!" alt="Flash Sale 25% Off Everything!" />
+      <a href="https://www.ghostbed.com/"><img src="https://ghostbed.imgix.net/ghostbed/FB-1080-Flash-Sale-1a.jpg?w=400" style="border:0;" title="Flash Sale 25% Off Everything!" alt="Flash Sale 25% Off Everything!" /></a>
 	  </div>
 
     <div id="top-ad" style="display:none; color:#FFF;">
-      <img src="https://ghostbed.imgix.net/ghostbed/FB-1080-Flash-Sale-1a.jpg?w=400" title="Flash Sale 25% Off Everything!" alt="Flash Sale 25% Off Everything!" />
+      <a href="https://www.ghostbed.com/"><img src="https://ghostbed.imgix.net/ghostbed/FB-1080-Flash-Sale-1a.jpg?w=400" style="border:0;" title="Flash Sale 25% Off Everything!" alt="Flash Sale 25% Off Everything!" /></a>
     </div>
   </div>
 
