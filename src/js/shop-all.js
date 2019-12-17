@@ -1,5 +1,5 @@
 $(document).ready(function(){
-  $("filter-area").on("click", function(){
+  $("#filter-area").on("click", function(){
     swal({
       title: "<small>Filter Products</small>",
       text: "A custom <span style='color:#F8BB86'>html<span> message.<br><ul><li>Mattresses</li><li>Bed Bases</li><li>Pillows</li><li>Linens</li></ul>",
