@@ -67,8 +67,8 @@ $(window).on('load',function(){
 		//discount is now a percentage number, translate from percentage to digit
 		discountDigit = discount * 0.01 ; //yields 0.25
 
-		finalPrice = totalPrice - (totalPrice*discountDigit) ;
-		finalPrice = Math.round(discountedPrice) ;
+		finalPrice = price - (price*discountDigit) ;
+		finalPrice = Math.round(finalPrice) ;
 		//finalPrice = price - discount;
 		//set the price
 		$(object).find(".bed-price").html("$" + price);
