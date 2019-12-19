@@ -12,7 +12,7 @@ $(document).ready(function(){
   var mattressPrice1 = 2*m1.getTwinXLPrice();
   var mattressPrice2 = 2*m2.getTwinXLPrice();
 
-  var adjustablePrice = m1.getAccessoryPrice(5, sizeIndex);
+  var adjustablePrice = m1.getAccessoryPrice(5, 7);
 
   var totalPrice1 = mattressPrice1 + adjustablePrice;
   var totalPrice2 = mattressPrice2 + adjustablePrice;
