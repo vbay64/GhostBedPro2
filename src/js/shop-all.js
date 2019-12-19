@@ -2,7 +2,7 @@ $(document).ready(function(){
   $("#filter-area").on("click", function(){
     swal({
       title: "<small>Filter Products</small>",
-      html: "<ul id='product-filter'><input type='checkbox' name='mattress' value='mattress'>Mattresses<br><input type='checkbox' name='bedbase' value='bedbase'>Bed Bases<br><input type='checkbox' name='pillows' value='pillows'>Pillows<br><input type='checkbox' name='linens' value='linens>Linens<br></ul>",
+      html: "<ul id='product-filter'><input type='checkbox' name='product' value='mattress'>Mattresses<br><input type='checkbox' name='product' value='bedbase'>Bed Bases<br><input type='checkbox' name='product' value='pillows'>Pillows<br><input type='checkbox' name='linens' value='linens'>Linens<br></ul>",
       showCancelButton: true,
       confirmButtonColor: "#DD6B55",
       confirmButtonText: "Apply Filter",
@@ -11,11 +11,24 @@ $(document).ready(function(){
       closeOnCancel: false
     },
     function(isConfirm){
-      if (isConfirm) {
-        swal("Deleted!", "Your imaginary file has been deleted.", "success");
-      } else {
-        swal("Cancelled", "Your imaginary file is safe :)", "error");
-      }
+      /*if (isConfirm) {
+        //show only the products that were selected
+        var idNames = [];
+        var counter = 0 ;
+        $("input[name='product']").each( function () {
+          idNames[counter] = $(this).val() ;
+          counter++;
+        });
+
+        if (array !=== undefined || array.length !== 0) {
+          for each (var product in idNames) {
+            $("#"+product).css()
+          }
+        }*/
+        //swal("Deleted!", "Your imaginary file has been deleted.", "success");
+    //  } else {
+        // do nothing
+    //  }
     });
   });
 });
