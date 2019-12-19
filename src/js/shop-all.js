@@ -11,8 +11,9 @@ $(document).ready(function(){
       closeOnCancel: false
     },
     function(isConfirm){
-      /*if (isConfirm) {
+      if (isConfirm) {
         //show only the products that were selected
+        var checkAgainst = ["mattress","bedbase","pillows","linens"];
         var idNames = [];
         var counter = 0 ;
         $("input[name='product']").each( function () {
@@ -20,15 +21,20 @@ $(document).ready(function(){
           counter++;
         });
 
-        if (array !=== undefined || array.length !== 0) {
-          for each (var product in idNames) {
-            $("#"+product).css()
+        var removeThese = checkAgainst.filter(function(obj) { return idNames.indexOf(obj) == -1; });
+
+        if (removeThese !== undefined || removeThese.length !== 0) {
+          var anotherCounter = 0 ;
+          for (const product of removeThese) {
+            $("#"+product).css("display","none");
+            $("#"+idNames[anotherCounter]).css("display","block");
+            anotherCounter++;
           }
-        }*/
+        }
         //swal("Deleted!", "Your imaginary file has been deleted.", "success");
-    //  } else {
+      } else {
         // do nothing
-    //  }
+      }
     });
   });
 });
