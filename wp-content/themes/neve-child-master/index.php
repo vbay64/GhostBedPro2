@@ -30,14 +30,14 @@ get_header();
   color: #333;
 }
 .card-body {
-background-color: rgba(255, 255, 255, 0.26);
+background-color: rgba(255, 255, 255, 0.87);
 }
 .flash-top h1 {
   font-size:3rem;
   font-weight: bold;
 }
 .flash-bottom {
-background-image: url(https://ghostbed.imgix.net/ghostbed/AdobeStock_237354848.jpeg?fm=pjpg&ixlib=php-1.2.1);
+background-image: url(https://ghostbed.imgix.net/ghostbed/i8KYv129-new-years-hero_1b.jpg?fm=pjpg&ixlib=php-1.2.1);
 background-size: cover;
 background-position: 23%;
 background-repeat: no-repeat;
@@ -90,7 +90,7 @@ font-weight: 700;
 }
 @media (max-width:767px){
 .card {height:auto;    margin: 11px 50px;}
-.card-body {background-color: rgba(255, 255, 255, 0.62);}
+.card-body {background-color: rgba(255, 255, 255, 0.89);}
 #btm-notice {
     position: relative;
     bottom: -64px;
@@ -99,15 +99,15 @@ font-weight: 700;
     padding: 4px !important;
 }
 .flash-bottom {
-    background-image: url(https://ghostbed.imgix.net/ghostbed/AdobeStock_237354848.jpg?fm=pjpg&ixlib=php-1.2.1);
+    background-image: url(https://ghostbed.imgix.net/ghostbed/i8KYv129-new-years-hero_1b.jpg?fm=pjpg&ixlib=php-1.2.1);
     background-size: cover;
-    background-position: 29% 17%;
+    background-position: 20% 17%;
     background-repeat: no-repeat;
 }
 #flash-sale_tagline {
 	font-size: 20px;
 padding: 6px 11px;
-font-weight: 200;
+font-weight: 400;
 line-height: 1.2;
 }
 }
@@ -127,7 +127,7 @@ h1#flash-sale_title {
 		<div class="flash-bottom pt-5 pb-5">
 		<div class="flash-top text-center pt-4 pb-4">
 		  <h1 id="flash-sale_title">Flash Sale: 25% Off of <i><u>Everything!</u></i></h1>
-			<p id="flash-sale_tagline" style="font-size: 25px;padding: 6px 0;font-weight: 200;">Premium quality mattresses <i style="font-weight: 600;">priced lower</i> than any major competitor</p>
+			<p id="flash-sale_tagline" style="font-size: 25px;padding: 6px 0;font-weight: 400;">Premium quality mattresses <i style="font-weight: 600;">priced lower</i> than any major competitor</p>
 		</div>
 		  <div class="container">
 		    <div style="max-width:1200px" class="row text-center">
@@ -1085,5 +1085,6 @@ h1#flash-sale_title {
 
 
 	</div>
+
 <?php
 get_footer();
