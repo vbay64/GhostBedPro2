@@ -9,8 +9,11 @@ $(document).ready(function(){
       cancelButtonText: "Cancel"
     }).then((result) => {
   if (result.value) {
-    //show only the products that were selected
-
+    Swal.fire(
+      'Deleted!',
+      'Your file has been deleted.',
+      'success'
+    )
   }
 })
 });
