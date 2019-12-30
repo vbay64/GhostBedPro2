@@ -10,7 +10,7 @@ $(document).ready(function(){
     }).then(function(result) {
       if (result.value){
         var lengthOfChecked ;
-        $('ul li input:checkbox:checked').each(function() {
+        $('.product:checkbox:checked').each(function() {
           var count = 0;
           lengthOfChecked = count++;
         });
