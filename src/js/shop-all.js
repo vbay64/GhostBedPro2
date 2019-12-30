@@ -9,7 +9,7 @@ $(document).ready(function(){
       cancelButtonText: "Cancel"
     }).then((result) => {
   if (result.value) {
-    Swal.fire(
+    swal.fire(
       'Deleted!',
       'Your file has been deleted.',
       'success'
