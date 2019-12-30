@@ -6,6 +6,13 @@ $(document).ready(function(){
     $("#linens").css("display","block");
   });
   $("#filter-area").on("click", function(){
+
+    $("#reset-filter").on("click", function(){
+      $("#mattress").css("display","block");
+      $("#bed-base").css("display","block");
+      $("#pillows").css("display","block");
+      $("#linens").css("display","block");
+    });
     swal({
       title: "<small>Filter Products</small>",
       html: "<ul id='product-filter'><input type='checkbox' name='product' class='product' value='mattress'>Mattresses<br><input type='checkbox' name='product' class='product' value='bed-base'>Bed Bases<br><input type='checkbox' name='product' class='product' value='pillows'>Pillows<br><input type='checkbox' name='product' class='product' value='linens'>Linens<br></ul><br><br><br><p id='reset-filter'>Reset?</p>",
@@ -37,5 +44,11 @@ $(document).ready(function(){
         else {console.log('modal was dismissed by ${result.dismiss}');}
       }
     })
+});
+$("#reset-filter").on("click", function(){
+  $("#mattress").css("display","block");
+  $("#bed-base").css("display","block");
+  $("#pillows").css("display","block");
+  $("#linens").css("display","block");
 });
 });
