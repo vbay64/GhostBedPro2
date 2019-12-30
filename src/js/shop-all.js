@@ -12,7 +12,9 @@ $(document).ready(function(){
         if (true) {
           $(".product:checkbox:not(:checked)").each(function(index){
             //part where the magic happens
+            var theValue = $(this).val();
             console.log(index+' checkbox has value' +$(this).val());
+            $("#"+theValue).css("display","none");
           });
         }
         else {console.log('modal was dismissed by ${result.dismiss}');}
