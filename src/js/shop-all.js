@@ -9,11 +9,11 @@ $(document).ready(function(){
       cancelButtonText: "Cancel"
     }).then(function(result) {
       if (result.value){
-        var lengthOfChecked ;
-        $('.product:checkbox:checked').each(function() {
-          var count = 0;
-          lengthOfChecked = count++;
+        var lengthOfChecked = 0 ;
+        $('.product[type=checkbox]:checked').each(function() {
+          lengthOfChecked++;
         });
+        console.log("length of checked:"+lengthOfChecked);
         if (lengthOfChecked > 0) {
           $(".product:checkbox:not(:checked)").each(function(index){
             //part where the magic happens
