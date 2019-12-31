@@ -198,8 +198,9 @@ ire('identify', {customerId: '', customerEmail: '<?php echo esc_html( $order->bi
 		  </div>
 		</div>
 		<!-- End Modal -->
-		<script src="moment.js"></script>
-		<script src="moment-timezone-with-data.js"></script>
+		<script src="https://momentjs.com/downloads/moment.min.js"></script>
+		<script src="https://momentjs.com/downloads/moment-with-locales.min.js"></script>
+		<script src="https://momentjs.com/downloads/moment-timezone-with-data.js"></script>
 		<script>
 
 		$(window).resize(function() {
