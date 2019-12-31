@@ -198,11 +198,8 @@ ire('identify', {customerId: '', customerEmail: '<?php echo esc_html( $order->bi
 		  </div>
 		</div>
 		<!-- End Modal -->
-		<script src="https://momentjs.com/downloads/moment.min.js"></script>
-		<script src="https://momentjs.com/downloads/moment-with-locales.min.js"></script>
-		<script src="https://momentjs.com/downloads/moment-timezone-with-data.js"></script>
-		<script>
 
+		<script>
 		$(window).resize(function() {
 		    if ($(window).width() <= 991) {
 		        $('#gtm_img').css("display", "none");
@@ -213,13 +210,14 @@ ire('identify', {customerId: '', customerEmail: '<?php echo esc_html( $order->bi
 		});
 
 		function getTimeRemaining(endtime) {
-			//moment object so i can get the current time in LA
-		var la = moment.tz("America/Los_Angeles").format('YYYY-MM-DD HH:mm:ssZ');
-		var la2 = la.toDate();
-  var t = Date.parse(endtime) - Date.parse(la2);
+  var t = Date.parse(endtime) - Date.parse(new Date());
   var seconds = Math.floor((t / 1000) % 60);
   var minutes = Math.floor((t / 1000 / 60) % 60);
   var hours = Math.floor((t / (1000 * 60 * 60)) % 24);
+
+//do this to adjust for la timezone
+	hours -= 3 ;
+
   if (hours >= 23) {
     hours = 0;
     minutes = 0;
@@ -242,7 +240,6 @@ function initializeClock(id, endtime) {
   function updateClock() {
     var t = getTimeRemaining(endtime);
 
-//right here edit the code to make the individual hours minutes and seconds convert to pacific time
     hoursSpan.innerHTML = ('0' + t.hours).slice(-2);
     minutesSpan.innerHTML = ('0' + t.minutes).slice(-2);
     secondsSpan.innerHTML = ('0' + t.seconds).slice(-2);
