@@ -15,7 +15,7 @@ $(document).ready(function(){
     });
     swal({
       title: "<small>Filter Products</small>",
-      html: "<ul id='product-filter'><input type='checkbox' name='product' class='product' value='mattress'>Mattresses<br><input type='checkbox' name='product' class='product' value='bed-base'>Bed Bases<br><input type='checkbox' name='product' class='product' value='pillows'>Pillows<br><input type='checkbox' name='product' class='product' value='linens'>Linens<br><br><br><br><p id='reset-filter' onclick='resetFilter()'>Reset?</p></ul>",
+      html: "<ul id='product-filter'><input type='checkbox' name='product' class='product' value='mattress'>Mattresses<br><input type='checkbox' name='product' class='product' value='bed-base'>Bed Bases<br><input type='checkbox' name='product' class='product' value='pillows'>Pillows<br><input type='checkbox' name='product' class='product' value='linens'>Linens<br><br><p id='reset-filter' onclick='resetFilter()'>Reset?</p></ul>",
       showCancelButton: true,
       confirmButtonColor: "#DD6B55",
       confirmButtonText: "Apply Filter",
