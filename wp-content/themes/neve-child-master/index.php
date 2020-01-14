@@ -143,7 +143,7 @@ h1#flash-sale_title {
 
 		<div class="flash-bottom pt-5 pb-5">
 		<div class="flash-top text-center pt-4 pb-4">
-		  <h1 id="flash-sale_title">Shop Winter Sales & <b>Sleep Warm</b></h1>
+		  <h1 id="flash-sale_title">Shop Winter Sales & <b>Sleep Comfy</b></h1>
 			<p id="flash-sale_tagline" style="font-size: 25px;font-weight: 400;color:#ffffff;">Award Winning Mattresses with 25,000+ Positive Reviews</p>
 		</div>
 
