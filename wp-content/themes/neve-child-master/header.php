@@ -181,24 +181,6 @@ ire('identify', {customerId: '', customerEmail: '<?php echo esc_html( $order->bi
 	</style>
 
 
-
-
-
-	<div class="laborblue banner-promo-scroll" data-toggle="modal" data-target="#LaborDayBundlePopover18">
-	<div class="text_">
-	<span style="color:white" id="msg1"><div style="margin-right:10px"><i style="font-size: 21px" class="fas fa-gift"></i>WINTER SALE: UP TO $370 IN SAVINGS</div><b style="font-weight:900">(INCLUDES 2 GHOSTPILLOWS)</b></span>
-	<span style="color:white;display:none !important;" id="msg2"><div style="margin-right:10px"><i style="font-size: 21px" class="fas fa-gift"></i>WINTER SALE: 50% OFF A </div><b style="font-weight:900">MATCHING ADJUSTABLE BASE</b></span>
-
-	</div>
-	</div>
-
-
-
-
-
-
-
-
 		<!-- Modal for top promo bar-->
 		<div class="modal fade" id="LaborDayBundlePopover18" tabindex="-1" role="dialog" aria-labelledby="BlackFridayPopover18Title" aria-hidden="true">
 		  <div class="modal-dialog modal-dialog-centered" role="document">
