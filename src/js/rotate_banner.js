@@ -13,9 +13,9 @@ $(document).ready(function() {
                 $("#msg1").slideToggle("fast");
             });
         }
-    }, 6000);*/
+    }, 6000);
 
-    /*$('.banner-promo-scroll').on('click', function() {
+    $('.banner-promo-scroll').on('click', function() {
         var desktop_src;
         var mobile_src;
         var link;

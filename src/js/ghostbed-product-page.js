@@ -464,7 +464,7 @@ $(document).ready(function(){
         coupon = m.getCouponCode(sizeNumber) ;
         discount = m.getCouponDiscount(sizeNumber);
         //remove this after, adjust the code to take this into account
-        if($('.mattress-size').val() == 'spltkng' ){discount=25;}
+        //if($('.mattress-size').val() == 'spltkng' ){discount=25;}
 
         negateAmounts();
         calculateTotal();
