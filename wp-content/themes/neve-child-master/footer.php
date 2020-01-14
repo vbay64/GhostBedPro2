@@ -311,6 +311,19 @@ if ( apply_filters( 'neve_filter_toggle_content_parts', true, 'footer' ) === tru
 }
 ?>
 
+
+
+<div class="laborblue banner-promo-scroll" data-toggle="modal" data-target="#LaborDayBundlePopover18">
+			<!-- leaf fontawesome -->
+<div class="text_">
+<span id="msg1"><div style="margin-right:10px"><i style="font-size: 21px" class="fas fa-gift"></i>WINTER SALE: UP TO $370 IN SAVINGS</div><b style="font-weight:900">(INCLUDES 2 GHOSTPILLOWS)</b></span>
+
+
+<span class="word" id="msg2"><div style="margin-right:10px"><i style="font-size: 21px" class="fas fa-gift"></i>WINTER SALE: 50% OFF A</div><b style="font-weight:900"> MATCHING ADJUSTABLE BASE</b></span>
+</div>
+</div>
+
+
 <script src="/src/js/rotate_banner.js"></script>
 <script src="/dist/js/global_js.js"></script>
 <script type="text/javascript">

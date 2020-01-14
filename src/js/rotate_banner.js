@@ -3,7 +3,7 @@ $(document).ready(function() {
     $('#laborblue').attr('data-toggle', 'modal');
     $('#laborblue').attr('data-target', '#LaborDayBundlePopover18');
 
-  /*  var myVar = setInterval(function(e) {
+    var myVar = setInterval(function(e) {
         if ($('#msg2').css('display') == 'none') {
             $("#msg1").slideToggle("fast", function() {
                 $("#msg2").slideToggle("fast");
@@ -22,8 +22,8 @@ $(document).ready(function() {
         var title;
 
         $('#msg2').css('display') == 'none' ?
-            (desktop_src = "https://ghostbed.imgix.net/ghostbed/HolidaySale_MattressPopoverv2.jpg", mobile_src = "https://ghostbed.imgix.net/ghostbed/HolidaySale_MattressPopoverv2.jpg", link = "/mattress/", title = "Shop and Save up to $370 Off + Up to 2 Free Pillows!") :
-            (desktop_src = "https://ghostbed.imgix.net/ghostbed/HolidaySale_BundlePopover.jpg", mobile_src = "https://ghostbed.imgix.net/ghostbed/HolidaySale_BundlePopover.jpg", link = "/bundles/", title = "Save up to 50% off an Adjustable Base!");
+            (desktop_src = "https://ghostbed.imgix.net/ghostbed/1200x628-200.jpg?fm=pjpg&ixlib=php-1.2.1", mobile_src = "https://ghostbed.imgix.net/ghostbed/1200x628-200.jpg?fm=pjpg&ixlib=php-1.2.1", link = "/mattress/", title = "Shop and Save up to $370 Off + Up to 2 Free Pillows!") :
+            (desktop_src = "https://ghostbed.imgix.net/ghostbed/1200x628-50.jpg?fm=pjpg&ixlib=php-1.2.1", mobile_src = "https://ghostbed.imgix.net/ghostbed/1200x628-50.jpg?fm=pjpg&ixlib=php-1.2.1", link = "/bundles/", title = "Save up to 50% off an Adjustable Base!");
 
 
         changeSrc(desktop_src, mobile_src, link, title);
@@ -34,5 +34,5 @@ $(document).ready(function() {
             $("#LaborDayBundlePopover18 .modal-footer a").attr("href", link);
             $("#LaborDayBundlePopover18 .modal-footer a").attr("title", title);
         }
-    });*/
+    });
 });

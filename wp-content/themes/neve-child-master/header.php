@@ -188,8 +188,8 @@ ire('identify', {customerId: '', customerEmail: '<?php echo esc_html( $order->bi
 		        </button>
 		      </div>
 		      <div class="modal-body">
-		        <img id="desktop-pop" src="https://ghostbed.imgix.net/ghostbed/December-Flash-Sale-1a.jpg">
-				    <img id="mobile-pop" src="https://ghostbed.imgix.net/ghostbed/December-Flash-Sale-1a.jpg">
+		        <img id="desktop-pop" src="https://ghostbed.imgix.net/ghostbed/1200x628-200.jpg?fm=pjpg&ixlib=php-1.2.1">
+				    <img id="mobile-pop" src="https://ghostbed.imgix.net/ghostbed/1200x628-200.jpg?fm=pjpg&ixlib=php-1.2.1">
 		      </div>
 		      <div class="modal-footer">
 		        <a href="/mattress/the-ghostbed/" title="Shop and Save up to $370 Off + Up to 2 Free Pillows"><button type="button" class="popovercta btn btn-primary">Shop Now</button></a>
@@ -208,6 +208,9 @@ ire('identify', {customerId: '', customerEmail: '<?php echo esc_html( $order->bi
 						$('#gtm_img').css("display", "inline-block");
 				}
 		});
+
+
+/* add this script back if we want to do another countdown
 
 		function getTimeRemaining(endtime) {
   var t = Date.parse(endtime) - Date.parse(new Date());
@@ -256,7 +259,7 @@ function initializeClock(id, endtime) {
 var deadline = new Date();
 deadline.setHours(24,0,0,0);
 initializeClock('clockdiv', deadline);
-
+*/
 		</script>
 
 		<style>
