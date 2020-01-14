@@ -65,14 +65,14 @@ $(window).on('load',function(){
 		else if ($(object).find("select").val() == 'ckgmat' ){price = m.getCalKingPrice(); discount = m.getCouponDiscount(6); sizeNum = 6;}
 
 		//discount is now a percentage number, translate from percentage to digit
-		discountDigit = discount * 0.01 ; //yields 0.25
+		//discountDigit = discount * 0.01 ; //yields 0.25
 
-		finalPrice = price - (price*discountDigit) ;
-		finalPrice = Math.round(finalPrice) ;
-		//finalPrice = price - discount;
+		//finalPrice = price - (price*discountDigit) ;
+		//finalPrice = Math.round(finalPrice) ;
+		finalPrice = price - discount;
 		//set the price
 		$(object).find(".bed-price").html("$" + price);
-		$(object).find("#discount").html("("+ discount +" % OFF)");
+		$(object).find("#discount").html("($"+ discount +" OFF)");
 		//set the discount price
 		$(object).find(".bed-price-discount").html("$" + finalPrice);
 		$(object).find(".freesheets").html(" + " + m.getCouponFreeItemAmount(sizeNum)  + " Free Pillow(s) " + " ($" + m.getCouponFreeItemAmountValue(sizeNum) + " value!)") ;

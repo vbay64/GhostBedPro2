@@ -1,8 +1,59 @@
+/* $(".select-bed-wrap #warranty-label a").click(function() {
+  var parent = $(this).parent(".select-bed");
+  var parentName = $(parent).attr("class") ;
+if ( $('.'+parent+' #warranty').prop('checked') ) {
+        swal({
+          title: "Add a Full 3-Year Extended Warranty",
+          showCloseButton: true,
+          html:'<p style="font-weight:400;">Every GhostBed Adjustable Power Base comes standard with full one year service repair coverage through its limited warranty (Parts, Labor & Freight).<br><br>For added protection, “<b>add an extended warranty</b>”, which provides <b><u>an additional 3 years of service</u></b> for your GhostBed Adjustable Power Base, fully covering repairing parts, labor and freight expenses.<br><br>Extended warranty <b><u>can only be added</u></b> at the time of purchase.<br><br><span id="w-price">$379</span> <span id="w-price-disc">$149</span></p>',
+          inputPlaceholder: 'Add a Full 3-Year Extended Warranty',
+          confirmButtonText: "Remove from Order",
+         // imageAlt: 'Custom image'
+        }).then(function(result) {
+            if (result.value){
+                if ($('.'+parent+' #warranty').is(':checked')) {
+                      $('.'+parent+' #warranty').click();
+                      $('.'+parent+' #warranty').prop('checked', false);
+                      swal({type: 'success', text: 'Item Removed!'});
+                }
+                else {console.log('modal was dismissed by ${result.dismiss}');}
+            }
+        })
+    }
+    //if has not already been checked
+    else {
+        swal({
+            title: "Add a Full 3-Year Extended Warranty",
+          showCloseButton: true,
+         // input: 'checkbox',
+          html:'<p style="font-weight:400;">Every GhostBed Adjustable Power Base comes standard with full one year service repair coverage through its limited warranty (Parts, Labor & Freight).<br><br>For added protection, “<b>add an extended warranty</b>”, which provides <b><u>an additional 3 years of service</u></b> for your GhostBed Adjustable Power Base, fully covering repairing parts, labor and freight expenses.<br><br>Extended warranty <b><u>can only be added</u></b> at the time of purchase.<br><br><span id="w-price">$379</span> <span id="w-price-disc">$149</span></p>',
+          inputPlaceholder: 'Add a Full 3-Year Extended Warranty',
+          confirmButtonText: "Add to Order",
+         // imageAlt: 'Custom image'
+        }).then(function(result) {
+            if (result.value){
+                  if (!$('.'+parent+' #warranty').is(':checked')) {
+                      $('.'+parent+' #warranty').click();
+                      $('.'+parent+' #warranty').prop('checked', true);
+                      swal({type: 'success', text: 'Added Successfully!'});
+                  }
+
+            else {console.log('modal was dismissed by ${result.dismiss}');}
+        }
+        })
+    }
+
+}); */
+
+
 //luxe + adjustable
 var totalPrice1 = '';
 var totalPrice2 = '';
 var totalPrice3 = '';
 var totalPrice4 = '';
+
+var warrantyID_twin = 184;
+var warrantyID_queen = 178;
 
 
 $('#adjustable_base_combo').on("click change", function() {
@@ -178,6 +229,19 @@ $('#adjustable_base_combo').on("click change", function() {
     $("#luxe-or-flex").attr("src", "https://ghostbed.imgix.net/ghostbed/3d-matrix-on-adjustable__with-blue-bg.jpg?fm=pjpg&ixlib=php-1.2.1");
   }
 
+  //var id = $(this).attr('id') ;
+/*  if ( $(this).find(".extended-warranty").is(':checked') ){
+    //check through all the sizes
+    var size = $(this).find(".mattress-size-selection").val() ;
+    if (size.indexOf("splt") || size.indexOf("kng") || size.indexOf("qnn") ){
+
+    }
+    else if size.indexOf("splt"){
+
+    }
+    original_price += 149 ;
+  }*/
+
   new_price = original_price - discount;
   totalPrice1 = new_price;
 
@@ -210,15 +274,12 @@ $('#adjustable_base_combo').on("click change", function() {
 
 
 function affirmUpdate1() {
-
   $("#affirm-as-low-as-1").attr("data-amount", totalPrice1 + "00");
-
   affirm.ui.refresh();
 }
 
 //The Head-to-Toe Luxe Bundle
 $('#head_to_toe_bundle').on("click change", function() {
-
   var new_price = 2898;
   var ogdiff = "";
   var mattress_size = "";
@@ -287,7 +348,6 @@ $('#head_to_toe_bundle').on("click change", function() {
 
     bundle_id = 243; // bundle product
     //
-
     coupon = "luxebundlesk"; // coupon code
     $("#luxe-or-flex2s").attr("srcset", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle-1.jpg?w=1000&auto=format%2Ccompress");
     $("#luxe-or-flex2").attr("src", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle-1.jpg?w=1000&auto=format%2Ccompress");

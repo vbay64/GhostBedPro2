@@ -74,8 +74,8 @@ $("#video-close").on("click", function(){
 		$('#the-iframe').children(':first').unwrap();
 	});*/
 	$(this).fadeOut();
-        $("#the-iframe").attr( "src", "https://player.vimeo.com/video/334687132" );
-        $(".iframe-design").fadeOut();
+  $("#the-iframe").attr( "src", "https://player.vimeo.com/video/334687132" );
+  $(".iframe-design").fadeOut();
 	$("#play-button-luxe").fadeIn();
 	$('#watch-video-icon').css('pointer-events', 'auto');
 	$('#watch-video-icon').css('cursor', 'pointer');
