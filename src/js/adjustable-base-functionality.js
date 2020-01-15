@@ -1,10 +1,10 @@
 var m = new Bed(1) ;
 
-$(".mattress-size").click();
+//$(".mattress-size").click();
 
 $(document).ready(function(){
 
-$(".mattress-size, #warranty").click();
+//$(".mattress-size, #warranty").click();
 
         $("#warranty-label a").click(function() {
         if ( $('#warranty').prop('checked') ) {
