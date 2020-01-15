@@ -55,6 +55,39 @@ var totalPrice4 = '';
 var warrantyID_twin = 184;
 var warrantyID_queen = 178;
 
+$(".extended-warranty").on("click", function(){
+  //get parent
+  var parentObj = $(this).closest('div[class="desktop-form"]');
+  
+  if ( $(this).is(':checked') )
+  {
+    //figure out which ex warranty was checked, get parent
+  }
+  else {
+    //figure out which ex warranty was UNchecked, get parent
+  }
+  //deal with this clearInterval exWarranty = calculateExtendedWarranty( $(this) );
+   if (exWarranty != ''){original_price += 149 ;}
+});
+
+function calculateExtendedWarranty (obj){
+  //var id = $(this).attr('id') ;
+   if ( $(obj).find(".extended-warranty").is(':checked') ){
+
+     var id = '';
+    //check through all the sizes
+    var size = $(obj).find(".mattress-size-selection").val() ;
+    if (size.indexOf("splt") || size.indexOf("kng") || size.indexOf("qnn") ){
+      id = warrantyID_queen ;
+    }
+    else if (size.indexOf("xlmat")){
+      id = warrantyID_twin ;
+    }
+  }
+  return id ;
+}
+
+
 $('#adjustable_base_combo').on("click change", function() {
 var exWarranty = '';
 
@@ -230,9 +263,6 @@ var exWarranty = '';
  }
 
 //var p = $(this).attr('id');
-console.log($(this).attr("id") + " is calling this!!!");
- exWarranty = calculateExtendedWarranty( $(this) );
- if (exWarranty != ''){original_price += 149 ;}
 
  new_price = original_price - discount;
  totalPrice1 = new_price;
@@ -882,21 +912,4 @@ function affirmUpdate4() {
  $("#affirm-as-low-as-4").attr("data-amount", totalPrice4 + "00");
 
  affirm.ui.refresh();
-}
-
-function calculateExtendedWarranty (obj){
-  //var id = $(this).attr('id') ;
-   if ( $(obj).find(".extended-warranty").is(':checked') ){
-
-     var id = '';
-    //check through all the sizes
-    var size = $(obj).find(".mattress-size-selection").val() ;
-    if (size.indexOf("splt") || size.indexOf("kng") || size.indexOf("qnn") ){
-      id = warrantyID_queen ;
-    }
-    else if (size.indexOf("xlmat")){
-      id = warrantyID_twin ;
-    }
-  }
-  return id ;
 }

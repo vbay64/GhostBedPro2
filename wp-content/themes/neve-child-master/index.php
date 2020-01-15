@@ -47,12 +47,14 @@ font-size: 3.5rem;
     height: 810px;
 }
 .flash-bottom .cta-btn {
-    margin: 0 auto;
-    display: block;
-    width: max-content;
-    position: relative;
-    right: 0;
-    left: 0;
+	margin: 0 auto;
+	display: inline-block;
+	max-width: 200px;
+	width: 100%;
+	margin: 6px 10px;
+	100%: relative;
+	/* right: 0; */
+	/* left: 0;
 }
 .flash-bottom .before {
 color: #636363;
@@ -147,7 +149,10 @@ h1#flash-sale_title {
 			<p id="flash-sale_tagline" style="font-size: 25px;font-weight: 400;color:#ffffff;">Award Winning Mattresses with 25,000+ Positive Reviews</p>
 		</div>
 
-		                <a class="cta-btn" href="/mattress/">SHOP NOW</a>
+			<span style="display: block;margin: 0 auto;text-align: center;">
+				 <a class="cta-btn" href="/mattress/">SHOP NOW</a>
+				 <a class="cta-btn" data-fancybox="gallery" href="https://vimeo.com/334680709" style="background: #76be43;border: 1px solid #4CAF50;">WATCH VIDEO</a>
+			</span>
 		</div>
 
 		    <style>
