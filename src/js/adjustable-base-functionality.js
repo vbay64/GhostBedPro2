@@ -1,3 +1,5 @@
+var m = new Bed(1) ;
+
 $(document).ready(function(){
 
         $("#warranty-label a").click(function() {
@@ -105,6 +107,11 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
     $("#"+section).fadeIn();
   });
 
+
+  var twinPrice = m.getAccessoryPrice(5, 2);
+  var queenPrice = m.getAccessoryPrice(5, 4);
+  var kingPrice = m.getAccessoryPrice(5, 5);
+
 	//ADD TO CART CALCULATIONS
 	$(".mattress-size, #warranty").on("change", function(){
 
@@ -113,13 +120,13 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
 		var dimensions ;
 		var warranty = "";
     var strike = 0 ;
-    var discount = 250 ;
+    var discount = 200 ;
 
 		if (id == "73078"){ // original is 175
 		  //price = Number( $("#twn-price").text() ) ;
-  		price = 749 ;
+  		price = twinPrice ;
 			dimensions = "Twin Size " + $("#twn-d").text() ;
-      strike = 999 ;
+      strike = price + discount ;
 
 			if ($('#warranty').is(':checked')){
 				warranty = 184 ;
@@ -128,22 +135,21 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
 		}
 		else if (id == "73079"){ // original is 177
 			//price = Number( $("#qnn-price").text() ) ;
-  	  price = 899 ;
+  	  price = queenPrice ;
 			dimensions = "Queen Size " + $("#qnn-d").text() ;
-      strike = 1199 ;
-      discount = 300 ;
+      strike = price + discount ;
 
 			if ($('#warranty').is(':checked')){
 				warranty = 178 ;
 				price += 149 ;
 			}
 		}
-		else if (id == "2x73078"){ // original is 2x175
+		else if (id == "2x73078") { // original is 2x175
 			//price = Number( $("#kng-price").text() ) ;
-  		price = 1498 ;
+      discount *= 2 ;
+  		price = kingPrice ;
 			dimensions = "Split King Size " + $("#kng-d").text() ;
-      strike = 1998 ;
-      discount = 500 ;
+      strike = price + discount ;
 
 			if ($('#warranty').is(':checked')){
 				warranty = 178 ;

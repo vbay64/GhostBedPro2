@@ -229,7 +229,8 @@ var exWarranty = '';
    $("#luxe-or-flex").attr("src", "https://ghostbed.imgix.net/ghostbed/3d-matrix-on-adjustable__with-blue-bg.jpg?fm=pjpg&ixlib=php-1.2.1");
  }
 
- exWarranty = calculateExtendedWarranty(this);
+//var p = $(this).attr('id');
+ exWarranty = calculateExtendedWarranty( $(this) );
  if (exWarranty != ''){original_price += 149 ;}
 
  new_price = original_price - discount;

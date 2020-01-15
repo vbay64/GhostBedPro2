@@ -30,6 +30,7 @@ var less = require('gulp-less');
 var path = require('path');
 var smushit = require('gulp-smushit');
 const minify = require('gulp-minify');
+var bump = require('gulp-bump');
 
 //this task will minify and convert the main styles sheet down to css, and that's what will be compiled
 export const stylesMain = () => {
@@ -83,7 +84,6 @@ export const styles2 = () => {
     .pipe(gulpif(!PRODUCTION, sourcemaps.write()))
     .pipe(dest('dist/'));
 }
-
 
 export const lessStyles = () => {
   return src('src/less/**/*.less')
