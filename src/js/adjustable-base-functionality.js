@@ -1,6 +1,6 @@
 var m = new Bed(1) ;
 
-$(".mattress-size, #warranty").click();
+$(".mattress-size").click();
 
 $(document).ready(function(){
 
@@ -75,10 +75,6 @@ $(".mattress-size, #warranty").click();
 });
 
 $("#video-close").on("click", function(){
-
-	/*$("#the-iframe").load(window.location.href + " #the-iframe", function() {
-		$('#the-iframe').children(':first').unwrap();
-	});*/
 	$(this).fadeOut();
   $("#the-iframe").attr( "src", "https://player.vimeo.com/video/334687132" );
   $(".iframe-design").fadeOut();
@@ -97,7 +93,6 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
 	$("#call-out").fadeOut();
 	$(".iframe-design").fadeIn();
 	ev.preventDefault();
-
 });
 
 
@@ -130,7 +125,7 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
 		  //price = Number( $("#twn-price").text() ) ;
   		price = twinPrice ;
 			dimensions = "Twin Size " + $("#twn-d").text() ;
-      strike = price + discount ;
+    //  strike = price + discount ;
 
 			if ($('#warranty').is(':checked')){
 				warranty = 184 ;
@@ -141,7 +136,7 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
 			//price = Number( $("#qnn-price").text() ) ;
   	  price = queenPrice ;
 			dimensions = "Queen Size " + $("#qnn-d").text() ;
-      strike = price + discount ;
+    //  strike = price + discount ;
 
 			if ($('#warranty').is(':checked')){
 				warranty = 178 ;
@@ -153,8 +148,7 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
       discount *= 2 ;
   		price = kingPrice ;
 			dimensions = "Split King Size " + $("#kng-d").text() ;
-      strike = price + discount ;
-
+    //  strike = price + discount ;
 			if ($('#warranty').is(':checked')){
 				warranty = 178 ;
 				price += 149 ;
