@@ -83,13 +83,13 @@ span.tag-name {
 <div class="sidebar-wrap col-md-4 content-left-wrap">
 
 <div id="secondary" class="widget-area" role="complementary" style="text-align:left;">
-	<div style="text-align:center; background-color: #f7f8fa;" class="textwidget">
+  <div style="text-align:center; background-color: #f7f8fa;" class="textwidget">
     <div id="hide-this" style="margin-top:50px; color:#FFF;">
-      <a href="https://www.ghostbed.com/"><img src="https://ghostbed.imgix.net/ghostbed/FB-1080-Flash-Sale-1a.jpg?w=400" style="border:0;" title="Flash Sale 25% Off Everything!" alt="Flash Sale 25% Off Everything!" /></a>
+      <a href="https://www.ghostbed.com/mattress/"><img src="https://ghostbed.imgix.net/ghostbed/1200x628-200.jpg?w=400" style="border:0;" title="Winter Sale 2020! Up to $370 Off + 2 Free Pillows" alt="Winter Sale 2020! Up to $370 Off + 2 Free Pillows" /></a>
 	  </div>
 
     <div id="top-ad" style="display:none; color:#FFF;">
-      <a href="https://www.ghostbed.com/"><img src="https://ghostbed.imgix.net/ghostbed/FB-1080-Flash-Sale-1a.jpg?w=400" style="border:0;" title="Flash Sale 25% Off Everything!" alt="Flash Sale 25% Off Everything!" /></a>
+      <a href="https://www.ghostbed.com/mattress/"><img src="https://ghostbed.imgix.net/ghostbed/1200x628-200.jpg?w=400" style="border:0;" title="Winter Sale 2020! Up to $370 Off + 2 Free Pillows" alt="Winter Sale 2020! Up to $370 Off + 2 Free Pillows" /></a>
     </div>
   </div>
 
