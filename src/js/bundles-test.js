@@ -230,6 +230,7 @@ var exWarranty = '';
  }
 
 //var p = $(this).attr('id');
+console.log($(this).attr("id") + " is calling this!!!");
  exWarranty = calculateExtendedWarranty( $(this) );
  if (exWarranty != ''){original_price += 149 ;}
 
