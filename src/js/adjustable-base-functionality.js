@@ -157,6 +157,8 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
 			}
 		}
 
+    strike = price + discount ;
+
 		$('#dprice').html('$' + price);
     $('#dprice-linethru').html('$' + strike);
 		$('#size-dimensions').text(dimensions);
