@@ -53,8 +53,6 @@ font-size: 3.5rem;
 	width: 100%;
 	margin: 6px 10px;
 	100%: relative;
-	/* right: 0; */
-	/* left: 0;
 }
 .flash-bottom .before {
 color: #636363;
@@ -151,7 +149,7 @@ h1#flash-sale_title {
 
 			<span style="display: block;margin: 0 auto;text-align: center;">
 				 <a class="cta-btn" href="/mattress/">SHOP NOW</a>
-				 <a class="cta-btn" data-fancybox="gallery" href="https://vimeo.com/334680709" style="background: #76be43;border: 1px solid #4CAF50;">WATCH VIDEO</a>
+				 <a class="cta-btn" data-fancybox="gallery" href="https://vimeo.com/334680709" style="background: #ffffff;border: 1px solid #ff9800;color: #ff9800;color: #FF9801 !important;font-weight: 400;">WATCH VIDEO</a>
 			</span>
 		</div>
 
