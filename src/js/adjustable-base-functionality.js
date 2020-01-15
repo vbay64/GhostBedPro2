@@ -113,6 +113,9 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
 
 	//ADD TO CART CALCULATIONS
 	$(".mattress-size, #warranty").on("change", function(){
+    console.log("twin::  "+twinPrice);
+    console.log("queen::  "+queenPrice);
+    console.log("king::  "+kingPrice);
 
 		var id = $(".mattress-size").val();
 		var price ;
