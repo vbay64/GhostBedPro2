@@ -86,7 +86,7 @@ font-weight: 300;
   font-weight: bold;
 }
 .cta-btn#watch-vid:hover {
-	color:#ffffff;
+	color:#ffffff !important;
 }
 .card .cta-btn {
 font-weight: 700;
