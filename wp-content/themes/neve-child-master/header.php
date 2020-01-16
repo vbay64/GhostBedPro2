@@ -180,7 +180,6 @@ ire('identify', {customerId: '', customerEmail: '<?php echo esc_html( $order->bi
 	#msg2 {display:none;}
 	</style>
 
-
 		<!-- Modal for top promo bar-->
 		<div class="modal fade" id="LaborDayBundlePopover18" tabindex="-1" role="dialog" aria-labelledby="BlackFridayPopover18Title" aria-hidden="true">
 		  <div class="modal-dialog modal-dialog-centered" role="document">

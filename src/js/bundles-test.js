@@ -58,14 +58,22 @@ var warrantyID_queen = 178;
 $(".extended-warranty").on("click", function(){
   //get parent
   var parentObj = $(this).closest('div[class="desktop-form"]');
-  
-  if ( $(this).is(':checked') )
-  {
-    //figure out which ex warranty was checked, get parent
-  }
-  else {
-    //figure out which ex warranty was UNchecked, get parent
-  }
+  var size = $(parentObj).find(".mattress-size-selection").val() ;
+
+    if ( $(this).is(':checked') )
+    {
+
+      var size = $(obj).find(".mattress-size-selection").val() ;
+      if (size.indexOf("splt") || size.indexOf("kng") || size.indexOf("qnn") ){
+        id = warrantyID_queen ;
+      }
+      else if (size.indexOf("xlmat")){
+        id = warrantyID_twin ;
+      }
+    }
+    else {
+
+    }
   //deal with this clearInterval exWarranty = calculateExtendedWarranty( $(this) );
    if (exWarranty != ''){original_price += 149 ;}
 });
@@ -76,13 +84,7 @@ function calculateExtendedWarranty (obj){
 
      var id = '';
     //check through all the sizes
-    var size = $(obj).find(".mattress-size-selection").val() ;
-    if (size.indexOf("splt") || size.indexOf("kng") || size.indexOf("qnn") ){
-      id = warrantyID_queen ;
-    }
-    else if (size.indexOf("xlmat")){
-      id = warrantyID_twin ;
-    }
+
   }
   return id ;
 }

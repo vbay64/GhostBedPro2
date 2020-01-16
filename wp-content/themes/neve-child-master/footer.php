@@ -144,7 +144,7 @@ if ((strpos($url,'zibby') !== false)) {
                                 <a href="/frame/adjustable-base/" title="GhostBed Adjustable Base">Adjustable Base</a>
                             </li>
                             <li>
-                                <a href="/mattress/split-king/" title="GhostBed Split King">Split King</a>
+                                <a href="/mattress/split-king/" title="GhostBed Split King">Split King + Adjustable Base</a>
                             </li>
                             <li>
                                 <a href="/frame/boxspring/" title="GhostBed Box Spring">Box Spring</a>
@@ -154,6 +154,9 @@ if ((strpos($url,'zibby') !== false)) {
                             </li>
                             <li>
                                 <a href="/bedding/protector/" title="GhostBed Mattress Protector">GhostProtector</a>
+                            </li>
+                            <li>
+                                <a href="/shop-all/" title="View All GhostBed Products">View All Products</a>
                             </li>
                         </ul>
                     </div>
