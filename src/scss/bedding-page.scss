@@ -198,7 +198,7 @@
       font-style: normal;
       font-size: 16px;
   }
-  a:visited.cta-btn{color:#ffffff ;}
+  a:visited.cta-btn{color:#ffffff;}
 }
 @media (max-width:991px){
   #bedding-page{
@@ -206,7 +206,7 @@
 		position: relative;
 		left: -38px;
 	}
-	/*parallax scrolling not allowed on mobile*/
+
 	.review-row {background-attachment:scroll;}
 	.review-row > div p {font-size:19px;}
 	.col-md-6 ul {
