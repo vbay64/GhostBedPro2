@@ -52,6 +52,7 @@ font-size: 3.5rem;
 	max-width: 220px;
 	width: 100%;
 	margin: 6px 10px;
+	color:#fff;
 	100%: relative;
 }
 .flash-bottom .before {
