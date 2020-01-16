@@ -85,7 +85,7 @@ font-weight: 300;
   font-weight: bold;
 }
 .cta-btn#watch-vid:hover {
-	color:#ffffff !important;
+	color:#ffffff;
 }
 .card .cta-btn {
 font-weight: 700;
@@ -143,7 +143,7 @@ h1#flash-sale_title {
 }
 }
 @media (max-width:501px){
-	#btn_container {display:flex;}
+	#btn_container {display:flex !important;}
 	.flash-bottom .cta-btn {
     margin: 0 auto;
     display: inline-block;
@@ -167,7 +167,7 @@ h1#flash-sale_title {
 
 			<span id="btn_container" style="display: block;margin: 0 auto;text-align: center;">
 				 <a class="cta-btn" href="/mattress/">SHOP NOW</a>
-				 <a id="watch-vid" class="cta-btn" data-fancybox="gallery" href="https://vimeo.com/334680709" style="background: #ffffff;border: 1px solid #ff9800;color: #ff9800;color: #FF9801 !important;font-weight: 400;">►WATCH VIDEO</a>
+				 <a id="watch-vid" class="cta-btn" data-fancybox="gallery" href="https://vimeo.com/334680709" style="background: #ffffff;border: 1px solid #ff9800;color: #ff9800;font-weight: 400;">►WATCH VIDEO</a>
 			</span>
 		</div>
 
