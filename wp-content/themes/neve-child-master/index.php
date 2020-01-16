@@ -84,7 +84,7 @@ font-weight: 300;
   font-size: 1.4rem;
   font-weight: bold;
 }
-#watch-vid:hover {
+.cta-btn#watch-vid:hover {
 	color:#ffffff !important;
 }
 .card .cta-btn {
@@ -143,7 +143,7 @@ h1#flash-sale_title {
 }
 }
 @media (max-width:501px){
-	.btn_container {display:flex;}
+	#btn_container {display:flex;}
 	.flash-bottom .cta-btn {
     margin: 0 auto;
     display: inline-block;
