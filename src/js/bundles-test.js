@@ -68,8 +68,8 @@ var exWarranty3 = '';
 
 $(".extended-warranty").on("click", function(){
   //get parent
-  var parentObj = $(this).closest('div[class="desktop-form"]');
-  var parentObjID = $(this).closest('div[class="desktop-form"]').attr("id");
+  var parentObj = $(this).closest('form[class="desktop-form"]');
+  var parentObjID = $(this).closest('form[class="desktop-form"]').attr("id");
 
   //the prices, just numbers, to update
   var dprice = $(parentObj).closest(".block_").find(".dprice_").html().match(/\d/g);
