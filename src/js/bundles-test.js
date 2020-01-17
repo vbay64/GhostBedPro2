@@ -117,7 +117,6 @@ $(".extended-warranty").on("click", function(){
       $(parentObj).closest(".block_").find(".dprice-line-thru").html("$"+dpriceOld);
       $(parentObj).closest(".block_").find(".change").html("($"+change+" OFF)");
 
-  //deal with this clearInterval exWarranty = calculateExtendedWarranty( $(this) );
 });
 
 $('#adjustable_base_combo').on("click change", function() {
@@ -523,7 +522,6 @@ $('#head_to_toe_bundle').on("click change", function() {
 
  }
 
- exWarranty = calculateExtendedWarranty(this);
  if (exWarranty != ''){original_price += 149 ;}
 
  new_price = original_price - discount;
@@ -632,7 +630,7 @@ $('#ghostbed_comfort_bundle').on("click change", function() {
    coupon = "bundle2sk";
  }
 
- exWarranty = calculateExtendedWarranty(this);
+
  if (exWarranty != ''){original_price += 149 ;}
 
  new_price = original_price - discount;
