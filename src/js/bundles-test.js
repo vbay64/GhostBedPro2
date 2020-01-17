@@ -88,6 +88,8 @@ $(".extended-warranty").on("click", function(){
       else if (size.indexOf("xlmat")){
         exWarranty = warrantyID_twin ;
       }
+
+      console.log("this is the selected size of this block:   " + size) ;
       //check which bundle it is
       if (parentObjID == "adjustable_base_combo"){exWarranty1 = exWarranty ; }
       else if (parentObjID == "head_to_toe_bundle"){exWarranty2 = exWarranty ; }
@@ -111,9 +113,9 @@ $(".extended-warranty").on("click", function(){
 
     //set the values back
     //the prices, just numbers, to update
-      $(parentObj).find(".dprice_").html("$"+dprice);
-      $(parentObj).find(".dprice-line-thru").html("$"+dpriceOld);
-      $(parentObj).find(".change").html("($"+change+" OFF)");
+      $(parentObj).closest(".block_").find(".dprice_").html("$"+dprice);
+      $(parentObj).closest(".block_").find(".dprice-line-thru").html("$"+dpriceOld);
+      $(parentObj).closest(".block_").find(".change").html("($"+change+" OFF)");
 
   //deal with this clearInterval exWarranty = calculateExtendedWarranty( $(this) );
 });
