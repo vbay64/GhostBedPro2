@@ -38,9 +38,11 @@ $(".extended-warranty").on("click", function(){
       var size = $(parentObj).find(".mattress-size-selection").val() ;
       if (size.indexOf("splt") || size.indexOf("kng") || size.indexOf("qnn") ){
         exWarranty = warrantyID_queen ;
+        console.log("QUEEN") ;
       }
       else if (size.indexOf("xlmat")){
         exWarranty = warrantyID_twin ;
+        console.log("TWIN") ;
       }
 
       console.log("this is the warranty id:   " + exWarranty) ;
