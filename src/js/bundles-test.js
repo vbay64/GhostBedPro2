@@ -36,7 +36,7 @@ $(".extended-warranty").on("click", function(){
     {
       //get bundle size that is currently selected thru the parent object
       var size = $(parentObj).find(".mattress-size-selection").val() ;
-      if (size.indexOf("splt") != -1 || size.indexOf("kng") != -1 || size.indexOf("qnn") != -1 ){
+      if (size.indexOf("spltmat") != -1 || size.indexOf("kngmat") != -1 || size.indexOf("qnnmat") != -1 ){
         exWarranty = warrantyID_queen ;
         console.log("QUEEN") ;
       }
@@ -53,6 +53,7 @@ $(".extended-warranty").on("click", function(){
       else if (parentObjID == "head_to_toe_bundle"){exWarranty2 = exWarranty ; }
       else if (parentObjID == "ghostbed_comfort_bundle"){exWarranty3 = exWarranty ; }
 
+console.log("this is the warranty price:   " + warrantyPrice) ;
       dprice += warrantyPrice ;
       dpriceOld += warrantyPrice ;
       change = dpriceOld - dprice ;
