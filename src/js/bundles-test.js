@@ -72,9 +72,9 @@ $(".extended-warranty").on("click", function(){
   var parentObjID = $(this).closest('div[class="desktop-form"]').attr("id");
 
   //the prices, just numbers, to update
-  var dprice = $(parentObj).find(".dprice_").html().match(/\d/g);
-  var dpriceOld = $(parentObj).find(".dprice-line-thru").html().match(/\d/g);
-  var change = $(parentObj).find(".change").html().match(/\d/g);
+  var dprice = $(parentObj).closest(".block_").find(".dprice_").html().match(/\d/g);
+  var dpriceOld = $(parentObj).closest(".block_").find(".dprice-line-thru").html().match(/\d/g);
+  var change = $(parentObj).closest(".block_").find(".change").html().match(/\d/g);
 
   //check if this clicked warranty box is now checked or unchecked
   //if this IS checked, then:
