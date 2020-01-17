@@ -54,27 +54,13 @@ $(".extended-warranty").on("click", function(){
       else if (parentObjID == "ghostbed_comfort_bundle"){exWarranty3 = exWarranty ; }
 
 console.log("this is the warranty price:   " + warrantyPrice) ;
-      dprice += warrantyPrice ;
-      dpriceOld += warrantyPrice ;
-      change = dpriceOld - dprice ;
 
     }
     //if it is NOT CHECKED then:
     else
     {
-      if (parentObjID == "adjustable_base_combo"){exWarranty1 = ""}
-      else if (parentObjID == "head_to_toe_bundle"){exWarranty2 = ""}
-      else if (parentObjID == "ghostbed_comfort_bundle"){exWarranty3 = ""}
-      dprice -= warrantyPrice ;
-      dpriceOld -= warrantyPrice ;
-      change = dpriceOld - dprice ;
-    }
 
-    //set the values back
-    //the prices, just numbers, to update
-      $(parentObj).closest(".block_").find(".dprice_").html("$"+dprice);
-      $(parentObj).closest(".block_").find(".dprice-line-thru").html("$"+dpriceOld);
-      $(parentObj).closest(".block_").find(".change").html("($"+change+" OFF)");
+    }
 
 });
 
@@ -250,7 +236,9 @@ $('#adjustable_base_combo').on("click change", function() {
    $("#luxe-or-flex").attr("src", "https://ghostbed.imgix.net/ghostbed/3d-matrix-on-adjustable__with-blue-bg.jpg?fm=pjpg&ixlib=php-1.2.1");
  }
 
-//var p = $(this).attr('id');
+ if ( $(this).find(".extended-warranty").is(':checked') ){
+   original_price += 149 ;
+ }
 
  new_price = original_price - discount;
  totalPrice1 = new_price;
@@ -481,7 +469,9 @@ $('#head_to_toe_bundle').on("click change", function() {
 
  }
 
- if (exWarranty != ''){original_price += 149 ;}
+ if ( $(this).find(".extended-warranty").is(':checked') ){
+   original_price += 149 ;
+ }
 
  new_price = original_price - discount;
  totalPrice2 = new_price;
@@ -590,7 +580,9 @@ $('#ghostbed_comfort_bundle').on("click change", function() {
  }
 
 
- if (exWarranty != ''){original_price += 149 ;}
+ if ( $(this).find(".extended-warranty").is(':checked') ){
+   original_price += 149 ;
+ }
 
  new_price = original_price - discount;
  totalPrice3 = new_price;
