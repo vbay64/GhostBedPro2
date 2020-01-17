@@ -55,44 +55,70 @@ var totalPrice4 = '';
 var warrantyID_twin = 184;
 var warrantyID_queen = 178;
 
+var warrantyPrice = 149 ;
+
+//public variable
+var exWarranty = '';
+
+var exWarranty1 = '';
+var exWarranty2 = '';
+var exWarranty3 = '';
+
+
+
 $(".extended-warranty").on("click", function(){
   //get parent
   var parentObj = $(this).closest('div[class="desktop-form"]');
-  var size = $(parentObj).find(".mattress-size-selection").val() ;
+  var parentObjID = $(this).closest('div[class="desktop-form"]').attr("id");
 
+  //the prices, just numbers, to update
+  var dprice = $(parentObj).find(".dprice_").html().match(/\d/g);
+  var dpriceOld = $(parentObj).find(".dprice-line-thru").html().match(/\d/g);
+  var change = $(parentObj).find(".change").html().match(/\d/g);
+
+  //check if this clicked warranty box is now checked or unchecked
+  //if this IS checked, then:
     if ( $(this).is(':checked') )
     {
-
-      var size = $(obj).find(".mattress-size-selection").val() ;
+      //get bundle size that is currently selected thru the parent object
+      var size = $(parentObj).find(".mattress-size-selection").val() ;
       if (size.indexOf("splt") || size.indexOf("kng") || size.indexOf("qnn") ){
-        id = warrantyID_queen ;
+        exWarranty = warrantyID_queen ;
       }
       else if (size.indexOf("xlmat")){
-        id = warrantyID_twin ;
+        exWarranty = warrantyID_twin ;
       }
-    }
-    else {
+      //check which bundle it is
+      if (parentObjID == "adjustable_base_combo"){exWarranty1 = exWarranty ; }
+      else if (parentObjID == "head_to_toe_bundle"){exWarranty2 = exWarranty ; }
+      else if (parentObjID == "ghostbed_comfort_bundle"){exWarranty3 = exWarranty ; }
+
+      dprice += warrantyPrice ;
+      dpriceOld += warrantyPrice ;
+      change = dpriceOld - dprice ;
 
     }
+    //if it is NOT CHECKED then:
+    else
+    {
+      if (parentObjID == "adjustable_base_combo"){exWarranty1 = ""}
+      else if (parentObjID == "head_to_toe_bundle"){exWarranty2 = ""}
+      else if (parentObjID == "ghostbed_comfort_bundle"){exWarranty3 = ""}
+      dprice -= warrantyPrice ;
+      dpriceOld -= warrantyPrice ;
+      change = dpriceOld - dprice ;
+    }
+
+    //set the values back
+    //the prices, just numbers, to update
+      $(parentObj).find(".dprice_").html("$"+dprice);
+      $(parentObj).find(".dprice-line-thru").html("$"+dpriceOld);
+      $(parentObj).find(".change").html("($"+change+" OFF)");
+
   //deal with this clearInterval exWarranty = calculateExtendedWarranty( $(this) );
-   if (exWarranty != ''){original_price += 149 ;}
 });
 
-function calculateExtendedWarranty (obj){
-  //var id = $(this).attr('id') ;
-   if ( $(obj).find(".extended-warranty").is(':checked') ){
-
-     var id = '';
-    //check through all the sizes
-
-  }
-  return id ;
-}
-
-
 $('#adjustable_base_combo').on("click change", function() {
-var exWarranty = '';
-
  var new_price = 0;
  var mattress_size = "";
  var discount_amount = "";
@@ -292,7 +318,7 @@ var exWarranty = '';
  // discrate.innerHTML = discount_amount;
 
  var linksContainer = document.getElementById("linksContainer_1");
- linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + bundle_id + "," + exWarranty + "&apply_coupon=" + coupon + "\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Buy Now</span></a>";
+ linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + bundle_id + "," + exWarranty1 + "&apply_coupon=" + coupon + "\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Buy Now</span></a>";
  affirmUpdate1();
 });
 
@@ -304,8 +330,6 @@ function affirmUpdate1() {
 
 //The Head-to-Toe Luxe Bundle
 $('#head_to_toe_bundle').on("click change", function() {
-var exWarranty = '';
-
  var new_price = 2898;
  var ogdiff = "";
  var mattress_size = "";
@@ -439,7 +463,6 @@ var exWarranty = '';
    coupon = "flexbundlesk"; // coupon code
    $("#luxe-or-flex2s").attr("srcset", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle.jpg?w=1000&auto=format%2Ccompress");
    $("#luxe-or-flex2").attr("src", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle.jpg?w=1000&auto=format%2Ccompress");
-
  }
  //Matrix options
  else if ($('.mattress-size-httb').val() == 'xlmat-matrix') {
@@ -531,7 +554,7 @@ var exWarranty = '';
  // discrate.innerHTML = discount_amount;
 
  var linksContainer = document.getElementById("linksContainer_2");
- linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart="+ bundle_id + "," + exWarranty + "&apply_coupon=" + coupon + "\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Buy Now</span></a>";
+ linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart="+ bundle_id + "," + exWarranty2 + "&apply_coupon=" + coupon + "\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Buy Now</span></a>";
  affirmUpdate2();
 });
 //# sourceURL=pen.js
@@ -544,8 +567,6 @@ function affirmUpdate2() {
 
 //The GhostBed Comfort Bundles
 $('#ghostbed_comfort_bundle').on("click change", function() {
-var exWarranty = '';
-
  var new_price = 2898;
  var ogdiff = "";
  var mattress_size = "";
@@ -642,7 +663,7 @@ var exWarranty = '';
  // discrate.innerHTML = discount_amount;
 
  var linksContainer = document.getElementById("linksContainer_3");
- linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + bundle_id + "," + exWarranty + "&apply_coupon=" + coupon + "\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Buy Now</span></a>";
+ linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + bundle_id + "," + exWarranty3 + "&apply_coupon=" + coupon + "\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Buy Now</span></a>";
  affirmUpdate3();
 });
 //# sourceURL=pen.js
