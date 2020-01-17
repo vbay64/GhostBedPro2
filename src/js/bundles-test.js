@@ -36,11 +36,11 @@ $(".extended-warranty").on("click", function(){
     {
       //get bundle size that is currently selected thru the parent object
       var size = $(parentObj).find(".mattress-size-selection").val() ;
-      if (size.indexOf("splt") || size.indexOf("kng") || size.indexOf("qnn") ){
+      if (size.indexOf("splt") != -1 || size.indexOf("kng") != -1 || size.indexOf("qnn") != -1 ){
         exWarranty = warrantyID_queen ;
         console.log("QUEEN") ;
       }
-      else if (size.indexOf("xlmat")){
+      else if (size.indexOf("xlmat") != -1){
         exWarranty = warrantyID_twin ;
         console.log("TWIN") ;
       }
