@@ -76,7 +76,7 @@ var exWarranty3 = '';
 
 
 
-$(".extended-warranty").on("click", function(){
+$(".extended-warranty").on("click, change", function(){
   //get parent
   var parentObj = $(this).closest('form[class="desktop-form"]');
   var parentObjID = $(this).closest('form[class="desktop-form"]').attr("id");
@@ -117,8 +117,11 @@ console.log("this is the warranty price:   " + warrantyPrice) ;
     {
 
     }
-
 });
+
+function updateCheckbox (obj){
+  $(obj).trigger('change');
+}
 
 $('#adjustable_base_combo').on("click change", function() {
  var new_price = 0;
@@ -292,7 +295,10 @@ $('#adjustable_base_combo').on("click change", function() {
    $("#luxe-or-flex").attr("src", "https://ghostbed.imgix.net/ghostbed/3d-matrix-on-adjustable__with-blue-bg.jpg?fm=pjpg&ixlib=php-1.2.1");
  }
 
+
+
  if ( $(this).find(".extended-warranty").is(':checked') ){
+   updateCheckbox ($(this).find(".extended-warranty")) ;
    original_price += 149 ;
  }
 
@@ -526,6 +532,7 @@ $('#head_to_toe_bundle').on("click change", function() {
  }
 
  if ( $(this).find(".extended-warranty").is(':checked') ){
+   updateCheckbox ($(this).find(".extended-warranty")) ;
    original_price += 149 ;
  }
 
@@ -637,6 +644,7 @@ $('#ghostbed_comfort_bundle').on("click change", function() {
 
 
  if ( $(this).find(".extended-warranty").is(':checked') ){
+   updateCheckbox ($(this).find(".extended-warranty")) ;
    original_price += 149 ;
  }
 
