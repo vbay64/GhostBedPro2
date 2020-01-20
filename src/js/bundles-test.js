@@ -56,6 +56,12 @@ if ( $(x_box).prop('checked') ) {
 
 });
 
+//set the correct coupons on page load
+$('#adjustable_base_combo').trigger('click');
+$('#head_to_toe_bundle').trigger('click');
+$('#ghostbed_comfort_bundle').trigger('click');
+$('#ghostbed_bundle').trigger('click');
+
 //luxe + adjustable
 var totalPrice1 = '';
 var totalPrice2 = '';
