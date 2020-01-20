@@ -153,7 +153,7 @@ $('#adjustable_base_combo').on("click change", function() {
    bundle_id = 249; // bundle product
 
 
-   coupon = ""; // coupon code
+   coupon = "LTLATWINXL"; // coupon code
    $("#luxe-or-flexs").attr("srcset", "https://ghostbed.imgix.net/ghostbed/The_luxe_adjustable_base_combo_v2.jpg?w=1000&auto=format%2Ccompress");
    $("#luxe-or-flex").attr("src", "https://ghostbed.imgix.net/ghostbed/The_luxe_adjustable_base_combo_v2.jpg?w=1000&auto=format%2Ccompress");
 
