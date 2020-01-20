@@ -76,7 +76,7 @@ var exWarranty3 = '';
 
 
 
-$(".extended-warranty").on("click, change", function(){
+$(".extended-warranty").on("click", function(){
   //get parent
   var parentObj = $(this).closest('form[class="desktop-form"]');
   var parentObjID = $(this).closest('form[class="desktop-form"]').attr("id");
@@ -120,7 +120,8 @@ console.log("this is the warranty price:   " + warrantyPrice) ;
 });
 
 function updateCheckbox (obj){
-  $(obj).trigger('change');
+  $(obj).trigger('click'); //uncheck
+  $(obj).trigger('click'); //recheck again
 }
 
 $('#adjustable_base_combo').on("click change", function() {
