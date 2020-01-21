@@ -139,6 +139,54 @@ $("form#shirts-section, form#shirts-section .custom-radios").on("click ready", f
     $("#main_add_to_cart_shirt").attr("href", "/?add-to-cart="+nurl);
 });
 
+//for extended warranty
+$("form#extendedwarranty-section, form#extendedwarranty-section .custom-radios").on("click ready", function(){
+    var shirtType = '' ;
+    var shirtSize = '';
+    var nprice = '';
+
+  	// shirt color - white
+    if ($('#whiteshirt').is(':checked')) {
+       	//change image to white shirt
+
+    		var ncolor = "White";
+    		var newtag = "";
+    		var ndescription = "Comfortable-fitting unisex shirt, available in small, medium, large, and extra-large.";
+        shirtType = 1 ;
+  	}
+  	// shirt color - black
+    if ($('#blackshirt').is(':checked')) {
+       	//change image to black shirt
+       	$('.blk-shirt').attr("style", "display:block;");
+       	$('.wht-shirt').attr("style", "display:none;");
+    		$("#shirt-size option[value='xsmall']").show();
+    		$("select option[value*='xsmall']").prop('disabled',false);
+        $("#shirt-size option[value='xlarge']").show();
+        $("select option[value*='xlarge']").prop('disabled',false);
+    		var ncolor = "Black";
+    		var newtag = "NEW";
+    		var ndescription = "<strong style='font-size: inherit;'>Premium soft cotton</strong> and comfortable-fitting unisex shirt, available in extra-small, small, medium, large, and extra-large.";
+        shirtType = 2 ;
+  	}
+
+    nprice = m.getAccessoryPrice_shirt(shirtType, shirtSize);
+    nurl = m.getAccessoryID_shirt(shirtType, shirtSize);
+
+    var dprice = document.getElementById('dpriceshirt');
+    dprice.innerHTML = "$"+nprice;
+    var dcolor = document.getElementById('dcolorshirt');
+    dcolor.innerHTML = ncolor;
+    var dnewtag = document.getElementById('dnewtag');
+    dnewtag.innerHTML = newtag;
+    var ddescription = document.getElementById('shirt-description');
+    ddescription.innerHTML = ndescription;
+
+    currentID = nurl ;
+    //update for mattress add to cart
+    $("#main_add_to_cart_ex").attr( "data-product_id", nurl ) ;
+    $("#main_add_to_cart_ex").attr("href", "/?add-to-cart="+nurl);
+});
+
 $("form#protector-section").on("click", function(){
     var nprice = "";
     var nurl = "";
