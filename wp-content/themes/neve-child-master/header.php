@@ -96,7 +96,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </script>
 
 <!-- Analytics for Specific Browsers -->
-<!-- Hiding to improve tracking
 <script>
 if (navigator.userAgent.toLowerCase().indexOf('firefox') !== -1) {
 (function(i,s,o,g,r,a,m){i["GoogleAnalyticsObject"]=r;i[r]=i[r]||function(){
@@ -107,7 +106,6 @@ if (navigator.userAgent.toLowerCase().indexOf('firefox') !== -1) {
                         ga("send", "pageview");
 }
 </script>
--->
 
 <meta charset="<?php bloginfo( 'charset' ); ?>">
 
