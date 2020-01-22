@@ -141,45 +141,32 @@ $("form#shirts-section, form#shirts-section .custom-radios").on("click ready", f
 
 //for extended warranty
 $("form#extendedwarranty-section, form#extendedwarranty-section .custom-radios").on("click ready", function(){
-    var shirtType = '' ;
-    var shirtSize = '';
-    var nprice = '';
+    var nprice = 149;
 
   	// shirt color - white
-    if ($('#whiteshirt').is(':checked')) {
+    if ($('#twin').is(':checked')) {
        	//change image to white shirt
 
-    		var ncolor = "White";
+    		var ncolor = "Twin XL";
     		var newtag = "";
-    		var ndescription = "Comfortable-fitting unisex shirt, available in small, medium, large, and extra-large.";
-        shirtType = 1 ;
+        shirtType = 178 ;
   	}
   	// shirt color - black
-    if ($('#blackshirt').is(':checked')) {
+    if ($('#queen').is(':checked')) {
        	//change image to black shirt
-       	$('.blk-shirt').attr("style", "display:block;");
-       	$('.wht-shirt').attr("style", "display:none;");
-    		$("#shirt-size option[value='xsmall']").show();
-    		$("select option[value*='xsmall']").prop('disabled',false);
-        $("#shirt-size option[value='xlarge']").show();
-        $("select option[value*='xlarge']").prop('disabled',false);
-    		var ncolor = "Black";
-    		var newtag = "NEW";
-    		var ndescription = "<strong style='font-size: inherit;'>Premium soft cotton</strong> and comfortable-fitting unisex shirt, available in extra-small, small, medium, large, and extra-large.";
-        shirtType = 2 ;
+    		var ncolor = "Queen/King";
+    		var newtag = "";
+        shirtType = 184 ;
   	}
+nurl = shirtType ;
 
-    nprice = m.getAccessoryPrice_shirt(shirtType, shirtSize);
-    nurl = m.getAccessoryID_shirt(shirtType, shirtSize);
+    //var dprice = document.getElementById('dpriceshirt');
+  //  dprice.innerHTML = "$"+nprice;
+  //  var dcolor = document.getElementById('dcolorshirt');
+//    dcolor.innerHTML = ncolor;
+    //var dnewtag = document.getElementById('dnewtag');
+  //  dnewtag.innerHTML = newtag;
 
-    var dprice = document.getElementById('dpriceshirt');
-    dprice.innerHTML = "$"+nprice;
-    var dcolor = document.getElementById('dcolorshirt');
-    dcolor.innerHTML = ncolor;
-    var dnewtag = document.getElementById('dnewtag');
-    dnewtag.innerHTML = newtag;
-    var ddescription = document.getElementById('shirt-description');
-    ddescription.innerHTML = ndescription;
 
     currentID = nurl ;
     //update for mattress add to cart
