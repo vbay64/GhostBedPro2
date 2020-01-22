@@ -5,7 +5,7 @@ if ( $('.'+parent+' #warranty').prop('checked') ) {
         swal({
           title: "Add a Full 3-Year Extended Warranty",
           showCloseButton: true,
-          html:'<p style="font-weight:400;">Every GhostBed Adjustable Power Base comes standard with full one year service repair coverage through its limited warranty (Parts, Labor & Freight).<br><br>For added protection, “<b>add an extended warranty</b>”, which provides <b><u>an additional 3 years of service</u></b> for your GhostBed Adjustable Power Base, fully covering repairing parts, labor and freight expenses.<br><br>Extended warranty <b><u>can only be added</u></b> at the time of purchase.<br><br><span id="w-price">$379</span> <span id="w-price-disc">$149</span></p>',
+          html:'<p style="font-weight:400;">Every GhostBed Adjustable Power Base comes standard with full one year service repair coverage through its limited warranty (Parts, Labor & Freight).<br><br>For added protection, “<b>add an extended warranty</b>”, which provides <b><u>an additional 3 years of service</u></b> for your GhostBed Adjustable Power Base, fully covering repairing parts, labor and freight expenses.<br><br><span id="w-price">$379</span> <span id="w-price-disc">$149</span></p>',
           inputPlaceholder: 'Add a Full 3-Year Extended Warranty',
           confirmButtonText: "Remove from Order",
          // imageAlt: 'Custom image'
@@ -26,7 +26,7 @@ if ( $('.'+parent+' #warranty').prop('checked') ) {
             title: "Add a Full 3-Year Extended Warranty",
           showCloseButton: true,
          // input: 'checkbox',
-          html:'<p style="font-weight:400;">Every GhostBed Adjustable Power Base comes standard with full one year service repair coverage through its limited warranty (Parts, Labor & Freight).<br><br>For added protection, “<b>add an extended warranty</b>”, which provides <b><u>an additional 3 years of service</u></b> for your GhostBed Adjustable Power Base, fully covering repairing parts, labor and freight expenses.<br><br>Extended warranty <b><u>can only be added</u></b> at the time of purchase.<br><br><span id="w-price">$379</span> <span id="w-price-disc">$149</span></p>',
+          html:'<p style="font-weight:400;">Every GhostBed Adjustable Power Base comes standard with full one year service repair coverage through its limited warranty (Parts, Labor & Freight).<br><br>For added protection, “<b>add an extended warranty</b>”, which provides <b><u>an additional 3 years of service</u></b> for your GhostBed Adjustable Power Base, fully covering repairing parts, labor and freight expenses.<br><br><span id="w-price">$379</span> <span id="w-price-disc">$149</span></p>',
           inputPlaceholder: 'Add a Full 3-Year Extended Warranty',
           confirmButtonText: "Add to Order",
          // imageAlt: 'Custom image'
