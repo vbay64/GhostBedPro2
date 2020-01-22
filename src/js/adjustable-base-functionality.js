@@ -124,7 +124,7 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
     var strike = 0 ;
     var discount = 200 ;
 
-		if (id == "73078"){ // original is 175
+		if (id == "175"){ // original is 175
 		  //price = Number( $("#twn-price").text() ) ;
   		price = twinPrice ;
 			dimensions = "Twin Size " + $("#twn-d").text() ;
@@ -135,7 +135,7 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
 				price += 149 ;
 			}
 		}
-		else if (id == "73079"){ // original is 177
+		else if (id == "177"){ // original is 177
 			//price = Number( $("#qnn-price").text() ) ;
   	  price = queenPrice ;
 			dimensions = "Queen Size " + $("#qnn-d").text() ;
@@ -146,7 +146,7 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
 				price += 149 ;
 			}
 		}
-		else if (id == "2x73078") { // original is 2x175
+		else if (id == "2x175") { // original is 2x175
 			//price = Number( $("#kng-price").text() ) ;
       discount *= 2 ;
   		price = kingPrice ;

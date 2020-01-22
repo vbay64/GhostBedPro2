@@ -56,6 +56,7 @@ if ( $(x_box).prop('checked') ) {
 
 });
 
+//this is to update the prices on page load to what they actually are, not whatever old value is in the markup
 $(document).ready(function(){
   //set the correct coupons on page load
   $('#adjustable_base_combo').trigger('click');
