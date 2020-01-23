@@ -23,28 +23,51 @@
 
 #adjustable-row {
     #extended-warranty {
-        display: none;
-        /* font-size: 15px; */
-        width: auto;
-        position: relative;
-        height: auto;
-        left: 63px;
-        top: -21px;
+      display: none;
+      width: inherit;
+      position: relative;
+      height: auto;
+      left: 63px;
+      top: -21px;
         #ex-check {
           width: 15px;
           height: 15px;
-          position: abo;
-          /* display: inline-block; */
-          left: -11px;
+          left: 0;
           top: 15px;
-          /* float: left; */
+          position: absolute;
+        }
+        #ex-check:before{
+          height: 15px;
+          width: 15px;
+          top: -4px;
+          left: -4px;
+          font-size: 18px;
+          margin: auto;
+        }
+        label {
+          padding: 0;
+          padding-top: 16px;
+          display: inherit;
+          padding-left: 10px;
           position: relative;
+          width: max-content;
+          display: inline;
+          position: relative;
+          top: 12px;
+        }
+        @media (max-width: 991px){
+            label {
+            padding: 2px 0 0px 16px !important;
+            display: table-cell!important;
+            }
         }
         span {
           position: relative;
           width: auto;
           font-size: 12px;
-          display: inline;
+          top: -4px;
+          right: -15px;
+          display: inline-block;
         }
   }
 }
