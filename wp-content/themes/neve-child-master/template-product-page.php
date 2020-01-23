@@ -709,7 +709,7 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 		|| strstr($actual_link, '/mattress/split-king/'))
 	{
 		//include necessary scripts here instead of redundantly including them on every page
-		echo '<script type="text/javascript" src="/dist/js/ghostbed-product-page.js?v=30"></script>' ;
+		echo '<script type="text/javascript" src="/dist/js/ghostbed-product-page.js?v=31"></script>' ;
 	}
 ?>
 	<div class="row">

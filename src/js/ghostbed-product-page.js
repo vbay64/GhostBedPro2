@@ -7,6 +7,7 @@ var foundationID = "";
 var pillowID = 56401;
 var protectorID = "";
 var adjustableID = "";
+var extendedWarrantyID = "";
 
 var sheetsAmount = -1;
 var pillowAmount = -1;
@@ -19,6 +20,7 @@ var foundationPrice = 0;
 var pillowPrice = 0;
 var protectorPrice = 0;
 var adjustablePrice = 0 ;
+var extendedWarrantyPrice = 0 ;
 
 var totalPrice = "";
 var discountedPrice = "";
@@ -218,6 +220,18 @@ function setAccessories(sizeIndex){
     adjustablePrice = m.getAccessoryPrice(5, sizeIndex);
     adjustableAmount = 1;
     //also add in the adjustable row
+    $("#adjustable-row #extended-warranty").slideDown();
+  }
+  else {
+        $('#addex').prop('checked', false);
+        $("#adjustable-row #extended-warranty").slideUp();
+  }
+
+  if ($('#addex').is(':checked'))
+  {
+    extendedWarrantyPrice = 149 ;
+    if (sizeIndex < 3){extendedWarrantyID = 184;}
+    else if (sizeIndex > 3){extendedWarrantyID = 178;}
   }
   //adding the foundation
   if($('#addfoundation').is(':checked')){
@@ -256,7 +270,7 @@ function updateUI (){
     sizeline.innerHTML = sizeDimensions;
 
 
-    linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + mattressID + "," + pillowAmount + "x" + pillowID + "," + foundationID + "," + adjustableID + "," + sheetsAmount + "x" + sheetsID + "," + protectorAmount + "x" + protectorID + "," + "&apply_coupon="+coupon+"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
+    linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + mattressID + "," + pillowAmount + "x" + pillowID + "," + foundationID + "," + adjustableID + "," + sheetsAmount + "x" + sheetsID + "," + protectorAmount + "x" + protectorID + "," + extendedWarrantyID + "," + "&apply_coupon="+coupon+"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
   }
 //called to negate amounts for accessories that were unchecked
 function negateAmounts(){
@@ -272,10 +286,11 @@ if($('#addfoundation').is(':checked') == false) {foundationPrice = 0 ;foundation
 if($('#addprotector').is(':checked') == false) {protectorPrice = 0 ;protectorAmount = -1 ;protectorID="";}
 if($('#addsheets').is(':checked') == false) {sheetsPrice = 0 ;sheetsAmount = -1 ;sheetsID = ""; $('#addsheets ul').css("display", "none");}
 if($('#addadjustable').is(':checked') == false) {adjustablePrice = 0 ;adjustableAmount = -1 ;adjustableID ="";}
+if($('#addex').is(':checked') == false) {extendedWarrantyPrice = 0 ;extendedWarrantyID ="";}
 }
 
 function calculateTotal (){
-totalPrice = mattressPrice + (pillowPrice * pillowAmount) + foundationPrice + (sheetsPrice * sheetsAmount) + (protectorPrice * protectorAmount) + (adjustablePrice * adjustableAmount);
+totalPrice = mattressPrice + (pillowPrice * pillowAmount) + foundationPrice + (sheetsPrice * sheetsAmount) + (protectorPrice * protectorAmount) + (adjustablePrice * adjustableAmount) + extendedWarrantyPrice;
 discountedPrice = totalPrice - discount;
 //discount is now a percentage number, translate from percentage to digit
 //discountDigit = discount * 0.01 ; //yields 0.25
