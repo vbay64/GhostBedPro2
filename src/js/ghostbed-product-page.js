@@ -217,6 +217,8 @@ function setAccessories(sizeIndex){
     adjustableID = m.getAccessoryID(5, sizeIndex);
     adjustablePrice = m.getAccessoryPrice(5, sizeIndex);
     adjustableAmount = 1;
+    //also add in the adjustable row
+
   }
   //adding the foundation
   if($('#addfoundation').is(':checked')){
