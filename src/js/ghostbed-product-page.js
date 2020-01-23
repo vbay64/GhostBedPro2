@@ -218,7 +218,6 @@ function setAccessories(sizeIndex){
     adjustablePrice = m.getAccessoryPrice(5, sizeIndex);
     adjustableAmount = 1;
     //also add in the adjustable row
-
   }
   //adding the foundation
   if($('#addfoundation').is(':checked')){

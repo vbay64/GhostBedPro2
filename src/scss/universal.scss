@@ -21,6 +21,34 @@
   }
 }
 
+#adjustable-row {
+    #extended-warranty {
+        display: none;
+        /* font-size: 15px; */
+        width: auto;
+        position: relative;
+        height: auto;
+        left: 63px;
+        top: -21px;
+        #ex-check {
+          width: 15px;
+          height: 15px;
+          position: abo;
+          /* display: inline-block; */
+          left: -11px;
+          top: 15px;
+          /* float: left; */
+          position: relative;
+        }
+        span {
+          position: relative;
+          width: auto;
+          font-size: 12px;
+          display: inline;
+        }
+  }
+}
+
 .flickity-page-dots .dot {
   display: inline-block;
   width: 40px !important;
