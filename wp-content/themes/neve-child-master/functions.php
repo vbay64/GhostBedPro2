@@ -2092,7 +2092,7 @@ function remove_order_comments_optional_fields_label( $field, $key, $args, $valu
     // Only on checkout page for Order notes field
     if( 'installment_fee' === $key && is_checkout() ) {
         $optional = '&nbsp;<span class="optional">(' . esc_html__( 'optional', 'woocommerce' ) . ')</span>';
-		$price = '<span class="price2">' . esc_html__( '$199.99-$299.99', 'woocommerce' ) . '</span>'.'<span class="price">' . esc_html__( 'Delivered in 7-10 days', 'woocommerce' ) . '</span>';
+		$price = '<span class="price2">' . esc_html__( '$199.<sup>99</sup>-$299.<sup>99</sup>', 'woocommerce' ) . '</span>'.'<span class="price">' . esc_html__( 'Delivered in 7-10 days', 'woocommerce' ) . '</span>';
         $field = str_replace( $optional,$price, $field );
     }
     return $field;
