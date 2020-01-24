@@ -1985,8 +1985,8 @@ Once your order is placed, GhostBed will ship your “White Glove” items to th
 		   <li>Removal of your old mattress (if needed) and packaging materials by our shipping partners </li>
 		</ul>
 		<ul><b>Cost of White Glove Delivery:</b>
-		<li>$199 for 1-2 items (e.g. one mattress + one foundation)</li>
-		<li>$299 for 3+ items (e.g. King mattress + 2 TXL adjustable bases)</li>
+		<li>$199.99 for 1-2 items (e.g. one mattress + one foundation)</li>
+		<li>$299.99 for 3+ items (e.g. King mattress + 2 TXL adjustable bases)</li>
 		</ul>
 		<p>
 		<b>Please note:</b> <br>
@@ -2092,7 +2092,7 @@ function remove_order_comments_optional_fields_label( $field, $key, $args, $valu
     // Only on checkout page for Order notes field
     if( 'installment_fee' === $key && is_checkout() ) {
         $optional = '&nbsp;<span class="optional">(' . esc_html__( 'optional', 'woocommerce' ) . ')</span>';
-		$price = '<span class="price2">' . esc_html__( '$199-$299', 'woocommerce' ) . '</span>'.'<span class="price">' . esc_html__( 'Delivered in 7-10 days', 'woocommerce' ) . '</span>';
+		$price = '<span class="price2">' . esc_html__( '$199.99-$299.99', 'woocommerce' ) . '</span>'.'<span class="price">' . esc_html__( 'Delivered in 7-10 days', 'woocommerce' ) . '</span>';
         $field = str_replace( $optional,$price, $field );
     }
     return $field;
