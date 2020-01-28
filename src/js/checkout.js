@@ -1,5 +1,15 @@
 $(".header-top, .header-main, #gb-footer").attr("style", "display:none !important;");
 $(".header-bottom").attr("style", "display:block !important;visibility:visible !important;");
+
+if($(".woocommerce-error").length > 0){
+	$('.woocommerce-error li').each(function(i, obj) {
+		var text = $(this).text();
+		if (text.includes("Coupon code already applied!") || text.includes("has already been applied")){
+			$(this).css("display","none") ;
+			$('.woocommerce-error').css("display","none");
+		}
+	});
+}
 $(document).ready(function(){
 
 	if($(".woocommerce-error").length > 0){
