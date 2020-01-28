@@ -1,6 +1,16 @@
 $(".header-top, .header-main, #gb-footer").attr("style", "display:none !important;");
 $(".header-bottom").attr("style", "display:block !important;visibility:visible !important;");
 $(document).ready(function(){
+
+	if($(".woocommerce-error").length > 0){
+		$('.woocommerce-error li').each(function(i, obj) {
+			var text = $(this).text();
+			if (text.includes("Coupon code already applied!") || text.includes("has already been applied")){
+				$(this).css("display","none") ;
+				$('.woocommerce-error').css("display","none");
+			}
+		});
+	}
 	//$("#before_checkout_shipping_form_email").parent().append("<p class='small-info'>Used to send order & tracking confirmation</p>");
 //$("#shipping_phone").parent().append("<p class='small-info'>Used to send you delivery info</p>");
 
