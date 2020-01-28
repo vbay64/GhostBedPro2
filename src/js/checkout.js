@@ -61,6 +61,16 @@ $("input.js-sv-wc-payment-gateway-credit-card-form-expiry").attr("type", "tel");
 /*updated_checkout event*/
 $(document.body).on('updated_checkout', function()
 {
+
+	if($(".woocommerce-error").length > 0){
+		$('.woocommerce-error li').each(function(i, obj) {
+			var text = $(this).text();
+			if (text.includes("Coupon code already applied!")){
+				$(this).css("display","none") ;
+			}
+		});
+	}
+
 	$(".fee:contains(CA Recycle Fee), .fee:contains(CT Recycle Fee), .fee:contains(RI Recycle Fee) ").children().first().css("position", "relative").append("<span id='tooltip'><i class='fa fa-question-circle' aria-hidden='true'></i><span id='tooltiptext'>New laws in your state require for mattress recycling fees to be collected and sent directly to the state government to help support their mattress recycling programs. Learn more at: <a target='_blank' href='http://www.mattressrecyclingcouncil.org/'>www.mattressrecyclingcouncil.org</a><br>Recycling fee is non-refundable.</span></span>");
 
 $(".fee:contains(White Glove Service)").children().first().css("position", "relative").append("<span id='tooltip'><i class='fa fa-question-circle' aria-hidden='true'></i><span id='tooltiptext'><b>Cost of White Glove Delivery:</b><br> • $199.99 for 1-2 items (e.g. one mattress + one foundation)<br> • $299.99 for 3+ items (e.g. King mattress + 2 TXL adjustable bases) <br> <b>Please note:</b><br> White Glove Delivery is only available for our GhostBed line of Mattresses (The GhostBed, GhostBed Luxe, GhostBed Luxe, GhostBed 3D Matrix), &nbsp;Adjustable Base & Foundation. </span></span> <span class='remove-fee' style='text-align: center;position: relative;left: 11px;top: 0px;font-size: 12px;text-transform: none; color:red;'></span>");
