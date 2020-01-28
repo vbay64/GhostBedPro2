@@ -56,7 +56,6 @@ $("input.js-sv-wc-payment-gateway-credit-card-form-expiry").attr("type", "tel");
 						$('body').trigger('update_checkout');
 					}
 				}
-
 });
 /*updated_checkout event*/
 $(document.body).on('updated_checkout', function()
@@ -67,6 +66,7 @@ $(document.body).on('updated_checkout', function()
 			var text = $(this).text();
 			if (text.includes("Coupon code already applied!") || text.includes("has already been applied")){
 				$(this).css("display","none") ;
+				$('.woocommerce-error').css("display","none");
 			}
 		});
 	}
