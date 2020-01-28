@@ -65,7 +65,7 @@ $(document.body).on('updated_checkout', function()
 	if($(".woocommerce-error").length > 0){
 		$('.woocommerce-error li').each(function(i, obj) {
 			var text = $(this).text();
-			if (text.includes("Coupon code already applied!")){
+			if (text.includes("Coupon code already applied!") || text.includes("has already been applied")){
 				$(this).css("display","none") ;
 			}
 		});
