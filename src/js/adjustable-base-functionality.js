@@ -162,6 +162,8 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
     //use this for when we do percentage sales
     price -= (price*discount) ;
 
+    price = Math.round(price) ;
+
     //to turn this into whole number to display for the sign percentage off
     discount *= 100 ;
 
