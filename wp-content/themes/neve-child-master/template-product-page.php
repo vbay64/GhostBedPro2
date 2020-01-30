@@ -348,7 +348,7 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 					}
 					//TEMPORARY, ADD BACK AFTER THE FLASH SALE IS OVER
 				//	return "<b>"+<?php //echo get_sale_name();?> + "</b><br>" + "$" + (value + free_item_amount_value) + " in Savings: " + "$" + value + " Off + "+ free_item_amount +" Free " + freeItem ;
-					return "<b>"+<?php //echo get_sale_name();?> + "</b><br>" + "15% OFF <b>EVERYTHING!</b>" ;
+					return "<b>"+<?php echo get_sale_name();?> + "</b><br>" + "15% OFF <b>EVERYTHING!</b>" ;
 				}
 
 				//first parameter indicates which accessory, second indicates which size
