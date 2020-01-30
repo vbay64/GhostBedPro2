@@ -5,6 +5,8 @@ $(".mattress-size").trigger("change");
 
 $(document).ready(function(){
 
+  $(".mattress-size").trigger("change");
+
 //$(".mattress-size, #warranty").click();
 
         $("#warranty-label a").click(function() {
