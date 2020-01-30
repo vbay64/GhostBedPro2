@@ -1,6 +1,7 @@
 var m = new Bed(1) ;
 
-//$(".mattress-size").click();
+$(".mattress-size").trigger("change");
+
 
 $(document).ready(function(){
 
@@ -52,7 +53,6 @@ $(document).ready(function(){
                               $('#warranty').prop('checked', true);
                               swal({type: 'success', text: 'Added Successfully!'});
                           }
-
                     else {console.log('modal was dismissed by ${result.dismiss}');}
                 }
                 })
