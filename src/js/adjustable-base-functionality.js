@@ -122,9 +122,9 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
 		var dimensions ;
 		var warranty = "";
     var strike = 0 ;
-    var discount = 200 ;
+    var discount = 0.15 ;
 
-		if (id == "175"){ // original is 175
+		if (id == "73078"){ // original is 175
 		  //price = Number( $("#twn-price").text() ) ;
   		price = twinPrice ;
 			dimensions = "Twin Size " + $("#twn-d").text() ;
@@ -135,7 +135,7 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
 				price += 149 ;
 			}
 		}
-		else if (id == "177"){ // original is 177
+		else if (id == "73079"){ // original is 177
 			//price = Number( $("#qnn-price").text() ) ;
   	  price = queenPrice ;
 			dimensions = "Queen Size " + $("#qnn-d").text() ;
@@ -146,9 +146,9 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
 				price += 149 ;
 			}
 		}
-		else if (id == "2x175") { // original is 2x175
+		else if (id == "2x73078") { // original is 2x175
 			//price = Number( $("#kng-price").text() ) ;
-      discount *= 2 ;
+      //discount *= 2 ;
   		price = kingPrice ;
 			dimensions = "Split King Size " + $("#kng-d").text() ;
     //  strike = price + discount ;
@@ -158,16 +158,20 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
 			}
 		}
 
-    strike = price + discount ;
+    strike = price ;
+    //use this for when we do percentage sales
+    price -= (price*discount) ;
+
+    //to turn this into whole number to display for the sign percentage off
+    discount *= 100 ;
 
 		$('#dprice').html('$' + price);
     $('#dprice-linethru').html('$' + strike);
 		$('#size-dimensions').text(dimensions);
-    $("#discount").html('($' + discount + ' OFF)');
+    $("#discount").html('(' + discount + '% OFF)');
 		$("#main_add_to_cart_adj").attr("href", "/checkout/?fill_cart="+id+","+warranty);
 
 		$(".affirm-as-low-as").attr("data-amount", price+"00");
-
 	      //refresh the UI
 	      affirm.ui.refresh();
 
