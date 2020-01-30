@@ -33,27 +33,15 @@ get_header();
 background-color: rgba(255, 255, 255, 0.87);
 }
 .flash-top h1 {
-font-size: 3.5rem;
-    font-weight: 200;
-    margin-bottom: 0;
-    color: #ffffff;
+  font-size:3rem;
+  font-weight: bold;
 }
 .flash-bottom {
-    background-image: url(https://ghostbed.imgix.net/ghostbed/Winter-Theme-Hero_d.jpg?fm=pjpg&ixlib=php-1.2.1);
-    background-size: cover;
-    background-position: 29% 70%;
-    background-repeat: no-repeat;
-    font-weight: 300;
-    height: 810px;
-}
-.flash-bottom .cta-btn {
-	margin: 0 auto;
-	display: inline-block;
-	max-width: 220px;
-	width: 100%;
-	margin: 6px 10px;
-	color:#fff;
-	100%: relative;
+background-image: url(https://ghostbed.imgix.net/ghostbed/presidents-day-hero_1a.jpg?fm=pjpg&ixlib=php-1.2.1);
+background-size: cover;
+background-position: 23%;
+background-repeat: no-repeat;
+font-weight: 300;
 }
 .flash-bottom .before {
 color: #636363;
@@ -80,13 +68,13 @@ font-weight: 300;
     color: #af1010;
     font-weight: 900;
 }
+a:visited.cta-btn {
+    color: #fff !important;
+}
 .btn-warning {
   color: #fff;
   font-size: 1.4rem;
   font-weight: bold;
-}
-.cta-btn#watch-vid:hover {
-	color:#ffffff !important;
 }
 .card .cta-btn {
 font-weight: 700;
@@ -104,9 +92,6 @@ font-weight: 700;
 }
 }
 @media (max-width:767px){
-.wrapper {
-    margin-top: 67px!important;
-}
 .card {height:auto;    margin: 11px 50px;}
 .card-body {background-color: rgba(255, 255, 255, 0.89);}
 #btm-notice {
@@ -116,18 +101,15 @@ font-weight: 700;
     background-color: rgba(255, 255, 255, 0.76);
     padding: 4px !important;
 }
-.flash-top h1 {
-    font-size: 3em;
-}
 .flash-bottom {
-    background-image: url(https://ghostbed.imgix.net/ghostbed/Winter-Theme-Hero_d.jpg?fm=pjpg&ixlib=php-1.2.1);
+    background-image: url(https://ghostbed.imgix.net/ghostbed/presidents-day-hero_1a.jpg?fm=pjpg&ixlib=php-1.2.1);
     background-size: cover;
-    background-position: 47% 20%;
+    background-position: 20% 17%;
     background-repeat: no-repeat;
 }
 #flash-sale_tagline {
 	font-size: 20px;
-padding: 13px 11px;
+padding: 6px 11px;
 font-weight: 400;
 line-height: 1.2;
 }
@@ -143,33 +125,54 @@ h1#flash-sale_title {
     font-size: 33px!important;
 }
 }
-@media (max-width:501px){
-	#btn_container {display:flex !important;}
-	.flash-bottom .cta-btn {
-    margin: 0 auto;
-    display: inline-block;
-    max-width: 220px;
-    width: 100%;
-    padding: 8px 14px;
-    font-size: 12px !important;
-    margin: 6px 10px;
-    position: relative;
-		top:-10px;
-		align-self:center;
-	}
-}
 </style>
 
 		<div class="flash-bottom pt-5 pb-5">
 		<div class="flash-top text-center pt-4 pb-4">
-		  <h1 id="flash-sale_title">Shop Winter Sales & <b>Sleep Comfy</b></h1>
-			<p id="flash-sale_tagline" style="font-size: 25px;font-weight: 400;color:#ffffff;">Award Winning Mattresses with 25,000+ Positive Reviews</p>
+		  <h1 id="flash-sale_title">President's Day Sale: 15% Off of <i><u>Everything!</u></i></h1>
+			<p id="flash-sale_tagline" style="font-size: 25px;padding: 6px 0;font-weight: 400;">Premium quality mattresses <i style="font-weight: 600;">priced lower</i> than any major competitor</p>
 		</div>
+		  <div class="container">
+		    <div style="max-width:1200px" class="row text-center">
+		      <div class="col-12 col-md-4">
+		        <a href="https://www.ghostbed.com/mattress/ghostbed-luxe/">
+		        </a><div class="card"><a href="https://www.ghostbed.com/mattress/ghostbed-luxe/">
+		          </a><div class="card-body"><a href="https://www.ghostbed.com/mattress/ghostbed-luxe/">
+		              <img src="https://ghostbed.imgix.net/ghostbed/luxe.png?fm=png&amp;ixlib=php-1.2.1" data-src="https://ghostbed.imgix.net/ghostbed/luxe.png?fm=png&amp;ixlib=php-1.2.1" class="img-fluid pt-3 pb-3 lazyloaded">
+		              <h3>GhostBed Luxe</h3>
+		              <h4><span class="before">$1575</span> <span class="after pl-2">$1338.75</span></h4>
+		              </a><a href="https://www.ghostbed.com/mattress/ghostbed-luxe/" class="cta-btn" style="color: #000;">Shop The Luxe</a>
+		          </div><!-- /card-body -->
+		        </div><!-- /card -->
 
-			<span id="btn_container" style="display: block;margin: 0 auto;text-align: center;">
-				 <a class="cta-btn" href="/mattress/">SHOP NOW</a>
-				 <a id="watch-vid" class="cta-btn" data-fancybox="gallery" href="https://vimeo.com/334680709" style="background: #ffffff;border: 1px solid #ff9800;color: #ff9800;font-weight: 400;">►WATCH VIDEO</a>
-			</span>
+		      </div><!-- /col-4 -->
+		      <div class="col-12 col-md-4">
+		        <a href="https://www.ghostbed.com/mattress/ghostbed-flex/">
+		        </a><div class="card"><a href="https://www.ghostbed.com/mattress/ghostbed-flex/">
+		          </a><div class="card-body"><a href="https://www.ghostbed.com/mattress/ghostbed-flex/">
+		              <img src="https://ghostbed.imgix.net/ghostbed/flex.png?fm=png&amp;ixlib=php-1.2.1" data-src="https://ghostbed.imgix.net/ghostbed/flex.png?fm=png&amp;ixlib=php-1.2.1" class="img-fluid pt-3 pb-3 lazyloaded">
+		              <h3>GhostBed Flex</h3>
+		              <h4><span class="before">$1485</span> <span class="after pl-2">$1262.25</span></h4>
+		              </a><a href="https://www.ghostbed.com/mattress/ghostbed-flex/" class="cta-btn" style="color: #000;">Shop The Flex</a>
+		          </div><!-- /card-body -->
+		        </div><!-- /card -->
+
+		      </div><!-- /col-4 -->
+		      <div class="col-12 col-md-4">
+		        <a href="https://www.ghostbed.com/mattress/the-ghostbed/">
+		        </a><div class="card"><a href="https://www.ghostbed.com/mattress/the-ghostbed/">
+		          </a><div class="card-body"><a href="https://www.ghostbed.com/mattress/the-ghostbed/">
+		              <img style="margin-bottom: 13px;" src="https://ghostbed.imgix.net/ghostbed/classic.png?fm=png&amp;ixlib=php-1.2.1" data-src="https://ghostbed.imgix.net/ghostbed/classic.png?fm=png&amp;ixlib=php-1.2.1" class="img-fluid pt-3 pb-3 lazyloaded">
+		              <h3>The GhostBed</h3>
+		              <h4 style="padding: 0 8px;"><span class="before">$995</span> <span class="after pl-2">$845.75</span></h4>
+		              </a><a href="https://www.ghostbed.com/mattress/the-ghostbed/" class="cta-btn" style="color: #000;">Shop The GhostBed</a>
+		          </div><!-- /card-body -->
+		        </div><!-- /card -->
+
+		      </div><!-- /col-4 -->
+		    </div><!-- /row -->
+		    <p id="btm-notice" class="text-center pt-3 pb-2">Prices shown for Queen Size</p>
+		  </div><!-- /container -->
 		</div>
 
 		    <style>
@@ -1085,6 +1088,5 @@ h1#flash-sale_title {
 
 
 	</div>
-
 <?php
 get_footer();

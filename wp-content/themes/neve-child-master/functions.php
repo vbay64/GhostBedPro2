@@ -264,142 +264,142 @@ function get_coupon_value ( $id ){
 	switch ($id) {
 			//twin
 		case "90":
-			$coupon = new WC_Coupon( 'WINTERCL' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 			//twin xl
 		case "83":
-			$coupon = new WC_Coupon( 'WINTERCL' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 			//full
 		case "118":
-			$coupon = new WC_Coupon( 'WINTERCL' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 			//queen
 		case "146":
-			$coupon = new WC_Coupon( 'WINTERCL' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 			//king
 		case "132":
-			$coupon = new WC_Coupon( 'WINTERCL' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 			//california king
 		case "104":
-			$coupon = new WC_Coupon( 'WINTERCL' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 			//split king
 		case "2x83":
-			$coupon = new WC_Coupon( 'WINTERCL' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 			//twin LUXE
 		case "168":
-			$coupon = new WC_Coupon( 'WINTERLX1' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 			//twin xl LUXE
 		case "170":
-			$coupon = new WC_Coupon( 'WINTERLX1' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 			//full LUXE
 		case "171":
-			$coupon = new WC_Coupon( 'WINTERLX1' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 			//queen LUXE
 		case "172":
-			$coupon = new WC_Coupon( 'WINTERLX2' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 			//king LUXE
 		case "173":
-			$coupon = new WC_Coupon( 'WINTERLX2' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 			//california king LUXE
 		case "174":
-			$coupon = new WC_Coupon( 'WINTERLX2' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 			//split king LUXE
 		case "2x170":
-			$coupon = new WC_Coupon( 'WINTERLX1' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 			//twin FLEX
 		case "220":
-			$coupon = new WC_Coupon( 'WINTERFX1' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 			//twin xl FLEX
 		case "222":
-			$coupon = new WC_Coupon( 'WINTERFX1' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 			//full FLEX
 		case "223":
-			$coupon = new WC_Coupon( 'WINTERFX1' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 			//queen FLEX
 		case "224":
-			$coupon = new WC_Coupon( 'WINTERFX2' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 			//king FLEX
 		case "225":
-			$coupon = new WC_Coupon( 'WINTERFX2' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 			//california king FLEX
 		case "226":
-			$coupon = new WC_Coupon( 'WINTERFX2' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 			//split king FLEX
 		case "2x222":
-			$coupon = new WC_Coupon( 'WINTERFX1' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 			//twin MATRIX
 		case "266":
-			$coupon = new WC_Coupon( 'WINTERMX1' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 			//twin xl MATRIX
 		case "267":
-			$coupon = new WC_Coupon( 'WINTERMX1' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 			//full MATRIX
 		case "268":
-			$coupon = new WC_Coupon( 'WINTERMX1' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 			//queen MATRIX
 		case "269":
-			$coupon = new WC_Coupon( 'WINTERMX2' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 			//king MATRIX
 		case "270":
-			$coupon = new WC_Coupon( 'WINTERMX2' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 			//california king MATRIX
 		case "271":
-			$coupon = new WC_Coupon( 'WINTERMX2' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 			//split king MATRIX
 		case "2x267":
-			$coupon = new WC_Coupon( 'WINTERMX1' );
+			$coupon = new WC_Coupon( 'PRES15' );
 			return $coupon->get_amount();
 
 		default:
@@ -412,115 +412,115 @@ function get_coupon_code ( $id ){
 	switch ($id) {
 			//twin
 		case "90":
-			return 'WINTERCL' ;
+			return 'PRES15' ;
 
 			//twin xl
 		case "83":
-			return 'WINTERCL' ;
+			return 'PRES15' ;
 
 			//full
 		case "118":
-			return 'WINTERCL' ;
+			return 'PRES15' ;
 
 			//queen
 		case "146":
-			return 'WINTERCL';
+			return 'PRES15';
 
 			//king
 		case "132":
-			return 'WINTERCL';
+			return 'PRES15';
 
 			//california king
 		case "104":
-			return 'WINTERCL';
+			return 'PRES15';
 
 			//split king
 		case "2x83":
-			return 'WINTERCL';
+			return 'PRES15';
 
 			//twin LUXE
 		case "168":
-			return 'WINTERLX1';
+			return 'PRES15';
 
 			//twin xl LUXE
 		case "170":
-			return 'WINTERLX1';
+			return 'PRES15';
 
 			//full LUXE
 		case "171":
-			return 'WINTERLX1';
+			return 'PRES15';
 
 			//queen LUXE
 		case "172":
-			return 'WINTERLX2';
+			return 'PRES15';
 
 			//king LUXE
 		case "173":
-			return 'WINTERLX2';
+			return 'PRES15';
 
 			//california king LUXE
 		case "174":
-			return 'WINTERLX2';
+			return 'PRES15';
 
 			//split king LUXE
 		case "2x170":
-			return 'WINTERLX1';
+			return 'PRES15';
 
 			//twin FLEX
 		case "220":
-			return 'WINTERFX1';
+			return 'PRES15';
 
 			//twin xl FLEX
 		case "222":
-			return 'WINTERFX1';
+			return 'PRES15';
 
 			//full FLEX
 		case "223":
-			return 'WINTERFX1';
+			return 'PRES15';
 
 			//queen FLEX
 		case "224":
-			return 'WINTERFX2';
+			return 'PRES15';
 
 			//king FLEX
 		case "225":
-			return 'WINTERFX2';
+			return 'PRES15';
 
 			//california king FLEX
 		case "226":
-			return 'WINTERFX2';
+			return 'PRES15';
 
 			//split king FLEX
 		case "2x222":
-			return 'WINTERFX1';
+			return 'PRES15';
 
 			//twin MATRIX
 		case "266":
-			return 'WINTERMX1';
+			return 'PRES15';
 
 			//twin xl MATRIX
 		case "267":
-			return 'WINTERMX1';
+			return 'PRES15';
 
 			//full MATRIX
 		case "268":
-			return 'WINTERMX1';
+			return 'PRES15';
 
 			//queen MATRIX
 		case "269":
-			return 'WINTERMX2';
+			return 'PRES15';
 
 			//king MATRIX
 		case "270":
-			return 'WINTERMX2';
+			return 'PRES15';
 
 			//california king MATRIX
 		case "271":
-			return 'WINTERMX2';
+			return 'PRES15';
 
 			//split king MATRIX
 		case "2x267":
-			return 'WINTERMX1';
+			return 'PRES15';
 
 		default:
 			return 0 ;
@@ -566,7 +566,7 @@ function get_free_item_type ( $code ){
 
 function get_sale_name (){
 	//edit this every time we change the sale, this gets passed to the master file when updating the promo title line on the product pages
-	return json_encode('Winter Sale!');
+	return json_encode('President\'s Day Sale!');
 }
 
 //get the numerical amount of the free products that are offered with the given coupon

@@ -4647,7 +4647,7 @@ input[data-name="email"] {
       vertical-align: middle;
 }
 
-#button-holder li:nth-child(odd) {
+.add-ons > form > #button-holder > li:nth-child(odd) {
     background: #f3f3f3;
 }
 

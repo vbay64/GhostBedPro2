@@ -1,4 +1,4 @@
-$(document).ready(function() {
+$(document).ready(function() { /*
     $('#laborblue').attr('href', '#');
     $('#laborblue').attr('data-toggle', 'modal');
     $('#laborblue').attr('data-target', '#LaborDayBundlePopover18');
@@ -34,5 +34,5 @@ $(document).ready(function() {
             $("#LaborDayBundlePopover18 .modal-footer a").attr("href", link);
             $("#LaborDayBundlePopover18 .modal-footer a").attr("title", title);
         }
-    });
+    });*/
 });
