@@ -542,7 +542,7 @@ function get_free_item_type ( $code ){
 			//return json_encode($term->name);
         }
 		$i++;
-    }
+	}
 
 	//only need to check the first one since each product only has 1 category
 	//Switch statment checking item type by category
@@ -1896,9 +1896,9 @@ function bbloomer_disallow_pobox_shipping( $posted ) {
  $postcode = strtolower( str_replace( $replace, '', $postcode ) );
  $city = strtolower( str_replace( $replace, '', $city ) );
 
-/*	if ( strlen ($_POST['billing_phone']) < 12 && $_POST['billing_phone'] !== NULL ) {
-	 wc_add_notice( 'Invalid phone number. Please input a valid 10-digit phone number.', 'error');
-	} */
+	if ( strlen ($_POST['billing_phone']) != 12 && $_POST['billing_phone'] !== NULL ) {
+	 wc_add_notice( 'Invalid phone number. Please input a valid 10-digit phone number (numbers only, no characters).', 'error');
+	}
 
 	if ( strstr( $address, 'pobox' ) || strstr( $address2, 'pobox' ) || strstr( $postcode, 'pobox' ) ) {
 	 wc_add_notice( 'Sorry, we do not ship to PO BOX addresses.', 'error');
