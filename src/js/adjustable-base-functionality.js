@@ -109,9 +109,9 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
   });
 
 
-  var twinPrice = m.getAccessoryPrice(5, 2);
-  var queenPrice = m.getAccessoryPrice(5, 4);
-  var kingPrice = m.getAccessoryPrice(5, 5);
+  var twinPrice = 999;//m.getAccessoryPrice(5, 2);
+  var queenPrice = 1199;//m.getAccessoryPrice(5, 4);
+  var kingPrice = 1998;//m.getAccessoryPrice(5, 5);
 
 	//ADD TO CART CALCULATIONS
 	$(".mattress-size, #warranty").on("change", function(){
