@@ -139,11 +139,11 @@ span.marc-bio-box-name {
 <div id="secondary" class="widget-area" role="complementary" style="text-align:left;">
 	<div style="text-align:center; background-color: #f7f8fa;" class="textwidget">
     <div id="hide-this" style="margin-top:50px; color:#FFF;">
-      <a href="https://www.ghostbed.com/mattress/"><img src="https://ghostbed.imgix.net/ghostbed/1200x628-200.jpg?w=400" style="border:0;" title="Winter Sale 2020! Up to $370 Off + 2 Free Pillows" alt="Winter Sale 2020! Up to $370 Off + 2 Free Pillows" /></a>
+      <a href="https://www.ghostbed.com/mattress/"><img src="https://ghostbed.imgix.net/ghostbed/PD-AD-15-off.jpg?w=400" style="border:0;" title="Presidents' Day Sale - 15% Off Everything" alt="Presidents' Day Sale - 15% Off Everything" /></a>
 	  </div>
 
     <div id="top-ad" style="display:none; color:#FFF;">
-      <a href="https://www.ghostbed.com/mattress/"><img src="https://ghostbed.imgix.net/ghostbed/1200x628-200.jpg?w=400" style="border:0;" title="Winter Sale 2020! Up to $370 Off + 2 Free Pillows" alt="Winter Sale 2020! Up to $370 Off + 2 Free Pillows" /></a>
+      <a href="https://www.ghostbed.com/mattress/"><img src="https://ghostbed.imgix.net/ghostbed/PD-AD-15-off.jpg?w=400" style="border:0;" title="Presidents' Day Sale - 15% Off Everything" alt="Presidents' Day Sale - 15% Off Everything" /></a>
     </div>
   </div>
 
