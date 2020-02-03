@@ -314,6 +314,7 @@ $('#adjustable_base_combo').on("click change", function() {
  }
 
   new_price = original_price - (original_price*discount) ;
+  new_price =  Math.round(new_price);
  totalPrice1 = new_price;
 
  discount_amount = "$" + discount;
@@ -548,6 +549,7 @@ $('#head_to_toe_bundle').on("click change", function() {
  }
 
   new_price = original_price - (original_price*discount) ;
+    new_price =  Math.round(new_price);
  totalPrice2 = new_price;
 
  discount_amount = "$" + discount;
@@ -660,6 +662,7 @@ $('#ghostbed_comfort_bundle').on("click change", function() {
  }
 
   new_price = original_price - (original_price*discount) ;
+    new_price =  Math.round(new_price);
  totalPrice3 = new_price;
 
  discount_amount = "$" + discount;
@@ -932,7 +935,7 @@ $('#ghostbed_bundle').on("click change", function() {
    coupon = "PRES25";
  }
  new_price = original_price - (original_price*discount) ;
-
+  new_price =  Math.round(new_price);
 // new_price = original_price - discount;
  totalPrice4 = new_price;
 
