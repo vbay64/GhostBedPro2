@@ -129,7 +129,7 @@ h1#flash-sale_title {
 
 		<div class="flash-bottom pt-5 pb-5">
 		<div class="flash-top text-center pt-4 pb-4">
-		  <h1 id="flash-sale_title">Presidents' Day Sale: 15% Off <i><u>Everything!</u></i></h1>
+		  <h1 id="flash-sale_title">Presidents' Day Sale: 25% Off <i><u>Everything!</u></i></h1>
 			<p id="flash-sale_tagline" style="font-size: 25px;padding: 6px 0;font-weight: 400;">Premium quality mattresses <i style="font-weight: 600;">priced lower</i> than any major competitor</p>
 		</div>
 		  <div class="container">
@@ -140,7 +140,7 @@ h1#flash-sale_title {
 		          </a><div class="card-body"><a href="https://www.ghostbed.com/mattress/ghostbed-luxe/">
 		              <img src="https://ghostbed.imgix.net/ghostbed/luxe.png?fm=png&amp;ixlib=php-1.2.1" data-src="https://ghostbed.imgix.net/ghostbed/luxe.png?fm=png&amp;ixlib=php-1.2.1" class="img-fluid pt-3 pb-3 lazyloaded">
 		              <h3>GhostBed Luxe</h3>
-		              <h4><span class="before">$1575</span> <span class="after pl-2">$1338.75</span></h4>
+		              <h4><span class="before">$1575</span> <span class="after pl-2">$1181</span></h4>
 		              </a><a href="https://www.ghostbed.com/mattress/ghostbed-luxe/" class="cta-btn" style="color: #000;">Shop The Luxe</a>
 		          </div><!-- /card-body -->
 		        </div><!-- /card -->
@@ -152,7 +152,7 @@ h1#flash-sale_title {
 		          </a><div class="card-body"><a href="https://www.ghostbed.com/mattress/ghostbed-flex/">
 		              <img src="https://ghostbed.imgix.net/ghostbed/flex.png?fm=png&amp;ixlib=php-1.2.1" data-src="https://ghostbed.imgix.net/ghostbed/flex.png?fm=png&amp;ixlib=php-1.2.1" class="img-fluid pt-3 pb-3 lazyloaded">
 		              <h3>GhostBed Flex</h3>
-		              <h4><span class="before">$1485</span> <span class="after pl-2">$1262.25</span></h4>
+		              <h4><span class="before">$1485</span> <span class="after pl-2">$1114</span></h4>
 		              </a><a href="https://www.ghostbed.com/mattress/ghostbed-flex/" class="cta-btn" style="color: #000;">Shop The Flex</a>
 		          </div><!-- /card-body -->
 		        </div><!-- /card -->
@@ -164,7 +164,7 @@ h1#flash-sale_title {
 		          </a><div class="card-body"><a href="https://www.ghostbed.com/mattress/the-ghostbed/">
 		              <img style="margin-bottom: 13px;" src="https://ghostbed.imgix.net/ghostbed/classic.png?fm=png&amp;ixlib=php-1.2.1" data-src="https://ghostbed.imgix.net/ghostbed/classic.png?fm=png&amp;ixlib=php-1.2.1" class="img-fluid pt-3 pb-3 lazyloaded">
 		              <h3>The GhostBed</h3>
-		              <h4 style="padding: 0 8px;"><span class="before">$995</span> <span class="after pl-2">$845.75</span></h4>
+		              <h4 style="padding: 0 8px;"><span class="before">$995</span> <span class="after pl-2">$746</span></h4>
 		              </a><a href="https://www.ghostbed.com/mattress/the-ghostbed/" class="cta-btn" style="color: #000;">Shop The GhostBed</a>
 		          </div><!-- /card-body -->
 		        </div><!-- /card -->
