@@ -264,142 +264,142 @@ function get_coupon_value ( $id ){
 	switch ($id) {
 			//twin
 		case "90":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 			//twin xl
 		case "83":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 			//full
 		case "118":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 			//queen
 		case "146":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 			//king
 		case "132":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 			//california king
 		case "104":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 			//split king
 		case "2x83":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 			//twin LUXE
 		case "168":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 			//twin xl LUXE
 		case "170":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 			//full LUXE
 		case "171":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 			//queen LUXE
 		case "172":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 			//king LUXE
 		case "173":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 			//california king LUXE
 		case "174":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 			//split king LUXE
 		case "2x170":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 			//twin FLEX
 		case "220":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 			//twin xl FLEX
 		case "222":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 			//full FLEX
 		case "223":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 			//queen FLEX
 		case "224":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 			//king FLEX
 		case "225":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 			//california king FLEX
 		case "226":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 			//split king FLEX
 		case "2x222":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 			//twin MATRIX
 		case "266":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 			//twin xl MATRIX
 		case "267":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 			//full MATRIX
 		case "268":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 			//queen MATRIX
 		case "269":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 			//king MATRIX
 		case "270":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 			//california king MATRIX
 		case "271":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 			//split king MATRIX
 		case "2x267":
-			$coupon = new WC_Coupon( 'PRES15' );
+			$coupon = new WC_Coupon( 'PRES25' );
 			return $coupon->get_amount();
 
 		default:
@@ -412,115 +412,115 @@ function get_coupon_code ( $id ){
 	switch ($id) {
 			//twin
 		case "90":
-			return 'PRES15' ;
+			return 'PRES25' ;
 
 			//twin xl
 		case "83":
-			return 'PRES15' ;
+			return 'PRES25' ;
 
 			//full
 		case "118":
-			return 'PRES15' ;
+			return 'PRES25' ;
 
 			//queen
 		case "146":
-			return 'PRES15';
+			return 'PRES25';
 
 			//king
 		case "132":
-			return 'PRES15';
+			return 'PRES25';
 
 			//california king
 		case "104":
-			return 'PRES15';
+			return 'PRES25';
 
 			//split king
 		case "2x83":
-			return 'PRES15';
+			return 'PRES25';
 
 			//twin LUXE
 		case "168":
-			return 'PRES15';
+			return 'PRES25';
 
 			//twin xl LUXE
 		case "170":
-			return 'PRES15';
+			return 'PRES25';
 
 			//full LUXE
 		case "171":
-			return 'PRES15';
+			return 'PRES25';
 
 			//queen LUXE
 		case "172":
-			return 'PRES15';
+			return 'PRES25';
 
 			//king LUXE
 		case "173":
-			return 'PRES15';
+			return 'PRES25';
 
 			//california king LUXE
 		case "174":
-			return 'PRES15';
+			return 'PRES25';
 
 			//split king LUXE
 		case "2x170":
-			return 'PRES15';
+			return 'PRES25';
 
 			//twin FLEX
 		case "220":
-			return 'PRES15';
+			return 'PRES25';
 
 			//twin xl FLEX
 		case "222":
-			return 'PRES15';
+			return 'PRES25';
 
 			//full FLEX
 		case "223":
-			return 'PRES15';
+			return 'PRES25';
 
 			//queen FLEX
 		case "224":
-			return 'PRES15';
+			return 'PRES25';
 
 			//king FLEX
 		case "225":
-			return 'PRES15';
+			return 'PRES25';
 
 			//california king FLEX
 		case "226":
-			return 'PRES15';
+			return 'PRES25';
 
 			//split king FLEX
 		case "2x222":
-			return 'PRES15';
+			return 'PRES25';
 
 			//twin MATRIX
 		case "266":
-			return 'PRES15';
+			return 'PRES25';
 
 			//twin xl MATRIX
 		case "267":
-			return 'PRES15';
+			return 'PRES25';
 
 			//full MATRIX
 		case "268":
-			return 'PRES15';
+			return 'PRES25';
 
 			//queen MATRIX
 		case "269":
-			return 'PRES15';
+			return 'PRES25';
 
 			//king MATRIX
 		case "270":
-			return 'PRES15';
+			return 'PRES25';
 
 			//california king MATRIX
 		case "271":
-			return 'PRES15';
+			return 'PRES25';
 
 			//split king MATRIX
 		case "2x267":
-			return 'PRES15';
+			return 'PRES25';
 
 		default:
 			return 0 ;

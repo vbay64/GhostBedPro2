@@ -190,11 +190,11 @@ ire('identify', {customerId: '', customerEmail: '<?php echo esc_html( $order->bi
 		        </button>
 		      </div>
 		      <div class="modal-body">
-		        <img id="desktop-pop" src="https://ghostbed.imgix.net/ghostbed/PD-AD-15-off.jpg?fm=pjpg&ixlib=php-1.2.1">
-				    <img id="mobile-pop" src="https://ghostbed.imgix.net/ghostbed/PD-AD-15-off.jpg?fm=pjpg&ixlib=php-1.2.1">
+		        <img id="desktop-pop" src="https://ghostbed.imgix.net/ghostbed/PD-AD-25-off.jpg?fm=pjpg&ixlib=php-1.2.1">
+				    <img id="mobile-pop" src="https://ghostbed.imgix.net/ghostbed/PD-AD-25-off.jpg?fm=pjpg&ixlib=php-1.2.1">
 		      </div>
 		      <div class="modal-footer">
-		        <a href="/mattress/the-ghostbed/" title="Shop and Save up to $370 Off + Up to 2 Free Pillows"><button type="button" class="popovercta btn btn-primary">Shop Now</button></a>
+		        <a href="/mattress/the-ghostbed/" title="GhostBed Presidents Day Sale 2020"><button type="button" class="popovercta btn btn-primary">Shop Now</button></a>
 		      </div>
 		    </div>
 		  </div>

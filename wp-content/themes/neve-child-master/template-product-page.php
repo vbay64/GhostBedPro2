@@ -7,6 +7,8 @@ Template Name: GB Product
  * @since   1.0.0
  */
 
+ //add code here to check for coupon type, whether its whole or percentage discount
+
 		get_header();
 		//the gb
 		$main_twn = wc_get_product( 90 ); //twin
@@ -348,7 +350,7 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 					}
 					//TEMPORARY, ADD BACK AFTER THE FLASH SALE IS OVER
 				//	return "<b>"+<?php //echo get_sale_name();?> + "</b><br>" + "$" + (value + free_item_amount_value) + " in Savings: " + "$" + value + " Off + "+ free_item_amount +" Free " + freeItem ;
-					return "<b>"+<?php echo get_sale_name();?> + "</b><br>" + "15% OFF <b>EVERYTHING!</b>" ;
+					return "<b>"+<?php echo get_sale_name();?> + "</b><br>" + "25% OFF <b>EVERYTHING!</b>" ;
 				}
 
 				//first parameter indicates which accessory, second indicates which size
@@ -709,7 +711,7 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 		|| strstr($actual_link, '/mattress/split-king/'))
 	{
 		//include necessary scripts here instead of redundantly including them on every page
-		echo '<script type="text/javascript" src="/dist/js/ghostbed-product-page-percentage.js?v=10"></script>' ;
+		echo '<script type="text/javascript" src="/dist/js/ghostbed-product-page-percentage.js?v=11"></script>' ;
 	}
 ?>
 	<div class="row">
