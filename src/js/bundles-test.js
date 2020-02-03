@@ -324,7 +324,7 @@ $('#adjustable_base_combo').on("click change", function() {
  var ogprice = document.getElementById('ogprice_1');
  var ogchange = document.getElementById('ogchange_1');
  ogprice.innerHTML = "$" + original_price;
- ogchange.innerHTML = "($" + (original_price - new_price) + " OFF)";
+ ogchange.innerHTML = "($" + (Math.round(original_price - new_price)) + " OFF)";
 
  //var dsize = document.getElementById('dsize1');
  // dsize.innerHTML = mattress_size;
@@ -559,7 +559,7 @@ $('#head_to_toe_bundle').on("click change", function() {
  var ogprice = document.getElementById('ogprice_2');
  var ogchange = document.getElementById('ogchange_2');
  ogprice.innerHTML = "$" + original_price;
- ogchange.innerHTML = "($" + (original_price - new_price) + " OFF)";
+ ogchange.innerHTML = "($" + (Math.round(original_price - new_price)) + " OFF)";
 
  //var dsize = document.getElementById('dsize1');
  // dsize.innerHTML = mattress_size;
@@ -670,7 +670,7 @@ $('#ghostbed_comfort_bundle').on("click change", function() {
  var ogprice = document.getElementById('ogprice_3');
  var ogchange = document.getElementById('ogchange_3');
  ogprice.innerHTML = "$" + original_price;
- ogchange.innerHTML = "(" + discount_amount + " OFF)";
+ ogchange.innerHTML = "($" + (Math.round(original_price - new_price)) + " OFF)";
 
  // var dsize = document.getElementById('dsize2');
  // dsize.innerHTML = mattress_size;
@@ -944,7 +944,7 @@ $('#ghostbed_bundle').on("click change", function() {
  var ogprice = document.getElementById('ogprice_4');
  var ogchange = document.getElementById('ogchange_4');
  ogprice.innerHTML = "$" + original_price;
- ogchange.innerHTML = "(" + discount_amount + " OFF)";
+ ogchange.innerHTML = "($" + (Math.round(original_price - new_price)) + " OFF)";
 
  var includegroup = document.getElementById('top-line-p-tgb');
  includegroup.innerHTML = included_items;
