@@ -738,7 +738,7 @@ $('#ghostbed_bundle').on("click change", function() {
    included_items = "The GhostBed Twin XL Mattress";
    included_items_2 = "1 Cooling GhostPillows";
    bundle_id = 229;
-   discount = 245;
+   discount = 0.25;
 
 
    coupon = "PRES25";
