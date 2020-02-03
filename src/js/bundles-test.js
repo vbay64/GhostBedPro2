@@ -143,7 +143,7 @@ $('#adjustable_base_combo').on("click change", function() {
  var bundle_id = "";
  var coupon = '';
  var original_price = 0;
- var discount = 0;
+ var discount = 0.25;
 
 
  //choose bundle sizes
@@ -153,11 +153,11 @@ $('#adjustable_base_combo').on("click change", function() {
    included_items = "GhostBed Luxe Twin XL Mattress";
    included_items_2 = "A matching fully adjustable, wireless remote-controlled Bed Base ";
    discount_amount = "499.50";
-   discount = 499;
+   discount = 0.25;
    bundle_id = 249; // bundle product
 
 
-   coupon = "LTLATWINXL"; // coupon code
+   coupon = "PRES25";
    $("#luxe-or-flexs").attr("srcset", "https://ghostbed.imgix.net/ghostbed/The_luxe_adjustable_base_combo_v2.jpg?w=1000&auto=format%2Ccompress");
    $("#luxe-or-flex").attr("src", "https://ghostbed.imgix.net/ghostbed/The_luxe_adjustable_base_combo_v2.jpg?w=1000&auto=format%2Ccompress");
 
@@ -167,11 +167,11 @@ $('#adjustable_base_combo').on("click change", function() {
    included_items = "GhostBed Luxe Queen Mattress";
    included_items_2 = "A matching fully adjustable, wireless remote-controlled Bed Base ";
    discount_amount = "$600";
-   discount = 600;
+   discount = 0.25;
    bundle_id = 251; // bundle product
 
 
-   coupon = "LTLAQUEEN"; // coupon code
+   coupon = "PRES25";
    $("#luxe-or-flexs").attr("srcset", "https://ghostbed.imgix.net/ghostbed/The_luxe_adjustable_base_combo_v2.jpg?w=1000&auto=format%2Ccompress");
    $("#luxe-or-flex").attr("src", "https://ghostbed.imgix.net/ghostbed/The_luxe_adjustable_base_combo_v2.jpg?w=1000&auto=format%2Ccompress");
 
@@ -181,11 +181,11 @@ $('#adjustable_base_combo').on("click change", function() {
    included_items = "GhostBed Luxe King Mattress";
    included_items_2 = "A matching fully adjustable, wireless remote-controlled Bed Base ";
    discount_amount = "$999";
-   discount = 999;
+   discount = 0.25;
    bundle_id = 253; // bundle product
 
 
-   coupon = "LTLAKING"; // coupon code
+   coupon = "PRES25";
    $("#luxe-or-flexs").attr("srcset", "https://ghostbed.imgix.net/ghostbed/The_luxe_adjustable_base_combo_v2.jpg?w=1000&auto=format%2Ccompress");
    $("#luxe-or-flex").attr("src", "https://ghostbed.imgix.net/ghostbed/The_luxe_adjustable_base_combo_v2.jpg?w=1000&auto=format%2Ccompress");
 
@@ -195,11 +195,11 @@ $('#adjustable_base_combo').on("click change", function() {
    included_items = "2 GhostBed Luxe Twin XL Mattresses";
    included_items_2 = "2 Twin XL matching fully adjustable, wireless remote-controlled bed base";
    discount_amount = "$999";
-   discount = 999;
+   discount = 0.25;
    bundle_id = 254; // bundle product
 
 
-   coupon = "LTLASPLITKING"; // coupon code
+   coupon = "PRES25";
    $("#luxe-or-flexs").attr("srcset", "https://ghostbed.imgix.net/ghostbed/The_luxe_adjustable_base_combo_v2.jpg?w=1000&auto=format%2Ccompress");
    $("#luxe-or-flex").attr("src", "https://ghostbed.imgix.net/ghostbed/The_luxe_adjustable_base_combo_v2.jpg?w=1000&auto=format%2Ccompress");
 
@@ -210,11 +210,11 @@ $('#adjustable_base_combo').on("click change", function() {
    included_items = "GhostBed Flex Twin XL Mattress";
    included_items_2 = "A matching fully adjustable, wireless remote-controlled Bed Base ";
    discount_amount = "$499.50";
-   discount = 499;
+   discount = 0.25;
    bundle_id = 255; // bundle product
 
 
-   coupon = "LTFATWINXL"; // coupon code
+   coupon = "PRES25";
    $("#luxe-or-flexs").attr("srcset", "https://ghostbed.imgix.net/ghostbed/Flex-Hero-Images-v3.jpg?w=1000&auto=format%2Ccompress");
    $("#luxe-or-flex").attr("src", "https://ghostbed.imgix.net/ghostbed/Flex-Hero-Images-v3.jpg?w=1000&auto=format%2Ccompress");
 
@@ -224,11 +224,11 @@ $('#adjustable_base_combo').on("click change", function() {
    included_items = "GhostBed Flex Queen Mattress";
    included_items_2 = "A matching fully adjustable, wireless remote-controlled Bed Base ";
    discount_amount = "$600";
-   discount = 600;
+   discount = 0.25;
    bundle_id = 257; // bundle product
 
 
-   coupon = "LTFAQUEEN"; // coupon code
+   coupon = "PRES25";
    $("#luxe-or-flexs").attr("srcset", "https://ghostbed.imgix.net/ghostbed/Flex-Hero-Images-v3.jpg?w=1000&auto=format%2Ccompress");
    $("#luxe-or-flex").attr("src", "https://ghostbed.imgix.net/ghostbed/Flex-Hero-Images-v3.jpg?w=1000&auto=format%2Ccompress");
 
@@ -238,11 +238,11 @@ $('#adjustable_base_combo').on("click change", function() {
    included_items = "GhostBed Flex King Mattress";
    included_items_2 = "A matching fully adjustable, wireless remote-controlled Bed Base ";
    discount_amount = "$999";
-   discount = 999;
+   discount = 0.25;
    bundle_id = 258; // bundle product
 
 
-   coupon = "LTFAKING"; // coupon code
+   coupon = "PRES25";
    $("#luxe-or-flexs").attr("srcset", "https://ghostbed.imgix.net/ghostbed/Flex-Hero-Images-v3.jpg?w=1000&auto=format%2Ccompress");
    $("#luxe-or-flex").attr("src", "https://ghostbed.imgix.net/ghostbed/Flex-Hero-Images-v3.jpg?w=1000&auto=format%2Ccompress");
 
@@ -252,11 +252,11 @@ $('#adjustable_base_combo').on("click change", function() {
    included_items = "2 GhostBed Flex Twin XL Mattresses";
    included_items_2 = "2 Twin XL matching fully adjustable, wireless remote-controlled bed base";
    discount_amount = "$999";
-   discount = 999;
+   discount = 0.25;
    bundle_id = 259; // bundle product
 
 
-   coupon = "LTFASPLITKING"; // coupon code
+   coupon = "PRES25";
    $("#luxe-or-flexs").attr("srcset", "https://ghostbed.imgix.net/ghostbed/Flex-Hero-Images-v3.jpg?w=1000&auto=format%2Ccompress");
    $("#luxe-or-flex").attr("src", "https://ghostbed.imgix.net/ghostbed/Flex-Hero-Images-v3.jpg?w=1000&auto=format%2Ccompress");
 
@@ -267,9 +267,9 @@ $('#adjustable_base_combo').on("click change", function() {
    included_items = "GhostBed 3D Matrix Twin XL Mattress";
    included_items_2 = "A matching fully adjustable, wireless remote-controlled Bed Base ";
    discount_amount = "$499";
-   discount = 499;
+   discount = 0.25;
    bundle_id = 96409; // bundle product
-   coupon = "LTMATWINXL"; // coupon code
+   coupon = "PRES25";
    $("#luxe-or-flex").attr("src", "https://ghostbed.imgix.net/ghostbed/3d-matrix-on-adjustable__with-blue-bg.jpg?fm=pjpg&ixlib=php-1.2.1");
 
  } else if ($('.mattress-size-la').val() == 'qnnmat-matrix') {
@@ -278,9 +278,9 @@ $('#adjustable_base_combo').on("click change", function() {
    included_items = "GhostBed 3D Matrix Queen Mattress";
    included_items_2 = "A matching fully adjustable, wireless remote-controlled Bed Base ";
    discount_amount = "$600";
-   discount = 600;
+   discount = 0.25;
    bundle_id = 96413; // bundle product
-   coupon = "LTMAQUEEN"; // coupon code
+   coupon = "PRES25";
    $("#luxe-or-flex").attr("src", "https://ghostbed.imgix.net/ghostbed/3d-matrix-on-adjustable__with-blue-bg.jpg?fm=pjpg&ixlib=php-1.2.1");
  } else if ($('.mattress-size-la').val() == 'kngmat-matrix') {
    original_price = 4993;
@@ -288,9 +288,9 @@ $('#adjustable_base_combo').on("click change", function() {
    included_items = "GhostBed 3D Matrix King Mattress";
    included_items_2 = "A matching fully adjustable, wireless remote-controlled Bed Base ";
    discount_amount = "$999";
-   discount = 999;
+   discount = 0.25;
    bundle_id = 96414; // bundle product
-   coupon = "LTMAKING"; // coupon code
+   coupon = "PRES25";
    $("#luxe-or-flex").attr("src", "https://ghostbed.imgix.net/ghostbed/3d-matrix-on-adjustable__with-blue-bg.jpg?fm=pjpg&ixlib=php-1.2.1");
 
  } else if ($('.mattress-size-la').val() == 'spltking-matrix') {
@@ -299,9 +299,9 @@ $('#adjustable_base_combo').on("click change", function() {
    included_items = "2 GhostBed 3D Matrix Twin XL Mattresses";
    included_items_2 = "2 Twin XL matching fully adjustable, wireless remote-controlled bed base";
    discount_amount = "$999";
-   discount = 999;
+   discount = 0.25;
    bundle_id = 96415; // bundle product
-   coupon = "LTMASPLITKING"; // coupon code
+   coupon = "PRES25";
 
    $("#luxe-or-flex").attr("src", "https://ghostbed.imgix.net/ghostbed/3d-matrix-on-adjustable__with-blue-bg.jpg?fm=pjpg&ixlib=php-1.2.1");
  }
@@ -313,7 +313,7 @@ $('#adjustable_base_combo').on("click change", function() {
    original_price += 149 ;
  }
 
- new_price = original_price - discount;
+  new_price = original_price - (original_price*discount) ;
  totalPrice1 = new_price;
 
  discount_amount = "$" + discount;
@@ -360,7 +360,7 @@ $('#head_to_toe_bundle').on("click change", function() {
  var bundle_id = "";
  var coupon = '';
  var optaddon = '';
- var discount = '';
+ var discount = 0.25;
 
 
  //choose bundle sizes
@@ -370,12 +370,12 @@ $('#head_to_toe_bundle').on("click change", function() {
    included_items = "GhostBed Luxe Twin XL Mattress";
    included_items_2 = "A fully adjustable, wireless remote-controlled bed base";
    included_items_3 = "1 Cooling GhostPillows";
-   discount = 440;
+   discount = 0.25;
 
    bundle_id = 239; // bundle product
    //
 
-   coupon = "luxebundlexl"; // coupon code
+   coupon = "PRES25";
    $("#luxe-or-flex2s").attr("srcset", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle-1.jpg?w=1000&auto=format%2Ccompress");
    $("#luxe-or-flex2").attr("src", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle-1.jpg?w=1000&auto=format%2Ccompress");
 
@@ -385,12 +385,12 @@ $('#head_to_toe_bundle').on("click change", function() {
    included_items = "GhostBed Luxe Queen Mattress";
    included_items_2 = "A fully adjustable, wireless remote-controlled bed base";
    included_items_3 = "2 Cooling GhostPillows";
-   discount = 625;
+   discount = 0.25;
 
    bundle_id = 241; // bundle product
    //
 
-   coupon = "luxebundleqn"; // coupon code
+   coupon = "PRES25";
    $("#luxe-or-flex2s").attr("srcset", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle-1.jpg?w=1000&auto=format%2Ccompress");
    $("#luxe-or-flex2").attr("src", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle-1.jpg?w=1000&auto=format%2Ccompress");
 
@@ -400,12 +400,12 @@ $('#head_to_toe_bundle').on("click change", function() {
    included_items = "GhostBed Luxe King Mattress";
    included_items_2 = "A fully adjustable, wireless remote-controlled bed base";
    included_items_3 = "2 Cooling GhostPillows";
-   discount = 880;
+   discount = 0.25;
 
    bundle_id = 242; // bundle product
    //
 
-   coupon = "luxebundlekg"; // coupon code
+      coupon = "PRES25";
    $("#luxe-or-flex2s").attr("srcset", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle-1.jpg?w=1000&auto=format%2Ccompress");
    $("#luxe-or-flex2").attr("src", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle-1.jpg?w=1000&auto=format%2Ccompress");
 
@@ -415,11 +415,11 @@ $('#head_to_toe_bundle').on("click change", function() {
    included_items = "2 GhostBed Luxe Twin XL Mattresses";
    included_items_2 = "2 Twin XL fully adjustable, wireless remote-controlled bed base";
    included_items_3 = "2 Cooling GhostPillows";
-   discount = 930;
+   discount = 0.25;
 
    bundle_id = 243; // bundle product
    //
-   coupon = "luxebundlesk"; // coupon code
+      coupon = "PRES25";
    $("#luxe-or-flex2s").attr("srcset", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle-1.jpg?w=1000&auto=format%2Ccompress");
    $("#luxe-or-flex2").attr("src", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle-1.jpg?w=1000&auto=format%2Ccompress");
 
@@ -431,18 +431,18 @@ $('#head_to_toe_bundle').on("click change", function() {
    included_items = "GhostBed Flex Twin XL Mattress";
    included_items_2 = "A fully adjustable, wireless remote-controlled bed base";
    included_items_3 = "1 Cooling GhostPillows";
-   discount = 440;
+   discount = 0.25;
 
    bundle_id = 244; // bundle product
    //
 
-   coupon = "flexbundlexl"; // coupon code
+   coupon = "PRES25";
    $("#luxe-or-flex2s").attr("srcset", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle.jpg?w=1000&auto=format%2Ccompress");
    $("#luxe-or-flex2").attr("src", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle.jpg?w=1000&auto=format%2Ccompress");
 
  } else if ($('.mattress-size-httb').val() == 'qnnmat-flex') {
    original_price = 3039; // original price
-   discount = 625;
+   discount = 0.25;
    mattress_size = "queen size";
    included_items = "GhostBed Flex Queen Mattress";
    included_items_2 = "A fully adjustable, wireless remote-controlled bed base";
@@ -451,7 +451,7 @@ $('#head_to_toe_bundle').on("click change", function() {
    bundle_id = 246; // bundle product
    //
 
-   coupon = "flexbundleqn"; // coupon code
+   coupon = "PRES25";
    $("#luxe-or-flex2s").attr("srcset", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle.jpg?w=1000&auto=format%2Ccompress");
    $("#luxe-or-flex2").attr("src", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle.jpg?w=1000&auto=format%2Ccompress");
 
@@ -461,17 +461,17 @@ $('#head_to_toe_bundle').on("click change", function() {
    included_items = "GhostBed Flex King Mattress";
    included_items_2 = "A fully adjustable, wireless remote-controlled bed base";
    included_items_3 = "2 Cooling GhostPillows";
-   discount = 880;
+   discount = 0.25;
 
    bundle_id = 247; // bundle product
    //
 
-   coupon = "flexbundlekg"; // coupon code
+   coupon = "PRES25";
    $("#luxe-or-flex2s").attr("srcset", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle.jpg?w=1000&auto=format%2Ccompress");
    $("#luxe-or-flex2").attr("src", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle.jpg?w=1000&auto=format%2Ccompress");
 
  } else if ($('.mattress-size-httb').val() == 'spltking-flex') {
-   discount = 930;
+   discount = 0.25;
    original_price = 4903;
    mattress_size = "split king size";
    included_items = "2 GhostBed Flex Twin XL Mattresses";
@@ -481,7 +481,7 @@ $('#head_to_toe_bundle').on("click change", function() {
    bundle_id = 248; // bundle product
    //
 
-   coupon = "flexbundlesk"; // coupon code
+   coupon = "PRES25";
    $("#luxe-or-flex2s").attr("srcset", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle.jpg?w=1000&auto=format%2Ccompress");
    $("#luxe-or-flex2").attr("src", "https://ghostbed.imgix.net/ghostbed/luxe-head-to-toe-ghostbed-bundle.jpg?w=1000&auto=format%2Ccompress");
  }
@@ -492,17 +492,17 @@ $('#head_to_toe_bundle').on("click change", function() {
    included_items = "GhostBed 3D Matrix Twin XL Mattress";
    included_items_2 = "A fully adjustable, wireless remote-controlled bed base";
    included_items_3 = "1 Cooling GhostPillows";
-   discount = 440;
+   discount = 0.25;
 
    bundle_id = 96425; // bundle product
    //
 
-   coupon = "MATRIXBUNDLEXL"; // coupon code
+   coupon = "PRES25";
    $("#luxe-or-flex2").attr("src", "https://ghostbed.imgix.net/ghostbed/3d-matrix-on-adjustable__with-blue-bg.jpg?fm=pjpg&ixlib=php-1.2.1");
 
  } else if ($('.mattress-size-httb').val() == 'qnnmat-matrix') {
    original_price = 4049; // original price
-   discount = 625;
+   discount = 0.25;
    mattress_size = "queen size";
    included_items = "GhostBed 3D Matrix Queen Mattress";
    included_items_2 = "A fully adjustable, wireless remote-controlled bed base";
@@ -511,7 +511,7 @@ $('#head_to_toe_bundle').on("click change", function() {
    bundle_id = 96430; // bundle product
    //
 
-   coupon = "MATRIXBUNDLEQN"; // coupon code
+   coupon = "PRES25";
    $("#luxe-or-flex2").attr("src", "https://ghostbed.imgix.net/ghostbed/3d-matrix-on-adjustable__with-blue-bg.jpg?fm=pjpg&ixlib=php-1.2.1");
 
  } else if ($('.mattress-size-httb').val() == 'kngmat-matrix') {
@@ -520,14 +520,14 @@ $('#head_to_toe_bundle').on("click change", function() {
    included_items = "GhostBed 3D Matrix King Mattress";
    included_items_2 = "A fully adjustable, wireless remote-controlled bed base";
    included_items_3 = "2 Cooling GhostPillows";
-   discount = 880;
+   discount = 0.25;
    bundle_id = 96435; // bundle product
 
-   coupon = "MATRIXBUNDLEKG"; // coupon code
+   coupon = "PRES25";
    $("#luxe-or-flex2").attr("src", "https://ghostbed.imgix.net/ghostbed/3d-matrix-on-adjustable__with-blue-bg.jpg?fm=pjpg&ixlib=php-1.2.1");
 
  } else if ($('.mattress-size-httb').val() == 'spltking-matrix') {
-   discount = 930;
+   discount = 0.25;
    original_price = 5903;
    mattress_size = "split king size";
    included_items = "2 GhostBed 3D Matrix Twin XL Mattresses";
@@ -537,7 +537,7 @@ $('#head_to_toe_bundle').on("click change", function() {
    bundle_id = 96439; // bundle product
    //
 
-   coupon = "MATRIXBUNDLESK"; // coupon code
+   coupon = "PRES25";
    $("#luxe-or-flex2").attr("src", "https://ghostbed.imgix.net/ghostbed/3d-matrix-on-adjustable__with-blue-bg.jpg?fm=pjpg&ixlib=php-1.2.1");
 
  }
@@ -547,7 +547,7 @@ $('#head_to_toe_bundle').on("click change", function() {
    original_price += 149 ;
  }
 
- new_price = original_price - discount;
+  new_price = original_price - (original_price*discount) ;
  totalPrice2 = new_price;
 
  discount_amount = "$" + discount;
@@ -599,7 +599,7 @@ $('#ghostbed_comfort_bundle').on("click change", function() {
  var coupon = '';
  var optaddon = '';
 
- var discount = 0;
+ var discount = 0.25;
 
  //choose bundle sizes
 
@@ -610,10 +610,10 @@ $('#ghostbed_comfort_bundle').on("click change", function() {
    included_items_2 = "A fully adjustable, wireless remote-controlled bed base";
    included_items_3 = "1 Cooling GhostPillows";
    discount_amount = "$415";
-   discount = 415;
+   discount = 0.25;
    bundle_id = 234;
 
-   coupon = "bundle2xl";
+   coupon = "PRES25";
 
  } else if ($('.mattress-size-gbc').val() == 'qnnmat') {
    original_price = 2549;
@@ -622,11 +622,11 @@ $('#ghostbed_comfort_bundle').on("click change", function() {
    included_items_2 = "A fully adjustable, wireless remote-controlled bed base";
    included_items_3 = "2 Cooling GhostPillows";
    discount_amount = "$600";
-   discount = 600;
+   discount = 0.25;
    bundle_id = 236;
 
 
-   coupon = "bundle2qn";
+   coupon = "PRES25";
  } else if ($('.mattress-size-gbc').val() == 'kngmat') {
    original_price = 3578;
    mattress_size = "king size";
@@ -634,11 +634,11 @@ $('#ghostbed_comfort_bundle').on("click change", function() {
    included_items_2 = "A fully adjustable, wireless remote-controlled bed base";
    included_items_3 = "2 Cooling GhostPillows";
    discount_amount = "$830";
-   discount = 830;
+   discount = 0.25;
    bundle_id = 237;
 
 
-   coupon = "bundle2kg";
+   coupon = "PRES25";
  } else if ($('.mattress-size-gbc').val() == 'spltking') {
    original_price = 3893;
    mattress_size = "split king size";
@@ -646,11 +646,11 @@ $('#ghostbed_comfort_bundle').on("click change", function() {
    included_items_2 = "2 Twin XL fully adjustable, wireless remote-controlled bed base";
    included_items_3 = "2 Cooling GhostPillows";
    discount_amount = "$855";
-   discount = 855;
+   discount = 0.25;
 
    bundle_id = 238;
 
-   coupon = "bundle2sk";
+   coupon = "PRES25";
  }
 
 
@@ -659,7 +659,7 @@ $('#ghostbed_comfort_bundle').on("click change", function() {
    original_price += 149 ;
  }
 
- new_price = original_price - discount;
+  new_price = original_price - (original_price*discount) ;
  totalPrice3 = new_price;
 
  discount_amount = "$" + discount;
@@ -713,7 +713,7 @@ $('#ghostbed_bundle').on("click change", function() {
  var coupon = '';
  var included_items = "";
 
- var discount = 0;
+ var discount = 0.25;
 
 
  //choose bundle sizes
@@ -723,12 +723,12 @@ $('#ghostbed_bundle').on("click change", function() {
    included_items = "The GhostBed Twin Mattress";
    included_items_2 = "1 Cooling GhostPillows";
    bundle_id = 227;
-   discount = 230;
+   discount = 0.25;
 
 
 
 
-   coupon = "GBHARVEY1";
+   coupon = "PRES25";
  } else if ($('.mattress-size-gbb').val() == 'xlmat') {
    original_price = 1180;
    mattress_size = "twin xl size";
@@ -738,7 +738,7 @@ $('#ghostbed_bundle').on("click change", function() {
    discount = 245;
 
 
-   coupon = "GBHARVEY2";
+   coupon = "PRES25";
  } else if ($('.mattress-size-gbb').val() == 'fllmat') {
    original_price = 1395;
    mattress_size = "full size";
@@ -746,8 +746,8 @@ $('#ghostbed_bundle').on("click change", function() {
    included_items_2 = "1 Cooling GhostPillows";
    bundle_id = 230;
 
-   discount = 280;
-   coupon = "GBHARVEY3";
+   discount = 0.25;
+   coupon = "PRES25";
  } else if ($('.mattress-size-gbb').val() == 'qnnmat') {
    original_price = 1600;
    mattress_size = "queen size";
@@ -755,8 +755,8 @@ $('#ghostbed_bundle').on("click change", function() {
    included_items_2 = "2 Cooling GhostPillows";
    bundle_id = 231;
 
-   discount = 315;
-   coupon = "GBHARVEY4";
+   discount = 0.25;
+   coupon = "PRES25";
  } else if ($('.mattress-size-gbb').val() == 'kngmat') {
    original_price = 1875;
    mattress_size = "king size";
@@ -764,8 +764,8 @@ $('#ghostbed_bundle').on("click change", function() {
    included_items_2 = "2 Cooling GhostPillows";
    bundle_id = 232;
 
-   discount = 330;
-   coupon = "GBHARVEY5";
+   discount = 0.25;
+   coupon = "PRES25";
  } else if ($('.mattress-size-gbb').val() == 'ckgmat') {
    original_price = 1895;
    mattress_size = "cal king size";
@@ -773,8 +773,8 @@ $('#ghostbed_bundle').on("click change", function() {
    included_items_2 = "2 Cooling GhostPillows";
    bundle_id = 233;
 
-   discount = 330;
-   coupon = "GBHARVEY6";
+   discount = 0.25;
+   coupon = "PRES25";
 
    //Luxe Bundle starts bellow
  } else if ($('.mattress-size-gbb').val() == 'twnmat-luxe') {
@@ -783,20 +783,20 @@ $('#ghostbed_bundle').on("click change", function() {
    included_items = "GhostBed Luxe Twin Mattress";
    included_items_2 = "1 Cooling GhostPillows";
    bundle_id = 73241;
-   discount = 350;
+   discount = 0.25;
 
 
-   coupon = "LXMATSET1";
+   coupon = "PRES25";
  } else if ($('.mattress-size-gbb').val() == 'xlmat-luxe') {
    original_price = 1785;
    mattress_size = "twin xl size";
    included_items = "GhostBed Luxe Twin XL Mattress";
    included_items_2 = "1 Cooling GhostPillows";
    bundle_id = 73242;
-   discount = 375;
+   discount = 0.25;
 
 
-   coupon = "LXMATSET2";
+   coupon = "PRES25";
  } else if ($('.mattress-size-gbb').val() == 'fllmat-luxe') {
    original_price = 1945;
    mattress_size = "full size";
@@ -804,8 +804,8 @@ $('#ghostbed_bundle').on("click change", function() {
    included_items_2 = "1 Cooling GhostPillows";
    bundle_id = 73243;
 
-   discount = 385;
-   coupon = "LXMATSET3";
+   discount = 0.25;
+   coupon = "PRES25";
  } else if ($('.mattress-size-gbb').val() == 'qnnmat-luxe') {
    original_price = 2180;
    mattress_size = "queen size";
@@ -813,8 +813,8 @@ $('#ghostbed_bundle').on("click change", function() {
    included_items_2 = "2 Cooling GhostPillows";
    bundle_id = 73244;
 
-   discount = 450;
-   coupon = "LXMATSET4";
+   discount = 0.25;
+   coupon = "PRES25";
  } else if ($('.mattress-size-gbb').val() == 'kngmat-luxe') {
    original_price = 2585;
    mattress_size = "king size";
@@ -822,8 +822,8 @@ $('#ghostbed_bundle').on("click change", function() {
    included_items_2 = "2 Cooling GhostPillows";
    bundle_id = 73245;
 
-   discount = 485;
-   coupon = "LXMATSET5";
+   discount = 0.25;
+   coupon = "PRES25";
  } else if ($('.mattress-size-gbb').val() == 'ckgmat-luxe') {
    original_price = 2625;
    mattress_size = "cal king size";
@@ -831,8 +831,8 @@ $('#ghostbed_bundle').on("click change", function() {
    included_items_2 = "2 Cooling GhostPillows";
    bundle_id = 73246;
 
-   discount = 485;
-   coupon = "LXMATSET6";
+   discount = 0.25;
+   coupon = "PRES25";
 
 
    //Flex Bundle starts bellow
@@ -842,20 +842,20 @@ $('#ghostbed_bundle').on("click change", function() {
    included_items = "GhostBed Flex Twin Mattress";
    included_items_2 = "1 Cooling GhostPillows";
    bundle_id = 73247;
-   discount = 350;
+   discount = 0.25;
 
 
-   coupon = "FXMATSET1";
+   coupon = "PRES25";
  } else if ($('.mattress-size-gbb').val() == 'xlmat-flex') {
    original_price = 1685;
    mattress_size = "twin xl size";
    included_items = "GhostBed Flex Twin XL Mattress";
    included_items_2 = "1 Cooling GhostPillows";
    bundle_id = 73248;
-   discount = 375;
+   discount = 0.25;
 
 
-   coupon = "FXMATSET2";
+   coupon = "PRES25";
  } else if ($('.mattress-size-gbb').val() == 'fllmat-flex') {
    original_price = 1850;
    mattress_size = "full size";
@@ -863,8 +863,8 @@ $('#ghostbed_bundle').on("click change", function() {
    included_items_2 = "1 Cooling GhostPillows";
    bundle_id = 73249;
 
-   discount = 385;
-   coupon = "FXMATSET3";
+   discount = 0.25;
+   coupon = "PRES25";
  } else if ($('.mattress-size-gbb').val() == 'qnnmat-flex') {
    original_price = 2090;
    mattress_size = "queen size";
@@ -872,8 +872,8 @@ $('#ghostbed_bundle').on("click change", function() {
    included_items_2 = "2 Cooling GhostPillows";
    bundle_id = 73250;
 
-   discount = 450;
-   coupon = "FXMATSET4";
+   discount = 0.25;
+   coupon = "PRES25";
  } else if ($('.mattress-size-gbb').val() == 'kngmat-flex') {
    original_price = 2485;
    mattress_size = "king size";
@@ -881,8 +881,8 @@ $('#ghostbed_bundle').on("click change", function() {
    included_items_2 = "2 Cooling GhostPillows";
    bundle_id = 73252;
 
-   discount = 485;
-   coupon = "FXMATSET5";
+   discount = 0.25;
+   coupon = "PRES25";
  } else if ($('.mattress-size-gbb').val() == 'ckgmat-flex') {
    original_price = 2525;
    mattress_size = "cal king size";
@@ -890,8 +890,8 @@ $('#ghostbed_bundle').on("click change", function() {
    included_items_2 = "2 Cooling GhostPillows";
    bundle_id = 73253;
 
-   discount = 485;
-   coupon = "FXMATSET6";
+   discount = 0.25;
+   coupon = "PRES25";
    //Matrix Bundle starts bellow
  } else if ($('.mattress-size-gbb').val() == 'xlmat-matrix') {
    original_price = 2185;
@@ -899,10 +899,10 @@ $('#ghostbed_bundle').on("click change", function() {
    included_items = "GhostBed 3D Matrix Twin XL Mattress";
    included_items_2 = "1 Cooling GhostPillows";
    bundle_id = 96446;
-   discount = 375;
+   discount = 0.25;
 
 
-   coupon = "MXMATSET2";
+   coupon = "PRES25";
  }  else if ($('.mattress-size-gbb').val() == 'qnnmat-matrix') {
    original_price = 3100;
    mattress_size = "queen size";
@@ -910,8 +910,8 @@ $('#ghostbed_bundle').on("click change", function() {
    included_items_2 = "2 Cooling GhostPillows";
    bundle_id = 96450;
 
-   discount = 450;
-   coupon = "MXMATSET4";
+   discount = 0.25;
+   coupon = "PRES25";
  } else if ($('.mattress-size-gbb').val() == 'kngmat-matrix') {
    original_price = 3695;
    mattress_size = "king size";
@@ -919,8 +919,8 @@ $('#ghostbed_bundle').on("click change", function() {
    included_items_2 = "2 Cooling GhostPillows";
    bundle_id = 96453;
 
-   discount = 485;
-   coupon = "MXMATSET5";
+   discount = 0.25;
+   coupon = "PRES25";
  } else if ($('.mattress-size-gbb').val() == 'ckgmat-matrix') {
    original_price = 3695;
    mattress_size = "cal king size";
@@ -928,11 +928,12 @@ $('#ghostbed_bundle').on("click change", function() {
    included_items_2 = "2 Cooling GhostPillows";
    bundle_id = 96454;
 
-   discount = 485;
-   coupon = "MXMATSET6";
+   discount = 0.25;
+   coupon = "PRES25";
  }
+ new_price = original_price - (original_price*discount) ;
 
- new_price = original_price - discount;
+// new_price = original_price - discount;
  totalPrice4 = new_price;
 
  discount_amount = "$" + discount;
