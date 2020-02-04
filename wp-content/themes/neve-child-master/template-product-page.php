@@ -195,6 +195,8 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 				BSHIRT: 8,
 				BRACKET: 9,
 				LEGS: 10,
+				PILLOWF: 11,
+				PILLOWS: 12,
 				properties: {
 	/*pillow*/		1: {id: 64},
 	/*sheets*/		2: {twin: 185, twinxl: 187, full: 188, queen: 189, king: 190, calking: 191, splitking: 192},
@@ -205,7 +207,9 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 	/*white shirt*/	7: {small: 207, medium: 205, large: 208, xlarge: 209},
 	/*black shirt*/	8: {xsmall: 260, small: 262, medium: 263, large: 264, xlarge: 265},
 	/*brackets*/	9: {id: 201},
-	/*legs*/	10: {id: 203}
+	/*legs*/	10: {id: 203},
+	/*fdownpillow*/11: {id:63191},
+	/*shredpillow*/12: {id:92059}
 				},
 				prices: {
 					/*pillow*/		1: {price: 85},
@@ -258,10 +262,10 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 																									xlarge: Number('<?php echo wc_get_product( 265 )->get_regular_price(); ?>'),
 																								},
 					/*brackets*/				9: {price: Number('<?php echo wc_get_product( 201 )->get_regular_price(); ?>')},
-					/*legs*/								10: {price: Number('<?php echo wc_get_product( 203 )->get_regular_price(); ?>')}
+					/*legs*/								10: {price: Number('<?php echo wc_get_product( 203 )->get_regular_price(); ?>')},
+					/*pillowf*/		11: {price: 85},
+					/*pillows*/		12: {price: 170}
 				}
-
-
 			};
 
 			class Bed {
