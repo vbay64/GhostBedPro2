@@ -41,7 +41,7 @@ $("form.custom-cart-variations").on("click", function(){
 
     nprice = m.getAccessoryPrice(accessoryCategory, sizeCategory );
     nurl = m.getAccessoryID(accessoryCategory, sizeCategory );
-
+    nprice = (m.getAccessoryPrice(accessoryCategory , sizeCategory)-( m.getAccessoryPrice(accessoryCategory , sizeCategory)*(m.getCouponDiscount(accessoryCategory)/100)));
     totalPrice = nprice;
 
     var dprice = document.getElementById('dprice');
@@ -49,6 +49,11 @@ $("form.custom-cart-variations").on("click", function(){
 
     var dsize = document.getElementById('dsize');
     dsize.innerHTML = nsize;
+
+    $("#dprice").html("$"+(m.getAccessoryPrice(accessoryCategory , sizeCategory)-( m.getAccessoryPrice(accessoryCategory , sizeCategory)*(m.getCouponDiscount(accessoryCategory)/100))));
+
+    $("#discount").html(""+m.getCouponDiscount(1)+"% OFF");
+    $("#dprice-linethru").html("$"+m.getAccessoryPrice(accessoryCategory , sizeCategory));
 
      //update for mattress add to cart
     $("#main_add_to_cart_protector").attr( "data-product_id", nurl ) ;
