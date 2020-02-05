@@ -39,18 +39,18 @@ var basePrice = 170;
 
 $('#pillow-amount').on('change click', function(){
 
-    var dprice = document.getElementById('dprice');
+  var dprice = document.getElementById('dprice');
+  var dpriceL = document.getElementById('dprice-linethru');
 
-    basePrice = Math.round(m.getAccessoryPrice(12 , 0)-( m.getAccessoryPrice(12 , 0)*(m.getCouponDiscount(4)/100))) ;
-    //get value from input number field
-    var qty = $("#pillow-input").val();
-    //set price
-    var nprice = qty * basePrice ;
-
-
-    //set price in UI
-    dprice.innerHTML = "$" + nprice;
-    setAffirm(nprice + "00");
+  //get value from input number field
+  var qty = $("#pillow-input").val();
+  //set price
+  dpriceL.innerHTML = "$" + (qty * basePrice);
+  basePrice = Math.round(m.getAccessoryPrice(12, 0)-( m.getAccessoryPrice(12 , 0)*(m.getCouponDiscount(4)/100))) ;
+  var nprice = qty * basePrice ;
+  //set price in UI
+  dprice.innerHTML = "$" + nprice;
+  setAffirm(nprice + "00");
     //set all the attributes for ajax just in case
    // $("#main_add_to_cart_pillow").attr( "data-product_id", mainId ) ;
    // $("#main_add_to_cart_pillow").attr( "data-quantity", selval1 ) ;
