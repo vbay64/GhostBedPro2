@@ -59,6 +59,10 @@ $("form.custom-cart-variations").on("click", function(){
     $("#main_add_to_cart_protector").attr( "data-product_id", nurl ) ;
     $("#main_add_to_cart_protector").attr("href", "/?add-to-cart="+nurl);
 
+    $(".affirm-as-low-as").attr("data-amount", totalPrice+"00");
+    //refresh the UI
+    affirm.ui.refresh();
+
       window.dataLayer = window.dataLayer || []
   dataLayer.push({
     'name': 'GhostBed Mattress Protector Cover',
