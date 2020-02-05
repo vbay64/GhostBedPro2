@@ -40,6 +40,8 @@ var basePrice = 85;
 $('#pillow-amount').on('change click', function(){
 
     var dprice = document.getElementById('dprice');
+
+        basePrice = Math.round(m.getAccessoryPrice(11, 0)-( m.getAccessoryPrice(11 , 0)*(m.getCouponDiscount(4)/100))) ;
     //get value from input number field
     var qty = $("#pillow-input").val();
     //set price
