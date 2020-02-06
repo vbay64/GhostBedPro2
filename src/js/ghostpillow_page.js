@@ -35,9 +35,9 @@ $('.custom-cart-crv').click(function() {
 
 var totalPrice ;
 var mainId = 64 ;
-var basePrice = 85;
 
 $("#pillow-amount").on("change click", function(){
+  var basePrice = 85;
   var dprice = document.getElementById('dprice');
   var dpriceL = document.getElementById('dprice-linethru');
 
@@ -46,7 +46,9 @@ $("#pillow-amount").on("change click", function(){
   //set price
   dpriceL.innerHTML = "$" + (qty * basePrice);
   basePrice = Math.round(m.getAccessoryPrice(1, 0)-( m.getAccessoryPrice(1 , 0)*(m.getCouponDiscount(4)/100))) ;
+
   var nprice = qty * basePrice ;
+  $("#discount").html("($"+( (qty * 85) - (qty * basePrice) )+" OFF)");
   //set price in UI
   dprice.innerHTML = "$" + nprice;
   setAffirm(nprice + "00");

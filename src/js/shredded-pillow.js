@@ -35,10 +35,10 @@ $('.custom-cart-crv').click(function() {
 
 var totalPrice ;
 var mainId = 92059 ;
-var basePrice = 170;
+
 
 $('#pillow-amount').on('change click', function(){
-
+var basePrice = 170;
   var dprice = document.getElementById('dprice');
   var dpriceL = document.getElementById('dprice-linethru');
 
@@ -50,6 +50,8 @@ $('#pillow-amount').on('change click', function(){
   var nprice = qty * basePrice ;
   //set price in UI
   dprice.innerHTML = "$" + nprice;
+
+  $("#discount").html("($"+( (qty * 170) - (qty * basePrice) )+" OFF)");
   setAffirm(nprice + "00");
     //set all the attributes for ajax just in case
    // $("#main_add_to_cart_pillow").attr( "data-product_id", mainId ) ;
