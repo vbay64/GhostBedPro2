@@ -36,21 +36,22 @@ $('.custom-cart-crv').click(function() {
 var totalPrice ;
 var mainId = 63191 ;
 
+$("#pillow-amount").on("change click", function(){
+  var basePrice = 85;
+  var dprice = document.getElementById('dprice');
+  var dpriceL = document.getElementById('dprice-linethru');
 
-$('#pillow-amount').on('change click', function(){
+  //get value from input number field
+  var qty = $("#pillow-input").val();
+  //set price
+  dpriceL.innerHTML = "$" + (qty * basePrice);
+  basePrice = Math.round(m.getAccessoryPrice(11, 0)-( m.getAccessoryPrice(11 , 0)*(m.getCouponDiscount(4)/100))) ;
 
-    var dprice = document.getElementById('dprice');
-    var dpriceL = document.getElementById('dprice-linethru');
-
-    //get value from input number field
-    var qty = $("#pillow-input").val();
-    //set price
-    dpriceL.innerHTML = "$" + (qty * basePrice);
-    basePrice = Math.round(m.getAccessoryPrice(11, 0)-( m.getAccessoryPrice(11 , 0)*(m.getCouponDiscount(4)/100))) ;
-    var nprice = qty * basePrice ;
-    //set price in UI
-    dprice.innerHTML = "$" + nprice;
-    setAffirm(nprice + "00");
+  var nprice = qty * basePrice ;
+  $("#discount").html("($"+( (qty * 85) - (qty * basePrice) )+" OFF)");
+  //set price in UI
+  dprice.innerHTML = "$" + nprice;
+  setAffirm(nprice + "00");
     //set all the attributes for ajax just in case
    // $("#main_add_to_cart_pillow").attr( "data-product_id", mainId ) ;
    // $("#main_add_to_cart_pillow").attr( "data-quantity", selval1 ) ;
