@@ -43,7 +43,7 @@ $('#pillow-amount').on('change click', function(){
   var dpriceL = document.getElementById('dprice-linethru');
 
   //get value from input number field
-  var qty = $("#pillow-input").val();
+  //var qty = $("#pillow-input").val();
   //set price
   dpriceL.innerHTML = "$" + (qty * basePrice);
   basePrice = Math.round(m.getAccessoryPrice(12, 0)-( m.getAccessoryPrice(12 , 0)*(m.getCouponDiscount(4)/100))) ;

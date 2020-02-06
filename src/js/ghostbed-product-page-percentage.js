@@ -243,7 +243,7 @@ function setAccessories(sizeIndex){
 
 
 function updateUI (){
-    saletext = discount +"% OFF";
+    saletext = "$" + totalPrice - discountedPrice +" OFF";
     //dynamically set the sale text
     //$("#twofree b").text(salenum);
     //update the rest of the prices on the ui based on the
@@ -263,7 +263,7 @@ function updateUI (){
 
     //change value for discount amount on page
     var total_discount = document.getElementById('discount');
-    total_discount.innerHTML = "("+discount +"% OFF)";
+    total_discount.innerHTML = "($" + totalPrice - discountedPrice +" OFF)";
 
     //set the size dimensions for the selected sized
     var sizeline = document.getElementById('size-dimensions');
@@ -632,7 +632,7 @@ function generateLinks_mini(obj){
 
     //change value for discount amount on page
     var total_discount = document.getElementById('discount');
-    total_discount.innerHTML = discount +"% OFF";
+    total_discount.innerHTML = "$" + totalPrice - discountedPrice +" OFF";
 
     //set the size dimensions for the selected sized
     var sizeline = document.getElementById('size-dimensions');

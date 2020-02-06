@@ -35,7 +35,7 @@ $('.custom-cart-crv').click(function() {
 
 var totalPrice ;
 var mainId = 63191 ;
-var basePrice = 85;
+
 
 $('#pillow-amount').on('change click', function(){
 
