@@ -26,10 +26,10 @@ $(document).ready(function(){
 
   $(".bed-discount-1-linethru").html("$"+totalPrice1);
   $(".bed-discount-1").html("$"+discountedPrice1);
-  $(".bed-discount-1-diff").html("(25% OFF)");
+  $(".bed-discount-1-diff").html("($"+(totalPrice1-discountedPrice1)+" OFF)");
   $(".bed-discount-2-linethru").html("$"+totalPrice2);
   $(".bed-discount-2").html("$"+discountedPrice2);
-  $(".bed-discount-2-diff").html("(25% OFF)");
+  $(".bed-discount-1-diff").html("($"+(totalPrice2-discountedPrice2)+" OFF)");
   //set the coupon codes
   $("#main_add_to_cart_classic").attr("href", "https://www.ghostbed.com/checkout/?fill_cart=2x83,-1x56401,,2x175,-1x,-1x,&apply_coupon="+coupon1);
   $("#main_add_to_cart_luxe").attr("href", "https://www.ghostbed.com/checkout/?fill_cart=2x170,2x175,&apply_coupon="+coupon2);
