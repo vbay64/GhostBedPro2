@@ -84,7 +84,7 @@ $("#selectf").on("change click", function(){
   dprice.innerHTML = "$"+nprice;
   dpriceL.innerHTML = "$"+Math.round( nprice-(nprice*discount) );
 
-  $("#discount").html("($"+( nprice - Math.round(nprice-(nprice*discount)) )+"OFF)");
+  $("#discount").html("($"+( nprice - Math.round(nprice-(nprice*discount)) )+" OFF)");
 
   var dsize = document.getElementById('dsize');
   dsize.innerHTML = nsize;
