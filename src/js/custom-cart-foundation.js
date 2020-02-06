@@ -82,9 +82,9 @@ $("#selectf").on("change click", function(){
   var dprice = document.getElementById('dprice');
   var dpriceL = document.getElementById('dprice-linethru');
   dprice.innerHTML = "$"+nprice;
-  dpriceL.innerHTML = "$"+( nprice-(nprice*discount) );
+  dpriceL.innerHTML = "$"+Math.round( nprice-(nprice*discount) );
 
-  $("#discount").html("$"+( nprice - (nprice-(nprice*discount)) ));
+  $("#discount").html("($"+( nprice - Math.round(nprice-(nprice*discount)) )+"OFF)");
 
   var dsize = document.getElementById('dsize');
   dsize.innerHTML = nsize;
