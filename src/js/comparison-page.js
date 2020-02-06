@@ -72,7 +72,7 @@ $(window).on('load',function(){
 		//finalPrice = price - discount;
 		//set the price
 		$(object).find(".bed-price").html("$" + price);
-		$(object).find("#discount").html("("+ discount +"% OFF)");
+		$(object).find("#discount").html("($"+ (price - finalPrice) +" OFF)");
 		//set the discount price
 		$(object).find(".bed-price-discount").html("$" + finalPrice);
 		$(object).find(".freesheets").html(" + " + m.getCouponFreeItemAmount(sizeNum)  + " Free Pillow(s) " + " ($" + m.getCouponFreeItemAmountValue(sizeNum) + " value!)") ;
