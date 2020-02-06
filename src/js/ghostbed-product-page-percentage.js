@@ -263,7 +263,7 @@ function updateUI (){
 
     //change value for discount amount on page
     var total_discount = document.getElementById('discount');
-    total_discount.innerHTML = "($" + totalPrice - discountedPrice +" OFF)";
+    total_discount.innerHTML = "($" + (totalPrice - discountedPrice) +" OFF)";
 
     //set the size dimensions for the selected sized
     var sizeline = document.getElementById('size-dimensions');
