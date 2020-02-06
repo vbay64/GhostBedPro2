@@ -243,7 +243,7 @@ function setAccessories(sizeIndex){
 
 
 function updateUI (){
-    saletext = "$" + discount +" OFF";
+    saletext = "$" + totalPrice - discountedPrice +" OFF";
     //dynamically set the sale text
     //$("#twofree b").text(salenum);
     //update the rest of the prices on the ui based on the
