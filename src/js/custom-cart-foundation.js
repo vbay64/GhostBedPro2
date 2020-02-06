@@ -76,8 +76,15 @@ $("#selectf").on("change click", function(){
     nurl = m.getAccessoryID(accessoryCategory, size);
     nprice = m. getAccessoryPrice(accessoryCategory, size);
 
-    var dprice = document.getElementById('dprice');
-    dprice.innerHTML = "$"+nprice;
+  var discount = m.getCouponDiscount(4)/100 ;
+
+
+  var dprice = document.getElementById('dprice');
+  var dpriceL = document.getElementById('dprice-linethru');
+  dprice.innerHTML = "$"+nprice;
+  dpriceL.innerHTML = "$"+( nprice-(nprice*discount) );
+
+  $("#discount").html("$"+( nprice - (nprice-(nprice*discount)) ));
 
   var dsize = document.getElementById('dsize');
   dsize.innerHTML = nsize;
