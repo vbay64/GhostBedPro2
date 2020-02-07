@@ -206,6 +206,7 @@ do_action( 'woocommerce_before_cart' ); ?>
     font-size: 22px;
     left: 0;
 		padding:8px 0;
+		z-index:999999;
 }
 </style>
 

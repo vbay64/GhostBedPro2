@@ -69,12 +69,13 @@ if ( ! $checkout->is_registration_enabled() && $checkout->is_registration_requir
     color: #ffffff;
     margin: 0 auto;
     background-color: #a2d266;
-    top: 85px;
+    top: 86px;
     right: 0;
     text-align: center;
     font-size: 22px;
     left: 0;
 		padding:8px 0;
+    z-index: 999999;
 }
 .yotpo-reviews-carousel {
 	max-width: 1500px !important;
