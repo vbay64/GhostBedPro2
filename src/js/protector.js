@@ -52,7 +52,7 @@ $("form.custom-cart-variations").on("click", function(){
 
     $("#dprice").html("$"+(m.getAccessoryPrice(accessoryCategory , sizeCategory)-( m.getAccessoryPrice(accessoryCategory , sizeCategory)*(m.getCouponDiscount(accessoryCategory)/100))));
 
-    $("#discount").html(""+m.getCouponDiscount(1)+"% OFF");
+    $("#discount").html("$"+((m.getAccessoryPrice(accessoryCategory , sizeCategory)) - ((m.getAccessoryPrice(accessoryCategory , sizeCategory)-( m.getAccessoryPrice(accessoryCategory , sizeCategory)*(m.getCouponDiscount(accessoryCategory)/100)))))+" OFF");
     $("#dprice-linethru").html("$"+m.getAccessoryPrice(accessoryCategory , sizeCategory));
 
      //update for mattress add to cart
