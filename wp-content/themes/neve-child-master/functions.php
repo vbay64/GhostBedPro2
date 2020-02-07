@@ -2118,3 +2118,32 @@ function custom_shipping_package_name( $name ) {
 /************************************************************************************************
 End for above
 ***********************************************************************************************/
+/************************************************************************************************
+Add 25% OFF top banner on checkout
+added at [] pm on 2/7/2020 by Valerie
+Modify:
+***********************************************************************************************/
+function set_sale_banner(){
+	$cart = WC()->instance()->cart;
+
+	$coupons_count = count( $cart->get_applied_coupons() );
+
+	$i = 1;
+	$coupons_list = '';
+
+	//gets the currently applied coupon that we're about to remove
+	foreach( $cart->get_applied_coupons() as $coupon)
+	{
+		$coupons_list .=  $coupon;
+		if( $i < $coupons_count )
+			$coupons_list .= ', ';
+		$i++;
+	}
+	if ($coupons_list == "pres25" || $coupons_list == "president25" || $coupons_list == "vip25"){
+			echo '<div class="discount-line">25% Discount APPLIED</div>';
+	}
+}
+add_action( 'woocommerce_before_checkout_billing_form', 'set_sale_banner', 2 );
+/************************************************************************************************
+End for above
+***********************************************************************************************/
