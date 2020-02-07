@@ -196,17 +196,18 @@ do_action( 'woocommerce_before_cart' ); ?>
 
 <style>
 .discount-line {
-    position: fixed;
-    color: #ffffff;
-    margin: 0 auto;
-    background-color: #a2d266;
-    top: 85px;
-    right: 0;
-    text-align: center;
-    font-size: 22px;
-    left: 0;
-		padding:8px 0;
-		z-index:999999;
+	position: static;
+	color: #ffffff;
+	margin: 0 auto;
+	background-color: #a2d266;
+	top: 94px;
+	right: 0;
+	text-align: center;
+	font-size: 22px;
+	left: 0;
+	padding: 28px 0 8px 0;
+	margin-top: 10px;
+	z-index: 999999;
 }
 </style>
 
