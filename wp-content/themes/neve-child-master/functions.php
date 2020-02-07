@@ -2142,8 +2142,6 @@ function set_sale_banner(){
 	if ($coupons_list == "pres25" || $coupons_list == "president25" || $coupons_list == "vip25"){
 			echo '<div class="discount-line">25% Discount APPLIED</div>';
 	}
-
-	echo "testt" ;
 }
 add_action( 'woocommerce_before_checkout_billing_form', 'set_sale_banner', 2 );
 /************************************************************************************************
