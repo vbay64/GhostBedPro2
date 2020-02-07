@@ -2144,6 +2144,7 @@ function set_sale_banner(){
 	}
 }
 add_action( 'woocommerce_before_checkout_billing_form', 'set_sale_banner', 2 );
+add_action( 'woocommerce_before_cart', 'set_sale_banner', 2 );
 /************************************************************************************************
 End for above
 ***********************************************************************************************/

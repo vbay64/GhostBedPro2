@@ -194,4 +194,19 @@ do_action( 'woocommerce_before_cart' ); ?>
 	?>
 </div>
 
+<style>
+.discount-line {
+    position: fixed;
+    color: #ffffff;
+    margin: 0 auto;
+    background-color: #a2d266;
+    top: 85px;
+    right: 0;
+    text-align: center;
+    font-size: 22px;
+    left: 0;
+		padding:8px 0;
+}
+</style>
+
 <?php do_action( 'woocommerce_after_cart' ); ?>
