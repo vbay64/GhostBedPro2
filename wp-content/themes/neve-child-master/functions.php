@@ -2140,7 +2140,7 @@ function set_sale_banner(){
 		$i++;
 	}
 	if ($coupons_list == "pres25" || $coupons_list == "president25" || $coupons_list == "vip25"){
-			echo '<div class="discount-line">25% Discount APPLIED</div>';
+			echo '<div class="discount-line">Your <b>25% discount</b> has been applied to your total order!</div>';
 	}
 }
 add_action( 'woocommerce_before_checkout_billing_form', 'set_sale_banner', 2 );
