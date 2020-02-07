@@ -74,11 +74,13 @@ if ( ! $checkout->is_registration_enabled() && $checkout->is_registration_requir
     text-align: center;
     font-size: 22px;
     left: 0;
+		padding:8px 0;
 }
 .yotpo-reviews-carousel {
 	max-width: 1500px !important;
 	margin-top: 50px !important;
 }
+.woocommerce {margin-top: 65px;}
 </style>
 
 
