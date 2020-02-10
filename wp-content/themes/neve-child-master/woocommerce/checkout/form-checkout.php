@@ -65,16 +65,16 @@ if ( ! $checkout->is_registration_enabled() && $checkout->is_registration_requir
 
 <style>
 .discount-line {
-    position: fixed;
+    position: absolute;
     color: #ffffff;
     margin: 0 auto;
     background-color: #a2d266;
-    top: 86px;
+    top: 0px;
     right: 0;
     text-align: center;
-    font-size: 22px;
+    font-size: 17px;
     left: 0;
-		padding:8px 0;
+    padding: 8px 0;
     z-index: 999999;
 }
 .yotpo-reviews-carousel {
