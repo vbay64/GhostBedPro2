@@ -75,7 +75,7 @@ if ( ! $checkout->is_registration_enabled() && $checkout->is_registration_requir
     font-size: 17px;
     left: 0;
     padding: 8px 0;
-    z-index: 999999;
+    z-index: 9;
 }
 .yotpo-reviews-carousel {
 	max-width: 1500px !important;
