@@ -2143,7 +2143,7 @@ function set_sale_banner(){
 			echo '<div class="discount-line">Your <b>25% discount</b> has been applied to your total order!</div>';
 	}
 }
-add_action( 'woocommerce_before_checkout_billing_form', 'set_sale_banner', 2 );
+add_action( 'woocommerce_before_checkout_form', 'set_sale_banner', 2 );
 add_action( 'woocommerce_before_cart', 'set_sale_banner', 2 );
 /************************************************************************************************
 End for above
