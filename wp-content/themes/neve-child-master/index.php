@@ -139,7 +139,7 @@ h1#flash-sale_title {
 		        <a href="https://www.ghostbed.com/mattress/ghostbed-luxe/">
 		        </a><div class="card"><a href="https://www.ghostbed.com/mattress/ghostbed-luxe/">
 		          </a><div class="card-body"><a href="https://www.ghostbed.com/mattress/ghostbed-luxe/">
-																	<img src="https://ghostbed.imgix.net/ghostbed/flex-logo.png?fm=png&ixlib=php-1.2.1">
+																	<img src="https://ghostbed.imgix.net/ghostbed/luxe-logo.png?fm=png&ixlib=php-1.2.1">
 		              <img src="https://ghostbed.imgix.net/ghostbed/luxe.png?fm=png&amp;ixlib=php-1.2.1" data-src="https://ghostbed.imgix.net/ghostbed/luxe.png?fm=png&amp;ixlib=php-1.2.1" class="img-fluid pt-3 pb-3 lazyloaded">
 
 
