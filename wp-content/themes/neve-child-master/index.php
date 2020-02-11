@@ -202,6 +202,16 @@ h1#flash-sale_title {
 		</div>
 
 		    <style>
+				#dprice {
+					font-size: 2.3em !important;
+				}
+					.card-body > a > img:first-of-type {
+					    max-width: 240px !important;
+					}
+						span#discount {
+						  font-weight: 900 !important;
+							font-size:1.3em !important;
+						}
 		        #call-out {
 		            width: auto !important;
 		            filter: drop-shadow(0 0 25px #ffffff) brightness(97%) contrast(106%);
