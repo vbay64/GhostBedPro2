@@ -219,9 +219,6 @@ ire('identify', {customerId: '', customerEmail: '<?php echo esc_html( $order->bi
   var minutes = Math.floor((t / 1000 / 60) % 60);
   var hours = Math.floor((t / (1000 * 60 * 60)) % 24);
 
-//do this to adjust for la timezone
-	hours += 3 ;
-
   if (hours >= 23) {
     hours = 0;
     minutes = 0;
