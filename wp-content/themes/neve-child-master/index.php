@@ -146,11 +146,11 @@ h1#flash-sale_title {
 
 		              </a>
 <div id="second-block" style="text-align:center;vertical-align:top;flex: 0;display: block;width: 100% !important;max-width: unset;" class="col-md-6">
-                                    <span class="pay-text">Pay Now:</span><br>
-                                    <p id="dprice" class="bed-price-discount">$1181</p><br>
-                                    <span class="small-price bed-price" id="dprice-linethru" style="font-size:inherit !important;">$1575</span>
+                                    <span class="pay-text">From:</span><br>
+                                    <p id="dprice" class="bed-price-discount">$859</p><br>
+                                    <span class="small-price bed-price" id="dprice-linethru" style="font-size:inherit !important;">$1145</span>
                                     <span style="margin-left:4px;color:red;">
-                                      <span style="color:red !important;" class="small-price" id="discount">($394 OFF)</span>
+                                      <span style="color:red !important;" class="small-price" id="discount">($286 OFF)</span>
                                   </span>
                                 </div><a href="https://www.ghostbed.com/mattress/ghostbed-luxe/" class="cta-btn" style="color: #000;">Shop The Luxe</a>
 		          </div><!-- /card-body -->
@@ -167,11 +167,11 @@ h1#flash-sale_title {
 
 		              </a>
 <div id="second-block" style="text-align:center;vertical-align:top;flex: 0;display: block;width: 100% !important;max-width: unset;" class="col-md-6">
-                                    <span class="pay-text">Pay Now:</span><br>
-                                    <p id="dprice" class="bed-price-discount">$1114</p><br>
-                                    <span class="small-price bed-price" id="dprice-linethru" style="font-size:inherit !important;">$1485</span>
+                                    <span class="pay-text">From:</span><br>
+                                    <p id="dprice" class="bed-price-discount">$784</p><br>
+                                    <span class="small-price bed-price" id="dprice-linethru" style="font-size:inherit !important;">$1045</span>
                                     <span style="margin-left:4px;color:red;">
-                                      <span style="color:red !important;" class="small-price" id="discount">($371 OFF)</span>
+                                      <span style="color:red !important;" class="small-price" id="discount">($261 OFF)</span>
                                   </span>
                                 </div><a href="https://www.ghostbed.com/mattress/ghostbed-flex/" class="cta-btn" style="color: #000;">Shop The Flex</a>
 		          </div><!-- /card-body -->
@@ -188,11 +188,11 @@ h1#flash-sale_title {
 
 			              </a>
 	<div id="second-block" style="text-align:center;vertical-align:top;flex: 0;display: block;width: 100% !important;max-width: unset;" class="col-md-6">
-	                                    <span class="pay-text">Pay Now:</span><br>
-	                                    <p id="dprice" class="bed-price-discount">$746</p><br>
-	                                    <span class="small-price bed-price" id="dprice-linethru" style="font-size:inherit !important;">$995</span>
+	                                    <span class="pay-text">From:</span><br>
+	                                    <p id="dprice" class="bed-price-discount">$409</p><br>
+	                                    <span class="small-price bed-price" id="dprice-linethru" style="font-size:inherit !important;">$545</span>
 	                                    <span style="margin-left:4px;color:red;">
-	                                      <span style="color:red !important;" class="small-price" id="discount">($249 OFF)</span>
+	                                      <span style="color:red !important;" class="small-price" id="discount">($136 OFF)</span>
 	                                  </span>
 	                                </div><a href="https://www.ghostbed.com/mattress/the-ghostbed/" class="cta-btn" style="color: #000;">Shop The GhostBed</a>
 			          </div><!-- /card-body --><!-- /card-body -->
