@@ -140,6 +140,7 @@ h1#flash-sale_title {
 		        </a><div class="card"><a href="https://www.ghostbed.com/mattress/ghostbed-luxe/">
 		          </a><div class="card-body"><a href="https://www.ghostbed.com/mattress/ghostbed-luxe/">
 																	<img src="https://ghostbed.imgix.net/ghostbed/luxe-logo.png?fm=png&ixlib=php-1.2.1">
+																	<span>Advanced Cooling</span>
 		              <img src="https://ghostbed.imgix.net/ghostbed/luxe.png?fm=png&amp;ixlib=php-1.2.1" data-src="https://ghostbed.imgix.net/ghostbed/luxe.png?fm=png&amp;ixlib=php-1.2.1" class="img-fluid pt-3 pb-3 lazyloaded">
 
 
@@ -161,6 +162,7 @@ h1#flash-sale_title {
 		        </a><div class="card"><a href="https://www.ghostbed.com/mattress/ghostbed-flex/">
 						</a><div class="card-body"><a href="https://www.ghostbed.com/mattress/ghostbed-flex/">
 																<img src="https://ghostbed.imgix.net/ghostbed/flex-logo.png?fm=png&ixlib=php-1.2.1">
+																																	<span>Top Hybrid</span>
 		              <img src="https://ghostbed.imgix.net/ghostbed/flex.png?fm=png&ixlib=php-1.2.1" data-src="https://ghostbed.imgix.net/ghostbed/luxe.png?fm=png&amp;ixlib=php-1.2.1" class="img-fluid pt-3 pb-3 lazyloaded">
 
 		              </a>
@@ -180,7 +182,8 @@ h1#flash-sale_title {
 		        <a href="https://www.ghostbed.com/mattress/the-ghostbed/">
 		        </a><div class="card"><a href="https://www.ghostbed.com/mattress/the-ghostbed/">
 						</a><div class="card-body"><a href="https://www.ghostbed.com/mattress/the-ghostbed/">
-							<img style="max-width: 290px;" src="https://ghostbed.imgix.net/ghostbed/GhostBed_Solo_Logo_Black.png?fm=png&ixlib=php-1.2.1">
+							<img style="max-width: 190px;" src="https://ghostbed.imgix.net/ghostbed/GhostBed_Solo_Logo_Black.png?fm=png&ixlib=php-1.2.1">
+																								<span>Memory Foam & Latex</span>
 			              <img src="https://ghostbed.imgix.net/ghostbed/classic.png?fm=png&ixlib=php-1.2.1" data-src="https://ghostbed.imgix.net/ghostbed/luxe.png?fm=png&amp;ixlib=php-1.2.1" class="img-fluid pt-3 pb-3 lazyloaded">
 
 			              </a>
@@ -207,6 +210,11 @@ h1#flash-sale_title {
 				}
 					.card-body > a > img:first-of-type {
 					    max-width: 240px !important;
+					}
+					.card-body > a > span {
+						display: inline-block;
+						padding-top: 8px;
+						font-weight: 500;
 					}
 						span#discount {
 						  font-weight: 900 !important;
