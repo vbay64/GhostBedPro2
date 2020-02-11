@@ -182,8 +182,8 @@ h1#flash-sale_title {
 		        <a href="https://www.ghostbed.com/mattress/the-ghostbed/">
 		        </a><div class="card"><a href="https://www.ghostbed.com/mattress/the-ghostbed/">
 						</a><div class="card-body"><a href="https://www.ghostbed.com/mattress/the-ghostbed/">
-							<img style="max-width: 190px;" src="https://ghostbed.imgix.net/ghostbed/GhostBed_Solo_Logo_Black.png?fm=png&ixlib=php-1.2.1">
-																								<span>Memory Foam & Latex</span>
+							<img style="max-width: 155px !important;" src="https://ghostbed.imgix.net/ghostbed/GhostBed_Solo_Logo_Black.png?fm=png&ixlib=php-1.2.1">
+																								<span style="padding-bottom: 13px;">Memory Foam & Latex</span>
 			              <img src="https://ghostbed.imgix.net/ghostbed/classic.png?fm=png&ixlib=php-1.2.1" data-src="https://ghostbed.imgix.net/ghostbed/luxe.png?fm=png&amp;ixlib=php-1.2.1" class="img-fluid pt-3 pb-3 lazyloaded">
 
 			              </a>
