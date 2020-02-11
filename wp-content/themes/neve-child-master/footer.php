@@ -289,9 +289,9 @@ if ((strpos($url,'zibby') !== false)) {
       <div class="row">
           <div class="col-12">
             <p>
-				<span> © 2020 GhostBed<sup>®</sup><span>&bull;</span>
+				<span> © 2020 GhostBed<sup>® </sup><span>&bull;</span>
     <a href="http://maps.google.com/maps?q=7143%20West%20Broward%20Blvd.%20Plantation%2C%20FL%2033317#">7143 West Broward Blvd. Plantation, FL 33317</a> </span><span>&bull;</span><a href="/privacy/">Privacy</a><span>&bull;</span><a href="/california-privacy-rights/">California Privacy Rights</a><span>&bull;</span><a href="/do-not-sell-my-personal-information/">Do Not Sell My Personal Information</a><span>&bull;</span>
-    <a href="/terms/">Terms</a><a href="/accessibility/">Accessibility</a>
+    <a href="/terms/">Terms</a><span>&bull;</span><a href="/accessibility/">Accessibility</a>
 			  </p>
           </div>
       </div>
