@@ -200,7 +200,6 @@ h1#flash-sale_title {
 
 		      </div><!-- /col-4 -->
 		    </div><!-- /row -->
-		    <p id="btm-notice" class="text-center pt-3 pb-2">Prices shown for Queen Size</p>
 		  </div><!-- /container -->
 		</div>
 
