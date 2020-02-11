@@ -171,7 +171,7 @@ h1#flash-sale_title {
                                     <span style="margin-left:4px;color:red;">
                                       <span style="color:red !important;" class="small-price" id="discount">($371 OFF)</span>
                                   </span>
-                                </div><a href="https://www.ghostbed.com/mattress/ghostbed-flex/" class="cta-btn" style="color: #000;">Shop The Luxe</a>
+                                </div><a href="https://www.ghostbed.com/mattress/ghostbed-flex/" class="cta-btn" style="color: #000;">Shop The Flex</a>
 		          </div><!-- /card-body -->
 		        </div><!-- /card -->
 
@@ -180,7 +180,7 @@ h1#flash-sale_title {
 		        <a href="https://www.ghostbed.com/mattress/the-ghostbed/">
 		        </a><div class="card"><a href="https://www.ghostbed.com/mattress/the-ghostbed/">
 						</a><div class="card-body"><a href="https://www.ghostbed.com/mattress/the-ghostbed/">
-							<img src="https://ghostbed.imgix.net/ghostbed/GhostBed_Solo_Logo_Black.png?fm=png&ixlib=php-1.2.1">
+							<img style="max-width: 290px;" src="https://ghostbed.imgix.net/ghostbed/GhostBed_Solo_Logo_Black.png?fm=png&ixlib=php-1.2.1">
 			              <img src="https://ghostbed.imgix.net/ghostbed/classic.png?fm=png&ixlib=php-1.2.1" data-src="https://ghostbed.imgix.net/ghostbed/luxe.png?fm=png&amp;ixlib=php-1.2.1" class="img-fluid pt-3 pb-3 lazyloaded">
 
 			              </a>
@@ -191,7 +191,7 @@ h1#flash-sale_title {
 	                                    <span style="margin-left:4px;color:red;">
 	                                      <span style="color:red !important;" class="small-price" id="discount">($249 OFF)</span>
 	                                  </span>
-	                                </div><a href="https://www.ghostbed.com/mattress/the-ghostbed/" class="cta-btn" style="color: #000;">Shop The Luxe</a>
+	                                </div><a href="https://www.ghostbed.com/mattress/the-ghostbed/" class="cta-btn" style="color: #000;">Shop The GhostBed</a>
 			          </div><!-- /card-body --><!-- /card-body -->
 		        </div><!-- /card -->
 
