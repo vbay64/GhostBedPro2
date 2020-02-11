@@ -139,8 +139,9 @@ h1#flash-sale_title {
 		        <a href="https://www.ghostbed.com/mattress/ghostbed-luxe/">
 		        </a><div class="card"><a href="https://www.ghostbed.com/mattress/ghostbed-luxe/">
 		          </a><div class="card-body"><a href="https://www.ghostbed.com/mattress/ghostbed-luxe/">
+																	<img src="https://ghostbed.imgix.net/ghostbed/flex-logo.png?fm=png&ixlib=php-1.2.1">
 		              <img src="https://ghostbed.imgix.net/ghostbed/luxe.png?fm=png&amp;ixlib=php-1.2.1" data-src="https://ghostbed.imgix.net/ghostbed/luxe.png?fm=png&amp;ixlib=php-1.2.1" class="img-fluid pt-3 pb-3 lazyloaded">
-		              <h3>GhostBed Luxe</h3>
+
 
 		              </a>
 <div id="second-block" style="text-align:center;vertical-align:top;flex: 0;display: block;width: 100% !important;max-width: unset;" class="col-md-6">
@@ -159,8 +160,8 @@ h1#flash-sale_title {
 		        <a href="https://www.ghostbed.com/mattress/ghostbed-flex/">
 		        </a><div class="card"><a href="https://www.ghostbed.com/mattress/ghostbed-flex/">
 						</a><div class="card-body"><a href="https://www.ghostbed.com/mattress/ghostbed-flex/">
+																<img src="https://ghostbed.imgix.net/ghostbed/flex-logo.png?fm=png&ixlib=php-1.2.1">
 		              <img src="https://ghostbed.imgix.net/ghostbed/flex.png?fm=png&ixlib=php-1.2.1" data-src="https://ghostbed.imgix.net/ghostbed/luxe.png?fm=png&amp;ixlib=php-1.2.1" class="img-fluid pt-3 pb-3 lazyloaded">
-		              <h3>GhostBed Luxe</h3>
 
 		              </a>
 <div id="second-block" style="text-align:center;vertical-align:top;flex: 0;display: block;width: 100% !important;max-width: unset;" class="col-md-6">
@@ -179,8 +180,8 @@ h1#flash-sale_title {
 		        <a href="https://www.ghostbed.com/mattress/the-ghostbed/">
 		        </a><div class="card"><a href="https://www.ghostbed.com/mattress/the-ghostbed/">
 						</a><div class="card-body"><a href="https://www.ghostbed.com/mattress/the-ghostbed/">
+							<img src="https://ghostbed.imgix.net/ghostbed/GhostBed_Solo_Logo_Black.png?fm=png&ixlib=php-1.2.1">
 			              <img src="https://ghostbed.imgix.net/ghostbed/classic.png?fm=png&ixlib=php-1.2.1" data-src="https://ghostbed.imgix.net/ghostbed/luxe.png?fm=png&amp;ixlib=php-1.2.1" class="img-fluid pt-3 pb-3 lazyloaded">
-			              <h3>GhostBed Luxe</h3>
 
 			              </a>
 	<div id="second-block" style="text-align:center;vertical-align:top;flex: 0;display: block;width: 100% !important;max-width: unset;" class="col-md-6">
