@@ -212,7 +212,6 @@ ire('identify', {customerId: '', customerEmail: '<?php echo esc_html( $order->bi
 		});
 
 
-/* add this script back if we want to do another countdown
 
 		function getTimeRemaining(endtime) {
   var t = Date.parse(endtime) - Date.parse(new Date());
@@ -261,7 +260,7 @@ function initializeClock(id, endtime) {
 var deadline = new Date();
 deadline.setHours(24,0,0,0);
 initializeClock('clockdiv', deadline);
-*/
+
 		</script>
 
 		<style>
