@@ -779,67 +779,32 @@ h1#flash-sale_title {
 				        </div>
 				    </div>
 				</div>
+
+				<style>
+				p.text-left {
+					color: #858585;
+					font-size: 17px!important;
+				}
+				</style>
 				<!-- Testimonial section  end-->
-		    <div class="section" id="as-seen">
-		        <h2>As Seen In</h2>
-
-		        <div>
-
-		            <span>
-		                <a target="_blank" href="https://cbsaustin.com/features/we-are-austin/ghostbed-11-21-2016"
-		                    rel="noopener noreferrer">
-
-
-		                        <img src="https://ghostbed.imgix.net/ghostbed/cbs.png?auto=compress%2Cformat&w=90">
-
-		                </a>
-		                <p>This mattress company is thinking outside the box by fitting a bed into one. Michael Garfield is
-		                    showing us how GhostBed is changing the mattress game, from cooling foam technology to easy, at-home
-		                    delivery and more!</p>
-		            </span>
-
-		            <span>
-		                <a target="_blank" href="https://www.inc.com/nina-ojeda/2-key-ways-to-stay-competitive-online.html"
-		                    rel="noopener noreferrer">
-
-
-		                        <img src="https://ghostbed.imgix.net/ghostbed/inc.png?auto=compress%2Cformat&w=75">
-
-		                </a>
-		                <p>After 15 years as owner and CEO of Nature's Sleep, an industry leader in manufacturing high quality
-		                    mattresses…Marc and his team launched GhostBed…to simplify the mattress shopping process.</p>
-		            </span>
-
-		            <span>
-		                <a target="_blank" href="https://www.entrepreneur.com/article/281629" rel="noopener noreferrer">
-
-
-		                        <img src="https://ghostbed.imgix.net/ghostbed/entre.png?auto=compress%2Cformat&w=165">
-
-		                </a>
-		                <p>The GhostMattress and GhostPillow is one of the first sleeping solutions that keeps the sleeping
-		                    environment at the right temperature. This is due to the aerated foam underneath the phase change
-		                    material. It absorbs heat and ensures you’ll never wake up hot and sweaty again.”</p>
-		            </span>
-
-		            <span>
-		                <a target="_blank"
-		                    href="https://www.forbes.com/sites/steveolenski/2016/11/16/why-brands-must-never-lose-sight-of-quality/#37970fd66147"
-		                    rel="noopener noreferrer">
-
-
-		                        <img src="https://ghostbed.imgix.net/ghostbed/forbes.png?auto=compress%2Cformat&w=100">
-
-		                </a>
-		                <p>For Marc L. Werner, CEO & Founder of Nature’s Sleep (parent company to GhostBed) - Quality now is a
-		                    combination of old and new expectations. “With every venture and every product, I ask myself, is it
-		                    timeless, is it durable, and does it transcend? While the first two are part of the original
-		                    definition of quality, transcending customer expectations is the new norm.”</p>
-		            </span>
-
-		        </div>
-
-		    </div>
+				<div class="container pt-3">
+		<div class="row text-center">
+			<div class="col-12 col-md-4">
+				<img src="https://ghostbed.imgix.net/img/cbs.jpg?auto=compress&amp;w=200" style="height:70px;	">
+				<p class="small text-left">“GhostBed is changing the mattress game, from cooling foam technology to easy, at-home delivery and more!”</p>
+			</div>
+			<div class="col-12 col-md-4">
+				<img src="https://ghostbed.imgix.net/img/google.jpg?auto=compress&amp;w=200" style="height:35px;" class="mt-3">
+				<p class="mb-0">Trusted Reviews</p>
+				<p class="pt-2">5.0 <img src="https://ghostbed.imgix.net/img/testimonial_stars.jpg?auto=compress&amp;w=200" style="height:23px;margin-top:-6px;">
+				</p>
+			</div>
+			<div class="col-12 col-md-4">
+				<img src="https://ghostbed.imgix.net/img/inc.jpg?auto=compress&amp;w=200" style="height:35px;" class="mt-3">
+				<p class="small text-left pt-3">“Marc and his team launched GhostBed…to simplify the mattress shopping process.”</p>
+			</div>
+		</div><!-- /row -->
+	</div>
 
 		    <div class="section" id="sleep-trial">
 
