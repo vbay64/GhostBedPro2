@@ -263,6 +263,7 @@ initializeClock('clockdiv', deadline);
 		<style>
 			.smalltext, .minutes, .hours, .seconds {display:inline; color:#ffffff;}
 			#clockdiv {display:inline-flex !important;}
+			#clockemoji{font-size:21px;}
 		</style>
 
 <!--google trusted stores image pixel-->
