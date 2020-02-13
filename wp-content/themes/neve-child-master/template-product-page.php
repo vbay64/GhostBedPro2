@@ -175,6 +175,14 @@ Template Name: GB Product
 		$mtrx_coupon_free_item_amount_value6 = get_coupon_free_item_amount_value((string)$mtrx_coupon6);
 		$mtrx_coupon_free_item_amount_value7 = get_coupon_free_item_amount_value((string)$mtrx_coupon7);
 
+		//use this to determine if we are running a percentage sale discount,
+		//if we are, then all of the coupons for every size will return the same codes/values
+		//so for simplicity, we're only ever gonna check the first coupon code
+		//this variable will hold a true or false value
+		//true if the first coupon code returns a discount value of 'percentage'
+		//else, false
+		$coupon = new WC_Coupon($main_coupon1);
+		$sale_is_percent = $coupon.is_type( 'percent' );
 
 $container_class = apply_filters( 'neve_container_class_filter', 'container', 'blog-archive' );
 ?>
@@ -271,6 +279,8 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 			class Bed {
 				constructor(bedType){
 					this.bedType = bedType;
+					//this will either be true or false
+					this.discountType = <?php echo $sale_is_percent; ?> ;
 					if (this.bedType == 1) //the ghostbed
 					{
 						this.twin = Number('<?php echo $main_twn->get_regular_price(); ?>');
