@@ -175,11 +175,11 @@ function updateUI (){
 
 
     //this only should happen if theres a percentage sale going on
-    pillow_price_strike.innerHTML = "$"+( m.getAccessoryPrice(1, 0) - (m.getAccessoryPrice(1, 0)*discount*0.01) );
-    sheets_price_strike.innerHTML = "$"+( m.getAccessoryPrice(3, sizeNumber) - (m.getAccessoryPrice(3, sizeNumber)*discount*0.01) );
-    protector_price_strike.innerHTML = "$"+( m.getAccessoryPrice(4, sizeNumber) - (m.getAccessoryPrice(4, sizeNumber)*discount*0.01) );
-    adjustable_price_strike.innerHTML = "$"+( m.getAccessoryPrice(5, sizeNumber) - (m.getAccessoryPrice(5, sizeNumber)*discount*0.01) );
-    foundation_price_strike.innerHTML = "$"+( m.getAccessoryPrice(6, sizeNumber) - (m.getAccessoryPrice(6, sizeNumber)*discount*0.01) );
+    pillow_price_strike.innerHTML = "$"+ Math.round( m.getAccessoryPrice(1, 0) - (m.getAccessoryPrice(1, 0)*discount*0.01) );
+    sheets_price_strike.innerHTML = "$"+ Math.round( m.getAccessoryPrice(3, sizeNumber) - (m.getAccessoryPrice(3, sizeNumber)*discount*0.01) );
+    protector_price_strike.innerHTML = "$"+ Math.round( m.getAccessoryPrice(4, sizeNumber) - (m.getAccessoryPrice(4, sizeNumber)*discount*0.01) );
+    adjustable_price_strike.innerHTML = "$"+ Math.round( m.getAccessoryPrice(5, sizeNumber) - (m.getAccessoryPrice(5, sizeNumber)*discount*0.01) );
+    foundation_price_strike.innerHTML = "$"+ Math.round( m.getAccessoryPrice(6, sizeNumber) - (m.getAccessoryPrice(6, sizeNumber)*discount*0.01) );
 
     //set price dynamically on page
     var dprice = document.getElementById('dprice-linethru');
