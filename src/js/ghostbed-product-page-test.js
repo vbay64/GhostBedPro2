@@ -63,11 +63,6 @@ var x ;
 //initialize to queen size first upon page load
 
 
-//set the default links url so we dont have to worry about changing that anymore
-//upon page finish loading, add to cart link will always be dyanmically set to add the queen size for current mattress page, as well as apply latest coupon (coupon is defined in main template file)
-//this line sets the add to cart link one more time just in case if master file fails
-/*for the ghostbed page */
-if ($(location).attr('href').indexOf('/mattress/the-ghostbed/') > 1) {
 m = new Bed(1); //linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + m.getProductID(4) + "," + "&apply_coupon=" + m.getCouponCode(3) +"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
 //REMOVED ONCHANGE FROM HTML, DEFINING IT HERE INSTEAD
 $(".desktop-form, .add-ons form").on("change", function(event) {
@@ -77,80 +72,7 @@ $(".desktop-form, .add-ons form").on("change", function(event) {
 //prep the page on load with data from master file
 generateLinks($(".desktop-form, .add-ons form"));
 affirmUpdate($(".desktop-form, .add-ons form"));
-}
-/*for the ghostbed luxe page */
-else if ($(location).attr('href').indexOf('/mattress/ghostbed-luxe/') > 1) {
-m = new Bed(2); //linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + m.getProductID(4) + "," + "&apply_coupon=" + m.getCouponCode(3) +"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
-//REMOVED ONCHANGE FROM HTML, DEFINING IT HERE INSTEAD
-$(".desktop-form, .add-ons form").on("change", function(event) {
-     generateLinks(this);
-     affirmUpdate(this);
-});
-//prep the page on load with data from master file
-generateLinks($(".desktop-form, .add-ons form"));
-affirmUpdate($(".desktop-form, .add-ons form"));
-}
-/*for the ghostbed luxe page */
-else if ($(location).attr('href').indexOf('/mattress/luxe-mattress-copy-test/') > 1) {
-m = new Bed(2); //linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + m.getProductID(4) + "," + "&apply_coupon=" + m.getCouponCode(3) +"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
-//REMOVED ONCHANGE FROM HTML, DEFINING IT HERE INSTEAD
-$(".desktop-form, .add-ons form").on("change", function(event) {
-     generateLinks(this);
-     affirmUpdate(this);
-});
-//prep the page on load with data from master file
-generateLinks($(".desktop-form, .add-ons form"));
-affirmUpdate($(".desktop-form, .add-ons form"));
-}
-/*for the ghostbed flex page */
-else if ($(location).attr('href').indexOf('/mattress/ghostbed-flex/') > 1) {
-m = new Bed(3); //linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + m.getProductID(4) + "," + "&apply_coupon=" + m.getCouponCode(3) +"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
-//REMOVED ONCHANGE FROM HTML, DEFINING IT HERE INSTEAD
-$(".desktop-form, .add-ons form").on("change", function(event) {
-     generateLinks(this);
-     affirmUpdate(this);
-});
-//prep the page on load with data from master file
-generateLinks($(".desktop-form, .add-ons form"));
-affirmUpdate($(".desktop-form, .add-ons form"));
-}
-else if ($(location).attr('href').indexOf('/mattress/flex-mattress-copy-test/') > 1) {
-m = new Bed(3); //linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + m.getProductID(4) + "," + "&apply_coupon=" + m.getCouponCode(3) +"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
-//REMOVED ONCHANGE FROM HTML, DEFINING IT HERE INSTEAD
-$(".desktop-form, .add-ons form").on("change", function(event) {
-     generateLinks(this);
-     affirmUpdate(this);
-});
-//prep the page on load with data from master file
-generateLinks($(".desktop-form, .add-ons form"));
-affirmUpdate($(".desktop-form, .add-ons form"));
-}
-/*for the ghostbed MATRIX page */
-else if ($(location).attr('href').indexOf('/mattress/ghostbed-3d-matrix/') > 1) {
-m = new Bed(4); //linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + m.getProductID(4) + "," + "&apply_coupon=" + m.getCouponCode(3) +"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
-//REMOVED ONCHANGE FROM HTML, DEFINING IT HERE INSTEAD
-$(".desktop-form, .add-ons form").on("change", function(event) {
-     generateLinks(this);
-     affirmUpdate(this);
-});
-//prep the page on load with data from master file
-generateLinks($(".desktop-form, .add-ons form"));
-affirmUpdate($(".desktop-form, .add-ons form"));
-}
-//for individual product pages
-else {
-m = new Bed(1);
-//linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + m.getProductID(checkPage()) + "," + "&apply_coupon=" + m.getCouponCode(3) +"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
-//REMOVED ONCHANGE FROM HTML, DEFINING IT HERE INSTEAD
-$(".desktop-form, .add-ons form").on("change", function(event) {
-     generateLinks_mini(this);
-     affirmUpdate(this);
-});
-//prep the page on load with data from master file
-	generateLinks_mini($(".desktop-form, .add-ons form"));
-//generateLinks($(".desktop-form, .add-ons form"));
-affirmUpdate($(".desktop-form, .add-ons form"));
-}
+
 
 $('.custom-cart-crv').click(function() {
   $(this).siblings('input:checkbox').prop('checked', false);
