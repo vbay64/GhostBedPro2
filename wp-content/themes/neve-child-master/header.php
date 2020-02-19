@@ -211,8 +211,6 @@ ire('identify', {customerId: '', customerEmail: '<?php echo esc_html( $order->bi
 				}
 		});
 
-
-
 		function getTimeRemaining(endtime) {
   var t = Date.parse(endtime) - Date.parse(new Date());
   var seconds = Math.floor((t / 1000) % 60);

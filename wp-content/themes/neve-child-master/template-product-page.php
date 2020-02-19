@@ -175,7 +175,6 @@ Template Name: GB Product
 		$mtrx_coupon_free_item_amount_value6 = get_coupon_free_item_amount_value((string)$mtrx_coupon6);
 		$mtrx_coupon_free_item_amount_value7 = get_coupon_free_item_amount_value((string)$mtrx_coupon7);
 
-		//use this to det
 
 $container_class = apply_filters( 'neve_container_class_filter', 'container', 'blog-archive' );
 ?>
