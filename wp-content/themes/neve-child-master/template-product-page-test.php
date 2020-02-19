@@ -282,6 +282,7 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 					this.bedType = bedType;
 					//this will either be true or false
 					this.discountType = <?php echo $sale_is_percent; ?> ;
+					console.log("current discount type is::::   "+this.discountType);
 					if (this.bedType == 1) //the ghostbed
 					{
 						this.twin = Number('<?php echo $main_twn->get_regular_price(); ?>');
