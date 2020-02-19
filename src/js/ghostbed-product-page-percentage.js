@@ -44,6 +44,15 @@ var protector_price = document.getElementById('protector-price');
 var sheets_price = document.getElementById('sheets-price');
 var adjustable_price = document.getElementById('adjustable-price');
 var linksContainer = document.getElementById("linksContainer");
+
+//get price strikethru label DOM objects
+//only for percentage sales
+var pillow_price_strike = document.getElementById('pillow-price-strike');
+var foundation_price_strike = document.getElementById('foundation-price-strike');
+var protector_price_strike = document.getElementById('protector-price-strike');
+var sheets_price_strike = document.getElementById('sheets-price-strike');
+var adjustable_price_strike = document.getElementById('adjustable-price-strike');
+var linksContainer_strike = document.getElementById("linksContainer-strike");
 //global object
 //set a default so that the accessory-modal.js file works with the individual size pages as well
 
@@ -54,11 +63,6 @@ var x ;
 //initialize to queen size first upon page load
 
 
-//set the default links url so we dont have to worry about changing that anymore
-//upon page finish loading, add to cart link will always be dyanmically set to add the queen size for current mattress page, as well as apply latest coupon (coupon is defined in main template file)
-//this line sets the add to cart link one more time just in case if master file fails
-/*for the ghostbed page */
-if ($(location).attr('href').indexOf('/mattress/the-ghostbed/') > 1) {
 m = new Bed(1); //linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + m.getProductID(4) + "," + "&apply_coupon=" + m.getCouponCode(3) +"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
 //REMOVED ONCHANGE FROM HTML, DEFINING IT HERE INSTEAD
 $(".desktop-form, .add-ons form").on("change", function(event) {
@@ -68,91 +72,7 @@ $(".desktop-form, .add-ons form").on("change", function(event) {
 //prep the page on load with data from master file
 generateLinks($(".desktop-form, .add-ons form"));
 affirmUpdate($(".desktop-form, .add-ons form"));
-}
-else if ($(location).attr('href').indexOf('/mattress/main-mattress-copy-test/') > 1) {
-m = new Bed(1); //linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + m.getProductID(4) + "," + "&apply_coupon=" + m.getCouponCode(3) +"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
-//REMOVED ONCHANGE FROM HTML, DEFINING IT HERE INSTEAD
-$(".desktop-form, .add-ons form").on("change", function(event) {
-   generateLinks(this);
-   affirmUpdate(this);
-});
-//prep the page on load with data from master file
-generateLinks($(".desktop-form, .add-ons form"));
-affirmUpdate($(".desktop-form, .add-ons form"));
-}
-/*for the ghostbed luxe page */
-else if ($(location).attr('href').indexOf('/mattress/ghostbed-luxe/') > 1) {
-m = new Bed(2); //linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + m.getProductID(4) + "," + "&apply_coupon=" + m.getCouponCode(3) +"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
-//REMOVED ONCHANGE FROM HTML, DEFINING IT HERE INSTEAD
-$(".desktop-form, .add-ons form").on("change", function(event) {
-     generateLinks(this);
-     affirmUpdate(this);
-});
-//prep the page on load with data from master file
-generateLinks($(".desktop-form, .add-ons form"));
-affirmUpdate($(".desktop-form, .add-ons form"));
-}
-/*for the ghostbed luxe page */
-else if ($(location).attr('href').indexOf('/mattress/luxe-mattress-copy-test/') > 1) {
-m = new Bed(2); //linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + m.getProductID(4) + "," + "&apply_coupon=" + m.getCouponCode(3) +"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
-//REMOVED ONCHANGE FROM HTML, DEFINING IT HERE INSTEAD
-$(".desktop-form, .add-ons form").on("change", function(event) {
-     generateLinks(this);
-     affirmUpdate(this);
-});
-//prep the page on load with data from master file
-generateLinks($(".desktop-form, .add-ons form"));
-affirmUpdate($(".desktop-form, .add-ons form"));
-}
-/*for the ghostbed flex page */
-else if ($(location).attr('href').indexOf('/mattress/ghostbed-flex/') > 1) {
-m = new Bed(3); //linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + m.getProductID(4) + "," + "&apply_coupon=" + m.getCouponCode(3) +"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
-//REMOVED ONCHANGE FROM HTML, DEFINING IT HERE INSTEAD
-$(".desktop-form, .add-ons form").on("change", function(event) {
-     generateLinks(this);
-     affirmUpdate(this);
-});
-//prep the page on load with data from master file
-generateLinks($(".desktop-form, .add-ons form"));
-affirmUpdate($(".desktop-form, .add-ons form"));
-}
-else if ($(location).attr('href').indexOf('/mattress/flex-mattress-copy-test/') > 1) {
-m = new Bed(3); //linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + m.getProductID(4) + "," + "&apply_coupon=" + m.getCouponCode(3) +"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
-//REMOVED ONCHANGE FROM HTML, DEFINING IT HERE INSTEAD
-$(".desktop-form, .add-ons form").on("change", function(event) {
-     generateLinks(this);
-     affirmUpdate(this);
-});
-//prep the page on load with data from master file
-generateLinks($(".desktop-form, .add-ons form"));
-affirmUpdate($(".desktop-form, .add-ons form"));
-}
-/*for the ghostbed MATRIX page */
-else if ($(location).attr('href').indexOf('/mattress/ghostbed-3d-matrix/') > 1) {
-m = new Bed(4); //linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + m.getProductID(4) + "," + "&apply_coupon=" + m.getCouponCode(3) +"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
-//REMOVED ONCHANGE FROM HTML, DEFINING IT HERE INSTEAD
-$(".desktop-form, .add-ons form").on("change", function(event) {
-     generateLinks(this);
-     affirmUpdate(this);
-});
-//prep the page on load with data from master file
-generateLinks($(".desktop-form, .add-ons form"));
-affirmUpdate($(".desktop-form, .add-ons form"));
-}
-//for individual product pages
-else {
-m = new Bed(1);
-//linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + m.getProductID(checkPage()) + "," + "&apply_coupon=" + m.getCouponCode(3) +"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
-//REMOVED ONCHANGE FROM HTML, DEFINING IT HERE INSTEAD
-$(".desktop-form, .add-ons form").on("change", function(event) {
-     generateLinks_mini(this);
-     affirmUpdate(this);
-});
-//prep the page on load with data from master file
-	generateLinks_mini($(".desktop-form, .add-ons form"));
-//generateLinks($(".desktop-form, .add-ons form"));
-affirmUpdate($(".desktop-form, .add-ons form"));
-}
+
 
 $('.custom-cart-crv').click(function() {
   $(this).siblings('input:checkbox').prop('checked', false);
@@ -253,6 +173,14 @@ function updateUI (){
     adjustable_price.innerHTML = "$"+m.getAccessoryPrice(5, sizeNumber);
     foundation_price.innerHTML = "$"+m.getAccessoryPrice(6, sizeNumber);
 
+
+    //this only should happen if theres a percentage sale going on
+    pillow_price_strike.innerHTML = "$"+ Math.round( m.getAccessoryPrice(1, 0) - (m.getAccessoryPrice(1, 0)*discount*0.01) );
+    sheets_price_strike.innerHTML = "$"+ Math.round( m.getAccessoryPrice(3, sizeNumber) - (m.getAccessoryPrice(3, sizeNumber)*discount*0.01) );
+    protector_price_strike.innerHTML = "$"+ Math.round( m.getAccessoryPrice(4, sizeNumber) - (m.getAccessoryPrice(4, sizeNumber)*discount*0.01) );
+    adjustable_price_strike.innerHTML = "$"+ Math.round( m.getAccessoryPrice(5, sizeNumber) - (m.getAccessoryPrice(5, sizeNumber)*discount*0.01) );
+    foundation_price_strike.innerHTML = "$"+ Math.round( m.getAccessoryPrice(6, sizeNumber) - (m.getAccessoryPrice(6, sizeNumber)*discount*0.01) );
+
     //set price dynamically on page
     var dprice = document.getElementById('dprice-linethru');
     dprice.innerHTML = "$"+totalPrice;
@@ -299,10 +227,9 @@ function calculateTotal (){
   discountedPrice = Math.round(discountedPrice) ;
 }
 
-function setIndividualProductDiscount(discount){
+function setIndividualProductDiscount(){
 
-  //add the code here to be used
-  var dprice = $()
+
 }
 
 function setAccessories_mini(sizeIndex){
