@@ -720,19 +720,12 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 	//if the current page is a /mattress/ page, include these necessary scripts
 	//EXCEPT FOR /mattress/ itself
 	$actual_link = (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on' ? "https" : "http") . "://$_SERVER[HTTP_HOST]$_SERVER[REQUEST_URI]";
-	if( strstr($actual_link, '/mattress/the-ghostbed') || strstr($actual_link, '/mattress/ghostbed-luxe') || strstr($actual_link, '/mattress/ghostbed-flex')
-	  || strstr($actual_link, '/mattress/queen') || strstr($actual_link, '/mattress/twin') || strstr($actual_link, '/mattress/twin-xl')
-	  || strstr($actual_link, '/mattress/full') || strstr($actual_link, '/mattress/ghostbed-3d-matrix') || strstr($actual_link, '/mattress/king') || strstr($actual_link, '/mattress/california-king')
-		|| strstr($actual_link, '/mattress/split-king/'))
-	{
-
 		if($sale_is_percent == TRUE){
 			echo '<script type="text/javascript" src="/dist/js/ghostbed-product-page-test.js?v=2"></script>' ;
 		}
 		else {
 			echo '<script type="text/javascript" src="/dist/js/ghostbed-product-page.js?v=16"></script>' ;
 		}
-	}
 ?>
 	<div class="row">
 		<div class="nv-single-page-wrap col">
