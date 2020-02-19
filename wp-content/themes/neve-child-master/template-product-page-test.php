@@ -721,8 +721,8 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 	//if the current page is a /mattress/ page, include these necessary scripts
 	//EXCEPT FOR /mattress/ itself
 	$actual_link = (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on' ? "https" : "http") . "://$_SERVER[HTTP_HOST]$_SERVER[REQUEST_URI]";
-		if($sale_is_percent == TRUE){
-			echo '<script type="text/javascript" src="/dist/js/ghostbed-product-page-test.js?v=2"></script>' ;
+		if($sale_is_percent == 1){
+			echo '<script type="text/javascript" src="/src/js/ghostbed-product-page-test.js?v=2"></script>' ;
 		}
 		else {
 			echo '<script type="text/javascript" src="/dist/js/ghostbed-product-page.js?v=16"></script>' ;
