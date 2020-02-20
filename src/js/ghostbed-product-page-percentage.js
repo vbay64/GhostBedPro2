@@ -149,7 +149,7 @@ m = new Bed(1);
 //linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + m.getProductID(checkPage()) + "," + "&apply_coupon=" + m.getCouponCode(3) +"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
 //REMOVED ONCHANGE FROM HTML, DEFINING IT HERE INSTEAD
 $(".desktop-form, .add-ons form").on("change", function(event) {
-     generateLinks_mini(this);
+     generateLinks(this);
      affirmUpdate(this);
 });
 }
@@ -163,7 +163,6 @@ $('.custom-cart-crv').click(function() {
 });
 
 //remove the spinning loader animation once the page has finished loading and setting all the prices
-
 
 //for showing/hiding the pillow and sheets extra options
 $(":checkbox").change(function(e) {

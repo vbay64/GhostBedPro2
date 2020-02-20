@@ -227,11 +227,6 @@ function calculateTotal (){
   discountedPrice = Math.round(discountedPrice) ;
 }
 
-function setIndividualProductDiscount(){
-
-
-}
-
 function setAccessories_mini(sizeIndex){
   //adding the pillow
   if($('#addpillow').is(':checked')) {
