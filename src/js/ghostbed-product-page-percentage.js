@@ -144,9 +144,8 @@ generateLinks($(".desktop-form, .add-ons form"));
 affirmUpdate($(".desktop-form, .add-ons form"));
 }
 //for individual product pages
-else {
-m = new Bed(1);
-//linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + m.getProductID(checkPage()) + "," + "&apply_coupon=" + m.getCouponCode(3) +"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
+else if ($(location).attr('href').indexOf('/mattress/') > 1) {
+m = new Bed(1); //linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + m.getProductID(4) + "," + "&apply_coupon=" + m.getCouponCode(3) +"\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Add to Cart</span></a>";
 //REMOVED ONCHANGE FROM HTML, DEFINING IT HERE INSTEAD
 $(".desktop-form, .add-ons form").on("change", function(event) {
      generateLinks(this);
