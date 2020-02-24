@@ -81,8 +81,8 @@ $("#selectf").on("change click", function(){
 
   var dprice = document.getElementById('dprice');
   var dpriceL = document.getElementById('dprice-linethru');
-  dprice.innerHTML = "$"+nprice;
-  dpriceL.innerHTML = "$"+Math.round( nprice-(nprice*discount) );
+  dprice.innerHTML = "$"+Math.round( nprice-(nprice*discount) );
+  dpriceL.innerHTML = "$"+nprice;
 
   $("#discount").html("($"+( nprice - Math.round(nprice-(nprice*discount)) )+" OFF)");
 
