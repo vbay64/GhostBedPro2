@@ -1078,6 +1078,13 @@ h1#flash-sale_title {
 		                <img src="https://ghostbed.imgix.net/ghostbed/1-19.png?auto=compress%2Cformat&w=90">
 
 		        </div>
+						<p style="
+    position: relative;
+    bottom: -67px;
+    font-weight: 300;
+    font-size: 11px;
+    color: grey;
+">*2 Free Pillows with any mattress purchase</p>
 		    </div>
 
 
