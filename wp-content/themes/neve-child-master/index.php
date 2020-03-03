@@ -229,7 +229,7 @@ h1#flash-sale_title {
 <li>Lowest Return Rates in the Industry</li>
 <li>Award Winning Mattresses with 25,000+ Positive Reviews</li>
 </ul>
-<a class="cta-btn" href="/mattress/">SHOP MATTRESSES</a>
+<a style="color:#fff !important;" class="cta-btn" href="/mattress/">SHOP MATTRESSES</a>
 <span id="btm-notice">As Low As $0 Down, 0% Apr</span>
 </div>
 
