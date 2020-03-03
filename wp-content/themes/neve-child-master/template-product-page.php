@@ -7,6 +7,16 @@ Template Name: GB Product
  * @since   1.0.0
  */
 
+/*
+4 TYPES OF SALES:
+
+- PERCENTAGE SALE
+- DOLLAR-OFF SALE
+- PERCENTAGE SALE + FREE ITEM(S)
+- DOLLAR-OFF SALE + FREE ITEM(S)
+
+*/
+
  //add code here to check for coupon type, whether its whole or percentage discount
 
 		get_header();
@@ -354,7 +364,7 @@ $container_class = apply_filters( 'neve_container_class_filter', 'container', 'b
 					}
 					//TEMPORARY, ADD BACK AFTER THE FLASH SALE IS OVER
 				//	return "<b>"+<?php //echo get_sale_name();?> + "</b><br>" + "$" + (value + free_item_amount_value) + " in Savings: " + "$" + value + " Off + "+ free_item_amount +" Free " + freeItem ;
-					return "<b>"+<?php echo get_sale_name();?> + "</b><br>" + "25% OFF <b>EVERYTHING!</b>" ;
+					return "<b>"+<?php echo get_sale_name();?> + "</b><br>" + "20% OFF <b>EVERYTHING!</b> + 2 FREE SHREDDED PILLOWS" ;
 				}
 
 				//first parameter indicates which accessory, second indicates which size

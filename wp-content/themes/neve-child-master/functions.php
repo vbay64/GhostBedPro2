@@ -264,142 +264,142 @@ function get_coupon_value ( $id ){
 	switch ($id) {
 			//twin
 		case "90":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 			//twin xl
 		case "83":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 			//full
 		case "118":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 			//queen
 		case "146":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 			//king
 		case "132":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 			//california king
 		case "104":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 			//split king
 		case "2x83":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 			//twin LUXE
 		case "168":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 			//twin xl LUXE
 		case "170":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 			//full LUXE
 		case "171":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 			//queen LUXE
 		case "172":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 			//king LUXE
 		case "173":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 			//california king LUXE
 		case "174":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 			//split king LUXE
 		case "2x170":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 			//twin FLEX
 		case "220":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 			//twin xl FLEX
 		case "222":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 			//full FLEX
 		case "223":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 			//queen FLEX
 		case "224":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 			//king FLEX
 		case "225":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 			//california king FLEX
 		case "226":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 			//split king FLEX
 		case "2x222":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 			//twin MATRIX
 		case "266":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 			//twin xl MATRIX
 		case "267":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 			//full MATRIX
 		case "268":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 			//queen MATRIX
 		case "269":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 			//king MATRIX
 		case "270":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 			//california king MATRIX
 		case "271":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 			//split king MATRIX
 		case "2x267":
-			$coupon = new WC_Coupon( 'PRES25' );
+			$coupon = new WC_Coupon( 'SPRING2020' );
 			return $coupon->get_amount();
 
 		default:
@@ -412,115 +412,115 @@ function get_coupon_code ( $id ){
 	switch ($id) {
 			//twin
 		case "90":
-			return 'PRES25' ;
+			return 'SPRING2020' ;
 
 			//twin xl
 		case "83":
-			return 'PRES25' ;
+			return 'SPRING2020' ;
 
 			//full
 		case "118":
-			return 'PRES25' ;
+			return 'SPRING2020' ;
 
 			//queen
 		case "146":
-			return 'PRES25';
+			return 'SPRING2020';
 
 			//king
 		case "132":
-			return 'PRES25';
+			return 'SPRING2020';
 
 			//california king
 		case "104":
-			return 'PRES25';
+			return 'SPRING2020';
 
 			//split king
 		case "2x83":
-			return 'PRES25';
+			return 'SPRING2020';
 
 			//twin LUXE
 		case "168":
-			return 'PRES25';
+			return 'SPRING2020';
 
 			//twin xl LUXE
 		case "170":
-			return 'PRES25';
+			return 'SPRING2020';
 
 			//full LUXE
 		case "171":
-			return 'PRES25';
+			return 'SPRING2020';
 
 			//queen LUXE
 		case "172":
-			return 'PRES25';
+			return 'SPRING2020';
 
 			//king LUXE
 		case "173":
-			return 'PRES25';
+			return 'SPRING2020';
 
 			//california king LUXE
 		case "174":
-			return 'PRES25';
+			return 'SPRING2020';
 
 			//split king LUXE
 		case "2x170":
-			return 'PRES25';
+			return 'SPRING2020';
 
 			//twin FLEX
 		case "220":
-			return 'PRES25';
+			return 'SPRING2020';
 
 			//twin xl FLEX
 		case "222":
-			return 'PRES25';
+			return 'SPRING2020';
 
 			//full FLEX
 		case "223":
-			return 'PRES25';
+			return 'SPRING2020';
 
 			//queen FLEX
 		case "224":
-			return 'PRES25';
+			return 'SPRING2020';
 
 			//king FLEX
 		case "225":
-			return 'PRES25';
+			return 'SPRING2020';
 
 			//california king FLEX
 		case "226":
-			return 'PRES25';
+			return 'SPRING2020';
 
 			//split king FLEX
 		case "2x222":
-			return 'PRES25';
+			return 'SPRING2020';
 
 			//twin MATRIX
 		case "266":
-			return 'PRES25';
+			return 'SPRING2020';
 
 			//twin xl MATRIX
 		case "267":
-			return 'PRES25';
+			return 'SPRING2020';
 
 			//full MATRIX
 		case "268":
-			return 'PRES25';
+			return 'SPRING2020';
 
 			//queen MATRIX
 		case "269":
-			return 'PRES25';
+			return 'SPRING2020';
 
 			//king MATRIX
 		case "270":
-			return 'PRES25';
+			return 'SPRING2020';
 
 			//california king MATRIX
 		case "271":
-			return 'PRES25';
+			return 'SPRING2020';
 
 			//split king MATRIX
 		case "2x267":
-			return 'PRES25';
+			return 'SPRING2020';
 
 		default:
 			return 0 ;
@@ -566,7 +566,7 @@ function get_free_item_type ( $code ){
 
 function get_sale_name (){
 	//edit this every time we change the sale, this gets passed to the master file when updating the promo title line on the product pages
-	return json_encode('Presidents\' Day Sale!');
+	return json_encode('Spring Sale!');
 }
 
 //get the numerical amount of the free products that are offered with the given coupon
@@ -2139,8 +2139,8 @@ function set_sale_banner(){
 			$coupons_list .= ', ';
 		$i++;
 	}
-	if ($coupons_list == "pres25" || $coupons_list == "president25" || $coupons_list == "vip25"){
-			echo '<div class="discount-line">Your <b>25% discount</b> has been applied to your total order!</div>';
+	if ($coupons_list == "pres25" || $coupons_list == "president25" || $coupons_list == "vip25" || $coupons_list == "spring2020" || $coupons_list == "spring20"){
+			echo '<div class="discount-line">Your <b>20% discount</b> has been applied to your total order!</div>';
 	}
 }
 add_action( 'woocommerce_before_checkout_form', 'set_sale_banner', 2 );
