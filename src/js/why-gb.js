@@ -5,13 +5,13 @@ $(document).ready(function(){
 	luxe($("#luxe-bed"));
 	flex($("#flex-bed"));
 
-	$("#main-bed").on("change", function(event) { 
+	$("#main-bed").on("change", function(event) {
 		main(this);
 	});
-	$("#luxe-bed").on("change", function(event) { 
+	$("#luxe-bed").on("change", function(event) {
 		luxe(this);
 	});
-	$("#flex-bed").on("change", function(event) { 
+	$("#flex-bed").on("change", function(event) {
 		flex(this);
 	});
 
@@ -32,7 +32,7 @@ $(document).ready(function(){
 	//the flex
 	//id: fprice
 	function flex(object){
-		m = new Bed(3);		
+		m = new Bed(3);
 		setInfo(m, object);
 	}
 
@@ -59,7 +59,7 @@ $(document).ready(function(){
 		else if ($(object).find("select").val() == 'kngmat' ){price = m.getKingPrice(); discount = m.getCouponDiscount(5); sizeNum = 5;}
 		else if ($(object).find("select").val() == 'ckgmat' ){price = m.getCalKingPrice(); discount = m.getCouponDiscount(6); sizeNum = 6;}
 
-		finalPrice = price - discount;
+		finalPrice = price - (price*discount*0.01);
 		//set the price
 		$(object).find(".bed-price").html("$ - " + price);
 		//set the discount price
