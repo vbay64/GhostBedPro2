@@ -55,6 +55,65 @@ var totalPrice4 = '';
 var warrantyID_twin = 184;
 var warrantyID_queen = 178;
 
+var warrantyPrice = 149 ;
+
+//public variable
+var exWarranty = '';
+
+var exWarranty1 = '';
+var exWarranty2 = '';
+var exWarranty3 = '';
+
+
+
+$(".extended-warranty").on("click", function(){
+  //get parent
+  var parentObj = $(this).closest('form[class="desktop-form"]');
+  var parentObjID = $(this).closest('form[class="desktop-form"]').attr("id");
+
+  //the prices, just numbers, to update
+  var dprice = $(parentObj).closest(".block_").find(".dprice_").html().match(/\d/g);
+  var dpriceOld = $(parentObj).closest(".block_").find(".dprice-line-thru").html().match(/\d/g);
+  var change = $(parentObj).closest(".block_").find(".change").html().match(/\d/g);
+
+  //check if this clicked warranty box is now checked or unchecked
+  //if this IS checked, then:
+    if ( $(this).is(':checked') )
+    {
+      //get bundle size that is currently selected thru the parent object
+      var size = $(parentObj).find(".mattress-size-selection").val() ;
+      if (size.indexOf("spltmat") != -1 || size.indexOf("kngmat") != -1 || size.indexOf("qnnmat") != -1 ){
+        exWarranty = warrantyID_queen ;
+        console.log("QUEEN") ;
+      }
+      else if (size.indexOf("xlmat") != -1){
+        exWarranty = warrantyID_twin ;
+        console.log("TWIN") ;
+      }
+
+      console.log("this is the warranty id:   " + exWarranty) ;
+
+      console.log("this is the selected size of this block:   " + size) ;
+      //check which bundle it is
+      if (parentObjID == "adjustable_base_combo"){exWarranty1 = exWarranty ; }
+      else if (parentObjID == "head_to_toe_bundle"){exWarranty2 = exWarranty ; }
+      else if (parentObjID == "ghostbed_comfort_bundle"){exWarranty3 = exWarranty ; }
+
+console.log("this is the warranty price:   " + warrantyPrice) ;
+
+    }
+    //if it is NOT CHECKED then:
+    else
+    {
+
+    }
+});
+
+function updateCheckbox (obj){
+  $(obj).trigger('click'); //uncheck
+  $(obj).trigger('click'); //recheck again
+}
+
 
 $('#adjustable_base_combo').on("click change", function() {
 
@@ -241,6 +300,11 @@ $('#adjustable_base_combo').on("click change", function() {
     }
     original_price += 149 ;
   }*/
+
+  if ( $(this).find(".extended-warranty").is(':checked') ){
+    updateCheckbox ($(this).find(".extended-warranty")) ;
+    original_price += 149 ;
+  }
 
   new_price = original_price - discount;
   totalPrice1 = new_price;
@@ -473,6 +537,12 @@ $('#head_to_toe_bundle').on("click change", function() {
     $("#luxe-or-flex2").attr("src", "https://ghostbed.imgix.net/ghostbed/3d-matrix-on-adjustable__with-blue-bg.jpg?fm=pjpg&ixlib=php-1.2.1");
 
   }
+
+  if ( $(this).find(".extended-warranty").is(':checked') ){
+    updateCheckbox ($(this).find(".extended-warranty")) ;
+    original_price += 149 ;
+  }
+
   new_price = original_price - discount;
   totalPrice2 = new_price;
 
@@ -580,6 +650,10 @@ $('#ghostbed_comfort_bundle').on("click change", function() {
     coupon = "bundle2sk";
   }
 
+  if ( $(this).find(".extended-warranty").is(':checked') ){
+    updateCheckbox ($(this).find(".extended-warranty")) ;
+    original_price += 149 ;
+  }
 
   new_price = original_price - discount;
   totalPrice3 = new_price;
@@ -852,6 +926,11 @@ $('#ghostbed_bundle').on("click change", function() {
 
     discount = 485;
     coupon = "MXMATSET6";
+  }
+
+  if ( $(this).find(".extended-warranty").is(':checked') ){
+    updateCheckbox ($(this).find(".extended-warranty")) ;
+    original_price += 149 ;
   }
 
   new_price = original_price - discount;
