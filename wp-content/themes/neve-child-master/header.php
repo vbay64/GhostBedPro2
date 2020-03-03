@@ -231,10 +231,10 @@ ire('identify', {customerId: '', customerEmail: '<?php echo esc_html( $order->bi
 }
 
 function initializeClock(id, endtime) {
-  var clock = $(".clockdiv");
-  var hoursSpan = clock.find('.hours');
-  var minutesSpan = clock.find('.minutes');
-  var secondsSpan = clock.find('.seconds');
+  var clock = document.getElementById(id);
+  var hoursSpan = clock.querySelector('.hours');
+  var minutesSpan = clock.querySelector('.minutes');
+  var secondsSpan = clock.querySelector('.seconds');
 
   function updateClock() {
     var t = getTimeRemaining(endtime);
@@ -255,6 +255,7 @@ function initializeClock(id, endtime) {
 var deadline = new Date();
 deadline.setHours(24,0,0,0);
 initializeClock('clockdiv', deadline);
+initializeClock('clockdiv2', deadline);
 
 		</script>
 
