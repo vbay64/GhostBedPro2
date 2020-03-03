@@ -332,7 +332,7 @@ $('#adjustable_base_combo').on("click change", function() {
   // discrate.innerHTML = discount_amount;
 
   var linksContainer = document.getElementById("linksContainer_1");
-  linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + bundle_id + "&apply_coupon=" + coupon + "\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Buy Now</span></a>";
+  linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + bundle_id + "," + exWarranty1 + "&apply_coupon=" + coupon + "\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Buy Now</span></a>";
   affirmUpdate1();
 });
 
@@ -573,7 +573,7 @@ $('#head_to_toe_bundle').on("click change", function() {
   // discrate.innerHTML = discount_amount;
 
   var linksContainer = document.getElementById("linksContainer_2");
-  linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + bundle_id + "&apply_coupon=" + coupon + "\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Buy Now</span></a>";
+  linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart="+ bundle_id + "," + exWarranty2 + "&apply_coupon=" + coupon + "\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Buy Now</span></a>";
   affirmUpdate2();
 });
 //# sourceURL=pen.js
@@ -685,7 +685,7 @@ $('#ghostbed_comfort_bundle').on("click change", function() {
   // discrate.innerHTML = discount_amount;
 
   var linksContainer = document.getElementById("linksContainer_3");
-  linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + bundle_id + "&apply_coupon=" + coupon + "\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Buy Now</span></a>";
+  linksContainer.innerHTML = "<a href=\"/checkout/?fill_cart=" + bundle_id + "," + exWarranty3 + "&apply_coupon=" + coupon + "\" style=\"text-decoration:none;\"><span class=\"custom-cart-shop\">Buy Now</span></a>";
   affirmUpdate3();
 });
 //# sourceURL=pen.js
