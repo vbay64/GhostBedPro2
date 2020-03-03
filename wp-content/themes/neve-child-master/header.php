@@ -232,9 +232,9 @@ ire('identify', {customerId: '', customerEmail: '<?php echo esc_html( $order->bi
 
 function initializeClock(id, endtime) {
   var clock = $(".clockdiv");
-  var hoursSpan = clock.querySelector('.hours');
-  var minutesSpan = clock.querySelector('.minutes');
-  var secondsSpan = clock.querySelector('.seconds');
+  var hoursSpan = clock.find('.hours');
+  var minutesSpan = clock.find('.minutes');
+  var secondsSpan = clock.find('.seconds');
 
   function updateClock() {
     var t = getTimeRemaining(endtime);
