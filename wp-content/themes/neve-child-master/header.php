@@ -231,7 +231,7 @@ ire('identify', {customerId: '', customerEmail: '<?php echo esc_html( $order->bi
 }
 
 function initializeClock(id, endtime) {
-  var clock = document.getElementById(id);
+  var clock = $(".clockdiv");
   var hoursSpan = clock.querySelector('.hours');
   var minutesSpan = clock.querySelector('.minutes');
   var secondsSpan = clock.querySelector('.seconds');
