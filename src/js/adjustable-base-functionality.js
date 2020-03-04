@@ -126,7 +126,7 @@ $("#play-button-luxe, #watch-video-icon").on("click", function(ev){
     var strike = 0 ;
 
     //change this later to make discount dynamic with whatever is being pulled from the master file after checking the coupon type
-    var discount = 0.25 ;
+    var discount = 0.20 ;
 
 		if (id == "73078"){ // original is 175
 		  //price = Number( $("#twn-price").text() ) ;
