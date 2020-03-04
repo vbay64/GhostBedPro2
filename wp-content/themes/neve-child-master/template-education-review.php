@@ -85,11 +85,11 @@ span.tag-name {
 <div id="secondary" class="widget-area" role="complementary" style="text-align:left;">
   <div style="text-align:center; background-color: #f7f8fa;" class="textwidget">
     <div id="hide-this" style="margin-top:50px; color:#FFF;">
-      <a href="https://www.ghostbed.com/mattress/"><img src="https://ghostbed.imgix.net/ghostbed/PD-AD-25-off.jpg?w=400" style="border:0;" title="Presidents' Day Sale - 25% Off Everything" alt="Presidents' Day Sale - 25% Off Everything" /></a>
+      <a href="https://www.ghostbed.com/mattress/"><img src="https://ghostbed.imgix.net/ghostbed/edu.png?fm=png&ixlib=php-1.2.1" style="border:0;" title="Presidents' Day Sale - 25% Off Everything" alt="Presidents' Day Sale - 25% Off Everything" /></a>
 	  </div>
 
     <div id="top-ad" style="display:none; color:#FFF;">
-      <a href="https://www.ghostbed.com/mattress/"><img src="https://ghostbed.imgix.net/ghostbed/PD-AD-25-off.jpg?w=400" style="border:0;" title="Presidents' Day Sale - 25% Off Everything" alt="Presidents' Day Sale - 25% Off Everything" /></a>
+      <a href="https://www.ghostbed.com/mattress/"><img src="https://ghostbed.imgix.net/ghostbed/edu.png?fm=png&ixlib=php-1.2.1" style="border:0;" title="Presidents' Day Sale - 25% Off Everything" alt="Presidents' Day Sale - 25% Off Everything" /></a>
     </div>
   </div>
 
