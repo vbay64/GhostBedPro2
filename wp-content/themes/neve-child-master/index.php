@@ -31,45 +31,18 @@ get_header();
 }
 .card-body {
 background-color: rgba(255, 255, 255, 0.87);
+border: 1px solid #E1E4DF;
 }
 .flash-top h1 {
   font-size:3rem;
   font-weight: bold;
 }
-#sub-text {
-    font-size: 1.5em;
-    line-height: 1.2;
-    color: #ffffff;
-    letter-spacing: 0.03em;
-    font-weight: 500;
-}
 .flash-bottom {
-background-image: url(https://ghostbed.imgix.net/ghostbed/hero-imgae-spring-campaign-2.jpg?fm=pjpg&ixlib=php-1.2.1);
+background-color:#eaf1e5;
 background-size: cover;
 background-position: 23%;
 background-repeat: no-repeat;
 font-weight: 300;
-height:787px;
-}
-.flash-bottom ul {text-align:left;}
-.flash-bottom ul li {
-list-style-type: none !important;
-color:#ffffff;
-}
-.flash-bottom ul li:before {
-    font: 900 11px "Font Awesome 5 Free";
-    color: hsl(0, 0%, 25%);
-    vertical-align: top;
-    margin-left: -21px;
-    position: relative;
-    padding: 3px;
-    top: 8px;
-    left: -6px;
-    margin-right: 0;
-    background: #8BC34A;
-    content: "\f00c";
-    /* border: 2px solid #fff; */
-    border-radius: 56%;
 }
 .flash-bottom .before {
 color: #636363;
@@ -80,15 +53,7 @@ color: #636363;
   font-size: 2.5rem;
   font-weight: bold;
 }
-.flash-bottom h1 {
-    color: #ffffff;
-    font-size: 2.9em;
-    line-height: 1;
-}
-.flash-bottom h1 b {
-    font-weight: 800 !important;
-    font-size: 1.5em;
-}
+
 .flash-bottom h3 {
 font-size: 1.7rem;
 font-weight: 300;
@@ -104,23 +69,8 @@ font-weight: 300;
     color: #af1010;
     font-weight: 900;
 }
-#btm-notice{
-display: block;
-    color: rgba(255, 255, 255, 0.19);
-}
-.flash-bottom .row {
-    max-width: 1100px;
-    width: 100%;
-    padding: 0 10px;
-}
 a:visited.cta-btn {
     color: #fff !important;
-}
-#sub-span {
-    color: #a0bee8;
-    letter-spacing: 0.04em;
-    font-weight: 600;
-    font-size: 20px;
 }
 .btn-warning {
   color: #fff;
@@ -128,14 +78,15 @@ a:visited.cta-btn {
   font-weight: bold;
 }
 .card .cta-btn {
-font-weight: 700;
-    display: block !important;
-    padding: 9px 1px;
-    width: auto;
-    position: relative;
-    margin-top: 28px;
-    bottom: -20px;
-    text-transform: uppercase;
+	font-weight: 700;
+	display: inline-block !important;
+	padding: 9px 1px;
+	width: auto;
+	position: relative;
+	margin-top: 28px;
+	bottom: -20px;
+	text-transform: uppercase;
+	width: 100%;
 }
 @media only screen and (max-width: 809px) and (min-width: 767px) {
 .flash-bottom h3 {
@@ -143,50 +94,24 @@ font-weight: 700;
 }
 }
 @media (max-width:767px){
-.flash-bottom a.cta-btn {
-margin: 0 auto;
-    text-align: center;
-    display: block;
-    position: relative;
-    bottom: -230px;
-}
-.flash-top {padding:0 !important;}
 .card {height:auto;    margin: 11px 50px;}
 .card-body {background-color: rgba(255, 255, 255, 0.89);}
-#sub-span {
-    text-align: center;
-    display: block;
-    font-size: 16px;
-}
-#sub-text {
-    text-align: center;
-    font-size: 16px;
-    margin-bottom: 9px;
-}
 #btm-notice {
-    text-align: center;
     position: relative;
-    bottom: -235px;
+    bottom: -64px;
     color: #4c4c4c;
+    background-color: rgba(255, 255, 255, 0.76);
+    padding: 4px !important;
 }
-.flash-bottom h1 {
-font-size: 2em;
-    text-align: center;
-}
-.flash-bottom ul {margin:0;}
 .flash-bottom {
-    background-image: url(https://ghostbed.imgix.net/ghostbed/hero-imgae-spring-campaign-2.jpg?fm=pjpg&ixlib=php-1.2.1);
+    background-color:#eaf1e5;
     background-size: cover;
-    background-position: 26% 29%;
+    background-position: 20% 17%;
     background-repeat: no-repeat;
-padding-top:0 !important;
 }
-.flash-bottom ul li {
-    color: #d1d1d1;
-    line-height: -99;
-    margin-bottom: 5px;
-    font-size: 15px;
-    line-height: 1.5 !important;
+#flash-sale_title img {
+    max-width: 250px !important;
+    width: 100%;
 }
 #flash-sale_tagline {
 	font-size: 20px;
@@ -194,7 +119,10 @@ padding: 6px 11px;
 font-weight: 400;
 line-height: 1.2;
 }
-#flash-sale_title img{max-width:250px;}
+#flash-sale_tagline span {
+    right: 0 !important;
+    top: 0 !important;
+}
 }
 
 @media (max-width:600px){
@@ -211,35 +139,114 @@ h1#flash-sale_title {
 
 		<div class="flash-bottom pt-5 pb-5">
 		<div class="flash-top text-center pt-4 pb-4">
-		  <h2 id="flash-sale_title"><img src="https://ghostbed.imgix.net/ghostbed/SPRING-SALE.png?fm=png&ixlib=php-1.2.1"></h2>
+<h1 id="flash-sale_title" style="
+    /* position:relative; */
+    margin-top: -29px;
+    margin-bottom: 0;
+    display: inline-block;
+    position: relative;
+">
+   Spring Sale!
+<p id="flash-sale_tagline" style="font-size: 33px;padding: 6px 0;font-weight: 400;line-height: 1;">20% OFF <b style="
+    font-weight: 800 !important;
+">EVERYTHING</b><br><span style="
+    font-size: 22px;
+    /* text-align: right; */
+    position: relative;
+    right: 0;
+    left: 0;
+    top: -9px;
+">+ 2 free pillows* ($170 value!)</span></p>
+</h1>
+
+<span style="font-style:italic;display:block">Premium quality mattresses <b>priced lower</b> than any other major competitor.</span>
 		</div>
 		  <div class="container">
+		    <div style="max-width:1200px" class="row text-center">
+		      <div class="col-12 col-md-4">
+		        <a href="https://www.ghostbed.com/mattress/ghostbed-luxe/">
+		        </a><div class="card"><a href="https://www.ghostbed.com/mattress/ghostbed-luxe/">
+		          </a><div class="card-body"><a href="https://www.ghostbed.com/mattress/ghostbed-luxe/">
+																	<img src="https://ghostbed.imgix.net/ghostbed/luxe-logo.png?fm=png&ixlib=php-1.2.1">
+																	<span>Advanced Cooling</span>
+		              <img style="padding: 30px 16px !important;" src="https://ghostbed.imgix.net/ghostbed/LUXE-MATTRESS-logo-lg-1.png?fm=png&ixlib=php-1.2.1" data-src="https://ghostbed.imgix.net/ghostbed/luxe.png?fm=png&amp;ixlib=php-1.2.1" class="img-fluid pt-3 pb-3 lazyloaded">
 
-<div class="row">
 
-<div class="col-md-6 col-12">
-<h1><b>20% OFF</b><br>EVERYTHING</h1>
-<span id="sub-span">+ 2 FREE PILLOWS* ($170 VALUE)</span>
-</div>
+		              </a>
+<div id="second-block" style="text-align:center;vertical-align:top;flex: 0;display: block;width: 100% !important;max-width: unset;" class="col-md-6">
+                                    <span class="pay-text">From:</span><br>
+                                    <p id="dprice" class="bed-price-discount">$916</p><br>
+                                    <span class="small-price bed-price" id="dprice-linethru" style="font-size:inherit !important;">$1145</span>
+                                    <span style="margin-left:4px;color:red;">
+                                      <span style="color:red !important;" class="small-price" id="discount">($229 OFF)</span>
+                                  </span>
+                                </div><a href="https://www.ghostbed.com/mattress/ghostbed-luxe/" class="cta-btn" style="color: #000;">Shop The Luxe</a>
+		          </div><!-- /card-body -->
+		        </div><!-- /card -->
 
-<div class="col-md-6 col-12">
-<p id="sub-text">Highest Quality Mattresses Priced<br>Lower than any Major Competitor</p>
-<ul>
-<li>Bigger, Better Mattresses built with Premium Materials</li>
-<li>Lowest Return Rates in the Industry</li>
-<li>Award Winning Mattresses with 25,000+ Positive Reviews</li>
-</ul>
-<a style="color:#fff !important;" class="cta-btn" href="/mattress/">SHOP MATTRESSES</a>
-<span id="btm-notice">As Low As $0 Down, 0% Apr</span>
-</div>
+		      </div><!-- /col-4 -->
+		      <div class="col-12 col-md-4">
+		        <a href="https://www.ghostbed.com/mattress/ghostbed-flex/">
+		        </a><div class="card"><a href="https://www.ghostbed.com/mattress/ghostbed-flex/">
+						</a><div class="card-body"><a href="https://www.ghostbed.com/mattress/ghostbed-flex/">
+																<img src="https://ghostbed.imgix.net/ghostbed/flex-logo.png?fm=png&ixlib=php-1.2.1">
+																																	<span>Top Hybrid</span>
+		              <img src="https://ghostbed.imgix.net/ghostbed/flex.png?fm=png&ixlib=php-1.2.1" data-src="https://ghostbed.imgix.net/ghostbed/luxe.png?fm=png&amp;ixlib=php-1.2.1" class="img-fluid pt-3 pb-3 lazyloaded">
 
-</div>
+		              </a>
+<div id="second-block" style="text-align:center;vertical-align:top;flex: 0;display: block;width: 100% !important;max-width: unset;" class="col-md-6">
+                                    <span class="pay-text">From:</span><br>
+                                    <p id="dprice" class="bed-price-discount">$836</p><br>
+                                    <span class="small-price bed-price" id="dprice-linethru" style="font-size:inherit !important;">$1045</span>
+                                    <span style="margin-left:4px;color:red;">
+                                      <span style="color:red !important;" class="small-price" id="discount">($209 OFF)</span>
+                                  </span>
+                                </div><a href="https://www.ghostbed.com/mattress/ghostbed-flex/" class="cta-btn" style="color: #000;">Shop The Flex</a>
+		          </div><!-- /card-body -->
+		        </div><!-- /card -->
 
-		    <p id="btm-notice" class="text-center pt-3 pb-2"></p>
+		      </div><!-- /col-4 -->
+		      <div class="col-12 col-md-4">
+		        <a href="https://www.ghostbed.com/mattress/the-ghostbed/">
+		        </a><div class="card"><a href="https://www.ghostbed.com/mattress/the-ghostbed/">
+						</a><div class="card-body"><a href="https://www.ghostbed.com/mattress/the-ghostbed/">
+							<img style="max-width: 155px !important;" src="https://ghostbed.imgix.net/ghostbed/GhostBed_Solo_Logo_Black.png?fm=png&ixlib=php-1.2.1">
+																								<span style="padding-bottom: 13px;">Memory Foam & Latex</span>
+			              <img src="https://ghostbed.imgix.net/ghostbed/classic.png?fm=png&ixlib=php-1.2.1" data-src="https://ghostbed.imgix.net/ghostbed/luxe.png?fm=png&amp;ixlib=php-1.2.1" class="img-fluid pt-3 pb-3 lazyloaded">
+
+			              </a>
+	<div id="second-block" style="text-align:center;vertical-align:top;flex: 0;display: block;width: 100% !important;max-width: unset;" class="col-md-6">
+	                                    <span class="pay-text">From:</span><br>
+	                                    <p id="dprice" class="bed-price-discount">$436</p><br>
+	                                    <span class="small-price bed-price" id="dprice-linethru" style="font-size:inherit !important;">$545</span>
+	                                    <span style="margin-left:4px;color:red;">
+	                                      <span style="color:red !important;" class="small-price" id="discount">($109 OFF)</span>
+	                                  </span>
+	                                </div><a href="https://www.ghostbed.com/mattress/the-ghostbed/" class="cta-btn" style="color: #000;">Shop The GhostBed</a>
+			          </div><!-- /card-body --><!-- /card-body -->
+		        </div><!-- /card -->
+
+		      </div><!-- /col-4 -->
+		    </div><!-- /row -->
 		  </div><!-- /container -->
 		</div>
 
 		    <style>
+				#dprice {
+					font-size: 2.3em !important;
+				}
+					.card-body > a > img:first-of-type {
+					    max-width: 240px !important;
+					}
+					.card-body > a > span {
+						display: inline-block;
+						padding-top: 8px;
+						font-weight: 500;
+					}
+						span#discount {
+						  font-weight: 900 !important;
+							font-size:1.3em !important;
+						}
 		        #call-out {
 		            width: auto !important;
 		            filter: drop-shadow(0 0 25px #ffffff) brightness(97%) contrast(106%);
@@ -549,7 +556,7 @@ h1#flash-sale_title {
 		                            <img src="https://ghostbed.imgix.net/ghostbed/reviewlogo1.png?auto=compress%2Cformat&w=69">
 
 		                        <p>Bottom line, if you are a hot sleeper the GhostBed Luxe is one of the best options
-		                            available. </p>
+		                            available. </p>
 		                    </div>
 												<div class="critic-stars">
 
@@ -772,12 +779,10 @@ h1#flash-sale_title {
 		            mattress and decided GhostBed was what we wanted to try. GhostBed has great customer service, ordering was
 		            super easy and we received the pillows and bed in a few days."</p>
 		        <span>GhostBed Owner – Joshua E., 5-star review
-
 		                <source srcset="/dist/images/STARS-copy.webp" type="image/webp">
 		                <source srcset="/dist/images/STARS-copy.png?auto=compress%2Cformat&w=" type="image/png">
 		                <img style="position: relative;vertical-align: bottom; width: 140px;"
 		                    src="https://ghostbed.imgix.net/ghostbed/STARS-copy.png?auto=compress%2Cformat&w="></a>
-
 		        </span>
 		    </div> -->
 				<!-- Testimonial section  -->
@@ -800,67 +805,32 @@ h1#flash-sale_title {
 				        </div>
 				    </div>
 				</div>
+
+				<style>
+				p.text-left {
+					color: #858585;
+					font-size: 17px!important;
+				}
+				</style>
 				<!-- Testimonial section  end-->
-		    <div class="section" id="as-seen">
-		        <h2>As Seen In</h2>
-
-		        <div>
-
-		            <span>
-		                <a target="_blank" href="https://cbsaustin.com/features/we-are-austin/ghostbed-11-21-2016"
-		                    rel="noopener noreferrer">
-
-
-		                        <img src="https://ghostbed.imgix.net/ghostbed/cbs.png?auto=compress%2Cformat&w=90">
-
-		                </a>
-		                <p>This mattress company is thinking outside the box by fitting a bed into one. Michael Garfield is
-		                    showing us how GhostBed is changing the mattress game, from cooling foam technology to easy, at-home
-		                    delivery and more!</p>
-		            </span>
-
-		            <span>
-		                <a target="_blank" href="https://www.inc.com/nina-ojeda/2-key-ways-to-stay-competitive-online.html"
-		                    rel="noopener noreferrer">
-
-
-		                        <img src="https://ghostbed.imgix.net/ghostbed/inc.png?auto=compress%2Cformat&w=75">
-
-		                </a>
-		                <p>After 15 years as owner and CEO of Nature's Sleep, an industry leader in manufacturing high quality
-		                    mattresses…Marc and his team launched GhostBed…to simplify the mattress shopping process.</p>
-		            </span>
-
-		            <span>
-		                <a target="_blank" href="https://www.entrepreneur.com/article/281629" rel="noopener noreferrer">
-
-
-		                        <img src="https://ghostbed.imgix.net/ghostbed/entre.png?auto=compress%2Cformat&w=165">
-
-		                </a>
-		                <p>The GhostMattress and GhostPillow is one of the first sleeping solutions that keeps the sleeping
-		                    environment at the right temperature. This is due to the aerated foam underneath the phase change
-		                    material. It absorbs heat and ensures you’ll never wake up hot and sweaty again.”</p>
-		            </span>
-
-		            <span>
-		                <a target="_blank"
-		                    href="https://www.forbes.com/sites/steveolenski/2016/11/16/why-brands-must-never-lose-sight-of-quality/#37970fd66147"
-		                    rel="noopener noreferrer">
-
-
-		                        <img src="https://ghostbed.imgix.net/ghostbed/forbes.png?auto=compress%2Cformat&w=100">
-
-		                </a>
-		                <p>For Marc L. Werner, CEO & Founder of Nature’s Sleep (parent company to GhostBed) - Quality now is a
-		                    combination of old and new expectations. “With every venture and every product, I ask myself, is it
-		                    timeless, is it durable, and does it transcend? While the first two are part of the original
-		                    definition of quality, transcending customer expectations is the new norm.”</p>
-		            </span>
-
-		        </div>
-
-		    </div>
+				<div class="container pt-3">
+		<div class="row text-center">
+			<div class="col-12 col-md-4">
+				<img src="https://ghostbed.imgix.net/img/cbs.jpg?auto=compress&amp;w=200" style="height:70px;	">
+				<p class="small text-left">“GhostBed is changing the mattress game, from cooling foam technology to easy, at-home delivery and more!”</p>
+			</div>
+			<div class="col-12 col-md-4">
+				<img src="https://ghostbed.imgix.net/img/google.jpg?auto=compress&amp;w=200" style="height:35px;" class="mt-3">
+				<p class="mb-0">Trusted Reviews</p>
+				<p class="pt-2">5.0 <img src="https://ghostbed.imgix.net/img/testimonial_stars.jpg?auto=compress&amp;w=200" style="height:23px;margin-top:-6px;">
+				</p>
+			</div>
+			<div class="col-12 col-md-4">
+				<img src="https://ghostbed.imgix.net/img/inc.jpg?auto=compress&amp;w=200" style="height:35px;" class="mt-3">
+				<p class="small text-left pt-3">“Marc and his team launched GhostBed…to simplify the mattress shopping process.”</p>
+			</div>
+		</div><!-- /row -->
+	</div>
 
 		    <div class="section" id="sleep-trial">
 
@@ -885,7 +855,7 @@ h1#flash-sale_title {
 		            <div class="col-md-6">
 										<span class="sprite sprite-shipping-box-Copy"></span>
 		                <p>Your brand new GhostBed</p>
-		                <p>will be vacuum-compressed and rolled, saving you money on shipping and makes your mattress WAY easier
+		                <p>will be vacuum-compressed and rolled, saving you money on shipping and makes your mattress WAY easier
 		                    to get into your bedroom.</p>
 		            </div>
 		        </div>
@@ -893,7 +863,7 @@ h1#flash-sale_title {
 
 		    <div class="section" id="positive-reviews">
 		        <div class="container">
-		            <h2><b>25,000+</b>​​​​​​​ Positive Reviews Can't Be Wrong.</h2>
+		            <h2><b>25,000+</b>​​​​​​​ Positive Reviews Can't Be Wrong.</h2>
 
 		            <div class="row">
 		                <div class="col-md-12">
@@ -1078,13 +1048,6 @@ h1#flash-sale_title {
 		                <img src="https://ghostbed.imgix.net/ghostbed/1-19.png?auto=compress%2Cformat&w=90">
 
 		        </div>
-						<p style="
-    position: relative;
-    bottom: -67px;
-    font-weight: 300;
-    font-size: 11px;
-    color: grey;
-">*2 Free Pillows with any mattress purchase</p>
 		    </div>
 
 
