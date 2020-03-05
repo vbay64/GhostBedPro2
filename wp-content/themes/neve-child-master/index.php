@@ -142,22 +142,25 @@ h1#flash-sale_title {
 <h1 id="flash-sale_title" style="
     /* position:relative; */
     margin-top: -29px;
+line-height:1;
     margin-bottom: 0;
     display: inline-block;
     position: relative;
 ">
    Spring Sale!
-<p id="flash-sale_tagline" style="font-size: 33px;padding: 6px 0;font-weight: 400;line-height: 1;">20% OFF <b style="
+<p id="flash-sale_tagline" style="font-size: 39px;padding: 6px 0;font-weight: 400;line-height: 1;display: inline;">20% Off <b style="
     font-weight: 800 !important;
-">EVERYTHING</b><br><span style="
-    font-size: 22px;
+">Everything</b><br></p>
+</h1>
+<span style="
+    font-size: 25px;
     /* text-align: right; */
     position: relative;
     right: 0;
+    display: block;
     left: 0;
     top: -9px;
-">+ 2 free pillows* ($170 value!)</span></p>
-</h1>
+">+ 2 free pillows* ($170 value!)</span>
 
 <span style="font-style:italic;display:block">Premium quality mattresses <b>priced lower</b> than any other major competitor.</span>
 		</div>
